@@ -1,0 +1,341 @@
+{
+  "baseline": "cp15-r1",
+  "date": "2026-11-09",
+  "briefVersion": "CP15-brief-1",
+  "note": "All files copied byte-for-byte; captions distinguish current screenshots, submitted references and derived runtime assets. Media IDs are stable production references.",
+  "assets": [
+    {
+      "id": "M01",
+      "title": "갸루 — 현재 실제 플레이 화면",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/gyaru-entry.png",
+      "file": "images/M01_gyaru-entry.png",
+      "bytes": 1023262,
+      "sha256": "f1fff53aea4cd483d4dd633546b1b525e3697bdf7eba338b73bd85e7c110974c"
+    },
+    {
+      "id": "M02",
+      "title": "무인도 — 현재 실제 플레이 화면",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/island-entry.png",
+      "file": "images/M02_island-entry.png",
+      "bytes": 1008103,
+      "sha256": "d1432d4af745669c59b1a050654b6346201e9cdc73e713b62fee8c2f0604826b"
+    },
+    {
+      "id": "M03",
+      "title": "아이스 — 현재 실제 플레이 화면",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/ice-entry.png",
+      "file": "images/M03_ice-entry.png",
+      "bytes": 923790,
+      "sha256": "8248f651e419584dab6c5296b62f7b2c98323793de2ccf9f74d42b607495ead8"
+    },
+    {
+      "id": "M04",
+      "title": "공포 — 현재 실제 플레이 화면",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/horror-entry.png",
+      "file": "images/M04_horror-entry.png",
+      "bytes": 939378,
+      "sha256": "31523400e686655cd164ae9b95e135ebb90857873a49f91f7a684a7678d8848e"
+    },
+    {
+      "id": "M05",
+      "title": "보스 — 현재 실제 전투 화면",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/boss-assisted-entry.png",
+      "file": "images/M05_boss-assisted-entry.png",
+      "bytes": 730448,
+      "sha256": "e3785a84883adee4c043ee8c87700dade74efc78245b2346c0482b8914295d59"
+    },
+    {
+      "id": "M06",
+      "title": "현재 엔딩 화면",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/campaign-ending.png",
+      "file": "images/M06_campaign-ending.png",
+      "bytes": 805368,
+      "sha256": "6a6f3ea159d0a1a2ce6b4d1c7b3a83275cb50c2115fe10f2e999ff3111a4d51f"
+    },
+    {
+      "id": "P01",
+      "title": "갸루 첫 상자 — 왕이 넘어지면?",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/toy-king-960.png",
+      "file": "images/P01_toy-king-960.png",
+      "bytes": 58388,
+      "sha256": "91492531b339506137ac310e37a8719a45290cc90312f06f75e04301e7b93029"
+    },
+    {
+      "id": "P02",
+      "title": "갸루 둘째 상자 — 새 스도쿠 실전",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/sudoku-real-in-story.png",
+      "file": "images/P02_sudoku-real-in-story.png",
+      "bytes": 231158,
+      "sha256": "f86307ef6919d5c2fd02482fdda2b9504db582124a74496b3969201b26d5582a"
+    },
+    {
+      "id": "P03",
+      "title": "무인도 첫 상자 — 유적의 저울",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/toy-balance-960.png",
+      "file": "images/P03_toy-balance-960.png",
+      "bytes": 55096,
+      "sha256": "9be274bb9408ced49fdb312603536d9f5fd2d12a591f033ea1ad107a3451d649"
+    },
+    {
+      "id": "P04",
+      "title": "무인도 둘째 상자 — 새 전력망 실전",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/island-grid-real.png",
+      "file": "images/P04_island-grid-real.png",
+      "bytes": 321286,
+      "sha256": "794b36fda25365f1d242c5cf9c2411c70e390241e05888d8eec80395ca3514b1"
+    },
+    {
+      "id": "P05",
+      "title": "아이스 첫 상자 — 온도 장치",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/toy-temperature-960.png",
+      "file": "images/P05_toy-temperature-960.png",
+      "bytes": 59859,
+      "sha256": "346d298a3f9bd65b891a47843951c70e7d2876a87df231beb546d40d17fa6772"
+    },
+    {
+      "id": "P06",
+      "title": "아이스 둘째 상자 — 새 아카리 실전",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/ice-akari-real.png",
+      "file": "images/P06_ice-akari-real.png",
+      "bytes": 260057,
+      "sha256": "04729c06db3d27c7a998f48f941034f2ba76be1edc0900fae60999de63faae7a"
+    },
+    {
+      "id": "P07",
+      "title": "공포 첫 상자 — 성당 시계",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/toy-clock-960.png",
+      "file": "images/P07_toy-clock-960.png",
+      "bytes": 66250,
+      "sha256": "c2288f146b50a5529d4bd1e0ade80b9cf9703652f6ee14336cc1d0822ffb0788"
+    },
+    {
+      "id": "P08",
+      "title": "공포 둘째 상자 — 다섯 빛",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/toy-marbles-960.png",
+      "file": "images/P08_toy-marbles-960.png",
+      "bytes": 71871,
+      "sha256": "18dc62af6c1171e4e77e924b350c58dc4d7a6e780a104da6a053685c372b845e"
+    },
+    {
+      "id": "L01",
+      "title": "스도쿠 첫 학습 — 세로줄 채우기",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/sudoku-release-960.png",
+      "file": "images/L01_sudoku-release-960.png",
+      "bytes": 225568,
+      "sha256": "ae5ac1bfe9711bf2a6ac2e549b22beb92635dd454d60a6d6a37b9751b125a749"
+    },
+    {
+      "id": "L02",
+      "title": "필수 원리 체험 — 네 단위와 네 열",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/sudoku-four-units.png",
+      "file": "images/L02_sudoku-four-units.png",
+      "bytes": 204713,
+      "sha256": "8f1131453e59b363de61e9e57ef057a66bb173ea67a8e14634d8d80f033a5c8e"
+    },
+    {
+      "id": "L03",
+      "title": "필수 원리 체험 — 같은 칸을 양쪽에서 제거",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/sudoku-paired-cancellation.png",
+      "file": "images/L03_sudoku-paired-cancellation.png",
+      "bytes": 205457,
+      "sha256": "68c7003ddf77e3619fea525102bc2c5ae41279d24fee29e9a0e4c90d4b425420"
+    },
+    {
+      "id": "P02-practice",
+      "title": "스도쿠 연습 — 공개 단서와 조작 전 미리보기",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/sudoku-main-preview-960.png",
+      "file": "images/P02-practice_sudoku-main-preview-960.png",
+      "bytes": 188292,
+      "sha256": "50c052776d606f7ebcf6851811cece5c74047990e820f1ced55abcae86d65112"
+    },
+    {
+      "id": "P04-practice",
+      "title": "전력망 연습 — 안내와 미리보기",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/grid-release-960.png",
+      "file": "images/P04-practice_grid-release-960.png",
+      "bytes": 316037,
+      "sha256": "4786edba95d01c81ef820b01676a946fbd9ddd17d6f5d33d9d6bb0e4fe5affb8"
+    },
+    {
+      "id": "P06-practice",
+      "title": "아카리 연습 — 안내와 미리보기",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/qa/akari-release-960.png",
+      "file": "images/P06-practice_akari-release-960.png",
+      "bytes": 189119,
+      "sha256": "6bc4da55d0cc1bb0d08c7ed5b90c0559e4939447db88b0593207adbbb581e483"
+    },
+    {
+      "id": "D01",
+      "title": "두 실전/문제 정답 뒤 무인도 다리",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/island-bridge.png",
+      "file": "images/D01_island-bridge.png",
+      "bytes": 997890,
+      "sha256": "c87562bf734ab0bb89cf50f2f1e750a38b395b3e66027a0b8be8eee888bbc17c"
+    },
+    {
+      "id": "D02",
+      "title": "두 실전/문제 정답 뒤 아이스 동시 점등",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/ice-lights.png",
+      "file": "images/D02_ice-lights.png",
+      "bytes": 915342,
+      "sha256": "1c76e1f48c9346041c9f3de2c27b73866041a082470d05b79559cdd4b4095dce"
+    },
+    {
+      "id": "D03",
+      "title": "공포 꼭대기 보스 게이트",
+      "kind": "실제 화면 / CP15-r1",
+      "source": "docs/evidence/cp15/campaign/boss-gate.png",
+      "file": "images/D03_boss-gate.png",
+      "bytes": 926173,
+      "sha256": "e4dab49579f1931b4e44598eb3231b35e875600b07399f3de076e6a39c3eca6c"
+    },
+    {
+      "id": "R01",
+      "title": "gyaru 제출 원본 참고",
+      "kind": "제출 이미지 / 실제 플레이 화면 아님",
+      "source": "보충자료/6bca2ea786cbaf113d77d3fc665e7322.jpg",
+      "file": "images/R01_6bca2ea786cbaf113d77d3fc665e7322.jpg",
+      "bytes": 685849,
+      "sha256": "09670d2610a0179b8f457124c4bf0534fffb673c3a3b1a3313c446a1e7b57fe6"
+    },
+    {
+      "id": "R02",
+      "title": "island 제출 원본 참고",
+      "kind": "제출 이미지 / 실제 플레이 화면 아님",
+      "source": "1차수집/소예/553c20e7b71dc1e3bda551a03ecc6035.jpg",
+      "file": "images/R02_553c20e7b71dc1e3bda551a03ecc6035.jpg",
+      "bytes": 277106,
+      "sha256": "672160d4d1f7da74e8a91d4d616e25878267aee0e7e23dd617a07ccea0530537"
+    },
+    {
+      "id": "R03",
+      "title": "ice 제출 원본 참고",
+      "kind": "제출 이미지 / 실제 플레이 화면 아님",
+      "source": "1차수집/소예/50e2a772028437aef6d12cb9a03c7b58.jpg",
+      "file": "images/R03_50e2a772028437aef6d12cb9a03c7b58.jpg",
+      "bytes": 290858,
+      "sha256": "4975b7a91551d030ca6768a500886e914c361854b1c7f0509e42adeb35a1d6d7"
+    },
+    {
+      "id": "R04",
+      "title": "horror 제출 원본 참고",
+      "kind": "제출 이미지 / 실제 플레이 화면 아님",
+      "source": "1차수집/승한/80483c256728f66168d233903a5ce8f2.png",
+      "file": "images/R04_80483c256728f66168d233903a5ce8f2.png",
+      "bytes": 2471798,
+      "sha256": "e43257415c67cca900ea6db6d2621b5f347763900bbabd9d775952bab63e1e2e"
+    },
+    {
+      "id": "R05",
+      "title": "boss 제출 원본 참고",
+      "kind": "제출 이미지 / 실제 플레이 화면 아님",
+      "source": "1차수집/승한/e0f6cbd731bd7af1a3bcef506b2080e6.jpg",
+      "file": "images/R05_e0f6cbd731bd7af1a3bcef506b2080e6.jpg",
+      "bytes": 153108,
+      "sha256": "5bfbcf6b5c0cab66753912e5ef9ecc5bbee83060561ff19fe36ee406dc202f9b"
+    },
+    {
+      "id": "A-gyaru",
+      "title": "gyaru 투명 소품 아틀라스",
+      "kind": "현재 게임에서 사용하는 파생 자산",
+      "source": "game/art/generated/gyaru-atlas-v1.png",
+      "file": "art/A-gyaru_gyaru-atlas-v1.png",
+      "bytes": 1502583,
+      "sha256": "06b3898c348e6bfc4ff7a87995ea4afd8c582a690577bf87f2545d420caf87f3"
+    },
+    {
+      "id": "A-island",
+      "title": "island 투명 소품 아틀라스",
+      "kind": "현재 게임에서 사용하는 파생 자산",
+      "source": "game/art/generated/island-atlas-v1.png",
+      "file": "art/A-island_island-atlas-v1.png",
+      "bytes": 1050415,
+      "sha256": "49b2cba68f97e4931c6b6c8de82606f41517adb6f981690776c7dc4e8737855a"
+    },
+    {
+      "id": "A-ice",
+      "title": "ice 투명 소품 아틀라스",
+      "kind": "현재 게임에서 사용하는 파생 자산",
+      "source": "game/art/generated/ice-atlas-v1.png",
+      "file": "art/A-ice_ice-atlas-v1.png",
+      "bytes": 1239894,
+      "sha256": "0fbe29acf7e363d54cc99e03d39594a02017f0cb6bb09208ed313d8390684e06"
+    },
+    {
+      "id": "A-horror",
+      "title": "horror 투명 소품 아틀라스",
+      "kind": "현재 게임에서 사용하는 파생 자산",
+      "source": "game/art/generated/horror-atlas-v1.png",
+      "file": "art/A-horror_horror-atlas-v1.png",
+      "bytes": 1124389,
+      "sha256": "531468a79a4a15b9ca408e76193abd51df11d479f450c064e1aec40b29ba8019"
+    },
+    {
+      "id": "BG-gyaru",
+      "title": "gyaru 실제 배경 레이어",
+      "kind": "영상 제작 참고용 / 게임 지형·HUD 없음",
+      "source": "game/art/generated/gyaru-background-v1.png",
+      "file": "art/BG-gyaru_gyaru-background-v1.png",
+      "bytes": 3077227,
+      "sha256": "9fd11b51e2ef7016a867d9f009b0207cf96ac80a62378932f33048bc90591a0a"
+    },
+    {
+      "id": "BG-island",
+      "title": "island 실제 배경 레이어",
+      "kind": "영상 제작 참고용 / 게임 지형·HUD 없음",
+      "source": "game/art/generated/island-background-v1.png",
+      "file": "art/BG-island_island-background-v1.png",
+      "bytes": 2883609,
+      "sha256": "c6103064d8c1082563517b40dc283687078ee6e587f182c55a8ed886dcadf404"
+    },
+    {
+      "id": "BG-ice",
+      "title": "ice 실제 배경 레이어",
+      "kind": "영상 제작 참고용 / 게임 지형·HUD 없음",
+      "source": "game/art/generated/ice-background-v1.png",
+      "file": "art/BG-ice_ice-background-v1.png",
+      "bytes": 2263020,
+      "sha256": "17b43e1c2a7a69b1a741fadfc2742d3829b43934dda0de0070d9d132e185296d"
+    },
+    {
+      "id": "BG-horror",
+      "title": "horror 실제 배경 레이어",
+      "kind": "영상 제작 참고용 / 게임 지형·HUD 없음",
+      "source": "game/art/generated/horror-background-v2.png",
+      "file": "art/BG-horror_horror-background-v2.png",
+      "bytes": 2223341,
+      "sha256": "6d441715be165d192431b57ac0a2251cc288335d1bbb627df6d57b536aac7ccb"
+    },
+    {
+      "id": "BG-boss",
+      "title": "boss 실제 배경 레이어",
+      "kind": "영상 제작 참고용 / 게임 지형·HUD 없음",
+      "source": "game/art/generated/boss-background-v1.png",
+      "file": "art/BG-boss_boss-background-v1.png",
+      "bytes": 2310002,
+      "sha256": "65124fad419bc8485fd641a900f1c192dbf1063f12b830aa313c9d19058f7028"
+    }
+  ]
+}

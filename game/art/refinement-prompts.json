@@ -1,0 +1,19 @@
+[
+  {
+    "key": "horrorBgClean",
+    "file": "horror-background-v2.png",
+    "refs": [
+      "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/game/art/generated/horror-background-v1.png"
+    ],
+    "prompt": "Edit ONLY the upper-right stained-glass window in this image. Replace its glowing geometric portal/cross/seal with ordinary decorative purple stained glass showing a crescent moon and branching tree, like the upper-left window. Keep it visibly a CLOSED narrow stained-glass WINDOW in the back wall, not a doorway or magical gate. Preserve every other pixel/composition/material as closely as possible: the dark purple brickwork, columns, drapes, roses, candles, lower windows. No added objects, platforms, text, HUD, or characters. Same landscape8:5 framing. High-quality production background with NO baked-in portal."
+  },
+  {
+    "key": "bossBg",
+    "file": "boss-background-v1.png",
+    "refs": [
+      "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/game/art/reference/boss.jpg",
+      "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/game/art/reference/horror.png"
+    ],
+    "prompt": "Produce a clean boss-arena BACKGROUND asset using both provided references. First image defines the original boss arena spatial layout: a side-view long cathedral wall with FIVE tall arched windows, level ground line at84%of image height, shallow perspective tiled floor below. Second image defines the team's polished illustrated style: richly shaded violet masonry, lavender gothic trim, magenta candlelight, crimson drapes and rose vines. Faithfully combine the original arena architecture with this submitted painted-cartoon cathedral style. Landscape25:14, highest resolution possible, ideally2000x1120. Entire frame is the arena itself; NO webpage, no header/footer, no interface panels, NO text, no character/player/boss, no health bars, no attack effects, no platforms, no stairs, no collectibles. Five tall narrow gothic stained glass windows along back wall, dim purple light, dark violet wall and floor. Keep central and lower play area uncluttered and relatively dark so golden X character and attack warning bands will read clearly. Straight unobstructed walkable ground silhouette at84% height, flat floor across full width. Atmospheric edge candles, upper drapes and subtle roses only at far corners. This is a final production background layer for the existing battle, not a new gameplay layout."
+  }
+]

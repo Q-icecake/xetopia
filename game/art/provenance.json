@@ -1,0 +1,154 @@
+{
+  "method": "built-in image_gen; copied generated files unchanged; JSON atlas frames only",
+  "prompts": [
+    "README.md",
+    "ice-prompts.json",
+    "horror-prompts.json",
+    "refinement-prompts.json",
+    "gyaru-prompts.json"
+  ],
+  "sources": {
+    "gyaru": {
+      "file": "보충자료/6bca2ea786cbaf113d77d3fc665e7322.jpg",
+      "sha256": "09670d2610a0179b8f457124c4bf0534fffb673c3a3b1a3313c446a1e7b57fe6"
+    },
+    "island": {
+      "file": "1차수집/소예/553c20e7b71dc1e3bda551a03ecc6035.jpg",
+      "sha256": "672160d4d1f7da74e8a91d4d616e25878267aee0e7e23dd617a07ccea0530537"
+    },
+    "ice": {
+      "file": "1차수집/소예/50e2a772028437aef6d12cb9a03c7b58.jpg",
+      "sha256": "4975b7a91551d030ca6768a500886e914c361854b1c7f0509e42adeb35a1d6d7"
+    },
+    "horror": {
+      "file": "1차수집/승한/80483c256728f66168d233903a5ce8f2.png",
+      "sha256": "e43257415c67cca900ea6db6d2621b5f347763900bbabd9d775952bab63e1e2e"
+    },
+    "boss": {
+      "file": "1차수집/승한/e0f6cbd731bd7af1a3bcef506b2080e6.jpg",
+      "sha256": "5bfbcf6b5c0cab66753912e5ef9ecc5bbee83060561ff19fe36ee406dc202f9b"
+    }
+  },
+  "assets": [
+    {
+      "file": "generated/boss-background-v1.png",
+      "source": "boss",
+      "size": [
+        1499,
+        1049
+      ],
+      "mode": "RGB",
+      "sha256": "65124fad419bc8485fd641a900f1c192dbf1063f12b830aa313c9d19058f7028",
+      "usedBy": "game/boss/renderer.mjs; preloaded by horror scene",
+      "edit": "Reconstructed cathedral arena; removed HUD and actors, aligned wall ground at source y805."
+    },
+    {
+      "file": "generated/gyaru-atlas-v1.png",
+      "source": "gyaru",
+      "size": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "sha256": "06b3898c348e6bfc4ff7a87995ea4afd8c582a690577bf87f2545d420caf87f3",
+      "usedBy": "game/world/src/gyaru-scene.ts",
+      "edit": "Transparent matching pink platforms, silver lift, button, chests, four red slimes, stone, ladder, gate and heart keys; JSON frames only."
+    },
+    {
+      "file": "generated/gyaru-background-v1.png",
+      "source": "gyaru",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "sha256": "9fd11b51e2ef7016a867d9f009b0207cf96ac80a62378932f33048bc90591a0a",
+      "usedBy": "game/world/src/gyaru-scene.ts",
+      "edit": "Reconstructed pink decorated wall; removed annotations and all functional terrain/actors."
+    },
+    {
+      "file": "generated/horror-atlas-v1.png",
+      "source": "horror",
+      "size": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "sha256": "531468a79a4a15b9ca408e76193abd51df11d479f450c064e1aec40b29ba8019",
+      "usedBy": "game/world/src/horror-scene.ts",
+      "edit": "Transparent cathedral objects; moving platforms, spikes, pendulums, ladder, monsters and gate."
+    },
+    {
+      "file": "generated/horror-background-v1.png",
+      "source": "horror",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "sha256": "d0dc38c015e458c95cbc5273edb62859a3540468bc3792539c4bbb072016b9dc",
+      "usedBy": "unused draft retained for comparison",
+      "edit": "First cathedral wall reconstruction; gate-like window corrected in v2."
+    },
+    {
+      "file": "generated/horror-background-v2.png",
+      "source": "horror",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "sha256": "6d441715be165d192431b57ac0a2251cc288335d1bbb627df6d57b536aac7ccb",
+      "usedBy": "game/world/src/horror-scene.ts",
+      "edit": "Corrected closed stained-glass window; no baked functional gate or HUD."
+    },
+    {
+      "file": "generated/ice-atlas-v1.png",
+      "source": "ice",
+      "size": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "sha256": "0fbe29acf7e363d54cc99e03d39594a02017f0cb6bb09208ed313d8390684e06",
+      "usedBy": "game/world/src/ice-scene.ts",
+      "edit": "Transparent ice platforms, chests, snowmen, icicle, gate and lamps; inspected nonuniform frames."
+    },
+    {
+      "file": "generated/ice-background-v1.png",
+      "source": "ice",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "sha256": "17b43e1c2a7a69b1a741fadfc2742d3829b43934dda0de0070d9d132e185296d",
+      "usedBy": "game/world/src/ice-scene.ts",
+      "edit": "Reconstructed ice cavern wall/windows; removed HUD, platforms and active objects."
+    },
+    {
+      "file": "generated/island-atlas-v1.png",
+      "source": "island",
+      "size": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "sha256": "49b2cba68f97e4931c6b6c8de82606f41517adb6f981690776c7dc4e8737855a",
+      "usedBy": "game/world/src/art.ts; all world scenes; game/boss/renderer.mjs",
+      "edit": "Transparent X movement/attack poses and island objects; sampled with frame JSON."
+    },
+    {
+      "file": "generated/island-background-v1.png",
+      "source": "island",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "sha256": "c6103064d8c1082563517b40dc283687078ee6e587f182c55a8ed886dcadf404",
+      "usedBy": "game/world/src/island-scene.ts",
+      "edit": "Reconstructed tropical masonry background; removed HUD, functional terrain and actors."
+    }
+  ]
+}

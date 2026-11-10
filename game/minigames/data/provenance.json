@@ -1,0 +1,23 @@
+[
+  {
+    "file": "power-grid.json",
+    "puzzleId": "grid_main_v1",
+    "source": "1차수집/초이/CHOI_SPEC.md",
+    "sourceSha256": "1566a5abbe1ce54f5a1dd1a8dab43a174b7ff031ad87111d73342bef57857adb",
+    "policy": "exact JSON block copy; original untouched"
+  },
+  {
+    "file": "akari-main.json",
+    "puzzleId": "akari_main_v1",
+    "source": "1차수집/유연/YUYEON_SPEC.md",
+    "sourceSha256": "11c83d330d40f2ad43acd7126c39dcf889e816ea87552302574c62b776a970b9",
+    "policy": "exact JSON block copy; original untouched"
+  },
+  {
+    "file": "akari-backup.json",
+    "puzzleId": "akari_tutorial_v1",
+    "source": "1차수집/유연/YUYEON_SPEC.md",
+    "sourceSha256": "11c83d330d40f2ad43acd7126c39dcf889e816ea87552302574c62b776a970b9",
+    "policy": "exact JSON block copy; original untouched"
+  }
+]

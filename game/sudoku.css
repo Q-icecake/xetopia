@@ -1,0 +1,166 @@
+@import url('./minigames/experience.css');
+@import url('./minigames/video-proof.css');
+@import url('./minigames/course.css');
+/* Self-contained minigame styles. No host theme or external assets. */
+.sudoku { --su-ink:#243d3d; --su-muted:#60716c; --su-blue:#d4e9ed; --su-yellow:#f6e3a0; --su-accent:#245f5b; font:12px/1.5 "Malgun Gothic","Apple SD Gothic Neo",sans-serif; color:var(--su-ink); background:#fffef9; width:720px; height:540px; max-width:calc(100vw - 24px); max-height:calc(100dvh - 32px); padding:16px; border:1px solid #a3b7af; border-radius:14px; box-shadow:0 16px 60px #19373126; overflow:auto; }
+.sudoku::backdrop { background:#24423c26; }
+.sudoku, .sudoku * { box-sizing:border-box; }
+.sudoku [hidden] { display:none !important; }
+.sudoku p, .sudoku h2, .sudoku h3 { margin:0; }
+.sudoku button { font:inherit; color:inherit; cursor:pointer; }
+.sudoku button:disabled { cursor:default; }
+.sudoku button:focus-visible, .sudoku input:focus-visible + span { outline:3px solid #926c12; outline-offset:2px; z-index:4; }
+.sudoku button:hover:not(:disabled) { filter:brightness(.94); }
+.sudoku .su-header { display:flex; align-items:center; justify-content:space-between; padding-bottom:10px; border-bottom:1px solid #dce4de; gap:12px; }
+.sudoku .su-eyebrow { font-size:9px; letter-spacing:.14em; font-weight:800; color:var(--su-muted); }
+.sudoku .su-eyebrow span { letter-spacing:0; font-weight:400; margin-left:7px; }
+.sudoku h2 { font-size:19px; line-height:1.4; letter-spacing:-.04em; }
+.sudoku h2:focus { outline:none; }
+.sudoku .su-header-actions { display:flex; gap:8px; align-items:center; }
+.sudoku .su-close { background:none; border:1px solid #cad5cf; border-radius:6px; padding:5px 9px; color:var(--su-muted); white-space:nowrap; }
+.sudoku .su-close span { font-size:17px; margin-left:4px; }
+.sudoku .su-context-actions button, .sudoku .su-learning-links button, .sudoku .su-proof-bottom button { border:0; background:none; padding:6px; font-size:11px; color:var(--su-accent); text-decoration:underline; text-underline-offset:3px; white-space:nowrap; }
+.sudoku .su-instruction { font-size:14px; font-weight:600; padding:12px 0 1px; min-height:35px; }
+.sudoku .su-layout { display:grid; grid-template-columns:334px minmax(0,1fr); gap:16px; align-items:start; }
+.sudoku .su-board-section { min-width:0; }
+.sudoku .su-board-shell { width:100%; padding:28px 0 0 28px; }
+.sudoku .su-board-area { width:100%; aspect-ratio:1; position:relative; }
+.sudoku .su-board { width:100%; height:100%; border-collapse:collapse; table-layout:fixed; border:2px solid #506f6b; text-align:center; font-size:19px; font-weight:700; }
+.sudoku .su-cell { padding:0; width:11.111%; height:11.111%; border:1px solid #b6c7bf; position:relative; font-variant-numeric:tabular-nums; }
+.sudoku .su-cell:nth-child(3n):not(:last-child) { border-right:2px solid #506f6b; }
+.sudoku .su-board tr:nth-child(3n):not(:last-child) .su-cell { border-bottom:2px solid #506f6b; }
+.sudoku .su-cell-button { display:block; border:0; background:transparent; width:100%; height:100%; min-height:28px; padding:0; color:inherit; font:inherit; }
+.sudoku .su-outside-unit { background:#f1f3ec; color:#87988d; }
+.sudoku .su-unit { background:#d7eaec; color:#214f59; }
+.sudoku .su-empty { background:#f7f7f0; }
+.sudoku .su-active-blank { background:#fff4c9; box-shadow:inset 0 0 0 2px #b48a20; }
+.sudoku .su-selected { box-shadow:inset 0 0 0 3px #245f5b; background:#fff0b2; }
+.sudoku .su-blank-dot { display:inline-block; width:9px; height:9px; border:2px solid #ad8621; border-radius:50%; }
+.sudoku .su-unit-complete { background:#cbe7d4; color:#24523c; animation:su-confirm .45s ease-out; }
+.sudoku .su-cell.su-conflict { background:#f8d7ca; color:#8e302b; box-shadow:inset 0 0 0 2px #b25043; }
+.sudoku .su-corner { background:var(--su-blue); color:#164f65; }
+.sudoku .su-ring { background:var(--su-yellow); color:#765918; }
+.sudoku .su-masked { background:#edf1e9; color:#a7b7a9; font-weight:400; }
+.sudoku .su-board tr:nth-child(1) .su-corner, .sudoku .su-board tr:nth-child(8) .su-corner { border-top:2px solid #477a8b; }
+.sudoku .su-board tr:nth-child(2) .su-corner, .sudoku .su-board tr:nth-child(9) .su-corner { border-bottom:2px solid #477a8b; }
+.sudoku .su-corner:nth-child(2), .sudoku .su-corner:nth-child(9) { border-right:2px solid #477a8b; }
+.sudoku .su-corner:nth-child(1), .sudoku .su-corner:nth-child(8) { border-left:2px solid #477a8b; }
+.sudoku .su-ring::after { content:''; position:absolute; inset:1px; border:1px dashed #b18b39; pointer-events:none; }
+.sudoku .su-marked { box-shadow:inset 0 0 0 3px #245f5b; }
+.sudoku .su-marked::before { content:'✓'; position:absolute; top:-4px; right:1px; font-size:10px; color:#245f5b; pointer-events:none; }
+.sudoku .su-corner-focus { box-shadow:inset 0 0 0 2px #4c8291; }
+.sudoku .su-hint-cell { box-shadow:inset 0 0 0 3px #245f5b; background:#b5dbe0; }
+.sudoku .su-revealed { animation:su-confirm .3s ease-out; }
+.sudoku .su-board-caption { margin:8px 0 0 28px; font-size:11px; display:flex; justify-content:space-between; width:calc(100% - 28px); }
+.sudoku .su-corner-label { border-bottom:2px solid #508b9b; }
+.sudoku .su-ring-label { border-bottom:3px double #a47610; }
+.sudoku .su-board-note { margin:4px 0 0 28px; font-size:10px; color:var(--su-muted); }
+.sudoku .su-panel { min-height:334px; display:flex; flex-direction:column; justify-content:center; }
+.sudoku .su-teaching { align-items:center; padding:20px 10px 0; }
+.sudoku .su-progress { display:flex; gap:7px; margin-bottom:22px; }
+.sudoku .su-progress i { width:20px; height:4px; background:#dce4da; border-radius:4px; }
+.sudoku .su-progress .su-now { background:#ae892b; }
+.sudoku .su-progress .su-done { background:#31766a; }
+.sudoku .su-number-pad { width:200px; display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.sudoku .su-number-pad button { min-height:46px; border:1px solid #b2c8bd; background:#fff; border-radius:8px; font-size:23px; font-weight:600; box-shadow:0 2px 0 #e5ece4; }
+.sudoku .su-number-pad button:active { background:#deede4; box-shadow:none; }
+.sudoku .su-number-pad button:disabled { color:#608879; background:#e9f2e9; }
+.sudoku .su-feedback { margin-top:18px; min-height:36px; font-size:11px; color:var(--su-muted); text-align:center; }
+.sudoku .su-error { color:#9a3931; }
+.sudoku .su-digit-token { display:flex; justify-content:center; align-items:center; width:64px; height:64px; background:#edf3eb; border:1px solid #bdd1c3; border-radius:18px; font-size:38px; font-weight:700; margin:0 0 20px; }
+.sudoku .su-counters { display:flex; align-items:center; justify-content:center; gap:16px; width:100%; }
+.sudoku .su-counters > div { display:flex; flex-direction:column; align-items:center; border-radius:10px; min-width:90px; padding:10px 16px; border:1px solid #b5cacb; }
+.sudoku .su-counter-corner { background:var(--su-blue); }
+.sudoku .su-counter-ring { background:var(--su-yellow); }
+.sudoku .su-counters b { font-size:32px; line-height:1.2; }
+.sudoku .su-counters span { font-size:11px; }
+.sudoku .su-counters .su-equals { font-size:22px; }
+.sudoku .su-predictions { display:flex; gap:7px; width:100%; }
+.sudoku .su-predictions button { flex:1; min-height:42px; border:1px solid #b2c8bd; background:#fff; border-radius:6px; font-size:19px; font-weight:600; }
+.sudoku .su-predictions button[aria-pressed="true"] { background:#245f5b; color:white; }
+.sudoku .su-predictions button.su-wrong-choice { background:#f8d7ca; color:#8e302b; border-color:#b25043; }
+.sudoku .su-main-panel { padding:24px 0 0 8px; }
+.sudoku .su-form h3 { font-size:14px; margin-bottom:16px; }
+.sudoku fieldset { border:0; padding:0; margin:0 0 12px; min-width:0; }
+.sudoku .su-answer-row { display:flex; gap:7px; align-items:center; }
+.sudoku .su-target { font-size:20px; text-align:center; width:24px; flex:0 0 24px; }
+.sudoku .su-options { display:flex; gap:4px; flex:1; }
+.sudoku .su-options label { position:relative; flex:1; cursor:pointer; }
+.sudoku .su-options input { position:absolute; width:1px; height:1px; opacity:0; }
+.sudoku .su-options span { display:flex; align-items:center; justify-content:center; height:36px; border:1px solid #bacac1; border-radius:5px; background:#fff; font-size:14px; font-weight:700; }
+.sudoku .su-options input:checked + span { color:#fff; background:var(--su-accent); border-color:var(--su-accent); }
+.sudoku .su-options label:hover span { border-color:var(--su-accent); }
+.sudoku .su-answer-state { flex:0 0 30px; font-size:10px; color:var(--su-muted); text-align:right; }
+.sudoku .su-target-focus .su-target { outline:2px solid #ac812d; border-radius:4px; background:#f6e3a0; }
+.sudoku .su-message { font-size:11px; margin:8px 0; min-height:17px; color:var(--su-muted); }
+.sudoku .su-message.su-error { color:#9a3931; }
+.sudoku .su-actions { display:flex; gap:5px; }
+.sudoku .su-actions button { min-height:34px; border:1px solid #c0cdc5; background:#fffef9; border-radius:5px; padding:5px 7px; font-size:11px; }
+.sudoku .su-actions .su-submit { background:var(--su-accent); color:#fff; border-color:var(--su-accent); font-size:12px; flex:1; display:flex; justify-content:space-between; padding:5px 11px; }
+.sudoku .su-hint { background:#fff4d4; border-left:2px solid #b78621; padding:6px 8px; margin-top:7px; font-size:11px; }
+.sudoku .su-learning-links { display:flex; gap:12px; margin-top:12px; }
+.sudoku .su-footer { display:flex; justify-content:space-between; border-top:1px solid #dce4de; padding-top:6px; margin-top:8px; color:var(--su-muted); font-size:10px; }
+.sudoku .su-axis { position:absolute; display:flex; justify-content:center; align-items:center; border:1px solid #8faea4; background:#fff; padding:0; font-size:10px; border-radius:4px; }
+.sudoku .su-axis-row { left:-26px; width:23px; height:11.111%; }
+.sudoku .su-axis-col { top:-26px; height:23px; width:11.111%; }
+.sudoku .su-axis[aria-pressed="true"] { color:#fff; background:#245f5b; }
+.sudoku .su-weight { background:#f0f2ec; }
+.sudoku .su-weight-1, .sudoku .su-weight-2 { background:#d9ebed; }
+.sudoku .su-weight-boxes.su-weight-1 { background:#faeac0; }
+.sudoku .su-chip { position:absolute; width:35%; height:35%; top:32%; left:32%; border-radius:50%; border:1px solid #2a6876; background:#76a9b5; box-shadow:0 1px 0 #1a3f5140; }
+.sudoku .su-weight-2 .su-chip:first-child { left:22%; top:22%; }
+.sudoku .su-weight-2 .su-chip:last-child { left:42%; top:42%; }
+.sudoku .su-weight-boxes .su-chip { background:#d4a94b; border-color:#936a20; }
+.sudoku .su-box-controls, .sudoku .su-erase-controls { position:absolute; inset:0; pointer-events:none; }
+.sudoku .su-box-controls { display:grid; grid-template-columns:repeat(3,1fr); grid-template-rows:repeat(3,1fr); }
+.sudoku .su-box-controls button { pointer-events:auto; border:2px solid #698a7a; background:#fff4; font-size:27px; color:#365c47; text-shadow:0 0 4px white; }
+.sudoku .su-box-controls button[aria-pressed="true"] { background:transparent; border-color:#ad8b37; color:#6b541b; }
+.sudoku .su-box-excluded { background:repeating-linear-gradient(135deg,#eff0e8,#eff0e8 5px,#d8dfd2 5px,#d8dfd2 6px); }
+.sudoku .su-proof-panel { align-items:center; padding:24px 10px 0; }
+.sudoku .su-small-label { font-size:12px; color:var(--su-muted); }
+.sudoku .su-proof-meter { display:flex; align-items:baseline; gap:8px; }
+.sudoku .su-proof-meter b { font-size:66px; line-height:1.4; font-weight:600; }
+.sudoku .su-proof-meter span { font-size:19px; color:#84968a; }
+.sudoku .su-proof-equation { background:#eaf2e8; border:1px solid #c8dac9; border-radius:10px; padding:12px 20px; font-size:18px; }
+.sudoku .su-proof-reference { margin-top:12px; font-size:11px; color:var(--su-muted); }
+.sudoku .su-strip { pointer-events:auto; position:absolute; padding:0; border:2px dashed #657f6d; background:#ffffff78; color:#315446; font-size:11px; font-weight:700; text-shadow:0 0 3px white; }
+.sudoku .su-strip-top, .sudoku .su-strip-bottom { height:22.222%; width:100%; left:0; }
+.sudoku .su-strip-top { top:0; }
+.sudoku .su-strip-bottom { bottom:0; }
+.sudoku .su-strip-left, .sudoku .su-strip-right { width:22.222%; height:55.556%; top:22.222%; }
+.sudoku .su-strip-left { left:0; }
+.sudoku .su-strip-right { right:0; }
+.sudoku .su-strip:disabled { visibility:hidden; }
+.sudoku .su-proof-bottom { display:flex; justify-content:space-between; align-items:center; margin:2px 0 0 28px; font-size:11px; }
+.sudoku .su-proof-bottom button { padding:3px 6px; }
+.sudoku .su-success { background:#edf5ed; border:1px solid #a5c6b2; padding:18px; border-radius:10px; margin-left:8px; }
+.sudoku .su-success > strong { font-size:18px; }
+.sudoku .su-success p { margin-top:10px; }
+.sudoku .su-data-error { padding:30px 0; }
+.sudoku .su-sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+@keyframes su-confirm { from { filter:brightness(1.3); } to { filter:brightness(1); } }
+@media (prefers-reduced-motion:reduce) { .sudoku .su-revealed, .sudoku .su-unit-complete { animation:none; } }
+@media (max-width:650px) {
+  .sudoku { width:390px; height:fit-content; max-width:calc(100vw - 16px); max-height:calc(100dvh - 20px); padding:12px; }
+  .sudoku .su-layout { grid-template-columns:minmax(0,1fr); gap:12px; }
+  .sudoku .su-board-section { width:min(100%,334px); margin:auto; }
+  .sudoku .su-panel { min-height:0; padding:6px 0 0; }
+  .sudoku .su-teaching { padding-top:6px; }
+  .sudoku .su-progress { margin-bottom:12px; }
+  .sudoku .su-number-pad { width:230px; gap:6px; }
+  .sudoku .su-number-pad button { min-height:40px; }
+  .sudoku .su-feedback { margin-top:10px; min-height:20px; }
+  .sudoku .su-header-actions { gap:2px; }
+  .sudoku .su-header { gap:4px; }
+  .sudoku h2 { font-size:16px; }
+  .sudoku .su-context-actions button { padding:4px; font-size:10px; }
+  .sudoku .su-close { padding:4px 6px; font-size:10px; }
+  .sudoku .su-close span { margin-left:0; }
+  .sudoku .su-instruction { font-size:12px; }
+  .sudoku .su-cell { font-size:17px; }
+  .sudoku .su-cell-button { min-height:23px; }
+  .sudoku .su-footer { font-size:9px; gap:6px; }
+  .sudoku .su-success { margin-left:0; }
+  .sudoku .su-proof-panel { padding-top:2px; }
+  .sudoku .su-proof-meter b { font-size:42px; }
+}

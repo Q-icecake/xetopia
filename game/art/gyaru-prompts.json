@@ -1,0 +1,18 @@
+{
+  "reference": "보충자료/6bca2ea786cbaf113d77d3fc665e7322.jpg",
+  "method": "built-in image_gen reference edits; generated PNG copied unchanged",
+  "jobs": [
+    {
+      "key": "gyaruBg",
+      "name": "gyaru-background-v1.png",
+      "transparent_background": false,
+      "prompt": "Use case: precise-object-edit. Edit target/reference: the supplied annotated Soye gyaru platform-game map. Produce ONLY a clean production BACK WALL layer for the same illustrated 2D game. Preserve its unmistakable pink/lavender glossy brickwork, leopard-print fabric panels, oversized pink bows at upper-left and lower-right borders, sparkling gem hearts, silver chain drapery and heart charm, a few luminous heart graffiti and pink paint drips. The fantasy is a cute glamorous gyaru room, not a city. Landscape 8:5 composition with a 1920x1200 or larger intended detail level. Fill the entire canvas; no white paper margins. Remove every handwritten annotation, all Korean writing, arrows, red marker strokes and purple scribbles. Remove all horizontal walkable floors, ramps, platforms, stairs, button, ladder, chests, gate, keys, stone, red monsters, character and lava. Reconstruct matching purple brick wall wherever those are removed. Keep ornament concentrated around the border and upper corners so gameplay has a clean central wall. Do not bake any usable game objects or UI into this background, no text, no numbers, no logos. Faithfully preserve the reference's decorative materials and color palette, sharpen the edges and detail. The game will render all platforms and actors separately."
+    },
+    {
+      "key": "gyaruAtlas",
+      "name": "gyaru-atlas-v1.png",
+      "transparent_background": true,
+      "prompt": "Use case: background-extraction and game asset reconstruction. Reference is Soye's annotated pink gyaru platform-game map. Reconstruct ONE clean TRANSPARENT 4-column by 3-row production sprite atlas with twelve equally sized cells, 4:3 overall aspect, high detail (ideally2048x1536). Preserve glossy rose-pink ribbons, gem hearts, silver trim and lavender leopard pattern of the reference. No white margin, no handwriting, no text, no numbers, no red annotation lines, no ground shadows outside sprite silhouettes. Objects centered in each cell, generous transparent gutters, never touching neighbors. Row1: (1) straight horizontal pink jeweled floor tile, flat TOP and silver edge, small heart gems on its front, wide 4:1 ratio; (2) same tile with leopard pattern side, solid tall square block for ledges; (3) thin horizontal silver-and-pink moving platform with heart gems and end rings, 3.5:1 ratio, NO ropes/chains; (4) short pink heart pressure-button pedestal, side view. Row2: (5) closed pink treasure chest with gold heart lock; (6) identical open chest with lifted lid; (7) small vivid red round slime monster, two vertical black eyes, a tiny angry brow, isolated, as indicated by the four red enemies in the source; (8) light lavender stone cube with a distinct carved diamond pattern, flat bottom, movable platform prop. Row3: (9) complete vertical silver ladder with pink rungs, width1 height3; (10) tall pink-jeweled exit doorway with silver rim and dark purple opening, complete silhouette; (11) golden heart-shaped key with clear teeth; (12) decorative little pink satin ribbon bow with jewel center. Every object is isolated on real alpha transparency. No hero character in this atlas, the existing yellow X will be reused. Maintain original material and cartoon illustration style, create legible functional silhouettes for game physics."
+    }
+  ]
+}

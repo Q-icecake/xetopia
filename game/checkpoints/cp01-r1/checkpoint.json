@@ -1,0 +1,36 @@
+{
+  "id": "cp01-r1",
+  "createdAt": "2026-11-08T17:58:16.443Z",
+  "files": [
+    {
+      "path": "assets/index-CYewLEMQ.js",
+      "bytes": 43881,
+      "sha256": "61685b2a57b6a448708ae0c551d4a20cbf5cf36fd1e98f989e4aa481e1e12863"
+    },
+    {
+      "path": "assets/index-DkqrSdcj.js",
+      "bytes": 43792,
+      "sha256": "9f78c540d2ce50c3d2c520e9f3dd1bfe3a97a146d06ca0d9daaa345423cd1897"
+    },
+    {
+      "path": "assets/index-DPFVysLS.css",
+      "bytes": 16411,
+      "sha256": "704cc0054a8ea373d2716f13da86c8b3c282f19343f34961ff7686ef1631eae8"
+    },
+    {
+      "path": "assets/phaser-BdPmfaKR.js",
+      "bytes": 1194425,
+      "sha256": "0dc211ae5e16422d911bfe5a001ea2cbfb22ae02d2474b2b775466ffe9c35735"
+    },
+    {
+      "path": "assets/rolldown-runtime-WkwZ5CU-.js",
+      "bytes": 599,
+      "sha256": "2629f2ad3cb75a57d98de697127f5af7d777ef572bbcdfa6e3ce8f438cd4527e"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2199,
+      "sha256": "1e56ff4c3cfd3a5798951474940228bda85c7803397d881c658a08aaa6bce293"
+    }
+  ]
+}

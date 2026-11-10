@@ -1,0 +1,29 @@
+{
+  "puzzleId": "grid_challenge_v1",
+  "provenance": "CP14 provisional original arrangement using the submitted connectivity and shared-cost rules. Not team-final content.",
+  "allNodesRequired": true,
+  "budget": 18,
+  "nodes": [
+    {"id":"P","row":0,"col":0,"label":"발전소"},
+    {"id":"A","row":0,"col":2,"label":"대피소"},
+    {"id":"B","row":0,"col":4,"label":"응급실"},
+    {"id":"C","row":2,"col":0,"label":"통신소"},
+    {"id":"D","row":2,"col":2,"label":"급수시설"},
+    {"id":"E","row":2,"col":4,"label":"제어실"},
+    {"id":"F","row":4,"col":2,"label":"관측소"}
+  ],
+  "edges": [
+    {"id":"PA","a":"P","b":"A","cost":3},
+    {"id":"AB","a":"A","b":"B","cost":5},
+    {"id":"PC","a":"P","b":"C","cost":6},
+    {"id":"AD","a":"A","b":"D","cost":2},
+    {"id":"BE","a":"B","b":"E","cost":4},
+    {"id":"CD","a":"C","b":"D","cost":4},
+    {"id":"DE","a":"D","b":"E","cost":3},
+    {"id":"CF","a":"C","b":"F","cost":7},
+    {"id":"DF","a":"D","b":"F","cost":2},
+    {"id":"EF","a":"E","b":"F","cost":5},
+    {"id":"PD","a":"P","b":"D","cost":8},
+    {"id":"AE","a":"A","b":"E","cost":8}
+  ]
+}

@@ -1,0 +1,36 @@
+// Continue the genuine campaign-to-boss traversal in the same browser page.
+async(page)=>{
+  const root='C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/docs/evidence/cp05',checks=[],errors=[];
+  const state=()=>page.evaluate(()=>window.xetopiaInspect()),assert=(ok,msg)=>{if(!ok)throw Error(msg);},onError=e=>errors.push(String(e));page.on('pageerror',onError);
+  let left=false,right=false;const steer=async next=>{if(left&&next!=='a'){await page.keyboard.up('a');left=false;}if(right&&next!=='d'){await page.keyboard.up('d');right=false;}if(next==='a'&&!left){await page.keyboard.down('a');left=true;}if(next==='d'&&!right){await page.keyboard.down('d');right=true;}};
+  try{
+    // Two intentional losses use real hazards, never HP assignment or fabricated results.
+    while((await state()).campaign.bossFailures<2){
+      if(!(await state()).boss){await page.keyboard.press('e');await page.locator('.boss-runtime canvas').waitFor();}
+      if((await state()).campaign.bossFailures===1){
+        await page.keyboard.press('Escape');const time=(await state()).boss.time;await page.waitForTimeout(180);assert((await state()).boss.time===time,'boss pause freezes simulation');await page.keyboard.press('Escape');
+      }
+      const failures=(await state()).campaign.bossFailures;await page.waitForFunction(n=>window.xetopiaInspect().campaign.bossFailures===n+1,failures,{timeout:20000});
+      const s=await state();assert(s.campaign.stage==='horror'&&s.world.quiz.first&&s.world.quiz.second&&s.world.player.hp===8,'loss restores gate and preserves both answers');await page.screenshot({path:root+'/boss-defeat-'+s.campaign.bossFailures+'.png'});
+    }
+    checks.push('two real hazard defeats return to gate, preserve questions, restore HP8; pause stops active battle');
+    await page.keyboard.press('e');await page.locator('.boss-runtime canvas').waitFor();let s=await state();assert(s.boss.b.hp===30&&s.boss.p.hp===8,'retry resets30/8');assert(s.boss.help&&s.boss.warning===1.6&&s.boss.config.bossDamage===4,'two defeats extend warning without reducing damage');await page.screenshot({path:root+'/boss-assisted-entry.png'});
+    const start=Date.now(),battle=[];let lastHP=30,minPlayerHP=8;
+    while(Date.now()-start<130000){
+      s=await state();if(s.campaign.stage==='ending')break;if(!s.boss)throw Error('The player lost during win traversal');const b=s.boss;
+      minPlayerHP=Math.min(minPlayerHP,b.p.hp);
+      if(b.b.hp!==lastHP){battle.push({time:b.time,bossHP:b.b.hp,playerHP:b.p.hp,phase:b.phase});lastHP=b.b.hp;}
+      if(b.state==='won'){await steer(null);await page.waitForTimeout(90);continue;}
+      const retreat=b.pattern==='spikes'&&(b.phase==='warn'||b.phase==='attack'&&b.timer>.35);
+      const direction=retreat?(b.p.x>615?'a':b.p.x<595?'d':null):(b.p.x<680?'d':b.p.x>715?'a':b.phase==='recover'&&b.p.face<0?'d':null);await steer(direction);
+      if(b.phase==='warn'&&b.pattern==='wave'&&b.timer<.42&&b.p.y>=421.99)await page.keyboard.press('Space');
+      if(b.phase==='recover'&&b.p.x>=670&&b.p.x<=720&&b.p.face>0&&b.p.cool<=0)await page.keyboard.press('f');
+      await page.waitForTimeout(35);
+    }
+    await steer(null);s=await state();assert(s.campaign.stage==='ending','actual battle victory reaches ending');assert(s.campaign.bossResults.filter(r=>r.outcome==='victory').length===1,'victory once');assert(s.campaign.bossResults.filter(r=>r.outcome==='defeat').length===2,'exactly two recorded losses');
+    assert(await page.getByRole('heading',{name:'수식 세계의 균형이 회복되었습니다!'}).isVisible(),'required ending text');await page.screenshot({path:root+'/campaign-ending.png'});
+    assert(errors.length===0,'no boss runtime errors');checks.push('real keyboard movement, jump and separate F swings defeat HP30; ending and victory recorded once');
+    return {status:'passed',checks,battle,minPlayerHP,wallMs:Date.now()-start,final:s,errors};
+  }catch(e){return {status:'failed',checks,failure:String(e.stack??e),state:await state(),errors};}
+  finally{await steer(null);page.off('pageerror',onError);}
+}

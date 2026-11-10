@@ -1,0 +1,10 @@
+{
+  "name": "xetopia-sudoku-prototype",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node verification/test_rules.mjs && node --test verification/session.test.mjs verification/guide.test.mjs verification/learning.test.mjs verification/video-proof.test.mjs verification/sudoku-challenge.test.mjs"
+  }
+}

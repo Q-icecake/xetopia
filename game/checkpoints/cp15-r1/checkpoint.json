@@ -1,0 +1,496 @@
+{
+  "id": "cp15-r1",
+  "createdAt": "2026-11-09T15:06:12.224Z",
+  "files": [
+    {
+      "path": "assets/boss-background-v1-A1nXhYQo.png",
+      "bytes": 2310002,
+      "sha256": "65124fad419bc8485fd641a900f1c192dbf1063f12b830aa313c9d19058f7028"
+    },
+    {
+      "path": "assets/game-108cZTgJ.css",
+      "bytes": 45564,
+      "sha256": "d67401f050048828c0cb3c708e0732f25f931d4884b65a5cc15896c84d528124"
+    },
+    {
+      "path": "assets/game-B9dTa-DO.js",
+      "bytes": 83509,
+      "sha256": "ed38372921e7d590b5246472bfaff35e9f9713ef8eb63c3ef639d8921165fc7f"
+    },
+    {
+      "path": "assets/game-BHePdE1t.js",
+      "bytes": 83509,
+      "sha256": "93ecdbaf2e020bd40c3ee1ddc5a85fc8bb718c065be197259f32f5bdeff6b98d"
+    },
+    {
+      "path": "assets/game-BrzArZGU.js",
+      "bytes": 81744,
+      "sha256": "5b697182dd4c00997c3c6f6492aca36241d45696fc04776f33afce554338860f"
+    },
+    {
+      "path": "assets/game-BzurOS9f.js",
+      "bytes": 83509,
+      "sha256": "32d2d4d3bb58c1f7536c20a8a459ca757a9ebd87e6e15c01ad0852b3a72f6217"
+    },
+    {
+      "path": "assets/game-CyzwYAhS.js",
+      "bytes": 81744,
+      "sha256": "939a8ee9793392954b02639628fef1801e8fd90e843ff26298b095122e252497"
+    },
+    {
+      "path": "assets/game-D9Tlqxuf.js",
+      "bytes": 83493,
+      "sha256": "d0bc3384860c0444ca9207cfb8bf610becd4df39694d8c4c319ac2421c917826"
+    },
+    {
+      "path": "assets/game-DahFaptg.js",
+      "bytes": 83509,
+      "sha256": "5367c46da96fe65ae879850a7aa478c9ec84b50307c23828775f9bed74ae2c6e"
+    },
+    {
+      "path": "assets/game-DDP6ZYzu.js",
+      "bytes": 83509,
+      "sha256": "a2c0b9b8d72430ebe81fe3884826758ccc7b2c3f8b105ef01b1bc077fa33a370"
+    },
+    {
+      "path": "assets/game-DeIv-KP3.js",
+      "bytes": 83509,
+      "sha256": "51a244203748a314f0692537736ac4682273b46f29eb9b01607babc66f0da7f8"
+    },
+    {
+      "path": "assets/game-DHWKEekg.css",
+      "bytes": 45245,
+      "sha256": "b21903e5c219e1c950af7005ee574bbba3e8a64569fda668fb1b4941868acd98"
+    },
+    {
+      "path": "assets/game-gwrFvpF0.js",
+      "bytes": 83493,
+      "sha256": "77c3d96915014698babb754051b35d1e5877e6a82ea5b4252e72a1cfec3c891f"
+    },
+    {
+      "path": "assets/game-h0rX8SpV.js",
+      "bytes": 83509,
+      "sha256": "fee7ea753f27040d3871f7c3808e52e8588e48dcfbae33e7852ddb698de19dbf"
+    },
+    {
+      "path": "assets/game-xz9PHqdP.js",
+      "bytes": 83509,
+      "sha256": "71bce85279220bb966f6d70f7753333edced2edf14770b58ea6272eb307a1e4f"
+    },
+    {
+      "path": "assets/gyaru-atlas-v1-CC3N3-L0.png",
+      "bytes": 1502583,
+      "sha256": "06b3898c348e6bfc4ff7a87995ea4afd8c582a690577bf87f2545d420caf87f3"
+    },
+    {
+      "path": "assets/gyaru-background-v1-DcU4sslS.png",
+      "bytes": 3077227,
+      "sha256": "9fd11b51e2ef7016a867d9f009b0207cf96ac80a62378932f33048bc90591a0a"
+    },
+    {
+      "path": "assets/horror-atlas-v1-CdhtbkYV.png",
+      "bytes": 1124389,
+      "sha256": "531468a79a4a15b9ca408e76193abd51df11d479f450c064e1aec40b29ba8019"
+    },
+    {
+      "path": "assets/horror-background-v2-Dhjgjl10.png",
+      "bytes": 2223341,
+      "sha256": "6d441715be165d192431b57ac0a2251cc288335d1bbb627df6d57b536aac7ccb"
+    },
+    {
+      "path": "assets/ice-atlas-v1-Bkdm2bLY.png",
+      "bytes": 1239894,
+      "sha256": "0fbe29acf7e363d54cc99e03d39594a02017f0cb6bb09208ed313d8390684e06"
+    },
+    {
+      "path": "assets/ice-background-v1-B5WErWL8.png",
+      "bytes": 2263020,
+      "sha256": "17b43e1c2a7a69b1a741fadfc2742d3829b43934dda0de0070d9d132e185296d"
+    },
+    {
+      "path": "assets/index-78lOXout.js",
+      "bytes": 73721,
+      "sha256": "985b428a86d6e6955f949b6ca3e06c7f779a74f9a0bb99a9146eef21ae54bee9"
+    },
+    {
+      "path": "assets/index-9S_RiBda.css",
+      "bytes": 33157,
+      "sha256": "ae22b01c82e80b4ec957f001054bf5e3873a3fecbf377ca7f116efc74cf3bae6"
+    },
+    {
+      "path": "assets/index-B0qQjnSR.js",
+      "bytes": 88433,
+      "sha256": "906a4592fc31f1e198b5eb1c0e8d5fc2bb12aec1282afefb2f342de913821f6c"
+    },
+    {
+      "path": "assets/index-B0zG6n2w.css",
+      "bytes": 79995,
+      "sha256": "6a2368cf1c3f38936f80b30d47813ac1e5e68bc9f260fd761fd8c4c3328fce65"
+    },
+    {
+      "path": "assets/index-Bd0hapuf.js",
+      "bytes": 137237,
+      "sha256": "b93c70ec1f3ea31f97187fdfbf1107097e7122d011054d6c5bf22f9a9147df2a"
+    },
+    {
+      "path": "assets/index-BDITCFad.css",
+      "bytes": 32953,
+      "sha256": "b5dab470401ae379c6ab68d256aa7fd08c9bafbf25d16d9a206e628f5b98f4c3"
+    },
+    {
+      "path": "assets/index-BEAMR9VB.js",
+      "bytes": 116505,
+      "sha256": "1c3e1ca044c5ea1cc1ee5706847a1b0e0e66cbca5300a4e8d6a315f7caae3684"
+    },
+    {
+      "path": "assets/index-BhM8TPGv.css",
+      "bytes": 55070,
+      "sha256": "d9a549d8d80506f5453a8ab7c9148bd44da10892773aaaaddc93dba526e5befa"
+    },
+    {
+      "path": "assets/index-BHOaa_Z0.css",
+      "bytes": 35879,
+      "sha256": "6428f6eefd1fbd032d28192e93b3c4592f7568baaf8acc6206288f8efd788460"
+    },
+    {
+      "path": "assets/index-BifL-xnC.js",
+      "bytes": 73938,
+      "sha256": "bd7e251a5a3f83d48436b3a4e07afee5410f5d04fb3503e985129b48937b2a36"
+    },
+    {
+      "path": "assets/index-BMiTOypk.css",
+      "bytes": 28808,
+      "sha256": "676ea787cdfb8cb3db8ca1a3128c9e8069529857bcd0d904a5ac2b379e8c1ebc"
+    },
+    {
+      "path": "assets/index-BN1kOVl5.css",
+      "bytes": 30558,
+      "sha256": "27317e813d455f4899093fcf16206c72e192836a68eef3ffd9f831959ae8d4d0"
+    },
+    {
+      "path": "assets/index-BshVqsz8.js",
+      "bytes": 53678,
+      "sha256": "e5ed95f424dfe02f5634ac17e7a8d15ab5a469f270824503d479f54bdc1612c0"
+    },
+    {
+      "path": "assets/index-C4OGkVe9.css",
+      "bytes": 53074,
+      "sha256": "8b9617f402c6563ba29e3797fe9106e6b3439d70ae330dc10aa22e1600c48fbf"
+    },
+    {
+      "path": "assets/index-C6V41fZJ.js",
+      "bytes": 137302,
+      "sha256": "46b1797cf2146880239a92198e28ad43065a2590cb2f8e5a95d7989e13aeed28"
+    },
+    {
+      "path": "assets/index-C8hT7LZW.css",
+      "bytes": 30664,
+      "sha256": "db912b20fcb5bb67261ba3171c987efaa45b15fc38c320be952b09f3d4e9f851"
+    },
+    {
+      "path": "assets/index-ChF98_qX.css",
+      "bytes": 19773,
+      "sha256": "6bb89ecc5aeb7d7770e71a87ed3093302c9bca7746b78da66363d0c80619178b"
+    },
+    {
+      "path": "assets/index-ClNjh93R.js",
+      "bytes": 88467,
+      "sha256": "86acbb4eb283819dfd36bd880f2fc3c3cf16d6d7b6af23155a47f61117190888"
+    },
+    {
+      "path": "assets/index-CNmsL4X-.css",
+      "bytes": 56653,
+      "sha256": "ff018bbc7cbabc33b4fe129bc302689dd66dab791c851efd9da1cec98bcd7b9c"
+    },
+    {
+      "path": "assets/index-CnQPHU7z.js",
+      "bytes": 73938,
+      "sha256": "9a424b27e9d54495cdd81c2d19cb9030b0d93a4a01f7e20f7089724f2220ed2f"
+    },
+    {
+      "path": "assets/index-CsW_HBxK.js",
+      "bytes": 120872,
+      "sha256": "df181a47b4095e8d10a715eab0d1b27023e3efaf898277a1b39ef5d0b1de0d23"
+    },
+    {
+      "path": "assets/index-CY1_VbsQ.js",
+      "bytes": 121250,
+      "sha256": "ab3c0e442a9779b892d58abdd1eb6390a72396e338fa9baf40d3225a31da1164"
+    },
+    {
+      "path": "assets/index-CYewLEMQ.js",
+      "bytes": 43881,
+      "sha256": "61685b2a57b6a448708ae0c551d4a20cbf5cf36fd1e98f989e4aa481e1e12863"
+    },
+    {
+      "path": "assets/index-D1M18MIT.js",
+      "bytes": 74020,
+      "sha256": "71a7cea85d8462e1b9ea4899afda69dbd8b25a4c82a5c9a13d39761a2cf875c5"
+    },
+    {
+      "path": "assets/index-D4FMk6Ec.js",
+      "bytes": 116294,
+      "sha256": "62eabf72f50fc6e52c1b5a4bedc292e7183fa3802fa42c8523f781aca3045108"
+    },
+    {
+      "path": "assets/index-D9PlSaFn.js",
+      "bytes": 121467,
+      "sha256": "02eb8e97e2af2c6906aa3c5f58fac3a0792f5b3ccee56d1fd2a885510baa9a1b"
+    },
+    {
+      "path": "assets/index-DCsVPb1S.css",
+      "bytes": 24927,
+      "sha256": "77b26488dbafe63fbce58682f6e6153ec7088618f01d443b1f5cba052e3ec804"
+    },
+    {
+      "path": "assets/index-DFFqmjsY.js",
+      "bytes": 151127,
+      "sha256": "d4c92317907c8755b2b9bc0138a4fd558d699cacd8300875fe29ea803f8c91c0"
+    },
+    {
+      "path": "assets/index-DkqrSdcj.js",
+      "bytes": 43792,
+      "sha256": "9f78c540d2ce50c3d2c520e9f3dd1bfe3a97a146d06ca0d9daaa345423cd1897"
+    },
+    {
+      "path": "assets/index-DMHGO5Sj.js",
+      "bytes": 88450,
+      "sha256": "6596fde08963bef0e698e018538bd8d2d66b03cb792d2bca8514ff66036e7fd6"
+    },
+    {
+      "path": "assets/index-DN_yv1Ss.js",
+      "bytes": 126697,
+      "sha256": "edc33dcde93fadc38459125bba6da4b2305279ab5ce7fa1f67c5633446046969"
+    },
+    {
+      "path": "assets/index-DPFVysLS.css",
+      "bytes": 16411,
+      "sha256": "704cc0054a8ea373d2716f13da86c8b3c282f19343f34961ff7686ef1631eae8"
+    },
+    {
+      "path": "assets/index-DPprk1vU.js",
+      "bytes": 53669,
+      "sha256": "d72a7170f3b1eaac3575fb3e430516db45d435b3c35b50849e4a11143f708061"
+    },
+    {
+      "path": "assets/index-DRFuLqdK.css",
+      "bytes": 24764,
+      "sha256": "b6d7cc940add0d86adf16c4c73b24b5876549fe690850990668fd79e463a6bb4"
+    },
+    {
+      "path": "assets/index-ka0nGFwz.js",
+      "bytes": 53740,
+      "sha256": "fdf7953e6f78338a52d3c6928b15608341987ca673f83b8dc5fa37c1f2bc7063"
+    },
+    {
+      "path": "assets/index-l79_2Ygt.js",
+      "bytes": 120943,
+      "sha256": "cbe419268f7752496dc15902fe4ae1ce6ae3f391acb742d0ea40e1aebc6e4d0b"
+    },
+    {
+      "path": "assets/index-RKjBISrc.js",
+      "bytes": 137623,
+      "sha256": "20b5eed6fdd8716b2100e4339c22af7265ee4e58569f2315a83dc096454a9f4f"
+    },
+    {
+      "path": "assets/index-y5ZCxcK6.js",
+      "bytes": 121467,
+      "sha256": "02eb8e97e2af2c6906aa3c5f58fac3a0792f5b3ccee56d1fd2a885510baa9a1b"
+    },
+    {
+      "path": "assets/index-Zzq192b7.js",
+      "bytes": 119798,
+      "sha256": "604761b37b4a51b830cfe9d2cf1031716d42b4d8384fcb7d6228e63e1e286e06"
+    },
+    {
+      "path": "assets/island-atlas-v1-D0HYV0Al.png",
+      "bytes": 1050415,
+      "sha256": "49b2cba68f97e4931c6b6c8de82606f41517adb6f981690776c7dc4e8737855a"
+    },
+    {
+      "path": "assets/island-background-v1-B0JVj2C-.png",
+      "bytes": 2883609,
+      "sha256": "c6103064d8c1082563517b40dc283687078ee6e587f182c55a8ed886dcadf404"
+    },
+    {
+      "path": "assets/phaser-BdPmfaKR.js",
+      "bytes": 1194425,
+      "sha256": "0dc211ae5e16422d911bfe5a001ea2cbfb22ae02d2474b2b775466ffe9c35735"
+    },
+    {
+      "path": "assets/puzzles-BBvT3yvK.css",
+      "bytes": 672,
+      "sha256": "80c240740a511405dce45250a3f097456e95311a179fb64699bcde109ff6f4c7"
+    },
+    {
+      "path": "assets/puzzles-BqGyOYpj.js",
+      "bytes": 1578,
+      "sha256": "5eb2393ace9a0b1a86a711cdc9324a9af5aeff3b1e050f95ebb420ec07322dfe"
+    },
+    {
+      "path": "assets/puzzles-CbSHvNNc.js",
+      "bytes": 1568,
+      "sha256": "13722148ca5b6103e41cd29bf7779e14c618b7f53184132e2f6c9aab7a31bfab"
+    },
+    {
+      "path": "assets/puzzles-CDcGqq3k.js",
+      "bytes": 1568,
+      "sha256": "20e3d9e427d904277445ea3a0bff6d1e0bdb71d80195a9bcd23d02bada01b054"
+    },
+    {
+      "path": "assets/puzzles-CGSzDg2g.js",
+      "bytes": 1475,
+      "sha256": "44de51f5e5bbb54c967f47eeb73f3a8448e3ae7652d1b68922dd75a0b08b0f07"
+    },
+    {
+      "path": "assets/puzzles-Ctx40tr4.js",
+      "bytes": 1578,
+      "sha256": "c7b62d25cb9540670bf680e61908a9c6e96955550c17000a8dea2559d7ae4e33"
+    },
+    {
+      "path": "assets/puzzles-CVJHdfox.js",
+      "bytes": 1568,
+      "sha256": "4c95cefaa076f08c7e3b5cb3d5e87f8c56f338a42724723c18175d6523c1e16d"
+    },
+    {
+      "path": "assets/puzzles-DdzDRcS2.js",
+      "bytes": 1578,
+      "sha256": "e1dce353e397ed6b0579d1810d898f57e8a9f97639fbd4e6eb9412197ca8fdb0"
+    },
+    {
+      "path": "assets/puzzles-DfjJnG_H.js",
+      "bytes": 1475,
+      "sha256": "f0faf77c41eb3810d95aaa9d5237eb857d37ec7b8203993daddcebc89e5674f1"
+    },
+    {
+      "path": "assets/puzzles-DibTYmJA.js",
+      "bytes": 1475,
+      "sha256": "12c2737cff7d258092fa04b3015db0e83bfe022e07c29cfd56003049cde0650b"
+    },
+    {
+      "path": "assets/puzzles-UupWeQ4o.js",
+      "bytes": 1475,
+      "sha256": "ee71fff065d6b7d48c8dd233a6ac9792bf9831ada719acd191ea5d9f87c54184"
+    },
+    {
+      "path": "assets/puzzles-_Z8-XR-j.js",
+      "bytes": 1475,
+      "sha256": "2e7f688c9fe05691ce74a7fb66e5ededc1db87746111d744ffd34fdf8e958fbb"
+    },
+    {
+      "path": "assets/rolldown-runtime-WkwZ5CU-.js",
+      "bytes": 599,
+      "sha256": "2629f2ad3cb75a57d98de697127f5af7d777ef572bbcdfa6e3ce8f438cd4527e"
+    },
+    {
+      "path": "assets/sudoku-BexOi7T8.css",
+      "bytes": 60138,
+      "sha256": "0b3debef17599558d9efc4c699d9ff13c8006be83fce1aa294325ed2ac148911"
+    },
+    {
+      "path": "assets/sudoku-Bqi8jx0h.js",
+      "bytes": 69629,
+      "sha256": "b1280112d559c4527c59da2f3f0c76071eb109e3296007ca8f327664e4db58a6"
+    },
+    {
+      "path": "assets/sudoku-course-2PodAUO_.js",
+      "bytes": 95001,
+      "sha256": "8bade9d0d002a3a6ad3711e2ddc7af0b79c7dc176e8dffcfe7e37a906ab75c7f"
+    },
+    {
+      "path": "assets/sudoku-course-B94YlPAG.css",
+      "bytes": 65709,
+      "sha256": "5983719f4a79437bd15690ce2fcf4658b0ad51feadcd1aadd16dfd77bc6f0d7a"
+    },
+    {
+      "path": "assets/sudoku-course-bPkNxE-t.css",
+      "bytes": 67535,
+      "sha256": "0bdce6051cba70ee65ebe2e07c77459902d51ccb92a17962f6391392d4e8182b"
+    },
+    {
+      "path": "assets/sudoku-course-C1jqkFUY.js",
+      "bytes": 95118,
+      "sha256": "093068eb970c88456755c3c6927a247f5caa9216268dd4da02d87ddd8a268bb0"
+    },
+    {
+      "path": "assets/sudoku-course-CfReFjdT.js",
+      "bytes": 95158,
+      "sha256": "6888b329f5cdf7355e06e0d0742d2f1dc4dbd44d913746181c70e0cd564cb676"
+    },
+    {
+      "path": "assets/sudoku-course-CNCXcxyn.css",
+      "bytes": 66322,
+      "sha256": "e1de56744ba63843af3e6605bb8f8b2fde42f780cf84deed797bc9436b526941"
+    },
+    {
+      "path": "assets/sudoku-course-Do9GNtAp.js",
+      "bytes": 95099,
+      "sha256": "5653263f314a5601a268349ff2a8ed5e5ef2c286237b57f4dd815a3887335b76"
+    },
+    {
+      "path": "assets/sudoku-course-DpBi0AIh.css",
+      "bytes": 66797,
+      "sha256": "03391cc9a4f18809ae4d404df41bb73eb14039dfb02c4ec946324b06fe05204a"
+    },
+    {
+      "path": "assets/sudoku-course-DRR2S6mT.js",
+      "bytes": 91981,
+      "sha256": "8367c7a74da82edfb39dcefec8ec880bb8b73ff13d962e7467b96cab18176c5d"
+    },
+    {
+      "path": "assets/sudoku-course-dRRF526B.js",
+      "bytes": 94864,
+      "sha256": "e1a42ff469f6ed22cc245e030e7a27577bc90a2ba030af9c560c72b79dc55bb1"
+    },
+    {
+      "path": "assets/sudoku-course-Dz2XEyAJ.js",
+      "bytes": 92029,
+      "sha256": "2ed04119317fb1d9a6714cbe6dd85473beeeda5b36fe3b1e54a01fa0a64f74ea"
+    },
+    {
+      "path": "assets/sudoku-course-p_BOsp65.js",
+      "bytes": 92025,
+      "sha256": "c44f74fd085b6b08f445f01519ae41ddda729523f004f75407c2f079bbf6c451"
+    },
+    {
+      "path": "assets/sudoku-course-QHOEe8R5.css",
+      "bytes": 65702,
+      "sha256": "d3a60d6446b8506f323b9eb9ace7aa71c16b326bef13b29fdbb01db78dcf1e6d"
+    },
+    {
+      "path": "assets/sudoku-course-ZB-1HEgU.css",
+      "bytes": 64708,
+      "sha256": "8dccf62346266767b13600ced61f4e3ff42ed11b1ec03291457a74cf315eb86a"
+    },
+    {
+      "path": "assets/sudoku-Coym7P-t.css",
+      "bytes": 59819,
+      "sha256": "e8f24eb1656bc0ca1b35c86b6f1b78ea1e76f29838d840b889530402e4722e0d"
+    },
+    {
+      "path": "assets/sudoku-CXcueXwQ.js",
+      "bytes": 80287,
+      "sha256": "b7ea3b9578db3ff7780ab2184ba7d058cb169941b34d64974fac7ee981ae8f75"
+    },
+    {
+      "path": "assets/sudoku-nKPv3kiK.css",
+      "bytes": 63667,
+      "sha256": "e6cf69c05e7cca01ccc0a1b7179810bf2dd96ef10932f097785eb0adb9c9032a"
+    },
+    {
+      "path": "assets/sudoku-YCS7RIg0.js",
+      "bytes": 69377,
+      "sha256": "31bd3f7360b9c5ecacf0a55baf33884b9575a04d80a7ec60b41542614ba70181"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2846,
+      "sha256": "ee9918e9a45df1b5414ba4323719c79ded1cc12bc66a091f0ba2013a8c737677"
+    },
+    {
+      "path": "puzzles.html",
+      "bytes": 1205,
+      "sha256": "264997e46bde5065c7334c66a86a3472309e2408ccb43234ff32ede9e92d93f3"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "puzzleId": "akari_challenge_v1",
+  "board": [
+    [
+      "#",
+      "#",
+      ".",
+      2,
+      ".",
+      "#"
+    ],
+    [
+      ".",
+      "#",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      ".",
+      3,
+      "."
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      "#",
+      ".",
+      "#"
+    ],
+    [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      0
+    ],
+    [
+      0,
+      0,
+      ".",
+      ".",
+      ".",
+      "."
+    ]
+  ],
+  "provenance": "CP14 provisional authored 6x6 board, seed1314; independent constraint solver verifies unique solution. Not team-final content."
+}

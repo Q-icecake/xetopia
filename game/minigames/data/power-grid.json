@@ -1,0 +1,108 @@
+{
+  "puzzleId": "grid_main_v1",
+  "allNodesRequired": true,
+  "nodes": [
+    {
+      "id": "P",
+      "row": 0,
+      "col": 0,
+      "label": "발전소"
+    },
+    {
+      "id": "A",
+      "row": 0,
+      "col": 4,
+      "label": "대피소"
+    },
+    {
+      "id": "B",
+      "row": 2,
+      "col": 0,
+      "label": "응급실"
+    },
+    {
+      "id": "C",
+      "row": 2,
+      "col": 4,
+      "label": "통신소"
+    },
+    {
+      "id": "D",
+      "row": 4,
+      "col": 0,
+      "label": "급수시설"
+    },
+    {
+      "id": "E",
+      "row": 4,
+      "col": 4,
+      "label": "제어실"
+    }
+  ],
+  "edges": [
+    {
+      "id": "PA",
+      "a": "P",
+      "b": "A",
+      "cost": 3
+    },
+    {
+      "id": "PB",
+      "a": "P",
+      "b": "B",
+      "cost": 7
+    },
+    {
+      "id": "AB",
+      "a": "A",
+      "b": "B",
+      "cost": 5
+    },
+    {
+      "id": "AC",
+      "a": "A",
+      "b": "C",
+      "cost": 2
+    },
+    {
+      "id": "BC",
+      "a": "B",
+      "b": "C",
+      "cost": 6
+    },
+    {
+      "id": "BD",
+      "a": "B",
+      "b": "D",
+      "cost": 4
+    },
+    {
+      "id": "CD",
+      "a": "C",
+      "b": "D",
+      "cost": 1
+    },
+    {
+      "id": "CE",
+      "a": "C",
+      "b": "E",
+      "cost": 8
+    },
+    {
+      "id": "DE",
+      "a": "D",
+      "b": "E",
+      "cost": 2
+    }
+  ],
+  "budget": 12,
+  "minimumCost": 12,
+  "oneOptimalAnswer": [
+    "PA",
+    "AC",
+    "BD",
+    "CD",
+    "DE"
+  ],
+  "optimalSolutionCount": 1
+}

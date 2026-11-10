@@ -1,0 +1,1440 @@
+{
+  "documentType": "XETOPIA scene production handoff APPROVED SCRIPT",
+  "baseline": "cp15-r1",
+  "version": "CP15-approved-1.0",
+  "status": "APPROVED_FOR_DRAFTING",
+  "approvedByUser": true,
+  "decisions": {
+    "theme": "잠든 수학자 X의 꿈속 내면세계: AI가 몇 시간 만에 난제를 해결한 시대에 절망을 넘어 '왜 그럴까?'를 직접 깨닫는 기쁨, 현실과의 연결, 그리고 산기슭에서 정상까지 길을 밝혀주는 '정원의 안내자'로서의 가치를 되찾는 여정",
+    "audience": "고등학교 축제(나비제) 부스 방문 학생·교사 및 일반 플레이어",
+    "tone": "투트랙 화법: 핵심 성찰은 진지하고 깊은 수학자 독백체(하단 자막), 일상 상황 반응과 퍼즐 앞 혼잣말은 재밌고 친근한 구어체(말풍선)",
+    "xMotivation": "수십 년간 난제에 투신했으나 AI에게 몇 시간 만에 추월당해 허무감에 빠져 잠든 수학자 X. 꿈속에서 노란 말랑형 미지수 X가 되어, 무너진 마음 때문에 끊어진 길과 꺼진 빛을 두 상자의 원리로 직접 복구하며 수학의 진짜 의미를 되찾는다.",
+    "bossMeaning": "입체적 보스(빛을 가둔 파수꾼): 초반에는 '기계가 다 증명하는데 인간의 이해가 왜 필요하냐'며 차가운 이해 무용론을 펼치지만, 체력이 절반 이하(HP<=15)가 되면 평생의 연구가 무의미해질까 봐 두려워 성당 문을 걸어 잠갔던 X 자신의 상처 입은 마음(절망의 그림자)임이 드러난다.",
+    "endingMeaning": "열린 정원의 안내자(화해와 개방): X의 빛이 파수꾼의 닫힌 손을 열고 보라색 성당 창문이 활짝 열리며, 갸루·무인도·아이스의 빛길이 성당까지 하나로 이어진다. X는 일등 영웅이 아니더라도 뒤따라올 이들을 위해 길을 그려주는 '정원의 안내자'가 되기로 다짐한다.",
+    "visualStyle": "하이브리드 만화 연출(각 장면 시안 사전 검수 필수): 큰 전환 6개(V00, V05, V10, V15, V20, V21)는 다중 컷 만화 패널 연출, 상자 출입 및 연습→실전 전환 19개는 인게임 배경 위 풀스크린 원컷 + 레이어/빛 반응 + 말풍선/자막",
+    "voice": "성우 음성(TTS) 없음. 만화 말풍선 + 하단 자막 + 프레임 싱크된 효과음(SFX)만 사용",
+    "aspectRatio": "8:5 (월드 논리 960x600 / 마스터 제안 1920x1200)",
+    "fps": 30,
+    "totalDurationSec": 150,
+    "skipPolicy": "큰 전환 6개(V00, V05, V10, V15, V20, V21)는 첫 시청 필수(이후 스킵 허용), 상자 출입 및 연습→실전 19개는 즉시 스킵 허용(단, 스킵이 solved나 victory를 생성하지 않음)",
+    "replayPolicy": "상자 닫기 후 재열람 및 연습 재방문 시 진입/전환 영상 자동 생략. 오답·힌트·학습 완료·일반 사망 시 영상 재생 금지. 보스 패배 후 재도전 시 V20 생략하고 D05 짧은 대사만 표시."
+  },
+  "bossDialogues": [
+    {
+      "id": "D01",
+      "trigger": "보스전 시작 직후 (intro)",
+      "speaker": "char_boss",
+      "text": "빛은 나만 지키면 돼… 이해 따윈 필요 없는 시대다!",
+      "placementNote": "상단 체력바 아래 배너 위치. 첫 공격 예고 가림 금지."
+    },
+    {
+      "id": "D02",
+      "trigger": "보호막 상태에서 첫 공격 막힘",
+      "speaker": "char_boss",
+      "text": "소용없어! 이미 닫혀버린 증명의 벽은 뚫리지 않는다!",
+      "placementNote": "회피 방해 없이 실시간 상단 배너 표시."
+    },
+    {
+      "id": "D03",
+      "trigger": "보스 HP 15 이하 진입",
+      "speaker": "char_boss",
+      "text": "나도 평생을 바쳤단 말이야…! 우리 노력이 무의미해지는 게 두렵지 않느냐!",
+      "placementNote": "3가시 예고 바닥 영역을 절대 가리지 않게 상단에만 표시."
+    },
+    {
+      "id": "D04",
+      "trigger": "2초 초록 빈틈 발생 또는 Q 합친 빛 명중 시",
+      "speaker": "char_x",
+      "text": "지금이야! 내가 직접 깨달은 이해의 빛을 받아라!",
+      "placementNote": "초록 빈틈 2초 동안 보스 본체를 가리지 않게 표시."
+    },
+    {
+      "id": "D05",
+      "trigger": "보스 패배 후 성당 게이트 재진입 시 (V20 대체)",
+      "speaker": "char_x",
+      "text": "아직 끝난 게 아니야! 파수꾼의 움직임과 빈틈의 규칙을 다시 읽어보자!",
+      "placementNote": "패배를 승리로 묘사 금지. 짧은 격려 후 즉시 전투 재개."
+    },
+    {
+      "id": "D06",
+      "trigger": "보스 HP=0 실제 승리 순간 (V21 직전)",
+      "speaker": "char_boss",
+      "text": "닫혀 있던 내 마음이… 네가 이어준 길 위로 열리는구나.",
+      "placementNote": "실제 victory 판정 직후 1초 표시 후 V21 엔딩 영상 호출."
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "V00",
+      "gameTransition": "시작 → 갸루",
+      "runtimeTriggerReference": "새 한 판 첫 진입",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "새 게임 시작 시에만 재생",
+      "storyStatus": "APPROVED",
+      "objective": "AI에게 평생의 난제를 추월당해 절망 속에 잠든 수학자 X가 꿈속(XETOPIA)에서 노란 X로 깨어나 끊어진 길을 고치러 출발함",
+      "entryState": "타이틀/새 게임 시작 클릭 직후",
+      "exitState": "M01 갸루 왼쪽 아래 시작 바닥의 X (즉시 조작 가능)",
+      "durationSec": 12,
+      "replayPolicy": "첫 시청 필수, 새 게임 초기화 시 재재생",
+      "skipBehavior": "첫 시청 완료 후 재진입 시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V00_C01",
+          "durationSec": 4,
+          "visualAction": "어두운 배경 위로 수십 장의 수식 초고지가 흩날리다 차가운 푸른 디지털 텍스트(PROOF COMPLETE: 00:40:00)가 덮어버리고, 노란 X가 심연 아래로 잠들듯 추락함",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M01"],
+          "dialogue": [],
+          "subtitle": "수십 년을 바친 나의 난제가… AI가 등장한 지 단 몇 시간 만에 풀려버렸다.",
+          "sound": "거센 바람 소리, 차가운 기계 타이핑 효과음 후 웅— 하는 심연 울림음",
+          "camera": "흩날리는 초고지에서 추락하는 노란 X로 줌아웃",
+          "lastFrame": "보라색 꿈 안개 속으로 떨어지는 노란 X"
+        },
+        {
+          "cutId": "V00_C02",
+          "durationSec": 4,
+          "visualAction": "분홍 네온과 리본이 있지만 길과 문이 끊겨 어두운 갸루 거리(M01) 왼쪽 아래 바닥에 노란 X가 말랑하게 '퐁!' 떨어져 탄성 있게 튕김",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M01"],
+          "dialogue": [],
+          "subtitle": "그럼 내가 평생 고민한 시간은 다 무의미했던 걸까? 지쳐 잠든 꿈속에서, 나는 다시 작은 미지수 'X'가 되었다.",
+          "sound": "말랑한 착지음(통!), 잔잔한 꿈 신스 효과음",
+          "camera": "M01 전경에서 왼쪽 아래 X 위치로 패닝",
+          "lastFrame": "바닥에 착지해 말랑하게 복원된 노란 X"
+        },
+        {
+          "cutId": "V00_C03",
+          "durationSec": 4,
+          "visualAction": "노란 X가 자신의 말랑한 몸을 기우뚱하며 살피다가, 위쪽의 잠긴 보물상자 2개와 오른쪽 위 출구를 올려다보며 눈을 반짝임",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M01"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "어라, 내 몸이 왜 이렇게 말랑해졌지? 내 마음이 무너져서 꿈속 길도 다 끊겨 있잖아! 좋아, 저 상자들부터 열어서 길을 고쳐보자!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "띠용! 하는 경쾌한 탄성음",
+          "camera": "상자 2개와 출구를 훑은 뒤 왼쪽 아래 X 기본 시점으로 정확히 매칭",
+          "lastFrame": "M01 왼쪽 아래 시작 위치의 X 정지 포즈"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "시안 먼저 제시 후 렌더링 진행. 인간형 캐릭터 등장 금지."
+    },
+    {
+      "sceneId": "V01",
+      "gameTransition": "갸루 첫 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / gyaru.nonsense",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "재열람 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "굳어버린 머리를 말랑하게 깨우는 첫 직관 스위치로서 넌센스 상자를 여는 이유 연결",
+      "entryState": "M01 중간층 첫 상자 앞 열쇠Ⅰ 보유 상태",
+      "exitState": "gyaru.nonsense (P01) 실제 초기/재개 조작 화면",
+      "durationSec": 4,
+      "replayPolicy": "최초 1회 재생, 상자 닫기 후 재열람 시 생략",
+      "skipBehavior": "즉시 스킵 허용 (퍼즐 초기 화면으로 이동)",
+      "cuts": [
+        {
+          "cutId": "V01_C01",
+          "durationSec": 4,
+          "visualAction": "분홍 리본 상자 앞에서 노란 X가 몸을 살짝 기울여 자물쇠를 열자, 상자 틈새로 왕관 실루엣과 따뜻한 빛이 살짝 비침",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M01", "P01"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "첫 번째 상자 발견! 처음 퍼즐을 만났을 때처럼 가볍게 머리를 말랑하게 풀어볼까?"
+            }
+          ],
+          "subtitle": "굳어버린 내 머리를 깨울 첫 번째 스위치다.",
+          "sound": "자물쇠 달그락거리는 소리, 반짝이는 차임벨",
+          "camera": "중간층 첫 상자 클로즈업",
+          "lastFrame": "상자 뚜껑이 살짝 들리며 빛이 새어 나오는 프레임"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "정답(킹콩) 미리 노출 금지"
+    },
+    {
+      "sceneId": "V02",
+      "gameTransition": "갸루 첫 상자 → 맵",
+      "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "해결 시 1회 재생",
+      "storyStatus": "APPROVED",
+      "objective": "첫 상자 해결로 에너지가 절반 채워졌음을 보여주고 오른쪽 위 둘째 상자(스도쿠)로 유도",
+      "entryState": "gyaru.nonsense 실제 정답 검증 직후",
+      "exitState": "M01 중간층 첫 상자 앞 안전한 월드 위치 (스도쿠는 미해결 상태)",
+      "durationSec": 4,
+      "replayPolicy": "실제 solved 시 1회 재생",
+      "skipBehavior": "즉시 스킵 허용 (월드 복귀)",
+      "cuts": [
+        {
+          "cutId": "V02_C01",
+          "durationSec": 4,
+          "visualAction": "열린 첫 상자에서 따뜻한 분홍-노란 빛줄기 하나가 솟아올라 오른쪽 위 출구 쪽으로 날아가 문장 절반만 밝히고, X가 기분 좋게 한 번 통! 점프함",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M01"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "푸하하, 썰렁하지만 재밌는데? 에너지가 반쯤 채워졌어! 이제 위층 두 번째 상자도 열러 가보자!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "짧고 경쾌한 성공 차임, 빛이 날아가는 소리(샤라랑)",
+          "camera": "첫 상자에서 오른쪽 위 둘째 상자 방향을 비춘 뒤 X로 복귀",
+          "lastFrame": "중간층 첫 상자 앞 안전한 위치의 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "오답·취소·힌트로 재생 금지. 출구가 완전히 열린 것처럼 묘사 금지."
+    },
+    {
+      "sceneId": "V03",
+      "gameTransition": "갸루 둘째 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / gyaru.math",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "재열람 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "AI처럼 답만 찍는 것이 아니라 '도대체 왜 그런지' 원리를 직접 손으로 체험해야 하는 이유 연결",
+      "entryState": "M01 오른쪽 위 둘째 상자 앞 (열쇠Ⅱ 보유)",
+      "exitState": "gyaru.math 첫 필수 원리 체험(L01) 또는 연습/재개 화면",
+      "durationSec": 4,
+      "replayPolicy": "최초 1회 재생, 재열람 시 생략",
+      "skipBehavior": "즉시 스킵 허용 (필수 원리 체험 자체가 스킵되지는 않음)",
+      "cuts": [
+        {
+          "cutId": "V03_C01",
+          "durationSec": 4,
+          "visualAction": "오른쪽 위 상자를 열자 숫자가 적히지 않은 9x9 빛 격자 실루엣이 떠오르고, X가 진지한 눈빛으로 격자를 바라봄",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M01", "L01"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "모서리만 보고 숨겨진 고리를 읽는 원리부터 차근차근 체험해 보자!"
+            }
+          ],
+          "subtitle": "답만 외우는 건 소용없어. '도대체 왜 그럴까?'를 내 손으로 직접 깨달아야 진짜 길이 열린다.",
+          "sound": "신비로운 공명음(웅— 띵!)",
+          "camera": "오른쪽 위 상자와 X에서 빛 격자로 줌인",
+          "lastFrame": "숫자 없는 빈 스도쿠 빛 격자 프레임"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "첫 스도쿠 필수 원리 체험을 영상으로 대체 금지. 실전 답과 미해결 고리 숫자 노출 금지."
+    },
+    {
+      "sceneId": "V04",
+      "gameTransition": "갸루 둘째 상자 → 맵",
+      "runtimeTriggerReference": "연습 통과 뒤 현재 실전의 실제 solved 검증 이후",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "실전 solved 시에만 재생 (연습 통과 시 재생 금지)",
+      "storyStatus": "APPROVED",
+      "objective": "스스로 원리를 깨우친 '아하!(恍然大悟)'의 기쁨을 표현하고 갸루 출구 개방 연출",
+      "entryState": "gyaru.math 새 실전(P02) 실제 solved 검증 완료 직후",
+      "exitState": "M01 오른쪽 위 둘째 상자 앞 안전한 월드 위치",
+      "durationSec": 6,
+      "replayPolicy": "실전 solved 시 1회 재생",
+      "skipBehavior": "즉시 스킵 허용 (월드 복귀)",
+      "cuts": [
+        {
+          "cutId": "V04_C01",
+          "durationSec": 3,
+          "visualAction": "둘째 상자에서 황금빛 고리 에너지가 솟구쳐 첫 상자의 빛과 합쳐지고, X 머리 위에 반짝이는 느낌표(!)가 뜨며 신나게 통통 뜀",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M01"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "아하! 보이지 않던 고리의 숫자가 딱 맞아떨어질 때의 이 짜릿함! 역시 직접 깨닫는 건 정말 재밌어!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "경쾌한 탄성 점프음과 반짝이는 벨 소리",
+          "camera": "상자 앞 기뻐하는 X 클로즈업",
+          "lastFrame": "두 줄기 빛이 하나로 합쳐진 모습"
+        },
+        {
+          "cutId": "V04_C02",
+          "durationSec": 3,
+          "visualAction": "합쳐진 빛이 오른쪽 위 아치 출구로 날아가 닫혀 있던 문을 활짝 열어젖힘",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M01"],
+          "dialogue": [],
+          "subtitle": "내가 수학을 사랑했던 첫 번째 이유, '깨달음의 기쁨'이 다시 길을 열었다.",
+          "sound": "청아한 종소리와 아치 문이 열리는 개방음",
+          "camera": "오른쪽 위 출구 문 개방 후 상자 앞 X 위치로 매칭",
+          "lastFrame": "열린 출구와 상자 앞의 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "오답·취소·힌트·학습/연습 완료만으로 재생 금지"
+    },
+    {
+      "sceneId": "V05",
+      "gameTransition": "갸루 → 무인도",
+      "runtimeTriggerReference": "열쇠2·두 정답·적 전멸·돌 사용 후 출구 E",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "맵 전환 시 1회 필수 시청",
+      "storyStatus": "APPROVED",
+      "objective": "호기심의 거리를 지나, 홀로 연구실에 고립되어 있던 기억인 '무인도 유적'과 끊어진 돌다리를 소개함",
+      "entryState": "M01 갸루 모든 조건 충족 후 오른쪽 위 출구 E 입력",
+      "exitState": "M02 무인도 1층 왼쪽 물길 통나무 앞 X",
+      "durationSec": 10,
+      "replayPolicy": "첫 시청 필수",
+      "skipBehavior": "첫 시청 완료 후 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V05_C01",
+          "durationSec": 3,
+          "visualAction": "갸루의 아치 문을 통과한 X가 파도 소리가 들리는 빛의 통로를 따라 이동함",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M01", "M02"],
+          "dialogue": [],
+          "subtitle": "초심의 즐거움을 되찾고 나니, 수십 년간 스스로를 가두었던 외로운 연구실의 기억이 나타났다.",
+          "sound": "문 통과 잔향음, 멀리서 들려오는 파도 소리",
+          "camera": "빛의 통로를 따라 오른쪽으로 패닝",
+          "lastFrame": "청록빛 유적 입구에 닿은 X"
+        },
+        {
+          "cutId": "V05_C02",
+          "durationSec": 4,
+          "visualAction": "청록 이끼와 바다 창문이 있는 무인도 유적(M02) 전경. 3층 오른쪽 석비 옆 돌다리가 끊어져 허공만 남아 있음",
+          "characterIds": [],
+          "referenceMediaIds": ["M02"],
+          "dialogue": [],
+          "subtitle": "세상과 단절된 채 나만의 기호 속에 갇혀 있던 무인도. 그래서 이곳의 다리도 끊어져 있는 걸까.",
+          "sound": "바람에 흔들리는 수풀 소리, 물방울 울림음",
+          "camera": "3층 끊어진 돌다리 구역에서 1층 물길로 틸트 다운",
+          "lastFrame": "1층 물길 위를 오가는 통나무가 보이는 구도"
+        },
+        {
+          "cutId": "V05_C03",
+          "durationSec": 3,
+          "visualAction": "1층 왼쪽 바닥에 선 X가 통나무를 보며 씩씩하게 몸을 통! 튕김",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M02"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "혼자 고립되어선 아무 데도 못 가! 위층 상자 두 개를 열어서 저 끊어진 돌다리를 다시 이어보자고!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "경쾌한 탄성 점프음, 물결 소리",
+          "camera": "M02 인게임 시작 시점과 정확히 일치",
+          "lastFrame": "M02 1층 왼쪽 물길 통나무 앞의 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "별도 무인도 소개와 중복 금지"
+    },
+    {
+      "sceneId": "V06",
+      "gameTransition": "무인도 첫 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / island.chest1",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "재열람 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "유적 동력의 수평을 맞추기 위해 같은 기호의 값을 찾는 저울 퍼즐 진입 이유 연결",
+      "entryState": "M02 2층 첫 상자 앞 (열쇠Ⅰ 보유)",
+      "exitState": "island.chest1 (P03) 유적의 저울 초기 조작 화면",
+      "durationSec": 4,
+      "replayPolicy": "최초 1회 재생, 재열람 시 생략",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V06_C01",
+          "durationSec": 4,
+          "visualAction": "2층 나무 상자가 열리며 한쪽으로 기울어진 저울 실루엣(숫자 미표시)이 나타나고, X가 고개를 갸웃하며 수평을 맞추는 포즈를 취함",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M02", "P03"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "유적의 동력이 한쪽으로 기울어져 있네! 양쪽 무게가 똑같아지도록 균형부터 맞춰볼까?"
+            }
+          ],
+          "subtitle": null,
+          "sound": "나무 상자 열리는 소리, 금속 저울 흔들리는 소리(끼익—)",
+          "camera": "2층 첫 상자와 기울어진 저울 클로즈업",
+          "lastFrame": "기울어진 저울 초기 실루엣"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "정답(◆=3, ●=4) 미리 노출 금지"
+    },
+    {
+      "sceneId": "V07",
+      "gameTransition": "무인도 첫 상자 → 맵",
+      "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "해결 시 1회 재생",
+      "storyStatus": "APPROVED",
+      "objective": "첫 상자 해결로 3층 석비가 절반만 반응했음을 보여주고 둘째 상자(전력망)로 안내",
+      "entryState": "island.chest1 실제 정답 검증 직후",
+      "exitState": "M02 2층 첫 상자 앞 안전한 월드 위치 (돌다리는 아직 미연결)",
+      "durationSec": 4,
+      "replayPolicy": "실제 solved 시 1회 재생",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V07_C01",
+          "durationSec": 4,
+          "visualAction": "첫 상자에서 황금빛 에너지가 올라가 3층 오른쪽 석비의 문양 절반을 은은하게 밝힘(옆의 돌다리 빈칸은 아직 비어 있음)",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M02"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "좋아, 수평 맞추기 성공! 저 위 석비가 꿈틀거리기 시작했어. 이제 3층 상자만 마저 열면 다리가 놓이겠는데?"
+            }
+          ],
+          "subtitle": null,
+          "sound": "석비 돌 문양이 낮게 공명하는 소리(우웅—)",
+          "camera": "3층 석비를 비춘 뒤 2층 상자 앞 X로 복귀",
+          "lastFrame": "M02 2층 첫 상자 앞의 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "두 상자 모두 맞아야 다리가 열리므로 V07에서 다리가 완성된 장면을 절대 그리지 말 것"
+    },
+    {
+      "sceneId": "V08",
+      "gameTransition": "무인도 둘째 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / island.power_console",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "재열람 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "현실의 필요(예산 안의 모든 시설 연결)와 수학적 판단력을 잇는 전력망 퍼즐 진입 이유 연결",
+      "entryState": "M02 3층 둘째 상자 앞 (열쇠Ⅱ 보유)",
+      "exitState": "island.power_console 연습(P04-practice) 초기 화면",
+      "durationSec": 4,
+      "replayPolicy": "최초 1회 재생, 재열람 시 생략",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V08_C01",
+          "durationSec": 4,
+          "visualAction": "3층 상자를 열자 불이 꺼진 유적 시설들과 연결되지 않은 빈 회로도 실루엣이 나타나고, X가 눈을 반짝이며 바라봄",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M02", "P04-practice"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "길을 함께 쓰면 비용을 아껴서 모든 시설에 불을 켤 수 있어!"
+            }
+          ],
+          "subtitle": "위대한 수학은 현실의 필요에서 시작되었다. 정해진 예산 안에서 모든 곳을 하나로 잇는 길을 찾아야 한다.",
+          "sound": "전력 제어판 부팅음(삐빅—)",
+          "camera": "3층 둘째 상자에서 제어판 실루엣으로 줌인",
+          "lastFrame": "전선이 아직 선택되지 않은 초기 전력망 제어판 프레임"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "연습/실전 최적 전선 배치 노출 금지. 갈매기 장식을 대화 NPC로 만들지 말 것."
+    },
+    {
+      "sceneId": "V09",
+      "gameTransition": "무인도 둘째 상자 → 맵",
+      "runtimeTriggerReference": "연습 통과 뒤 현재 실전의 실제 solved 검증 이후",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "실전 solved 시에만 재생",
+      "storyStatus": "APPROVED",
+      "objective": "두 상자 해결로 유적 석비가 깨어나고 끊어졌던 돌다리가 실제로 연결되는 순간 연출",
+      "entryState": "island.power_console 새 실전(P04) 실제 solved 검증 직후 (첫 상자도 해결된 상태)",
+      "exitState": "M02 3층 둘째 상자 앞 안전한 월드 위치 (돌다리 연결 완료)",
+      "durationSec": 6,
+      "replayPolicy": "실전 solved 시 1회 재생",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V09_C01",
+          "durationSec": 3,
+          "visualAction": "둘째 상자에서 뻗어 나온 밝은 전류 빛줄기가 3층 오른쪽 석비에 닿자 석비의 태양 문양이 완전히 빛남",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M02"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "전력 공급 완료! 보라고, 길을 함께 나누어 쓰니까 끊어졌던 유적이 하나로 이어졌어!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "전류 충전음과 석비 공명음",
+          "camera": "상자에서 석비로 빛줄기를 따라 패닝",
+          "lastFrame": "환하게 빛나는 3층 석비"
+        },
+        {
+          "cutId": "V09_C02",
+          "durationSec": 3,
+          "visualAction": "석비 오른쪽 빈 허공에 돌다리 블록들이 '쿵, 쿵, 쿵!' 솟아올라 오른쪽 출구 아치 문까지 단단한 다리를 완성함",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M02"],
+          "dialogue": [],
+          "subtitle": "AI 시대에 남는 진짜 가치는 단순한 계산이 아니라, 세상과 연결되는 길을 찾는 판단력이다.",
+          "sound": "돌다리가 맞물려 생성되는 묵직한 암석 효과음(쿠구궁— 탁!)",
+          "camera": "완성된 돌다리와 오른쪽 출구를 보여준 뒤 3층 상자 앞 X로 매칭",
+          "lastFrame": "돌다리가 연결된 M02 3층 전경과 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "두 상자 모두 해결된 상태에서만 돌다리 연결 연출"
+    },
+    {
+      "sceneId": "V10",
+      "gameTransition": "무인도 → 아이스",
+      "runtimeTriggerReference": "열쇠2·두 정답·다리 이후 출구 E",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "맵 전환 시 1회 필수 시청",
+      "storyStatus": "APPROVED",
+      "objective": "발판을 치워버린 여우처럼 비법을 숨기며 차갑게 얼어붙었던 과거 수학계의 기억인 '아이스 얼음성'으로 진입",
+      "entryState": "M02 무인도 돌다리 건넌 뒤 오른쪽 출구 E 입력 (돌 적 처치 여부는 무관)",
+      "exitState": "M03 아이스 1층 왼쪽 빙판 앞 X",
+      "durationSec": 10,
+      "replayPolicy": "첫 시청 필수",
+      "skipBehavior": "첫 시청 완료 후 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V10_C01",
+          "durationSec": 3,
+          "visualAction": "돌다리를 건너 문을 나선 X 앞으로 차가운 눈보라가 불어오며 푸른 얼음 벽돌 성(M03)이 나타남",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M02", "M03"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "으추워! 갑자기 웬 얼음성이야? 바닥이 꽁꽁 얼어서 미끄럽잖아!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "차가운 눈보라 바람 소리(휘이잉—)",
+          "camera": "X 주변이 얼음성 배경으로 전환",
+          "lastFrame": "추위에 몸을 살짝 떠는 노란 X"
+        },
+        {
+          "cutId": "V10_C02",
+          "durationSec": 4,
+          "visualAction": "얼음성 3층 오른쪽 위 출구 앞에 불이 꺼진 결정 조명 3개와 가로막힌 얼음벽이 비침",
+          "characterIds": [],
+          "referenceMediaIds": ["M03"],
+          "dialogue": [],
+          "subtitle": "건물을 다 지은 뒤 발판을 치워버린 여우처럼… 남들이 따라오지 못하게 비법을 숨기며 경쟁하던 차가운 시절의 기억이다.",
+          "sound": "얼음 결정이 차갑게 울리는 소리",
+          "camera": "3층 꺼진 조명 3개에서 1층 빙판으로 틸트 다운",
+          "lastFrame": "꺼진 결정 조명 3개와 얼음벽"
+        },
+        {
+          "cutId": "V10_C03",
+          "durationSec": 3,
+          "visualAction": "1층 왼쪽 바닥의 X가 씩씩하게 탄성을 주며 앞쪽 빙판과 열쇠Ⅰ을 바라봄",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M03"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "나 혼자만 아는 차가운 지식은 아무도 행복하게 하지 못해! 상자 두 개를 열어서 온도를 높이고 저 조명들을 다 켜주겠어!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "힘찬 점프음(통!)",
+          "camera": "M03 인게임 시작 화면과 정확히 매칭",
+          "lastFrame": "M03 1층 왼쪽 빙판 앞의 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "돌 적 전멸은 출구 조건이 아님"
+    },
+    {
+      "sceneId": "V11",
+      "gameTransition": "아이스 첫 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / ice.chest1",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "재열람 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "얼어붙은 영하(-8℃)의 공간을 녹이기 위해 온기를 반복해 더하는 온도 장치 진입 이유 연결",
+      "entryState": "M03 2층 첫 상자 앞 (열쇠Ⅰ 보유)",
+      "exitState": "ice.chest1 (P05) 온도 장치 초기 조작 화면",
+      "durationSec": 4,
+      "replayPolicy": "최초 1회 재생, 재열람 시 생략",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V11_C01",
+          "durationSec": 4,
+          "visualAction": "2층 푸른 얼음 상자를 열자 -8℃에 얼어붙은 초기 온도계가 보이고, X가 따뜻한 입김을 불며 버튼을 누를 준비를 함",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M03", "P05"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "영하 8도라니 너무 차갑잖아! 따뜻한 온기를 네 번 차곡차곡 더해서 0도 위로 올려보자!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "얼음 금 가는 소리(파직), 온열기 켜지는 소리",
+          "camera": "2층 상자와 초기 온도계(-8℃) 클로즈업",
+          "lastFrame": "-8℃를 가리키는 초기 온도계 프레임"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "정답(4℃) 미리 노출 금지"
+    },
+    {
+      "sceneId": "V12",
+      "gameTransition": "아이스 첫 상자 → 맵",
+      "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "해결 시 1회 재생",
+      "storyStatus": "APPROVED",
+      "objective": "온도 장치 해결로 성 내부에 온기가 돌기 시작했음을 보여주고 3층 아카리 상자로 유도 (조명 3개는 아직 점등 금지)",
+      "entryState": "ice.chest1 실제 정답 검증 직후",
+      "exitState": "M03 2층 첫 상자 앞 안전한 월드 위치 (3층 조명 3개는 아직 꺼진 상태)",
+      "durationSec": 4,
+      "replayPolicy": "실제 solved 시 1회 재생",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V12_C01",
+          "durationSec": 4,
+          "visualAction": "첫 상자에서 따뜻한 주황-노란 온기가 퍼져 성벽의 서리가 살짝 녹아내리지만, 3층 오른쪽 위 결정 조명 3개는 아직 꺼진 채 그대로 있음",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M03"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "휴, 이제야 좀 살 것 같네! 온도는 충분히 올렸으니, 이제 위층 상자에서 저 꺼진 조명들에 빛을 보내주자!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "포근한 차임벨, 고드름에서 물방울 떨어지는 소리(톡!)",
+          "camera": "3층 꺼진 조명을 비춘 뒤 2층 상자 앞 X로 복귀",
+          "lastFrame": "M03 2층 첫 상자 앞의 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "조명 3개는 한 개씩 켜지는 보상이 아니라 두 상자 모두 해결 시 동시에 켜지므로 V12에서 켜지 말 것"
+    },
+    {
+      "sceneId": "V13",
+      "gameTransition": "아이스 둘째 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / ice.light_console",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "재열람 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "난해한 증명을 독점하지 않고 어두운 빈칸 하나 없이 모두에게 길을 비추는 '해설자'의 의미를 아카리 퍼즐과 연결",
+      "entryState": "M03 3층 둘째 상자 앞 (열쇠Ⅱ 보유)",
+      "exitState": "ice.light_console 연습(P06-practice) 초기 화면",
+      "durationSec": 4,
+      "replayPolicy": "최초 1회 재생, 재열람 시 생략",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V13_C01",
+          "durationSec": 4,
+          "visualAction": "3층 상자를 열자 전구가 하나도 놓이지 않은 어두운 빈칸들과 숫자 벽 격자가 나타나고, X가 따뜻한 눈빛으로 격자를 살핌",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M03", "P06-practice"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "벽의 숫자 약속을 지키면서 모든 흰 칸을 빠짐없이 환하게 밝혀보자!"
+            }
+          ],
+          "subtitle": "어려운 증명을 혼자 독점하던 시대는 끝났다. 서로 부딪히지 않으면서 어두운 구석 없이 모두를 비추는 빛이 필요해.",
+          "sound": "수정 구슬이 맑게 울리는 소리(팅—)",
+          "camera": "3층 둘째 상자에서 빈 아카리 격자로 줌인",
+          "lastFrame": "전구가 배치되지 않은 초기 아카리 빈 격자 프레임"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "연습 및 실전 전구 정답 배치 노출 절대 금지"
+    },
+    {
+      "sceneId": "V14",
+      "gameTransition": "아이스 둘째 상자 → 맵",
+      "runtimeTriggerReference": "연습 통과 뒤 현재 실전의 실제 solved 검증 이후",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "실전 solved 시에만 재생",
+      "storyStatus": "APPROVED",
+      "objective": "두 상자 해결로 오른쪽 위 결정 조명 3개가 동시에 점등되고 얼음 출구가 열리는 실제 기믹 연출",
+      "entryState": "ice.light_console 새 실전(P06) 실제 solved 검증 직후 (첫 상자도 해결된 상태)",
+      "exitState": "M03 3층 둘째 상자 앞 안전한 월드 위치 (조명 3개 동시 점등 및 문 개방)",
+      "durationSec": 6,
+      "replayPolicy": "실전 solved 시 1회 재생",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V14_C01",
+          "durationSec": 3,
+          "visualAction": "둘째 상자에서 솟아오른 빛이 첫 상자의 온기와 합쳐져 3층 오른쪽 출구 방향으로 날아감",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M03"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "모든 빈칸에 빛이 닿았어! 봐, 저기 꺼져 있던 세 개의 결정 조명이—"
+            }
+          ],
+          "subtitle": null,
+          "sound": "빛이 날아가는 차임 효과음",
+          "camera": "상자에서 3층 오른쪽 조명 3개로 패닝",
+          "lastFrame": "결정 조명 3개에 빛이 닿는 순간"
+        },
+        {
+          "cutId": "V14_C02",
+          "durationSec": 3,
+          "visualAction": "3층 오른쪽 출구 앞 결정 조명 3개가 동시에 '파아앗!' 하고 찬란하게 켜지며 가로막던 얼음벽이 열림",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M03"],
+          "dialogue": [],
+          "subtitle": "누군가 걸어올 길을 이해하기 쉽게 밝혀주는 일. 그것이야말로 AI 시대에 더욱 빛나는 수학의 가치다.",
+          "sound": "크리스탈 조명 3개 동시 점등 화음(차라랑— 찡!), 얼음 문 개방음",
+          "camera": "켜진 조명 3개와 열린 출구를 비춘 뒤 상자 앞 X로 매칭",
+          "lastFrame": "조명 3개가 모두 켜진 M03 3층 전경과 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "눈사람 처치는 출구 조건 아님. 세 조명 동시 점등 규칙 준수."
+    },
+    {
+      "sceneId": "V15",
+      "gameTransition": "아이스 → 공포",
+      "runtimeTriggerReference": "열쇠2·두 정답·점등/출구 이후 E",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "맵 전환 시 1회 필수 시청",
+      "storyStatus": "APPROVED",
+      "objective": "세 맵에서 모은 작은 빛들을 품고, AI의 폭격 이후 절망해 문을 걸어 잠근 내면의 가장 깊은 곳 '침묵한 성당'으로 진입",
+      "entryState": "M03 아이스 오른쪽 위 출구 E 입력",
+      "exitState": "M04 공포 1층 왼쪽 첫 이동 발판 앞 X",
+      "durationSec": 10,
+      "replayPolicy": "첫 시청 필수",
+      "skipBehavior": "첫 시청 완료 후 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V15_C01",
+          "durationSec": 3,
+          "visualAction": "환해진 얼음성 문을 나선 X 주변으로 따뜻한 빛 입자들이 맴돌고, 정면에 거대한 보라색 폐성당(M04) 입구가 나타남",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M03", "M04"],
+          "dialogue": [],
+          "subtitle": "이제 내 마음의 가장 깊은 곳, AI의 폭격 이후 절망하여 문을 걸어 잠근 '침묵한 성당'에 닿았다.",
+          "sound": "낮고 장엄한 파이프 오르간 도입부",
+          "camera": "얼음성 출구에서 보라색 폐성당 입구로 전환",
+          "lastFrame": "성당 문 앞에 선 노란 X"
+        },
+        {
+          "cutId": "V15_C02",
+          "durationSec": 4,
+          "visualAction": "초록 용암과 가시, 진자가 걸려 있는 5층 높이의 성당 내부(M04)가 비치고, 꼭대기 보스 게이트 너머에 보라 망토 파수꾼의 실루엣이 어른거림",
+          "characterIds": ["char_boss"],
+          "referenceMediaIds": ["M04", "M05"],
+          "dialogue": [],
+          "subtitle": "저 꼭대기에 있는 파수꾼은… 모든 빛을 혼자 가두고 포기해 버린 내 두려움의 그림자다.",
+          "sound": "초록 용암 보글거리는 소리, 묵직한 시계추 소리",
+          "camera": "5층 보스 게이트에서 1층 초록 용암 발판으로 틸트 다운",
+          "lastFrame": "1층 이동 발판과 초록 용암"
+        },
+        {
+          "cutId": "V15_C03",
+          "durationSec": 3,
+          "visualAction": "1층 왼쪽 바닥의 X가 결연하게 몸을 튕기며 첫 이동 발판을 바라봄",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M04"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "여기까지 오면서 되찾은 작은 빛들이 있어! 이제 두렵지 않아, 꼭대기까지 올라가서 저 닫힌 문을 열어주겠어!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "결연한 탄성 점프음",
+          "camera": "M04 인게임 시작 화면과 정확히 매칭",
+          "lastFrame": "M04 1층 왼쪽 이동 발판 앞의 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "박쥐·유령은 일반 순찰 적이며 별도 서사 NPC 아님"
+    },
+    {
+      "sceneId": "V16",
+      "gameTransition": "공포 첫 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / horror.first",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "재열람 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "12시 끝에 닿으면 다시 1시로 새롭게 시작되는 시계의 순환을 통해 멈춰버린 수학의 시간을 다시 돌리는 이유 연결",
+      "entryState": "M04 2층 오른쪽 첫 상자 앞 (열쇠Ⅰ 보유)",
+      "exitState": "horror.first (P07) 성당 시계 초기 조작 화면",
+      "durationSec": 4,
+      "replayPolicy": "최초 1회 재생, 재열람 시 생략",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V16_C01",
+          "durationSec": 4,
+          "visualAction": "2층 상자를 열자 3시에 멈춰 있는 성당 시계가 나타나고, X가 시계 태엽을 돌리려 다가가 눈을 빛냄",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M04", "P07"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "3시에 멈춰 있는 시계 바늘을 10시간 앞으로 힘차게 돌려보자!"
+            }
+          ],
+          "subtitle": "하나의 시대가 끝났다고 시간마저 멈추는 건 아니다. 12시를 지나면 시계는 언제나 새로운 시작을 가리킨다.",
+          "sound": "멈춘 태엽이 째깍! 맞물리는 소리",
+          "camera": "2층 첫 상자와 3시를 가리키는 초기 시계 클로즈업",
+          "lastFrame": "3시에 멈춘 초기 성당 시계 프레임"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "정답(1시) 미리 노출 금지"
+    },
+    {
+      "sceneId": "V17",
+      "gameTransition": "공포 첫 상자 → 맵",
+      "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "해결 시 1회 재생",
+      "storyStatus": "APPROVED",
+      "objective": "시계 해결 직후 다리가 바로 열리지 않고 '솟은 빨간 버튼 위 3초 연속 대기 → 다리 → 왼쪽 상승 바람(2→3층)' 조작이 남았음을 정확히 안내",
+      "entryState": "horror.first 실제 정답 검증 직후",
+      "exitState": "M04 2층 첫 상자 앞 안전한 월드 위치 (빨간 버튼 활성화, 점선 다리는 아직 미연결)",
+      "durationSec": 4,
+      "replayPolicy": "실제 solved 시 1회 재생",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V17_C01",
+          "durationSec": 4,
+          "visualAction": "시계 상자에서 보랏빛 에너지가 흘러나와 2층 중앙의 빨간 버튼(0.0/3초)을 위로 솟아오르게 함(왼쪽 점선 다리는 아직 점선 상태 유지). X가 버튼을 바라봄",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M04"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "시계가 다시 움직이니까 저기 빨간 버튼이 솟아올랐어! 버튼 위에서 3초 동안 꾹 버텨서 다리와 상승 바람을 켜보자!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "태엽 회전음(드르륵—), 돌 버튼이 솟아오르는 소리(철컥!)",
+          "camera": "솟아오른 빨간 버튼을 비춘 뒤 2층 상자 앞 X로 복귀",
+          "lastFrame": "솟아오른 빨간 버튼과 2층 상자 앞의 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "시계 정답만으로 다리/보스가 자동 개방된 것처럼 묘사 절대 금지. 버튼 3초 대기 유도 필수."
+    },
+    {
+      "sceneId": "V18",
+      "gameTransition": "공포 둘째 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / horror.second",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "재열람 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "전체 다섯 개의 빛 중에서 내가 품고 나아갈 파란 빛의 몫(부분과 전체)을 헤아리는 이유 연결",
+      "entryState": "M04 4층 왼쪽 둘째 상자 앞 (열쇠Ⅱ 보유, 바람2→3 및 사다리3→4 통과 후)",
+      "exitState": "horror.second (P08) 다섯 빛의 약속 초기 조작 화면",
+      "durationSec": 4,
+      "replayPolicy": "최초 1회 재생, 재열람 시 생략",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V18_C01",
+          "durationSec": 4,
+          "visualAction": "4층 상자를 열자 빨간 구슬 2개와 파란 구슬 3개가 아직 선택되지 않은 초기 상태로 떠 있고, X가 구슬들을 바라봄",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M04", "P08"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "다섯 개의 구슬 중에서 파란빛이 차지하는 몫을 직접 눌러서 모아보자!"
+            }
+          ],
+          "subtitle": "세상의 모든 문제를 다 독점할 필요는 없다. 전체 속에서 내가 품고 나아갈 푸른 빛의 몫을 정확히 알면 된다.",
+          "sound": "영롱한 유리 구슬 공명음(또르르—)",
+          "camera": "4층 둘째 상자에서 다섯 구슬 초기 화면으로 줌인",
+          "lastFrame": "선택 전 초기 다섯 구슬 프레임"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "선택 완료된 정답(3/5) 화면을 미리 노출하지 말 것"
+    },
+    {
+      "sceneId": "V19",
+      "gameTransition": "공포 둘째 상자 → 맵",
+      "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "해결 시 1회 재생",
+      "storyStatus": "APPROVED",
+      "objective": "두 상자 해결로 4층 왼쪽 끝에 꼭대기(5층)로 향하는 상승 바람이 켜졌음을 보여주고 보스 게이트로 안내",
+      "entryState": "horror.second 실제 정답 검증 직후 (첫 상자도 해결된 상태)",
+      "exitState": "M04 4층 둘째 상자 앞 안전한 월드 위치 (4→5층 왼쪽 상승 바람 활성화)",
+      "durationSec": 6,
+      "replayPolicy": "실제 solved 시 1회 재생",
+      "skipBehavior": "즉시 스킵 허용",
+      "cuts": [
+        {
+          "cutId": "V19_C01",
+          "durationSec": 3,
+          "visualAction": "둘째 상자에서 푸른 빛 구슬들이 솟아올라 X의 몸으로 스며들며 따뜻한 두 줄기 빛을 형성함",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M04"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "좋았어, 다섯 빛의 약속까지 모두 풀었어! 이제 내 안에 깨달음의 빛이 가득 찼어!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "빛 충전 화음(샤라랑—!)",
+          "camera": "4층 상자 앞 X 클로즈업",
+          "lastFrame": "빛 에너지를 머금은 노란 X"
+        },
+        {
+          "cutId": "V19_C02",
+          "durationSec": 3,
+          "visualAction": "4층 왼쪽 끝에서 꼭대기 5층으로 치솟는 보랏빛 상승 바람이 깨어나고, 5층의 진자 2개와 오른쪽 끝 보스 게이트가 보임",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M04"],
+          "dialogue": [],
+          "subtitle": "마지막 상승 바람이 불어온다. 저 진자들을 넘어 성당 꼭대기의 파수꾼을 마주할 시간이다.",
+          "sound": "강력한 상승 바람 소리(슈우우웅—!)",
+          "camera": "4층 왼쪽 상승 바람과 5층 보스 게이트를 비춘 뒤 4층 상자 앞 X로 복귀",
+          "lastFrame": "상승 바람이 켜진 M04 4층 전경과 X"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "자동 보스 승리 생성 금지. 실제 바람 탑승 및 진자 통과 후 게이트 E 입력 필요."
+    },
+    {
+      "sceneId": "V20",
+      "gameTransition": "공포 → 보스",
+      "runtimeTriggerReference": "두 정답과 바람/사다리 경로, 꼭대기 게이트 E",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "첫 보스 진입 시 필수 시청, 패배 후 재진입 시 생략(D05로 대체)",
+      "storyStatus": "APPROVED",
+      "objective": "이해 무용론과 두려움으로 성당 문을 잠근 파수꾼(X 내면의 절망 그림자)과 직접 깨달은 빛을 나누려는 X의 대립 제시",
+      "entryState": "M04 5층 꼭대기 보스 게이트에서 E 입력",
+      "exitState": "M05 보스전 intro / 첫 공격 예고를 읽을 수 있는 안전한 시작 상태",
+      "durationSec": 12,
+      "replayPolicy": "첫 진입 시 1회 재생, 재도전 시 생략",
+      "skipBehavior": "첫 시청 완료 후 스킵 허용 (승리 판정 생성 금지)",
+      "cuts": [
+        {
+          "cutId": "V20_C01",
+          "durationSec": 4,
+          "visualAction": "성당 꼭대기 문이 열리고 창문들이 굳게 닫힌 어두운 홀(M05)로 노란 X가 들어서자, 오른쪽에서 보라색 망토의 '빛을 가둔 파수꾼'이 떠오름",
+          "characterIds": ["char_x", "char_boss"],
+          "referenceMediaIds": ["M05"],
+          "dialogue": [
+            {
+              "speaker": "char_boss",
+              "style": "bubble_boss",
+              "text": "왜 여기까지 올라왔지? 기계가 몇 시간 만에 수백 개의 증명을 끝내버린 시대에… 느린 네가 이해하려는 노력이 무슨 의미가 있다고!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "무거운 성당 철문 닫히는 소리, 낮게 깔리는 보스 등장음",
+          "camera": "왼쪽 X에서 오른쪽 파수꾼으로 패닝",
+          "lastFrame": "날카로운 흰 눈을 빛내는 파수꾼"
+        },
+        {
+          "cutId": "V20_C02",
+          "durationSec": 4,
+          "visualAction": "파수꾼이 어두운 보호막을 두르며 주변의 보랏빛 촛불들을 위태롭게 흔듦",
+          "characterIds": ["char_boss"],
+          "referenceMediaIds": ["M05"],
+          "dialogue": [
+            {
+              "speaker": "char_boss",
+              "style": "bubble_boss",
+              "text": "결과는 이미 기계끼리 다 만들어낸다! 상처받지 않으려면, 빛은 나 혼자 성당에 가두고 영원히 문을 닫는 게 나아!"
+            }
+          ],
+          "subtitle": null,
+          "sound": "보호막이 펼쳐지는 어두운 공명음(우우웅—)",
+          "camera": "파수꾼 클로즈업",
+          "lastFrame": "보호막을 두른 파수꾼"
+        },
+        {
+          "cutId": "V20_C03",
+          "durationSec": 4,
+          "visualAction": "노란 X가 물러서지 않고 말랑한 몸을 곧추세우며 머리 위에 모아온 작은 빛 두 개(● + ● = 2)를 띄움",
+          "characterIds": ["char_x", "char_boss"],
+          "referenceMediaIds": ["M05"],
+          "dialogue": [],
+          "subtitle": "아니, 기계가 대신 들어준다고 내 근육이 자라진 않아! 직접 깨닫고 길을 나누는 기쁨이 사라지지 않았다는 걸 네 빈틈에 빛을 쏘아 증명하겠어!",
+          "sound": "성당 종소리(데엥—!), 빛 2개가 충전되는 맑은 차임음",
+          "camera": "M05 실제 전투 초기 구도(좌측 X, 우측 보스)로 정확히 매칭",
+          "lastFrame": "M05 전투 시작 직전 프레임"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "게이트에서 실제 전투 시작, 승리 생성 금지. 보스 첫 공격 예고 시간을 빼앗지 말 것."
+    },
+    {
+      "sceneId": "V21",
+      "gameTransition": "보스 → 엔딩",
+      "runtimeTriggerReference": "현재 전투에서 bossHP=0인 실제 victory",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "실제 보스 승리 시에만 재생",
+      "storyStatus": "APPROVED",
+      "objective": "파수꾼(절망의 그림자)의 닫힌 손을 열고 성당 창문을 활짝 열어, 세 맵의 빛길이 하나로 이어진 정원에서 '정원의 안내자'로 거듭나는 엔딩 완성",
+      "entryState": "M05 보스전에서 실제 bossHP=0 승리 판정 직후",
+      "exitState": "M06 캠페인 엔딩 화면 (수식 세계의 균형이 회복되었습니다! / 새 게임 선택)",
+      "durationSec": 15,
+      "replayPolicy": "실제 victory 시 필수 재생",
+      "skipBehavior": "첫 시청 완료 후 스킵 허용 (패배/취소 시 호출 절대 금지)",
+      "cuts": [
+        {
+          "cutId": "V21_C01",
+          "durationSec": 4,
+          "visualAction": "X가 쏘아 올린 합친 빛(Q)이 파수꾼을 따뜻하게 감싸 안자, 보라색 망토의 어둠이 걷히며 파수꾼의 날카롭던 눈매가 순하게 풀림",
+          "characterIds": ["char_x", "char_boss"],
+          "referenceMediaIds": ["M05"],
+          "dialogue": [
+            {
+              "speaker": "char_boss",
+              "style": "bubble_boss",
+              "text": "아… 나는 그저 평생을 바친 우리의 길이 잊히는 게 두려웠던 거였어. 하지만 네가 직접 걸어오며 밝힌 빛은… 참 따뜻하구나."
+            }
+          ],
+          "subtitle": null,
+          "sound": "보호막이 부드럽게 녹아내리는 따뜻한 하프 화음",
+          "camera": "X와 파수꾼 투샷에서 파수꾼의 풀린 표정으로 줌인",
+          "lastFrame": "따뜻한 빛으로 물든 파수꾼"
+        },
+        {
+          "cutId": "V21_C02",
+          "durationSec": 4,
+          "visualAction": "파수꾼이 포근한 빛 입자로 흩어져 X의 마음속으로 스며들고, 굳게 닫혀 있던 성당의 거대한 아치 창문 5개(M05)가 동시에 활짝 열림",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M05"],
+          "dialogue": [],
+          "subtitle": "두려움에 닫혀 있던 손이 열리자, 침묵하던 성당의 창문 너머로 눈부신 바람이 불어왔다.",
+          "sound": "빛 입자 흡수음(샤라랑), 거대한 창문들이 활짝 열리는 상쾌한 바람 소리",
+          "camera": "성당 중앙에서 5개의 아치 창문 전체로 와이드 줌아웃",
+          "lastFrame": "창문 5개가 활짝 열려 햇살이 쏟아져 들어오는 성당 홀"
+        },
+        {
+          "cutId": "V21_C03",
+          "durationSec": 4,
+          "visualAction": "열린 성당 창문 너머로 푸른 정원이 펼쳐지고, 갸루의 리본 거리(M01), 무인도의 이어진 돌다리(M02), 아이스의 세 결정 조명(M03)이 성당까지 하나의 찬란한 산책로로 연결된 파노라마가 보임",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M01", "M02", "M03", "M05"],
+          "dialogue": [],
+          "subtitle": "AI라는 거대한 배가 신대륙에 먼저 닿더라도, 그 땅의 풍경을 직접 이해하고 이야기를 전해 줄 사람은 여전히 필요하다.",
+          "sound": "벅차오르는 피아노와 현악 아르페지오",
+          "camera": "열린 창문 너머로 이어진 네 세계의 빛길을 파노라마로 비춤",
+          "lastFrame": "네 개의 구역이 하나의 빛길로 연결된 정원 전경"
+        },
+        {
+          "cutId": "V21_C04",
+          "durationSec": 3,
+          "visualAction": "활짝 열린 성당 정원 길 앞에서 노란 X가 통통 튀며 뒤따라올 사람들을 향해 밝게 인사함",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["M05", "M06"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "산봉우리에 일등으로 오르는 영웅이 아니어도 좋아! 나는 산기슭에서 정상까지 누구나 걸어올 수 있게 길을 그려주는 '정원의 안내자'가 될 거야!"
+            }
+          ],
+          "subtitle": "산기슭에서 산봉우리까지 길을 그려 남겨주는 것— 그것이 내가 다시 찾은 수학의 길이다.",
+          "sound": "맑고 희망찬 피날레 종소리와 여운",
+          "camera": "환하게 웃는 X에서 M06 엔딩 카드 화면으로 페이드 전환",
+          "lastFrame": "M06 캠페인 엔딩 화면(수식 세계의 균형이 회복되었습니다!)과 자연스럽게 이어지는 프레임"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "패배나 게이트 나가기 시 절대 호출 금지"
+    },
+    {
+      "sceneId": "V22",
+      "gameTransition": "스도쿠 연습 → 실전",
+      "runtimeTriggerReference": "gyaru.math의 연습 정답을 실제 검증한 뒤 내부 단계 전환",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "처음 연습→실전 전환 시 1회 재생, 연습 재방문 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "유쾌하게 손풀기 연습 완료를 선언하고, 미리보기 힌트 없는 새 실전 판으로 진입",
+      "entryState": "gyaru.math 예제001 연습 정답 검증 직후 (필수 원리 체험도 완료된 상태)",
+      "exitState": "같은 창 내부의 gyaru.math 새 실전(P02) 초기/재개 화면",
+      "durationSec": 3,
+      "replayPolicy": "최초 1회 재생, 재방문 생략",
+      "skipBehavior": "즉시 스킵 허용 (월드 solved 생성 금지)",
+      "cuts": [
+        {
+          "cutId": "V22_C01",
+          "durationSec": 3,
+          "visualAction": "연습 판의 미리보기 빛길이 사라지며 실전 자물쇠 외곽 틀(정답 숫자 미표시)이 나타나고, X가 자신감 있게 통! 도약함",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["P02-practice", "P02"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "오케이, 손풀기 연습은 끝났어! 같은 숫자의 개수가 보존되는 원리는 완벽히 파악했으니, 이제 미리보기 없이 진짜 잠금장치를 열어볼까?"
+            }
+          ],
+          "subtitle": null,
+          "sound": "기어 맞물리는 소리(찰칵!), 경쾌한 점프음",
+          "camera": "X의 자신만만한 점프에서 실전 초기 창으로 전환",
+          "lastFrame": "새 실전 스도쿠 진입 직전 프레임 (정답 숫자 노출 없음)"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "학습만 완료한 시점 아님. world solved 금지. 실전 고리 정답 숫자 노출 금지."
+    },
+    {
+      "sceneId": "V23",
+      "gameTransition": "전력망 연습 → 실전",
+      "runtimeTriggerReference": "island.power_console의 연습 정답을 실제 검증한 뒤 내부 단계 전환",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "처음 연습→실전 전환 시 1회 재생, 연습 재방문 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "유쾌하게 손풀기 연습 완료를 선언하고, 6시설/예산18의 새 실전 전력망으로 진입",
+      "entryState": "island.power_console 연습(5시설/예산12) 정답 검증 직후",
+      "exitState": "같은 창 내부의 island.power_console 새 실전(6시설/예산18, P04) 초기/재개 화면",
+      "durationSec": 3,
+      "replayPolicy": "최초 1회 재생, 재방문 생략",
+      "skipBehavior": "즉시 스킵 허용 (월드 solved 생성 금지)",
+      "cuts": [
+        {
+          "cutId": "V23_C01",
+          "durationSec": 3,
+          "visualAction": "연습 회로도의 안내 빛길이 걷히고 더 넓어진 실전 유적 회로도의 빈 외곽 틀(최적 전선 미표시)이 나타나며, X가 활기차게 몸을 튕김",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["P04-practice", "P04"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "오케이, 손풀기 연습은 끝났어! 길을 함께 쓰는 요령은 완벽히 파악했으니, 이제 유적 전체를 잇는 진짜 전력망을 켜볼까?"
+            }
+          ],
+          "subtitle": null,
+          "sound": "전류 스파크음(지지직— 팅!), 경쾌한 점프음",
+          "camera": "X의 점프에서 실전 전력망 초기 창으로 전환",
+          "lastFrame": "새 실전 전력망 진입 직전 프레임 (최적 전선 노출 없음)"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "world solved 금지. 실전 최적 전선 배치 노출 금지."
+    },
+    {
+      "sceneId": "V24",
+      "gameTransition": "아카리 연습 → 실전",
+      "runtimeTriggerReference": "ice.light_console의 연습 정답을 실제 검증한 뒤 내부 단계 전환",
+      "requiredVideo": true,
+      "practiceReplayPolicy": "처음 연습→실전 전환 시 1회 재생, 연습 재방문 시 생략",
+      "storyStatus": "APPROVED",
+      "objective": "유쾌하게 손풀기 연습 완료를 선언하고, 6x6 새 실전 아카리 조명 제어판으로 진입",
+      "entryState": "ice.light_console 연습(5x5) 정답 검증 직후",
+      "exitState": "같은 창 내부의 ice.light_console 새 실전(6x6, 흰 칸 25개, P06) 초기/재개 화면",
+      "durationSec": 3,
+      "replayPolicy": "최초 1회 재생, 재방문 생략",
+      "skipBehavior": "즉시 스킵 허용 (월드 solved 생성 금지)",
+      "cuts": [
+        {
+          "cutId": "V24_C01",
+          "durationSec": 3,
+          "visualAction": "5x5 연습 격자의 안내가 사라지고 6x6 실전 방의 빈 테두리(전구 미배치 상태)가 나타나며, X가 눈을 반짝이며 뛰어오름",
+          "characterIds": ["char_x"],
+          "referenceMediaIds": ["P06-practice", "P06"],
+          "dialogue": [
+            {
+              "speaker": "char_x",
+              "style": "bubble_casual",
+              "text": "오케이, 손풀기 연습은 끝났어! 빛이 서로 부딪히지 않게 나누는 감각은 완벽히 익혔으니, 이제 진짜 얼음성 조명을 다 켜볼까?"
+            }
+          ],
+          "subtitle": null,
+          "sound": "전구 스위치 딸깍! 소리와 맑은 크리스탈 공명음",
+          "camera": "X의 점프에서 실전 아카리 초기 창으로 전환",
+          "lastFrame": "새 실전 아카리 진입 직전 프레임 (전구 정답 배치 노출 없음)"
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": 1920,
+        "height": 1200,
+        "fps": 30,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "world solved 금지. 실전 전구 정답 좌표 노출 금지."
+    }
+  ]
+}

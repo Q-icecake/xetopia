@@ -1,0 +1,79 @@
+// Keyboard-only traversal of the actual story route; no position/HP/progress injection.
+async(page)=>{
+  const url='http://127.0.0.1:5173/checkpoints/cp02-r1/';
+  const root='C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/docs/evidence/cp02';
+  const checks=[],errors=[],failed=[],external=[];
+  const assert=(ok,msg)=>{if(!ok)throw Error(msg);};
+  const state=()=>page.evaluate(()=>window.xetopiaInspect());
+  const wait=fn=>page.waitForFunction(fn,null,{timeout:10000});
+  const shot=name=>page.screenshot({path:root+'/'+name+'.png'});
+  const move=async target=>{
+    const right=(await state()).world.player.x<target,key=right?'d':'a';await page.keyboard.down(key);
+    try{await page.waitForFunction(({target,right})=>{const x=window.xetopiaInspect().world.player.x;return right?x>=target:x<=target;},{target,right},{timeout:10000});}finally{await page.keyboard.up(key);}
+  };
+  const jump=async(dir,landing)=>{
+    if(dir)await page.keyboard.down(dir);await page.keyboard.press('Space');
+    try{await page.waitForFunction(support=>window.xetopiaInspect().world.support===support,landing,{timeout:6000});}finally{if(dir)await page.keyboard.up(dir);}
+  };
+  const onError=e=>errors.push(String(e)),onConsole=m=>{if(m.type()==='error')errors.push(m.text());};
+  const onFailed=r=>failed.push(r.url()),onRequest=r=>{if(!r.url().startsWith('http://127.0.0.1:5173/'))external.push(r.url());};
+  page.on('pageerror',onError);page.on('console',onConsole);page.on('requestfailed',onFailed);page.on('request',onRequest);
+  let failure=null;
+  try{
+    await page.setViewportSize({width:960,height:600});await page.goto(url);await page.locator('canvas').waitFor();
+    assert((await state()).world.stageId==='gyaru','actual story entry');await shot('gyaru-entry');
+    await move(162);await jump('d','floor1b');await move(342);
+    assert((await state()).world.keys.key1&&(await state()).world.player.hp===8,'jump lava and collect real key1');
+    checks.push('main story starts in Gyaru; actual jump clears purple lava and collects key1');
+    await move(440);await jump('d','stair');await jump(null,'floor2');await move(704);
+    assert((await state()).world.lift.activated,'button activates only after physical step');await shot('lift-lowering');
+    await move(838);await wait(()=>window.xetopiaInspect().world.lift.state==='top'&&window.xetopiaInspect().world.support==='lift');
+    assert((await state()).world.player.y+(await state()).world.player.h===338,'platform carries player');await shot('lift-arrival');
+    await jump('a','floor3');await move(638);await page.keyboard.press('e');await page.locator('.story-quiz[open]').waitFor();
+    const frozen=(await state()).world;
+    await page.keyboard.press('f');await page.waitForTimeout(150);
+    assert((await state()).world.elapsedMs===frozen.elapsedMs && (await state()).world.attackSerial===frozen.attackSerial,'riddle pauses world and attack');
+    await page.locator('.story-quiz button[type="submit"]').click();assert(!(await state()).world.quiz.riddle,'empty riddle not solved');
+    await page.locator('.story-quiz label:has(input[value="crown"])').click();await page.locator('.story-quiz button[type="submit"]').click();
+    assert(!(await state()).world.quiz.riddle,'wrong riddle not solved');
+    await page.locator('[data-choice-act="hint"]').click();await shot('first-chest');await page.keyboard.press('Escape');
+    assert((await state()).world.mode==='world'&&!(await state()).world.quiz.riddle,'close restores only world');
+    await page.keyboard.press('e');await page.locator('.story-quiz[open]').waitFor();
+    assert(await page.locator('input[value="crown"]').isChecked(),'riddle selection restores');
+    await page.locator('.story-quiz label:has(input[value="king-kong"])').click();await page.locator('.story-quiz button[type="submit"]').click();
+    await page.locator('.story-quiz').waitFor({state:'detached'});
+    assert((await state()).world.quiz.riddle&&!(await state()).world.quiz.math,'only first chest awarded');
+    checks.push('pressure button, ridden lift, first locked chest, real riddle validation, world freeze and resume');
+    await move(176);await page.keyboard.down('w');await wait(()=>window.xetopiaInspect().world.player.y===178);await page.keyboard.up('w');
+    await move(255);await page.keyboard.press('f');await page.waitForTimeout(410);
+    assert((await state()).world.enemies[0].hp===1,'one swing cannot defeat 2HP circle');
+    await page.keyboard.press('f');await page.waitForTimeout(410);assert((await state()).world.enemies[0].hp===0,'second swing defeats first enemy');
+    assert(!(await state()).world.keys.key2,'partial combat cannot award key2');
+    await move(360);for(let i=0;i<2;i++){await page.keyboard.press('f');await page.waitForTimeout(410);}
+    assert((await state()).world.allEnemiesDefeated,'all circles defeated');await shot('combat');await move(464);
+    assert((await state()).world.keys.key2,'collect physical key2 after combat');
+    await page.keyboard.down('d');await wait(()=>window.xetopiaInspect().world.stone.x===672);await page.keyboard.up('d');
+    await jump('d','stone');assert((await state()).world.stone.used,'pushed stone supports actual player');await shot('stone-step');
+    await jump('d','ledge');await move(812);await page.keyboard.press('e');await page.locator('.sudoku[open]').waitFor();
+    assert((await state()).sudoku.context.stageId==='gyaru'&&(await state()).sudoku.context.slotId==='gyaru.math','Sudoku is Gyaru second chest, not connected to Choi');
+    checks.push('ladder, two distinct swings per enemy, all-enemy key2, physical stone push and ledge; Sudoku in correct story slot');
+    await page.locator('[data-act="select"]').click();await page.keyboard.press('3');await page.locator('dialog[data-step="1"]').waitFor();
+    await page.keyboard.press('Escape');assert((await state()).world.mode==='world'&&!(await state()).world.quiz.math,'closing teaching cannot open story exit');
+    await page.keyboard.press('e');await page.locator('dialog[data-step="1"]').waitFor();await shot('sudoku-in-story');
+    for(const size of [{width:390,height:844},{width:320,height:568}]){await page.setViewportSize(size);await page.locator('[data-act="digit"]').last().scrollIntoViewIfNeeded();await shot('story-sudoku-'+size.width);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'no horizontal overflow');}
+    await page.setViewportSize({width:960,height:600});await page.locator('[data-act="skip"]').click();
+    for(let i=0;i<3;i++)await page.locator('[data-act="hint"]').click();
+    assert(!(await state()).world.quiz.math,'all hints do not solve story chest');
+    for(const[d,n]of [[5,2],[1,1],[3,3]])await page.locator(`label:has(input[data-digit="${d}"][value="${n}"])`).click();
+    await page.locator('.sudoku button[type="submit"]').click();await page.locator('.sudoku').waitFor({state:'detached'});
+    assert((await state()).world.quiz.math&&(await state()).world.solvedCount===2,'two actual puzzle results');await shot('both-chests-solved');
+    await page.keyboard.press('Escape');const time=(await state()).world.elapsedMs;await page.waitForTimeout(160);assert((await state()).world.elapsedMs===time,'pause stops story');await page.keyboard.press('Escape');
+    await move(900);await page.keyboard.press('e');
+    const final=await state();assert(final.world.completed&&final.world.mode==='finished','actual Gyaru exit reached with all requirements');
+    assert(final.riddle.results.filter(r=>r.outcome==='solved').length===1&&final.sudoku.results.filter(r=>r.outcome==='solved').length===1,'each story puzzle awards once');
+    await shot('gyaru-exit');checks.push('learning resume, 390/320 popup accessibility, real Sudoku answer, two-chest gate, pause and actual Gyaru exit');
+    assert(errors.length===0&&failed.length===0&&external.length===0,'no runtime errors or failed/external requests');checks.push('zero browser errors, failed resources and external requests');
+    return {status:'passed',checks,final,errors,failed,external};
+  }catch(e){failure=String(e?.stack??e);return{status:'failed',checks,failure,state:await state().catch(()=>null),errors,failed,external};}
+  finally{await page.keyboard.up('d');await page.keyboard.up('a');await page.keyboard.up('w');page.off('pageerror',onError);page.off('console',onConsole);page.off('requestfailed',onFailed);page.off('request',onRequest);}
+}

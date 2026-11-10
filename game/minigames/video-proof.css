@@ -1,0 +1,34 @@
+.sudoku .su-video-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,.8fr);gap:20px;grid-column:1/-1;width:100%}
+.sudoku .su-video-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0;grid-column:1/-1}
+.sudoku .su-video-stage:has(.su-video-pair){grid-template-columns:1fr}
+.sudoku .su-video-stage:has(.su-video-pair)>.su-video-panel{flex-direction:row;justify-content:center;flex-wrap:wrap;padding:0 16px;gap:12px}
+.sudoku .su-video-pair .su-board-section{max-width:310px;width:100%;margin:auto}
+.sudoku .su-video-a{--unit:#bc671d;--wash:#fff0d0;--token:#a35712}.sudoku .su-video-b{--unit:#2d718e;--wash:#dff4ff;--token:#235970}
+.sudoku .su-video-cell{transition:background .25s,color .25s;position:relative;font-size:16px}
+.sudoku .su-video-cell.dim{background:#f3f0e7;color:#c0bbb0}
+.sudoku .su-video-cell.active{background:var(--wash);color:#4c493e}
+.sudoku .su-video-cell.token{color:var(--token);box-shadow:inset 0 0 0 2px var(--unit);font-weight:900}
+.sudoku .su-video-cell.paired button:not(:disabled){box-shadow:inset 0 0 0 3px #a56d31;background:#ffe3ad;animation:su-proof-breathe 3.8s ease-in-out infinite}
+.sudoku .su-video-unit{position:absolute;z-index:2;background:#fff8e8;border:1px solid var(--unit);color:var(--unit);padding:0;font-weight:800;border-radius:4px}
+.sudoku .su-video-unit.box{background:#fff7dcbb;border:2px dashed var(--unit);font-size:25px}
+.sudoku .su-video-unit.box[aria-pressed=true]{background:transparent;font-size:14px;text-align:right;display:flex;align-items:start;justify-content:end;border-style:solid;pointer-events:auto}
+.sudoku .su-video-panel{display:flex;flex-direction:column;justify-content:center;gap:18px;padding-top:25px;align-self:center}
+.sudoku .su-video-panel>button,.sudoku .su-video-erase button{min-height:38px;border:1px solid #bdaf88;background:#fff9e8;color:#474b3d;border-radius:10px;padding:8px 12px}
+.sudoku .su-video-panel button:focus-visible{outline:3px solid #608c83;outline-offset:2px}
+.sudoku .su-token-counter{display:flex;gap:10px;align-items:center;font-size:20px}
+.sudoku .su-token-counter span{display:flex;gap:5px;min-width:85px}.sudoku .su-token-counter i{height:14px;width:14px;border-radius:50%;background:#bc671d;animation:su-token-arrive .3s ease-out}
+.sudoku .su-token-counter.b i{background:#2d718e}.sudoku .su-token-counter strong{font-size:26px}
+.sudoku .su-video-erase{display:flex;gap:5px;flex-wrap:wrap}.sudoku .su-video-panel p{font-size:13px;margin:0}
+.sudoku .su-video-compare{display:flex;flex-direction:column;align-items:center;gap:24px;padding:36px 0}
+.sudoku .su-video-compare div{display:flex;gap:16px}.sudoku .su-video-compare b{display:grid;place-items:center;width:54px;height:54px;border-radius:14px;background:#ead3ab;font-size:28px;color:#58482a}
+.sudoku .su-video-compare div:last-child b{background:#cde6ec;color:#284e5a}
+dialog.sudoku.scene-puzzle[data-scene-theme][data-view=proof][data-proof-version="2"] .su-layout{grid-template-columns:1fr}
+dialog.scene-puzzle[data-scene-theme][data-proof-version="2"] .su-video-stage:has(.su-video-pair){grid-template-columns:minmax(0,1fr) 235px}
+dialog.scene-puzzle[data-scene-theme][data-proof-version="2"] .su-video-pair{grid-column:auto}
+dialog.scene-puzzle[data-scene-theme][data-proof-version="2"] .su-video-stage:has(.su-video-pair)>.su-video-panel{flex-direction:column;align-items:stretch;align-self:start;padding:0;gap:12px}
+dialog.scene-puzzle[data-scene-theme][data-proof-version="2"] .su-video-stage:not(:has(.su-video-pair))>.su-board-section{max-width:340px;width:100%;margin:auto}
+@keyframes su-token-arrive{from{transform:translateY(4px) scale(.9)}to{transform:translateY(0) scale(1)}}
+@keyframes su-proof-breathe{50%{box-shadow:inset 0 0 0 3px #b8a36b}}
+@media(max-width:640px){.sudoku .su-video-stage{grid-template-columns:1fr}.sudoku .su-video-pair{gap:6px}.sudoku .su-video-pair .su-board-shell{padding:6px 0 0}.sudoku .su-video-pair .su-board{font-size:12px}.sudoku .su-video-cell{font-size:12px}.sudoku .su-video-panel{padding-top:0}.sudoku .su-video-stage:has(.su-video-pair)>.su-video-panel{padding:4px 0}.sudoku .su-video-compare{padding:12px}}
+@media(prefers-reduced-motion:reduce){.sudoku .su-video-cell{transition:none}.sudoku .su-token-counter i,.sudoku .su-video-cell.paired button{animation:none!important}}
+@media(max-width:760px){dialog.scene-puzzle[data-scene-theme][data-proof-version="2"] .su-video-stage:has(.su-video-pair){grid-template-columns:1fr}.sudoku .su-video-pair{grid-template-columns:1fr}.sudoku .su-video-pair .su-board-section{max-width:310px}.sudoku .su-video-cell{font-size:16px}}

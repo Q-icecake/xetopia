@@ -1,0 +1,18 @@
+/* Standalone test host. The reusable minigame owns sudoku.css. */
+:root { font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; color: #263b3d; background: #eef1ed; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background-image: radial-gradient(#405c5a12 1px, transparent 1px); background-size: 20px 20px; }
+button { font: inherit; }
+.host-bar { padding: 20px 28px; display: flex; justify-content: space-between; font-size: 12px; color: #5c6d6c; }
+.brand { letter-spacing: .12em; font-weight: 800; color: #314d4a; }
+.brand b { margin-left: 12px; letter-spacing: 0; font-weight: 400; }
+#host { margin: auto; max-width: 720px; padding: 14px; }
+.host-return { display: flex; gap: 12px; align-items: center; font-size: 13px; min-height: 50px; }
+#open-puzzle { padding: 8px 14px; border: 1px solid #6a807b; background: #fff; border-radius: 7px; cursor: pointer; white-space: nowrap; }
+.puzzle-open .host-return { visibility: hidden; }
+.dev-details { margin-top: 22px; font-size: 12px; line-height: 1.7; color: #536662; }
+.dev-details summary { cursor: pointer; width: fit-content; }
+.dev-details pre { overflow: auto; max-height: 300px; background: #fff8; padding: 12px; }
+.dev-details dl { display: grid; grid-template-columns: max-content auto; gap: 3px 14px; }
+.dev-details dd { margin: 0; }
+@media (max-width: 500px) { .host-bar { padding: 16px; } .brand b { display: none; } .host-return { flex-wrap: wrap; } }

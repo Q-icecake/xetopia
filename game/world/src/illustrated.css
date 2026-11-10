@@ -1,0 +1,26 @@
+/* Compact DOM chrome over the submitted illustrated scenery. */
+.story[data-stage] h1{color:#fff2cf}
+.story[data-stage] .world-objective{background:none;padding:0;border:0}
+.story[data-stage] .hp,.story[data-stage] #pause{background:#092a2bed;color:#fff2cf;border-color:#ead299}
+.story[data-stage] #inventory,.story[data-stage] #inventory b{color:#fff1c7}
+.story[data-stage] #hearts i{background:#f7d17b}.story[data-stage] #hearts i.empty{background:#49615a}
+.story[data-stage] .world-objective p{color:#fff2d2}
+.story[data-stage] #inventory span{opacity:.65}
+.story[data-stage] #inventory span.found{opacity:1;background:#805615;color:#fff1b8;border-color:#e2bd68}
+.story .world-hud{top:10px;left:14px;right:14px;gap:10px;align-items:center}
+.story .world-name{flex:1}
+.story .world-name>span{display:none}
+.story h1{display:inline-block;margin:0;padding:7px 12px;font-size:17px;color:#fff2cf;background:#082a29e8;border:1px solid #ead299;border-radius:8px;box-shadow:0 2px 6px #0005}
+.story #inventory{display:flex;align-items:center;gap:6px;padding:6px 9px;background:#092a2be8;border:1px solid #ead299;border-radius:7px;color:#f5e8bf;font-size:11px}
+.story #inventory span{background:#193d3b;color:#b6c9b8;border:0;padding:3px 5px}.story #inventory span.found{background:#ad8237;color:#fff3ca}.story #inventory b{color:#fff1c7;font-size:11px}
+.story .hp{background:#092a2bed;border:1px solid #ead299;color:#fff2cf;padding:8px}
+.story #hearts i{background:#f7d17b}.story #hearts i.empty{background:#49615a}
+.story #pause{background:#092a2bed;border:1px solid #ead299;color:#fff2cf}
+.story .world-objective{top:56px;left:16px;max-width:80%;color:#fff3d7}
+.story .world-objective p{font-size:12px;background:#092a2bdf;padding:5px 9px;border-radius:5px}
+.story .objective-dot{display:none}
+.story .world-footer{bottom:8px;left:20px;right:20px;color:#fff0d0;text-shadow:0 1px 3px #000}
+.story #interact{background:#fff0c9;border-color:#a48643;color:#253a35}
+.story[data-stage=ice] h1,.story[data-stage=ice] #inventory,.story[data-stage=ice] .hp,.story[data-stage=ice] #pause,.story[data-stage=ice] .world-objective p{background:#072c4ae8;border-color:#b3e2f6}
+.story[data-stage=horror] h1,.story[data-stage=horror] #inventory,.story[data-stage=horror] .hp,.story[data-stage=horror] #pause,.story[data-stage=horror] .world-objective p{background:#2b113be8;border-color:#ddb0ee}
+@media(max-width:600px){.story .world-hud{top:5px;left:7px;right:7px;gap:4px}.story h1{font-size:10px;padding:5px}.story #inventory{font-size:8px;padding:4px;gap:2px}.story #inventory b{font-size:8px}.story #inventory span{padding:2px}.story .hp{padding:5px}.story .world-objective{top:39px;left:7px}.story .world-objective p{font-size:9px;padding:4px 6px}.story .world-footer{font-size:9px}}

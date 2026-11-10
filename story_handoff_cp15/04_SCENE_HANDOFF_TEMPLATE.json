@@ -1,0 +1,1024 @@
+{
+  "documentType": "XETOPIA scene production handoff TEMPLATE, not approved script",
+  "baseline": "cp15-r1",
+  "version": "CP15-brief-1",
+  "status": "UNDECIDED",
+  "approvedByUser": false,
+  "decisions": {
+    "theme": null,
+    "audience": null,
+    "tone": null,
+    "xMotivation": null,
+    "bossMeaning": null,
+    "endingMeaning": null,
+    "visualStyle": null,
+    "voice": null,
+    "aspectRatio": null,
+    "fps": null,
+    "totalDurationSec": null,
+    "skipPolicy": null,
+    "replayPolicy": null
+  },
+  "scenes": [
+    {
+      "sceneId": "V00",
+      "gameTransition": "시작 → 갸루",
+      "runtimeTriggerReference": "새 한 판 첫 진입",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V00_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "주제·과거·동기는 Gemini와 협의"
+    },
+    {
+      "sceneId": "V01",
+      "gameTransition": "갸루 첫 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / gyaru.nonsense",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V01_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "답과 완성 배치를 노출하지 않음"
+    },
+    {
+      "sceneId": "V02",
+      "gameTransition": "갸루 첫 상자 → 맵",
+      "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V02_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "오답·취소·힌트·학습 완료로 재생 금지"
+    },
+    {
+      "sceneId": "V03",
+      "gameTransition": "갸루 둘째 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / gyaru.math",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V03_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "답과 완성 배치를 노출하지 않음"
+    },
+    {
+      "sceneId": "V04",
+      "gameTransition": "갸루 둘째 상자 → 맵",
+      "runtimeTriggerReference": "연습 통과 뒤 현재 실전의 실제 solved 검증 이후",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V04_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "오답·취소·힌트·학습 완료로 재생 금지"
+    },
+    {
+      "sceneId": "V05",
+      "gameTransition": "갸루 → 무인도",
+      "runtimeTriggerReference": "열쇠2·두 정답·적 전멸·돌 사용 후 출구 E",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V05_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "별도 무인도 소개와 중복하지 않기"
+    },
+    {
+      "sceneId": "V06",
+      "gameTransition": "무인도 첫 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / island.chest1",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V06_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "답과 완성 배치를 노출하지 않음"
+    },
+    {
+      "sceneId": "V07",
+      "gameTransition": "무인도 첫 상자 → 맵",
+      "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V07_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "오답·취소·힌트·학습 완료로 재생 금지"
+    },
+    {
+      "sceneId": "V08",
+      "gameTransition": "무인도 둘째 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / island.power_console",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V08_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "답과 완성 배치를 노출하지 않음"
+    },
+    {
+      "sceneId": "V09",
+      "gameTransition": "무인도 둘째 상자 → 맵",
+      "runtimeTriggerReference": "연습 통과 뒤 현재 실전의 실제 solved 검증 이후",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V09_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "오답·취소·힌트·학습 완료로 재생 금지"
+    },
+    {
+      "sceneId": "V10",
+      "gameTransition": "무인도 → 아이스",
+      "runtimeTriggerReference": "열쇠2·두 정답·다리 이후 출구 E",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V10_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "돌 적 처치는 추가 출구 조건 아님"
+    },
+    {
+      "sceneId": "V11",
+      "gameTransition": "아이스 첫 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / ice.chest1",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V11_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "답과 완성 배치를 노출하지 않음"
+    },
+    {
+      "sceneId": "V12",
+      "gameTransition": "아이스 첫 상자 → 맵",
+      "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V12_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "오답·취소·힌트·학습 완료로 재생 금지"
+    },
+    {
+      "sceneId": "V13",
+      "gameTransition": "아이스 둘째 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / ice.light_console",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V13_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "답과 완성 배치를 노출하지 않음"
+    },
+    {
+      "sceneId": "V14",
+      "gameTransition": "아이스 둘째 상자 → 맵",
+      "runtimeTriggerReference": "연습 통과 뒤 현재 실전의 실제 solved 검증 이후",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V14_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "오답·취소·힌트·학습 완료로 재생 금지"
+    },
+    {
+      "sceneId": "V15",
+      "gameTransition": "아이스 → 공포",
+      "runtimeTriggerReference": "열쇠2·두 정답·점등/출구 이후 E",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V15_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "눈사람 처치는 추가 출구 조건 아님"
+    },
+    {
+      "sceneId": "V16",
+      "gameTransition": "공포 첫 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / horror.first",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V16_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "답과 완성 배치를 노출하지 않음"
+    },
+    {
+      "sceneId": "V17",
+      "gameTransition": "공포 첫 상자 → 맵",
+      "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V17_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "오답·취소·힌트·학습 완료로 재생 금지"
+    },
+    {
+      "sceneId": "V18",
+      "gameTransition": "공포 둘째 상자 진입",
+      "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / horror.second",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V18_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "답과 완성 배치를 노출하지 않음"
+    },
+    {
+      "sceneId": "V19",
+      "gameTransition": "공포 둘째 상자 → 맵",
+      "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V19_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "오답·취소·힌트·학습 완료로 재생 금지"
+    },
+    {
+      "sceneId": "V20",
+      "gameTransition": "공포 → 보스",
+      "runtimeTriggerReference": "두 정답과 바람/사다리 경로, 꼭대기 게이트 E",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V20_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "게이트에서 실제 전투 시작, 승리 생성 금지"
+    },
+    {
+      "sceneId": "V21",
+      "gameTransition": "보스 → 엔딩",
+      "runtimeTriggerReference": "현재 전투에서 bossHP=0인 실제 victory",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V21_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "격파·화해·해방의 의미는 협의, 취소/패배는 해당 없음"
+    },
+    {
+      "sceneId": "V22",
+      "gameTransition": "스도쿠 연습 → 실전",
+      "runtimeTriggerReference": "gyaru.math의 연습 정답을 실제 검증한 뒤 내부 단계 전환",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V22_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "학습만 완료한 시점 아님. world solved 금지. 처음 전환과 연습 재방문을 구분."
+    },
+    {
+      "sceneId": "V23",
+      "gameTransition": "전력망 연습 → 실전",
+      "runtimeTriggerReference": "island.power_console의 연습 정답을 실제 검증한 뒤 내부 단계 전환",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V23_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "학습만 완료한 시점 아님. world solved 금지. 처음 전환과 연습 재방문을 구분."
+    },
+    {
+      "sceneId": "V24",
+      "gameTransition": "아카리 연습 → 실전",
+      "runtimeTriggerReference": "ice.light_console의 연습 정답을 실제 검증한 뒤 내부 단계 전환",
+      "requiredVideo": null,
+      "practiceReplayPolicy": null,
+      "storyStatus": "UNDECIDED",
+      "objective": null,
+      "entryState": null,
+      "exitState": null,
+      "durationSec": null,
+      "replayPolicy": null,
+      "skipBehavior": null,
+      "cuts": [
+        {
+          "cutId": "V24_C01",
+          "durationSec": null,
+          "visualAction": null,
+          "characterIds": [],
+          "referenceMediaIds": [],
+          "dialogue": [],
+          "subtitle": null,
+          "sound": null,
+          "camera": null,
+          "lastFrame": null
+        }
+      ],
+      "output": {
+        "file": null,
+        "rendered": false,
+        "width": null,
+        "height": null,
+        "fps": null,
+        "codec": null,
+        "subtitleFile": null,
+        "projectFile": null,
+        "sha256": null
+      },
+      "notes": "학습만 완료한 시점 아님. world solved 금지. 처음 전환과 연습 재방문을 구분."
+    }
+  ]
+}

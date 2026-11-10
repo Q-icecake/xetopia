@@ -1,0 +1,11 @@
+import gridPractice from './data/power-grid.json' with {type:'json'};
+import gridChallenge from './data/power-grid-challenge.json' with {type:'json'};
+import akariPractice from './data/akari-main.json' with {type:'json'};
+import akariChallenge from './data/akari-challenge.json' with {type:'json'};
+import {mountGrid as rawGrid,validateGridResult as validateGrid} from './grid-ui.mjs';
+import {mountAkari as rawAkari,validateAkariResult as validateAkari} from './akari-ui.mjs';
+import {createCourse} from './course.mjs';
+export const gridCourse=createCourse({id:'power-course/1',practice:gridPractice,challenge:gridChallenge,mountPractice:rawGrid,mountChallenge:rawGrid,validatePractice:validateGrid,validateChallenge:validateGrid});
+export const akariCourse=createCourse({id:'akari-course/1',practice:akariPractice,challenge:akariChallenge,mountPractice:rawAkari,mountChallenge:rawAkari,validatePractice:validateAkari,validateChallenge:validateAkari});
+export const mountGrid=gridCourse.mount,validateGridResult=gridCourse.validate;
+export const mountAkari=akariCourse.mount,validateAkariResult=akariCourse.validate;

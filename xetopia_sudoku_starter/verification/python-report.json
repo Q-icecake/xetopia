@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "seed": 20261108,
+  "independentRandomizedBacktrackingSeeds": 16,
+  "distinctValidCompletedGridsTested": 1000,
+  "digitCountEqualitiesChecked": 9000,
+  "regionSizes": {
+    "corners": 16,
+    "ring": 16
+  },
+  "observedIndividualDigitCounts": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "proposedExamplePuzzles": 4,
+  "humanPlaytestPerformed": false,
+  "uiImplemented": false,
+  "repositoryModified": false,
+  "limitations": [
+    "Randomized regression checks supplement the mathematical proof; they are not the proof.",
+    "Full-grid unique completion is neither asserted nor required for the count-only task.",
+    "These are newly generated proposals, not recovered original user puzzle data.",
+    "Browser rendering, host integration and timing still require implementation and testing."
+  ]
+}

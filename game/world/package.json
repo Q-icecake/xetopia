@@ -1,0 +1,14 @@
+{
+  "name": "xetopia-world",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test tests/*.test.mjs",
+    "checkpoint": "node scripts/checkpoint.mjs"
+  },
+  "dependencies": { "phaser": "3.90.0" },
+  "devDependencies": { "typescript": "7.0.2", "vite": "8.3.6" }
+}

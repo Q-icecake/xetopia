@@ -1,0 +1,20 @@
+{
+  "source": "game/reference/seunghan-boss.html",
+  "sourceSHA256": "ba6380afd758ab3fd0f1f879ed512fac3d1b1539653d7239df259b86bd57c1ba",
+  "reused": [
+    "BossGame combat state and patterns",
+    "original canvas cathedral fallback, purple-cloak boss, hazard warnings and ending rendering"
+  ],
+  "adaptations": [
+    "central configuration HP30/damage4/playerHP8/swing1",
+    "resetActors uses configuration",
+    "constructor receives page-session failures and assist",
+    "30-segment HUD and dynamic HP labels",
+    "DOM and animation lifecycle extracted into separate runtime",
+    "common yellow X from island atlas replaces original player drawing, with unchanged combat bounds",
+    "image-edited cathedral background and 2000x1120 rendering buffer, with logical1000x560 physics unchanged; image provenance in game/art/provenance.json",
+    "CP10 provisional: horizontal boss patrol; HP15 second phase adds a third telegraphed spike zone; two-second recovery preserved",
+    "CP10 provisional Q math weapon: two earned light charges combine into damage2 projectile; melee damage1 remains; shield and single-hit collision validated",
+    "CP10 protagonist/guardian shared-light story is a revisable prototype, not team final approval"
+  ]
+}

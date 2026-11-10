@@ -1,0 +1,137 @@
+@import url('./scene-guidance.css');
+/* CP10: large, direct-manipulation windows. Imported by each standalone module. */
+dialog.sudoku,dialog.grid-dialog,dialog.akari-dialog,dialog.story-quiz{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);padding:18px 22px;border-radius:16px;font-size:15px;box-shadow:0 18px 80px #140d2880}
+dialog.sudoku::backdrop,dialog.grid-dialog::backdrop,dialog.akari-dialog::backdrop,dialog.story-quiz::backdrop{background:#17132699;backdrop-filter:blur(2px)}
+dialog.sudoku{width:1040px;height:min(700px,calc(100dvh - 24px));font-size:14px}
+dialog.sudoku .su-layout{grid-template-columns:min(43%,calc(100dvh - 245px)) minmax(0,1fr);gap:26px}
+dialog.sudoku h2{font-size:23px}dialog.sudoku .su-eyebrow{font-size:11px}dialog.sudoku .su-instruction{font-size:17px;padding-top:10px}
+dialog.sudoku .su-board{font-size:24px}dialog.sudoku .su-board-caption{font-size:13px}dialog.sudoku .su-board-note{font-size:12px}
+dialog.sudoku .su-number-pad{width:260px;gap:10px}dialog.sudoku .su-number-pad button{min-height:52px;font-size:27px}
+dialog.sudoku .su-feedback,dialog.sudoku .su-message,dialog.sudoku .su-hint{font-size:14px;line-height:1.65}
+dialog.sudoku .su-options span{height:46px;font-size:18px}dialog.sudoku .su-target{font-size:25px}
+dialog.sudoku .su-form h3{font-size:18px}dialog.sudoku .su-actions button{min-height:42px;font-size:14px}
+dialog.sudoku .su-context-actions button,dialog.sudoku .su-learning-links button{font-size:13px;min-height:34px}
+dialog.sudoku .su-active-blank:not(.su-selected){animation:attention-glow 1.4s ease-in-out infinite;outline:3px solid #dfaf38;outline-offset:-3px}
+dialog.sudoku .su-selected{box-shadow:inset 0 0 0 3px #dfaf38}
+dialog.sudoku .su-marked{animation:mark-pop .25s ease-out}
+dialog.sudoku .su-hint-cell,dialog.sudoku .su-corner-focus{animation:attention-glow 1.5s ease-in-out infinite}
+dialog.sudoku .su-axis[aria-pressed=false],dialog.sudoku .su-box-controls button[aria-pressed=false]{animation:attention-outline 1.8s ease-in-out infinite}
+dialog.grid-dialog,dialog.akari-dialog{width:1040px}
+dialog.grid-dialog h2,dialog.akari-dialog h2{font-size:25px}
+dialog.grid-dialog button,dialog.akari-dialog button:not(.akari-cell){font-size:14px;min-height:42px}
+dialog.grid-dialog .grid-task,dialog.akari-dialog .akari-task{font-size:16px;line-height:1.6;margin:10px 0}
+dialog.grid-dialog .grid-layout{grid-template-columns:minmax(0,1fr) 245px;gap:20px}
+dialog.grid-dialog .grid-guide p{font-size:14px;line-height:1.65}
+dialog.grid-dialog .grid-metrics{font-size:15px}
+dialog.grid-dialog .grid-board svg{width:100%;min-height:300px}
+dialog.grid-dialog .facility-reaction{font-size:14px;min-height:42px}
+dialog.grid-dialog .grid-edge.powered .edge-mark{stroke-dasharray:11 7;animation:power-travel .75s linear infinite}
+dialog.grid-dialog .grid-edge.emphasis .edge-hit{stroke:#ffd98688;stroke-width:25;animation:attention-opacity 1.2s ease-in-out infinite}
+dialog.grid-dialog .grid-node.connected circle{filter:drop-shadow(0 0 4px #e9c04d)}
+dialog.grid-dialog .grid-node.newly-powered circle{animation:mark-pop .4s ease-out}
+.grid-progress-track{height:8px;background:#cddbd3;border-radius:8px;overflow:hidden;margin:7px 0}.grid-progress-track i{display:block;height:100%;background:linear-gradient(90deg,#6cbaa3,#f2cf6e);transition:width .25s}
+dialog.akari-dialog .akari-layout{grid-template-columns:min(49%,calc(100dvh - 220px)) minmax(0,1fr);gap:24px}
+dialog.akari-dialog .akari-board{width:100%}
+dialog.akari-dialog .akari-guide p,dialog.akari-dialog .akari-stats,dialog.akari-dialog .akari-stats span{font-size:14px;line-height:1.6}
+dialog.akari-dialog .akari-stats{gap:7px}
+dialog.akari-dialog .akari-wall b{font-size:28px}dialog.akari-dialog .akari-wall small{font-size:12px}
+dialog.akari-dialog .akari-cell.lit{animation:light-spread .5s ease-out}
+dialog.akari-dialog .akari-cell.ray-focus{box-shadow:inset 0 0 0 3px #f2c256;background:#fff0aa}
+dialog.akari-dialog .akari-cell.bad{animation:bad-pulse .65s ease-in-out 2}
+dialog.akari-dialog .akari-cell.rule-focus{outline:3px dashed #d9a63d;outline-offset:-4px;animation:attention-opacity 1.4s ease-in-out infinite}
+dialog.akari-dialog .akari-wall{font:inherit;cursor:pointer}
+dialog.akari-dialog .akari-wall.active{outline:4px solid #ffd66b;outline-offset:-4px}
+.akari-rule-actions{display:flex;gap:6px;flex-wrap:wrap}.akari-rule-actions button{flex:1}
+dialog.akari-dialog .akari-rule-actions button[aria-pressed=true]{background:#3e7181;color:white}
+dialog.story-quiz{--toy-accent:#8d438d;--toy-pale:#f5e7f6;width:1040px;min-height:460px}
+dialog.story-quiz[data-toy-kind=balance]{--toy-accent:#257963;--toy-pale:#e7f4eb}
+dialog.story-quiz[data-toy-kind=temperature]{--toy-accent:#287ca4;--toy-pale:#e7f3fb}
+dialog.story-quiz .choice-layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:26px;margin-top:16px;align-items:center}
+dialog.story-quiz h2{font-size:25px}dialog.story-quiz small{font-size:12px}
+dialog.story-quiz .choice-question{font-size:22px;line-height:1.6;margin:0 0 18px;text-align:left;word-break:keep-all}
+dialog.story-quiz .choice-options label{min-height:60px;font-size:17px;padding:12px}
+dialog.story-quiz .choice-options label:has(:checked){background:var(--toy-pale);border-color:var(--toy-accent);box-shadow:0 0 0 1px var(--toy-accent)}
+dialog.story-quiz button{font-size:14px;min-height:42px}
+dialog.story-quiz [role=status],dialog.story-quiz .choice-hint{font-size:14px;line-height:1.65}
+dialog.story-quiz button[type=submit]{background:var(--toy-accent)}
+.choice-toy{background:var(--toy-pale);border:1px solid color-mix(in srgb,var(--toy-accent),white 60%);border-radius:16px;min-height:320px;padding:18px;color:#314152;overflow:hidden}
+.choice-toy h3{font-size:16px;margin:0 0 16px;text-align:center;line-height:1.6}
+.choice-toy .toy-why{font-size:14px;line-height:1.7;margin:16px 0 0}
+.choice-toy button{background:white!important;color:var(--toy-accent)!important;border-color:var(--toy-accent)!important}
+.toy-controls{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:20px}
+.toy-temperature,.toy-clock-layout{display:flex;align-items:center;gap:20px;min-height:270px}
+.toy-ledger{flex:1;min-width:0}.toy-ledger>button{margin:4px 3px 0 0}.toy-ledger p{font-size:14px}
+.thermometer{width:76px;height:242px;flex:0 0 76px;border:5px solid #9ac8db;background:#eef9ff;position:relative;border-radius:35px;overflow:hidden}
+.thermo-fill{position:absolute;inset:auto 0 0;background:linear-gradient(#ffa06b,#e8595f);transition:height .35s ease-out;animation:thermo-grow .4s ease-out}
+.thermometer b{position:absolute;top:48%;width:100%;text-align:center;color:#193a4f;font-size:20px;background:#fff9}
+.thermo-zero{position:absolute;left:0;right:0;bottom:62.5%;font-size:11px;text-align:center;border-bottom:1px dashed #315b71}
+.toy-step-dots{display:flex;gap:5px}.toy-step-dots i{display:grid;place-items:center;width:38px;height:36px;border:1px solid #a9c8d8;border-radius:7px;background:#fff;font-size:13px;font-style:normal}.toy-step-dots i.done{background:#ffe4c4;border-color:#eb9a55;animation:mark-pop .25s}
+.toy-clock{position:relative;width:180px;height:180px;flex:0 0 180px;border:8px solid #8d74a9;border-radius:50%;background:#fffcf3;box-shadow:inset 0 0 0 3px #d9c9e8}
+.toy-clock>span{position:absolute;transform:translate(-50%,-50%);font-size:15px;font-weight:bold}
+.clock-hand{position:absolute;left:calc(50% - 3px);bottom:50%;height:47px;width:6px;border-radius:5px;background:#ae567d;transform-origin:50% 100%;transform:rotate(var(--to));animation:clock-turn .28s ease-out}
+.toy-clock>b{position:absolute;left:50%;top:66%;transform:translateX(-50%);font-size:15px;background:#f2e4ed;padding:3px 6px;border-radius:5px}
+.scale-beam{height:114px;display:flex;align-items:center;justify-content:space-between;border-bottom:6px solid #9e9270;transform:rotate(var(--tilt));transition:transform .3s;animation:balance-tilt .3s ease-out}
+.scale-beam>span{width:40%;text-align:center;border-bottom:2px solid #b89d55;padding-bottom:8px;font-size:20px;font-weight:bold}.scale-beam>i{align-self:end;color:#8c795a;font-style:normal}
+.toy-dots{display:grid;grid-template-columns:repeat(3,12px);gap:5px;justify-content:center}.toy-dots i{width:12px;height:12px;background:#dfb14e;border-radius:50%}
+.scale-second{display:flex;justify-content:space-around;align-items:center;margin-top:14px;background:white;border-radius:9px;padding:12px;font-size:20px}.scale-second.balanced{box-shadow:0 0 0 3px #79b58c;animation:mark-pop .3s}
+.marble-tray{display:flex;justify-content:center;gap:8px;margin:20px 0}
+dialog.story-quiz .marble{width:51px;height:51px;min-height:0;padding:0;border:3px solid #fff!important;border-radius:50%;box-shadow:0 3px 6px #142c4955;color:white!important;font-size:24px}
+dialog.story-quiz .marble.red{background:radial-gradient(circle at 30% 25%,#ffa59d,#cb5559)!important}
+dialog.story-quiz .marble.blue{background:radial-gradient(circle at 30% 25%,#acf3ff,#2e7db6)!important}
+.marble.counted{outline:3px solid #dfb453;animation:mark-pop .25s}
+.fraction{display:flex;align-items:center;justify-content:center;gap:17px;font-size:44px}.fraction span{text-align:center}.fraction small{display:block;font-size:11px!important}
+.toy-king{text-align:center}.king-toy{display:flex!important;flex-direction:column;align-items:center;margin:20px auto 0;width:150px;height:140px!important;background:transparent!important;border:0!important;transition:transform .3s;transform-origin:50% 85%}
+.king-toy span{font-size:85px;line-height:1}.king-toy b{font-size:17px}.king-toy.tumbled{transform:rotate(65deg) translate(12px,-12px);animation:king-tumble .4s}
+.king-sound{display:block;font-size:24px;color:#a05d83;min-height:35px}.king-toy:not(.tumbled){animation:attention-opacity 1.5s infinite}
+@keyframes power-travel{to{stroke-dashoffset:-36}}
+@keyframes attention-glow{50%{box-shadow:inset 0 0 0 4px #dfb44f66;filter:brightness(1.1)}}
+@keyframes attention-outline{50%{outline:3px solid #dbb34f;outline-offset:-3px}}
+@keyframes attention-opacity{50%{opacity:.65}}
+@keyframes mark-pop{50%{scale:1.07}}
+@keyframes light-spread{from{background:#c6e3e5;filter:brightness(.8)}to{filter:brightness(1)}}
+@keyframes bad-pulse{50%{background:#f4a5a5}}
+@keyframes clock-turn{from{transform:rotate(var(--from))}to{transform:rotate(var(--to))}}
+@keyframes balance-tilt{from{transform:rotate(0)}to{transform:rotate(var(--tilt))}}
+@keyframes thermo-grow{from{opacity:.6;translate:0 8px}}
+@keyframes king-tumble{from{transform:rotate(0)}to{transform:rotate(65deg) translate(12px,-12px)}}
+@media(max-width:760px){
+ dialog.story-quiz .choice-layout{grid-template-columns:1fr}.choice-toy{min-height:0}
+ dialog.sudoku,dialog.grid-dialog,dialog.akari-dialog,dialog.story-quiz{width:calc(100vw - 16px);max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px);padding:14px;height:auto}
+ dialog.sudoku .su-layout{grid-template-columns:1fr;gap:16px}dialog.sudoku .su-board-section{width:min(100%,380px);margin:auto}
+ dialog.sudoku .su-board{font-size:22px}dialog.sudoku .su-instruction{font-size:14px}dialog.sudoku h2{font-size:18px}
+ dialog.sudoku .su-number-pad{width:min(260px,100%)}dialog.sudoku .su-panel{min-height:0}
+ dialog.grid-dialog .grid-layout,dialog.akari-dialog .akari-layout{grid-template-columns:1fr}
+ dialog.grid-dialog .grid-board svg{min-height:0}dialog.akari-dialog .akari-board{width:min(390px,100%);margin:auto}
+ dialog.story-quiz h2,dialog.grid-dialog h2,dialog.akari-dialog h2{font-size:21px}
+ dialog.story-quiz .choice-question{font-size:20px}.choice-options label{font-size:16px}
+ .toy-clock-layout,.toy-temperature{gap:14px}.toy-clock{width:150px;height:150px;flex-basis:150px}
+ .toy-ledger h3{font-size:14px}.choice-toy{padding:12px}.toy-clock-layout{flex-wrap:wrap;justify-content:center}
+ .toy-clock-layout .toy-ledger{min-width:200px}.marble-tray{gap:5px}dialog.story-quiz .marble{width:43px;height:43px}
+}
+@media(prefers-reduced-motion:reduce){
+ dialog.sudoku *,dialog.grid-dialog *,dialog.akari-dialog *,dialog.story-quiz *{animation:none!important;transition:none!important}
+}
+
+
+/* Attention follows the object being inspected, without choosing its answer. */
+dialog.grid-dialog .grid-node{cursor:pointer}dialog.grid-dialog .grid-node.focus-node circle{stroke:#be7e1c;stroke-width:4;animation:attention-opacity 1.4s infinite}
+dialog.grid-dialog .grid-node.disconnected circle{stroke:#b85d64;stroke-width:3;stroke-dasharray:5 3}
+dialog.akari-dialog button.akari-wall{padding:0;border-radius:0;min-height:0}dialog.akari-dialog .akari-cell.first-cell{outline:4px solid #dfb553;outline-offset:-4px;animation:attention-glow 1.4s infinite}
+dialog.sudoku button.su-target{border:2px solid #cbb384;border-radius:8px;background:#fff8df;cursor:pointer;min-width:40px;min-height:44px;padding:2px;color:#66502a}dialog.sudoku button.su-target[aria-pressed=true]{background:#ffe5a5;box-shadow:0 0 0 2px #c9a94d}
+dialog.sudoku .su-look-cell{background:#ffe8a7!important;box-shadow:inset 0 0 0 3px #cf9924;animation:attention-opacity 1.2s infinite}
+
+dialog.grid-dialog .grid-node .node-name,dialog.grid-dialog .grid-node .node-status{pointer-events:auto}
+
+@media(min-width:761px) and (max-height:650px){
+ dialog.grid-dialog{padding:14px 20px}dialog.grid-dialog .grid-board svg{height:266px;min-height:266px}
+ dialog.grid-dialog .grid-guide .gull{display:none}dialog.grid-dialog .grid-guide h3{font-size:16px;margin:0}
+ dialog.grid-dialog .grid-guide p{min-height:0;line-height:1.5}dialog.grid-dialog .grid-guide{gap:8px}
+ dialog.grid-dialog .facility-reaction{min-height:34px;margin-top:4px}
+ dialog.grid-dialog .grid-metrics{padding:8px 12px}
+}
+
+dialog.akari-dialog button.akari-wall{background:#36505d;color:#f4f7e8}
+@media(min-width:761px) and (max-height:650px){dialog.akari-dialog{padding:14px 20px}dialog.akari-dialog .akari-layout{grid-template-columns:min(49%,calc(100dvh - 244px)) minmax(0,1fr)}}
+
+dialog.sudoku .su-board{line-height:1.1}
+@media(min-width:761px){dialog.sudoku[data-view=proof][data-step="2"] .su-layout,dialog.sudoku[data-view=proof][data-step="3"] .su-layout{grid-template-columns:repeat(2,min(43%,calc(100dvh - 245px)))}}

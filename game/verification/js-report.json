@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "testGroups": 18,
+  "distinctValidCompletedGrids": 1000,
+  "proposedPuzzles": 4,
+  "answerVectorsEnumerated": 500,
+  "tests": [
+    {
+      "name": "regions: 16 each, disjoint, exact coordinates",
+      "status": "passed"
+    },
+    {
+      "name": "1000 complete valid grids: all 9 digit counts equal",
+      "status": "passed"
+    },
+    {
+      "name": "all four proposed fixtures valid",
+      "status": "passed"
+    },
+    {
+      "name": "all exact answers accepted",
+      "status": "passed"
+    },
+    {
+      "name": "every single-field wrong count rejected",
+      "status": "passed"
+    },
+    {
+      "name": "each proposed puzzle: all 5^3 legal input combinations, unique count vector",
+      "status": "passed"
+    },
+    {
+      "name": "empty input is not zero",
+      "status": "passed"
+    },
+    {
+      "name": "0 is accepted and represented in proposed fixture",
+      "status": "passed"
+    },
+    {
+      "name": "4 is accepted and represented in proposed fixture",
+      "status": "passed"
+    },
+    {
+      "name": "decimal, exponent, sign, boolean and out-of-range rejected",
+      "status": "passed"
+    },
+    {
+      "name": "strict numeric strings accepted",
+      "status": "passed"
+    },
+    {
+      "name": "missing and extra input keys rejected",
+      "status": "passed"
+    },
+    {
+      "name": "wrong shape and corrupt complete grid rejected",
+      "status": "passed"
+    },
+    {
+      "name": "Latin square without valid 3x3 boxes rejected",
+      "status": "passed"
+    },
+    {
+      "name": "corrupted stored answer key rejected",
+      "status": "passed"
+    },
+    {
+      "name": "duplicate targets rejected",
+      "status": "passed"
+    },
+    {
+      "name": "unsupported mode and hidden corner policy rejected",
+      "status": "passed"
+    },
+    {
+      "name": "validation does not mutate input",
+      "status": "passed"
+    }
+  ],
+  "notTested": [
+    "browser UI",
+    "mount/unmount",
+    "host callbacks",
+    "resume behavior",
+    "human playtime"
+  ],
+  "note": "Pure math/data rules only. Count-vector uniqueness is not full-grid uniqueness."
+}

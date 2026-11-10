@@ -1,0 +1,7 @@
+{
+  "name": "xetopia-browser-verification",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node run.mjs", "campaign": "node run.mjs campaign", "regressions": "node run.mjs regressions" },
+  "devDependencies": { "playwright": "1.65.0-alpha-2026-10-30" }
+}

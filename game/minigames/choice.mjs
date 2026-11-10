@@ -1,0 +1,48 @@
+import {toyKind,restoreToy,changeToy,renderToy} from './toys.mjs';
+export const CHOICE_VERSION='choice/1';
+export const GYARU_RIDDLE=Object.freeze({puzzleId:'gyaru-riddle-proposed-001',title:'첫 번째 상자의 수수께끼',
+  question:'왕이 넘어지면?',options:[{id:'crown',label:'왕관'},{id:'king-kong',label:'킹콩'},{id:'crab',label:'킹크랩'},{id:'chestnut',label:'왕밤빵'}],
+  answer:'king-kong',hint:'왕을 영어로 부르고, 넘어지는 소리를 떠올려봐.',explanation:'왕(King) + 넘어지는 소리(콩)!',
+  status:'provisional',source:'누락된 갸루 넌센스 문제의 임시안. 사용자 승인 계획의 임시 콘텐츠 범위.'});
+export function evaluateChoice(puzzle,choice){const ok=typeof choice==='string'&&!!puzzle?.options?.some(o=>o.id===choice);return {ok,solved:ok&&choice===puzzle?.answer};}
+export function validateChoiceResult(puzzle,context,result){return !!result&&result.contractVersion==='XETO-10M-2.0'&&result.moduleId==='choice-quiz'&&result.validatorVersion===CHOICE_VERSION&&result.puzzleId===puzzle.puzzleId&&
+  ['stageId','slotId','attemptId'].every(k=>result[k]===context[k])&&['solved','cancelled'].includes(result.outcome)&&
+  (result.outcome!=='solved'||evaluateChoice(puzzle,result.answerEvidence?.choice).solved);}
+
+export function mountChoice(container,{puzzle,snapshot,stageId,slotId,attemptId},onComplete){
+  const toy=restoreToy(snapshot?.puzzleId===puzzle.puzzleId?snapshot.toy:null);
+  let choice=null,submitted=false,hint=false,disposed=false,ended=false,timer=null,activeMs=0,baseMs=0,started=null,hintsUsed=0;
+  if(snapshot?.puzzleId===puzzle.puzzleId&&snapshot.version===1){
+    if(evaluateChoice(puzzle,snapshot.choice).ok)choice=snapshot.choice;
+    submitted=snapshot.submitted===true&&evaluateChoice(puzzle,choice).solved;
+    hint=snapshot.hint===true;baseMs=Number.isFinite(snapshot.activeMs)&&snapshot.activeMs>=0?snapshot.activeMs:0;
+  }
+  const dialog=document.createElement('dialog');dialog.className='story-quiz';dialog.dataset.toyKind=toyKind(puzzle);dialog.setAttribute('aria-labelledby','choice-title');
+  const abort=new AbortController();
+  const sync=()=>{if(started!==null){const now=performance.now();activeMs+=Math.max(0,now-started);started=now;}};
+  const setActive=()=>{sync();started=!document.hidden&&document.hasFocus()&&!ended&&!submitted&&!disposed?performance.now():null;};
+  const getSnapshot=()=>{sync();return {version:1,puzzleId:puzzle.puzzleId,choice,submitted,hint,toy:structuredClone(toy),activeMs:Math.round(baseMs+activeMs)};};
+  const end=()=>{
+    if(disposed||ended)return;sync();started=null;ended=true;clearTimeout(timer);
+    const outcome=submitted&&evaluateChoice(puzzle,choice).solved?'solved':'cancelled';
+    onComplete({contractVersion:'XETO-10M-2.0',moduleId:'choice-quiz',puzzleId:puzzle.puzzleId,stageId,slotId,attemptId,
+      outcome,validatorVersion:CHOICE_VERSION,answerEvidence:{choice},assistanceUsed:hint?'hint':'none',hintsUsed,activeMs:Math.round(activeMs)},getSnapshot());
+  };
+  let message='';
+  const render=()=>{
+    const focused=dialog.querySelector(':focus')?.getAttribute('data-focus');
+    dialog.innerHTML=`<header><div><small>${puzzle.location??'갸루 · 첫 번째 상자'}</small><h2 id="choice-title" tabindex="-1">${puzzle.title}</h2></div><button type="button" data-choice-act="close" data-focus="close" aria-label="닫기">닫기 ×</button></header><div class="choice-layout"><section class="choice-toy">${renderToy(puzzle,toy,choice,submitted)}</section><form><p class="choice-question">${puzzle.question}</p><div class="choice-options">${puzzle.options.map(o=>`<label class="${submitted&&choice===o.id?'correct':''}"><input type="radio" name="riddle" value="${o.id}" data-focus="${o.id}" ${choice===o.id?'checked':''} ${submitted?'disabled':''}><span>${o.label}</span></label>`).join('')}</div><p role="status">${submitted?puzzle.explanation:message||'장치를 만져 보고, 답을 골라 확인해 봐.'}</p>${hint&&!submitted?`<p class="choice-hint">${puzzle.hint}</p>`:''}<footer><button type="button" data-choice-act="hint" data-focus="hint" ${submitted?'disabled':''}>힌트</button><button type="submit" data-focus="submit" ${submitted?'disabled':''}>정답 확인</button></footer></form></div>`;
+    if(focused)dialog.querySelector(`[data-focus="${focused}"]`)?.focus({preventScroll:true});
+    if(submitted&&timer===null)timer=setTimeout(end,700);
+  };
+  dialog.addEventListener('click',e=>{const target=e.target.closest('[data-toy]');if(target&&!submitted&&!ended&&!disposed){changeToy(toy,toyKind(puzzle),target.dataset.toy,target.dataset.toyValue);render();return;}const action=e.target.closest('[data-choice-act]')?.dataset.choiceAct;if(action==='close')end();if(action==='hint'&&!submitted){if(!hint)hintsUsed++;hint=true;render();}},{signal:abort.signal});
+  dialog.addEventListener('change',e=>{if(!submitted&&e.target.matches('input[name="riddle"]')){choice=e.target.value;message='';render();}},{signal:abort.signal});
+  dialog.addEventListener('submit',e=>{e.preventDefault();if(submitted||ended||disposed)return;const result=evaluateChoice(puzzle,choice);if(result.solved){sync();submitted=true;started=null;}else message=result.ok?'아직 맞지 않아. 다른 답도 생각해봐.':'먼저 답을 하나 골라봐.';render();},{signal:abort.signal});
+  dialog.addEventListener('cancel',e=>{e.preventDefault();end();},{signal:abort.signal});
+  dialog.addEventListener('keydown',e=>{e.stopPropagation();if(e.key!=='Tab')return;const buttons=[...dialog.querySelectorAll('button:not(:disabled),input:not(:disabled)')];const first=buttons[0],last=buttons.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}},{signal:abort.signal});
+  dialog.addEventListener('keyup',e=>e.stopPropagation(),{signal:abort.signal});
+  window.addEventListener('focus',setActive,{signal:abort.signal});window.addEventListener('blur',()=>{sync();started=null;},{signal:abort.signal});document.addEventListener('visibilitychange',setActive,{signal:abort.signal});
+  container.append(dialog);render();dialog.showModal();dialog.querySelector('input')?.focus();setActive();
+  return {getSnapshot,destroy(){if(disposed)return;sync();started=null;disposed=true;clearTimeout(timer);abort.abort();dialog.close();dialog.remove();}};
+}
+

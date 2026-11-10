@@ -1,0 +1,14 @@
+[
+  {
+    "asset": "ice-background-v1.png",
+    "prompt": "Edit this submitted ICE CAVE game illustration into ONE clean background layer for the SAME game. Faithfully preserve its richly painted cartoon blue masonry, snowy pale stone edge pillars, hanging ceiling crystals, icy carved central crest, mountain views through two arched windows, dark cobalt-blue palette, crisp white snow and cyan highlights. Landscape 8:5, request highest available resolution, ideally 1920x1200 or larger. Composition: side-view interior back wall across entire image, narrow decorative outer columns at left and right, snowy lintel across very top, one mountain-view window around 18% x 25% y and a second around 75% x 53% y. Small crystal clusters only in bottom corners and subtle sun carving lower left. REMOVE all text, HUD, signs, speech bubbles, arrows, characters, enemies, keys, chests, gates, pedestals, ALL horizontal floors and platforms, stairs, moving icicles, ground ice rink and path lights. Fill removed areas with matching blue brick back wall. Keep ceiling-edge decorative icicles only in top 8% of picture, not hanging into gameplay lanes. No playable foreground terrain. This is a finished richly illustrated background asset; retain source art identity.",
+    "tool": "built-in image_gen",
+    "reference": "reference/ice.jpg"
+  },
+  {
+    "asset": "ice-atlas-v1.png",
+    "prompt": "Create ONE isolated game sprite atlas from this supplied ICE map illustration. Match its original richly painted cartoon style, blue-silver metal, deep cobalt chests, brilliant snow caps, cyan crystals and dark outlines. Transparent alpha background. Exactly 4 columns by 3 rows, equal cells, one object centered in each cell, generous transparent gutters, NO labels/text/grid. Landscape4:3 ideally2048x1536. Row1: (1) closed blue treasure chest with silver bands/golden lock; (2) same chest open empty interior; (3) the original angry snowman with blue scarf, carrot nose, twig arms, 3 black buttons; (4) ONE long pointed downward cyan ice spike, NO mounting base, suitable for vertical motion. Row2: (5) horizontal platform of 3 ice-blue masonry blocks capped in white snow, flat walkable top; (6) a smaller single snow-capped ice step block; (7) full upright snow-covered blue stone exit arch with mountain view inside, no exit sign, no text; (8) snow-capped blue stone pedestal with carved sun, matching the original. Row3: (9) single blue faceted diamond crystal on a short stone socket, unlit; (10) same crystal and socket glowing warm cyan-white; (11) a wide flat rectangular shimmering cyan ice surface strip, side view, width4 times height; (12) a small decorative cluster of blue crystals rooted in snow. All objects fully isolated on actual transparency, no cast floor shadows. Exactly twelve cells in this order, no duplicates outside cells, no scenes. High-detail production artwork.",
+    "tool": "built-in image_gen",
+    "reference": "reference/ice.jpg"
+  }
+]

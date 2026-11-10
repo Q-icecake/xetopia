@@ -1,0 +1,61 @@
+# Dependencies and reproducible development output (at any depth).
+node_modules/
+.npm-cache/
+.cache/
+.vite/
+.vite-temp/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.tsbuildinfo
+/game/world/dist/
+
+# Agent runs, local browser sessions and temporary output.
+.codex-runs/
+.playwright-mcp/
+test-results/
+playwright-report/
+coverage/
+*.tmp
+*.temp
+*.log
+!docs/evidence/**/*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local credentials/settings; examples and shared instructions remain eligible.
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.secrets/
+secrets/
+.aws/
+.ssh/
+auth.json
+auth.lock
+credentials.json
+.credentials.json
+*.key
+*.pem
+*.p12
+*.pfx
+.npmrc
+.pypirc
+.netrc
+.mcp.json
+.claude/settings.local.json
+.codex/config.local.toml
+
+# Rebuildable delivery bundles; source handoff folders remain eligible.
+/XETOPIA_STORY_PACKAGE.zip
+/XETOPIA_STORY_BRIEF.html
+/docs/archive/story-brief-cp10/XETOPIA_STORY_PACKAGE.zip
+/docs/archive/story-brief-cp10/XETOPIA_STORY_BRIEF.html
+
+# Keep original assets, game/art/generated + runtime, all checkpoints,
+# docs/evidence and docs/references eligible: they are reference/runtime evidence.
+# Do not broadly ignore images, videos, archives, JSON or generated/ directories.
