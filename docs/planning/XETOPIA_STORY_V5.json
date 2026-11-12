@@ -1,0 +1,1745 @@
+{
+ "documentType": "XETOPIA_STORY_CONSOLIDATED_DRAFT",
+ "version": "CP15-story-draft5",
+ "status": "USER_APPROVED_DIRECTION",
+ "approvedByUser": true,
+ "author": "Claude design",
+ "date": "2026-11-12",
+ "supersedesDrafts": [
+  "XETOPIA_STORY_RELAY_DRAFT1.md",
+  "XETOPIA_STORY_RELAY_DRAFT2.md",
+  "XETOPIA_STORY_RELAY_DRAFT3.md"
+ ],
+ "readOnlyBaseline": {
+  "file": "story_handoff_cp15/XETOPIA_APPROVED_STORY.json",
+  "version": "CP15-approved-1.0",
+  "sha256": "19210cfd50db04a0aea5f0f0aaaa92bc0c8acc2d84cf6bde5876c7bd13ec5aa9"
+ },
+ "fps": 30,
+ "width": 1920,
+ "height": 1200,
+ "voice": "성우·TTS 없음. 말풍선 + 하단 자막",
+ "readingRule": "대사는 컷 0프레임에 시작, 글자당 2.5프레임, 마지막 글자 뒤 45프레임 이상 유지",
+ "unchanged": "퍼즐·정답·판정·맵 구조·보스 체력과 공격 패턴은 바꾸지 않는다. 영상 완료·스킵은 solved·victory가 아니다.",
+ "scenes": [
+  {
+   "sceneId": "V00",
+   "gameTransition": "시작 → 갸루",
+   "runtimeTriggerReference": "새 한 판 첫 진입",
+   "theme": "오프닝: x는 아직 모르는 수",
+   "durationSec": 74,
+   "frames": 2220,
+   "approvedDurationSec": 12,
+   "firstViewRequired": true,
+   "skipBehavior": "첫 시청 완료 후 재진입 시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V00_C01",
+     "durationSec": 4.5,
+     "frames": 135,
+     "visualAction": "검은 칠판 가까이. 노란 분필이 혼자 움직여 소문자 x 하나를 천천히 쓰고, 옆에 작은 ? 를 붙인다. 분필 가루가 반짝인다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "수학에서 x는 ‘아직 모르는 수’를 뜻한다."
+      }
+     ],
+     "charCount": 24,
+     "minReadSec": 3.5
+    },
+    {
+     "cutId": "V00_C02",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "칠판의 x가 떨어져 나와 퐁 부풀며 둥글고 노란 X가 된다. 눈을 깜빡인다. 분필이 날아와 X 위쪽 V자 홈에 쏙 꽂힌다(이후 내내 분필은 여기 있다).",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "이 이야기의 주인공 X는, 평생 한 문제를 붙잡은 수학자다."
+      }
+     ],
+     "charCount": 33,
+     "minReadSec": 4.27
+    },
+    {
+     "cutId": "V00_C03",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "카메라가 천천히 빠지며 세계가 드러난다. 화면 가운데 커다란 빈칸(점선 네모)이 희미하게 빛나고, 그 아래 작은 X가 몸을 뒤로 젖혀 올려다본다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "아무도 풀지 못한 문제. 그 답이 들어갈 마지막 한 칸은 늘 비어 있었다."
+      }
+     ],
+     "charCount": 41,
+     "minReadSec": 4.93
+    },
+    {
+     "cutId": "V00_C04",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "같은 구도 몽타주. 창밖 계절이 돌고, 노트가 쌓여 탑이 되고, 칠판이 X의 노란 글씨로 찼다 지워진다. X의 윤기가 조금씩 바랜다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "계절이 수없이 바뀌는 동안, X는 날마다 그 칸 앞에 섰다."
+      }
+     ],
+     "charCount": 33,
+     "minReadSec": 4.27
+    },
+    {
+     "cutId": "V00_C05",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "노트 탑을 계단 삼아 빈칸 쪽으로 오르는 X. 한 뼘 앞에서 탁! 무너진다. 다시 쌓고, 또 무너진다(2회).",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "몇 번이나 거의 닿았다. 하지만 마지막 하나가 늘 모자랐다."
+      }
+     ],
+     "charCount": 33,
+     "minReadSec": 4.27
+    },
+    {
+     "cutId": "V00_C06",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "늙은 X 가까이(화면 높이 30% 이상). 몸이 조금 기울고 눈은 반쯤 감겼다. 홈의 분필은 몽당이 되었다. 램프가 가늘게 흔들린다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "그래도 언젠가는 자기 힘으로 채울 거라 믿었다."
+      }
+     ],
+     "charCount": 26,
+     "minReadSec": 3.67
+    },
+    {
+     "cutId": "V00_C07",
+     "durationSec": 5.5,
+     "frames": 165,
+     "visualAction": "지금 세상의 일을 짚는 컷. 창밖 먼 곳의 불 켜진 방들이 하나씩 파랗게 바뀐다. AI의 몸은 없고 파란 빛만 번진다. 창가의 X가 그 빛을 바라본다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "그런데 요즘, AI가 수학자들이 수십 년 못 푼 문제들을 풀기 시작했다."
+      }
+     ],
+     "charCount": 40,
+     "minReadSec": 4.83
+    },
+    {
+     "cutId": "V00_C08",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "X가 잠에서 깬다. 칠판 전체가 낯선 파란 글씨로 빈틈없이 덮여 있고, 빈칸도 파랗게 채워져 있다. 벽시계는 잠든 지 몇 시간 뒤다. 방엔 아무도 없다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "어느 아침, X의 칸도 이미 채워져 있었다. 단 몇 시간 만에."
+      }
+     ],
+     "charCount": 35,
+     "minReadSec": 4.43
+    },
+    {
+     "cutId": "V00_C09",
+     "durationSec": 2.5,
+     "frames": 75,
+     "visualAction": "대사 없음. 파란 잔광이 남은 방에 X 혼자. 아무것도 움직이지 않는다(먼지만).",
+     "lines": [],
+     "charCount": 0,
+     "minReadSec": 0
+    },
+    {
+     "cutId": "V00_C10",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "X의 V자 홈에서 몽당분필이 미끄러져 슬로모션으로 떨어지고, 바닥에서 쨍! 빛 조각으로 깨진다. 화면 채도가 빠진다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "그럼 X의 평생은… 뭐였을까."
+      }
+     ],
+     "charCount": 16,
+     "minReadSec": 2.83
+    },
+    {
+     "cutId": "V00_C11",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "어두워진 화면 가운데에 이 질문이 자막이 아닌 큰 글자로 천천히 떠오른다. 그 아래에서 깨진 분필 조각 두 개만 희미하게 노랗게 빛난다. 게임 전체의 질문이다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "title_card",
+       "text": "AI가 증명까지 해내는 시대, 수학자는 이제 무엇을 해야 할까?"
+      }
+     ],
+     "charCount": 35,
+     "minReadSec": 4.43
+    },
+    {
+     "cutId": "V00_C12",
+     "durationSec": 4.5,
+     "frames": 135,
+     "visualAction": "X가 눈을 감는다. 흩어진 종이와 빛 조각이 소용돌이가 되고, X가 구름 사이로 떨어지며 작고 말랑하게 줄어든다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "지쳐 잠든 꿈속에서, X는 다시 처음처럼 작아졌다."
+      }
+     ],
+     "charCount": 28,
+     "minReadSec": 3.83
+    },
+    {
+     "cutId": "V00_C13",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "구름이 갈라지며 아래에 첫 세계(갸루 맵)가 보인다. 깨진 분필 조각 두 개가 먼저 날아 내려간다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "이제 X와 함께, 그 답을 찾으러 가 보자."
+      }
+     ],
+     "charCount": 24,
+     "minReadSec": 3.5
+    },
+    {
+     "cutId": "V00_C14",
+     "durationSec": 3.5,
+     "frames": 105,
+     "visualAction": "갸루 왼쪽 아래 바닥에 퐁 착지. 작고 말랑한 X가 몸을 기우뚱하며 자기 몸을 살핀다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "어? 몸이 왜 이렇게 말랑말랑하지?"
+      }
+     ],
+     "charCount": 19,
+     "minReadSec": 3.1
+    },
+    {
+     "cutId": "V00_C15",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "발밑 길은 X까지만 분필 선으로 그려져 있고 앞은 비어 있다. 분필 조각 두 개가 위층 상자 두 개로 쏙 들어간다(실제 게임 상자 모양).",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "내 분필! 조각이 저 상자로 들어갔어. 저게 있어야 길을 그리는데."
+      }
+     ],
+     "charCount": 37,
+     "minReadSec": 4.6
+    },
+    {
+     "cutId": "V00_C16",
+     "durationSec": 6.5,
+     "frames": 195,
+     "visualAction": "X가 상자를 올려다보며 통! 튄다. 글자가 다 나온 뒤 1초 유지하고, 효과가 사라지며 실제 게임 시작 화면과 같은 마지막 프레임으로 끝난다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "뭘 해야 할지는 아직 몰라. 일단 저 상자부터 열어 보자!"
+      }
+     ],
+     "charCount": 32,
+     "minReadSec": 4.17
+    }
+   ],
+   "notes": [
+    "마지막 프레임은 M01 시작 화면과 동일해야 한다.",
+    "앞 3컷이 x의 뜻 → 주인공 X(수학자) → 그의 문제를 소개한다. C07이 지금 세상의 일, C11이 게임 전체의 질문, C13이 게임의 목표.",
+    "C03·C04·C07·C08의 장소는 선택된 컨셉(docs/design/08_CONCEPT_DIVERGENCE.md)에 맞춰 바뀐다.",
+    "효과음 글자는 탁!·휙—!·쨍!·퐁·쏙·통!만 사용."
+   ]
+  },
+  {
+   "sceneId": "V01",
+   "gameTransition": "갸루 첫 상자 진입",
+   "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / gyaru.nonsense",
+   "theme": "맵 1 갸루",
+   "durationSec": 4,
+   "frames": 120,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용 (퍼즐 초기 화면으로 이동)",
+   "cuts": [
+    {
+     "cutId": "V01_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "분홍 리본 상자가 열리며 큰 ?가 튀어나와 거꾸로, 옆으로 뒤집힌다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "어라, 문제가 좀 엉뚱한데? 살짝 비틀어서 보자!"
+      }
+     ],
+     "charCount": 27,
+     "minReadSec": 3.77
+    }
+   ],
+   "notes": [
+    "왕관 실루엣 금지(넌센스 정답 힌트)."
+   ]
+  },
+  {
+   "sceneId": "V02",
+   "gameTransition": "갸루 첫 상자 → 맵",
+   "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+   "theme": "맵 1 갸루: 왜 증명에 매달리나",
+   "durationSec": 11,
+   "frames": 330,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용 (월드 복귀)",
+   "cuts": [
+    {
+     "cutId": "V02_C01",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "분홍 빛이 분필 반쪽이 되어 출구 홈의 절반만 채운다. 문은 닫힌 채다. X가 제자리에서 빙글 돈다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "풀었다! 이 짜릿함 때문에 다들 매달리는구나!"
+      }
+     ],
+     "charCount": 25,
+     "minReadSec": 3.6
+    },
+    {
+     "cutId": "V02_C02",
+     "durationSec": 6,
+     "frames": 180,
+     "visualAction": "X 머리 위 생각 거품에 아이콘 넷이 하나씩 켜진다: 반짝이는 !(즐거움), 금화(상금), 이름이 새겨진 정리 명패(이름), 연구실 문패(자리). X가 하나씩 세어 본다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "증명 하나에 평생을 거는 이유. 푸는 기쁨, 그리고 상금과 이름과 자리."
+      }
+     ],
+     "charCount": 40,
+     "minReadSec": 4.83
+    }
+   ],
+   "notes": [
+    "출구를 완성된 것처럼 그리지 않는다(반쪽만)."
+   ]
+  },
+  {
+   "sceneId": "V03",
+   "gameTransition": "갸루 둘째 상자 진입",
+   "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / gyaru.math",
+   "theme": "맵 1 갸루",
+   "durationSec": 4,
+   "frames": 120,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용 (필수 원리 체험 자체가 스킵되지는 않음)",
+   "cuts": [
+    {
+     "cutId": "V03_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "숫자 없는 9×9 빛 격자. X 머리 위에 왜?가 반짝인다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "답만 받아 적긴 싫어. 왜 맞는지 내가 찾아낼래!"
+      }
+     ],
+     "charCount": 27,
+     "minReadSec": 3.77
+    }
+   ],
+   "notes": [
+    "필수 원리 체험(L01)을 영상으로 대체하지 않는다."
+   ]
+  },
+  {
+   "sceneId": "V04",
+   "gameTransition": "갸루 둘째 상자 → 맵",
+   "runtimeTriggerReference": "연습 통과 뒤 현재 실전의 실제 solved 검증 이후",
+   "theme": "맵 1 갸루: 승자독식",
+   "durationSec": 13,
+   "frames": 390,
+   "approvedDurationSec": 6,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용 (월드 복귀)",
+   "cuts": [
+    {
+     "cutId": "V04_C01",
+     "durationSec": 3,
+     "frames": 90,
+     "visualAction": "금빛이 분홍 반쪽과 맞물려 분필 조각이 완성된다. X 머리 위 !.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "됐다! 규칙이 딱 맞아떨어졌어!"
+      }
+     ],
+     "charCount": 17,
+     "minReadSec": 2.93
+    },
+    {
+     "cutId": "V04_C02",
+     "durationSec": 6,
+     "frames": 180,
+     "visualAction": "생각 거품의 상금 주머니와 이름판이 한 줄로 날아가 1인용 시상대 위 이름판 하나로 빨려 들어간다. 2등 자리는 아예 없다. X가 통 튀어 쫓아가다 놓치고, 남은 ! 하나를 V자 홈에 꼭 끼운다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "그런데 상금도 이름도 자리도, 가장 먼저 증명한 단 한 사람의 것이다."
+      }
+     ],
+     "charCount": 39,
+     "minReadSec": 4.77
+    },
+    {
+     "cutId": "V04_C03",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "분필 조각이 출구 홈에 딸깍 꽂히고 분필 선이 아치 문 너머로 길을 그린다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "두 번째는 기억되지 않는다. 수학은 늘 그런 경주였다."
+      }
+     ],
+     "charCount": 30,
+     "minReadSec": 4
+    }
+   ],
+   "notes": [
+    "1인용 시상대가 처음 나오는 장면. V05·V15·V20·V21에서 같은 모양으로 다시 쓴다."
+   ]
+  },
+  {
+   "sceneId": "V05",
+   "gameTransition": "갸루 → 무인도",
+   "runtimeTriggerReference": "열쇠2·두 정답·적 전멸·돌 사용 후 출구 E",
+   "theme": "갸루 → 무인도: 작은 흔들림, 다음 질문",
+   "durationSec": 19.5,
+   "frames": 585,
+   "approvedDurationSec": 10,
+   "firstViewRequired": true,
+   "skipBehavior": "첫 시청 완료 후 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V05_C01",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "문 너머 길을 걷는 X. 머릿속에 1인용 시상대와, 칠판 방의 파랗게 채워진 칸이 스친다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "그리고 그 경주에서, 이번엔 AI가 1등을 했다."
+      }
+     ],
+     "charCount": 27,
+     "minReadSec": 3.77
+    },
+    {
+     "cutId": "V05_C02",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "발밑 분필 선이 잠깐 울렁인다. X의 걸음이 느려진다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "X가 쫓던 건 정말 수학이었을까. 아니면 1등이었을까."
+      }
+     ],
+     "charCount": 30,
+     "minReadSec": 4
+    },
+    {
+     "cutId": "V05_C03",
+     "durationSec": 3,
+     "frames": 90,
+     "visualAction": "X가 고개를 도리도리 털고 통! 튄다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "에이, 모르겠다! 일단 가 보자!"
+      }
+     ],
+     "charCount": 18,
+     "minReadSec": 3
+    },
+    {
+     "cutId": "V05_C04",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "멀리 섬이 보인다. 섬에는 이미 파란 ∎ 결과물이 수북이 쌓여 있고 육지로 가는 돌다리는 끊겨 있다. AI의 몸은 보이지 않는다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "기계가 더 잘한다면, 우리는 그걸 막아야 할까?"
+      }
+     ],
+     "charCount": 26,
+     "minReadSec": 3.67
+    },
+    {
+     "cutId": "V05_C05",
+     "durationSec": 3.5,
+     "frames": 105,
+     "visualAction": "1층 통나무 앞 X가 통! 튄다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "섬에 가 보면 알겠지. 상자는 두 개야!"
+      }
+     ],
+     "charCount": 22,
+     "minReadSec": 3.33
+    }
+   ],
+   "notes": [
+    "첫 컷은 맵 1 결론을 다시 말한다(V04를 건너뛴 사람을 위해)."
+   ]
+  },
+  {
+   "sceneId": "V06",
+   "gameTransition": "무인도 첫 상자 진입",
+   "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / island.chest1",
+   "theme": "맵 2 무인도",
+   "durationSec": 4,
+   "frames": 120,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V06_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "숫자 없는 기울어진 저울 실루엣.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "왜 이쪽으로 기울었지? 규칙부터 찾아보자!"
+      }
+     ],
+     "charCount": 23,
+     "minReadSec": 3.43
+    }
+   ],
+   "notes": [
+    "기호 값 노출 금지."
+   ]
+  },
+  {
+   "sceneId": "V07",
+   "gameTransition": "무인도 첫 상자 → 맵",
+   "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+   "theme": "맵 2 무인도: 질문이 먼저 (뉴턴)",
+   "durationSec": 10,
+   "frames": 300,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V07_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "청록 빛 반쪽이 3층 석비 문양의 절반만 밝힌다. 돌다리 빈칸은 비어 있다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "찾았다! 석비가 반쯤 깨어났어!"
+      }
+     ],
+     "charCount": 17,
+     "minReadSec": 2.93
+    },
+    {
+     "cutId": "V07_C02",
+     "durationSec": 6,
+     "frames": 180,
+     "visualAction": "석비에 그림이 떠오른다. 사과가 X 옆에 툭 떨어지고, X가 사과와 하늘의 달을 번갈아 본다. 그 사이에 큰 ?. 이어서 땅과 하늘을 한 줄로 묶는 빛 곡선.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "사과는 떨어지는데, 달은 왜 안 떨어질까. 뉴턴의 그 물음이 땅과 하늘을 한 법칙으로 묶었다."
+      }
+     ],
+     "charCount": 52,
+     "minReadSec": 5.83
+    }
+   ],
+   "notes": [
+    "사과가 머리에 맞는 연출은 쓰지 않는다(전해지는 기록에 없음).",
+    "돌다리를 완성된 것처럼 그리지 않는다."
+   ]
+  },
+  {
+   "sceneId": "V08",
+   "gameTransition": "무인도 둘째 상자 진입",
+   "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / island.power_console",
+   "theme": "맵 2 무인도",
+   "durationSec": 4,
+   "frames": 120,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V08_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "불 꺼진 유적 시설과 빈 회로도. 바다 건너 창문들도 깜깜하다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "방향부터 정하면 전부 이을 수 있어!"
+      }
+     ],
+     "charCount": 20,
+     "minReadSec": 3.17
+    }
+   ],
+   "notes": [
+    "최적 전선 배치 노출 금지."
+   ]
+  },
+  {
+   "sceneId": "V09",
+   "gameTransition": "무인도 둘째 상자 → 맵",
+   "runtimeTriggerReference": "연습 통과 뒤 현재 실전의 실제 solved 검증 이후",
+   "theme": "맵 2 무인도: 증명은 맡기고 질문을 (아인슈타인)",
+   "durationSec": 17.5,
+   "frames": 525,
+   "approvedDurationSec": 6,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V09_C01",
+     "durationSec": 3.5,
+     "frames": 105,
+     "visualAction": "전류 빛이 석비에 닿아 완전히 켜지고 청록 분필 조각이 완성된다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "다 이었다! 방향을 정하니까 길이 보여!"
+      }
+     ],
+     "charCount": 22,
+     "minReadSec": 3.33
+    },
+    {
+     "cutId": "V09_C02",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "석비 그림: 빛줄기 위에 올라타 나란히 달리는 작은 X. 주변 풍경이 멈춘 듯 늘어진다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "빛과 나란히 달리면 세상은 어떻게 보일까. 열여섯 살 아인슈타인의 물음."
+      }
+     ],
+     "charCount": 40,
+     "minReadSec": 4.83
+    },
+    {
+     "cutId": "V09_C03",
+     "durationSec": 3.5,
+     "frames": 105,
+     "visualAction": "그 질문 하나에서 길이 여러 갈래로 뻗어 나가고, 갈래마다 파란 빛이 따라 흐르며 계산을 채운다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "계산보다 물음이 먼저 길을 열었다."
+      }
+     ],
+     "charCount": 19,
+     "minReadSec": 3.1
+    },
+    {
+     "cutId": "V09_C04",
+     "durationSec": 5.5,
+     "frames": 165,
+     "visualAction": "돌다리 블록이 쿵쿵 솟아 출구까지 이어지고 육지 창문이 하나둘 켜진다. X가 다리 위에 서고, 다리 돌 사이로 파란 빛이 함께 흐른다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "막을 필요는 없다. 증명은 맡기고, 우리는 무엇을 물을지 고르면 된다."
+      }
+     ],
+     "charCount": 39,
+     "minReadSec": 4.77
+    }
+   ],
+   "notes": [
+    "역사 인물은 자막 이름과 상징 사물로만. 사람 모습 금지."
+   ]
+  },
+  {
+   "sceneId": "V10",
+   "gameTransition": "무인도 → 아이스",
+   "runtimeTriggerReference": "열쇠2·두 정답·다리 이후 출구 E",
+   "theme": "무인도 → 아이스: 교과서",
+   "durationSec": 22.5,
+   "frames": 675,
+   "approvedDurationSec": 10,
+   "firstViewRequired": true,
+   "skipBehavior": "첫 시청 완료 후 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V10_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "X가 돌다리를 건넌다. 난간을 따라 파란 ∎ 결과물이 저절로 줄지어 옮겨진다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "증명은 맡기고, 묻는 사람이 되면 된다."
+      }
+     ],
+     "charCount": 22,
+     "minReadSec": 3.33
+    },
+    {
+     "cutId": "V10_C02",
+     "durationSec": 4.5,
+     "frames": 135,
+     "visualAction": "눈보라와 얼음 성. X가 미끄러진다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "으, 추워! 웬 얼음성이야? 바닥까지 꽁꽁 얼었잖아!"
+      }
+     ],
+     "charCount": 29,
+     "minReadSec": 3.93
+    },
+    {
+     "cutId": "V10_C03",
+     "durationSec": 4.5,
+     "frames": 135,
+     "visualAction": "얼음 성벽은 펼친 교과서다. 맨 위 ‘단원 도입’ 칸에 작은 그림 문제 하나. 그 아래로 정의 1.1 · 정리 1.2 · 따름정리 · 예제 · 연습문제 1~40이 빽빽이 얼어 있다. 도입 그림과 아래 글씨를 잇는 선은 끊겨 있다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "교과서는 늘 물음 하나로 시작했다. 그리고 곧 그 물음을 잊었다."
+      }
+     ],
+     "charCount": 36,
+     "minReadSec": 4.5
+    },
+    {
+     "cutId": "V10_C04",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "연습문제 글씨들이 고드름처럼 길게 자란다. 출구 앞 결정 조명 3개는 꺼져 있다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "불쑥 나타나는 정의와 정리. 어디서도 본 적 없는 문제들."
+      }
+     ],
+     "charCount": 32,
+     "minReadSec": 4.17
+    },
+    {
+     "cutId": "V10_C05",
+     "durationSec": 4.5,
+     "frames": 135,
+     "visualAction": "X가 고드름 글씨를 올려다본다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "이걸 대체 어디에 쓰는 거야? 얼음을 녹여서 확인해 보자!"
+      }
+     ],
+     "charCount": 32,
+     "minReadSec": 4.17
+    }
+   ],
+   "notes": [
+    "첫 컷은 맵 2 결론을 다시 말한다.",
+    "둘째 컷 대사는 승인본 유지."
+   ]
+  },
+  {
+   "sceneId": "V11",
+   "gameTransition": "아이스 첫 상자 진입",
+   "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / ice.chest1",
+   "theme": "맵 3 아이스",
+   "durationSec": 4,
+   "frames": 120,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V11_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "영하에 얼어붙은 초기 상태 온도계. X가 입김을 분다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "영하가 뭔지 말로는 어렵지. 온도계로 느껴 보자!"
+      }
+     ],
+     "charCount": 27,
+     "minReadSec": 3.77
+    }
+   ],
+   "notes": [
+    "풀이 횟수·답 범위를 말하지 않는다(승인본 해당 표현 삭제 유지)."
+   ]
+  },
+  {
+   "sceneId": "V12",
+   "gameTransition": "아이스 첫 상자 → 맵",
+   "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+   "theme": "맵 3 아이스: 60년의 기다림",
+   "durationSec": 14.5,
+   "frames": 435,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V12_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "온기가 퍼져 성벽 글씨 일부가 녹아 온도계 그림이 된다. 결정 조명 3개는 꺼진 그대로다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "얼음 글씨가 녹으니까 그림이 보여! 이제 알겠어!"
+      }
+     ],
+     "charCount": 27,
+     "minReadSec": 3.77
+    },
+    {
+     "cutId": "V12_C02",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "녹은 벽 아래 얼음 속 연표: 1854 휘어진 공간의 기하학 ─ 60년 ─ 1915 중력 이론. 가운데 긴 얼음 구간은 텅 비어 있다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "아인슈타인이 중력을 설명한 기하학은, 60년 전에 이미 있었다."
+      }
+     ],
+     "charCount": 35,
+     "minReadSec": 4.43
+    },
+    {
+     "cutId": "V12_C03",
+     "durationSec": 5.5,
+     "frames": 165,
+     "visualAction": "텅 빈 얼음 구간 위로 작은 다리 하나가 놓이며 양 끝이 이어진다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "둘을 이어 준 건 친구 그로스만이었다. 수학은 이어 줄 사람을 60년이나 기다렸다."
+      }
+     ],
+     "charCount": 46,
+     "minReadSec": 5.33
+    }
+   ],
+   "notes": [
+    "조명을 켜진 것처럼 그리지 않는다."
+   ]
+  },
+  {
+   "sceneId": "V13",
+   "gameTransition": "아이스 둘째 상자 진입",
+   "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / ice.light_console",
+   "theme": "맵 3 아이스",
+   "durationSec": 4,
+   "frames": 120,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V13_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "전구 없는 어두운 칸과 숫자 벽 격자.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "숫자 약속을 지키면서, 어두운 칸 없이 다 밝혀 보자!"
+      }
+     ],
+     "charCount": 30,
+     "minReadSec": 4
+    }
+   ],
+   "notes": [
+    "전구 배치 노출 금지."
+   ]
+  },
+  {
+   "sceneId": "V14",
+   "gameTransition": "아이스 둘째 상자 → 맵",
+   "runtimeTriggerReference": "연습 통과 뒤 현재 실전의 실제 solved 검증 이후",
+   "theme": "맵 3 아이스: 현실과 잇는 일",
+   "durationSec": 14.5,
+   "frames": 435,
+   "approvedDurationSec": 6,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V14_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "빛이 온기와 맞물려 흰금 분필 조각이 완성되고 출구로 날아간다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "모든 칸에 빛이 닿았어! 봐, 조명 세 개가—"
+      }
+     ],
+     "charCount": 25,
+     "minReadSec": 3.6
+    },
+    {
+     "cutId": "V14_C02",
+     "durationSec": 5.5,
+     "frames": 165,
+     "visualAction": "조명 3개가 동시에 켜진다. 성벽 글씨가 그림과 화살표로 녹아내리며 맨 위 ‘단원 도입’ 그림과 다시 이어진다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "이 수학은 무엇을 풀까. 이 증명은 어디에 쓰일까. 그 다리는 아직 비어 있다."
+      }
+     ],
+     "charCount": 44,
+     "minReadSec": 5.17
+    },
+    {
+     "cutId": "V14_C03",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "서랍장 틈으로 파란 빛이 스며들어 서랍을 하나씩 비추지만 서랍은 텅 비어 있다. X가 몸을 기울여 빈 서랍에 분필로 첫 줄을 적는다. 얼음벽이 열린다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "기록이 없으니 AI도 배우기 어렵다. 그래서 더욱 우리가 할 일이다."
+      }
+     ],
+     "charCount": 38,
+     "minReadSec": 4.67
+    }
+   ],
+   "notes": [
+    "결정 조명 3개는 반드시 동시에 켜진다."
+   ]
+  },
+  {
+   "sceneId": "V15",
+   "gameTransition": "아이스 → 공포",
+   "runtimeTriggerReference": "열쇠2·두 정답·점등/출구 이후 E",
+   "theme": "아이스 → 공포: 멈춘 시계",
+   "durationSec": 15,
+   "frames": 450,
+   "approvedDurationSec": 10,
+   "firstViewRequired": true,
+   "skipBehavior": "첫 시청 완료 후 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V15_C01",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "분홍·청록·흰금 조각을 이어 붙인 분필을 든 X. 앞에 보라 성당.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "수학을 현실과 잇는 일. 세 번째 조각을 들고 마지막 성당 앞에 섰다."
+      }
+     ],
+     "charCount": 39,
+     "minReadSec": 4.77
+    },
+    {
+     "cutId": "V15_C02",
+     "durationSec": 6,
+     "frames": 180,
+     "visualAction": "성당 꼭대기에 1인용 시상대와 이름 하나만 빛나는 기록판. 성당 곳곳의 시계가 모두 멈춰 있다. 보라 망토 실루엣.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "이곳의 시계는 최초의 증명, 단 한 사람의 이름에서 멈춰 있다."
+      }
+     ],
+     "charCount": 35,
+     "minReadSec": 4.43
+    },
+    {
+     "cutId": "V15_C03",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "X가 결연히 몸을 튕긴다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "시계가 거기서 멈추면 안 돼. 다시 돌려 보자!"
+      }
+     ],
+     "charCount": 26,
+     "minReadSec": 3.67
+    }
+   ],
+   "notes": [
+    "첫 컷은 맵 3 결론을 다시 말한다.",
+    "“AI의 폭격” 같은 AI를 적으로 그리는 표현 금지."
+   ]
+  },
+  {
+   "sceneId": "V16",
+   "gameTransition": "공포 첫 상자 진입",
+   "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / horror.first",
+   "theme": "맵 4 공포",
+   "durationSec": 4,
+   "frames": 120,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V16_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "멈춘 성당 시계(퍼즐 초기 상태 그대로). X가 태엽으로 다가간다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "1등이 정해지자마자 시계가 멈췄나 봐. 다시 돌리자!"
+      }
+     ],
+     "charCount": 29,
+     "minReadSec": 3.93
+    }
+   ],
+   "notes": [
+    "문제 조건(시간 수치)을 영상이 대신 말하지 않는다(승인본 해당 표현 삭제 유지)."
+   ]
+  },
+  {
+   "sceneId": "V17",
+   "gameTransition": "공포 첫 상자 → 맵",
+   "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+   "theme": "맵 4 공포: 증명 앞과 뒤",
+   "durationSec": 13.5,
+   "frames": 405,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V17_C01",
+     "durationSec": 5.5,
+     "frames": 165,
+     "visualAction": "보랏빛이 빨간 버튼(0.0/3초)을 솟게 한다. 점선 다리는 아직 점선이다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "시계가 움직이니까 빨간 버튼이 올라왔어! 3초만 꾹 버티면 다리랑 바람이 켜질 거야!"
+      }
+     ],
+     "charCount": 47,
+     "minReadSec": 5.43
+    },
+    {
+     "cutId": "V17_C02",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "시계판이 숫자와 바늘 없는 네 칸 고리로 바뀐다. 질문(분홍), 증명(파랑, AI 표식), 현실과 잇기(연두)에 이름표가 붙고 빛이 고리를 돌기 시작한다. 넷째 칸은 어둡고 이름표가 없다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "수학은 증명 한 줄이 전부가 아니었다. 앞엔 물음이, 뒤엔 현실이 있었다."
+      }
+     ],
+     "charCount": 41,
+     "minReadSec": 4.93
+    },
+    {
+     "cutId": "V17_C03",
+     "durationSec": 3,
+     "frames": 90,
+     "visualAction": "X가 이름 없는 어두운 넷째 칸 앞에서 갸웃한다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "어? 저 마지막 칸은 뭐지?"
+      }
+     ],
+     "charCount": 15,
+     "minReadSec": 2.77
+    }
+   ],
+   "notes": [
+    "빨간 버튼 3초 안내 필수.",
+    "다리·보스 자동 개방 묘사 금지.",
+    "고리에 시침·분침·시각 숫자를 그리지 않는다(시계 정답 보호).",
+    "넷째 칸의 이름은 엔딩(V21)에서 처음 밝힌다."
+   ]
+  },
+  {
+   "sceneId": "V18",
+   "gameTransition": "공포 둘째 상자 진입",
+   "runtimeTriggerReference": "잠금/거리 조건을 만족하고 E / horror.second",
+   "theme": "맵 4 공포",
+   "durationSec": 4,
+   "frames": 120,
+   "approvedDurationSec": 4,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V18_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "선택하지 않은 초기 상태의 구슬들.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "구슬 다섯 개, 그중 파란빛의 몫은? 직접 골라 보자!"
+      }
+     ],
+     "charCount": 30,
+     "minReadSec": 4
+    }
+   ],
+   "notes": [
+    "선택 완료 화면·비율 노출 금지."
+   ]
+  },
+  {
+   "sceneId": "V19",
+   "gameTransition": "공포 둘째 상자 → 맵",
+   "runtimeTriggerReference": "현재 시도의 실제 solved 검증 이후",
+   "theme": "맵 4 공포: 우리의 새 자리",
+   "durationSec": 19,
+   "frames": 570,
+   "approvedDurationSec": 6,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용",
+   "cuts": [
+    {
+     "cutId": "V19_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "보라 빛이 분필 마지막 홈에 들어가 분필이 거의 완성되어 빛난다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "다섯 빛의 약속도 풀었다! 분필 길이 거의 이어졌어!"
+      }
+     ],
+     "charCount": 29,
+     "minReadSec": 3.93
+    },
+    {
+     "cutId": "V19_C02",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "고리에서 증명(파랑) 칸만 기록 빛으로 꽉 차 있고 질문 칸과 현실 칸은 텅 비어 희미하다. 넷째 칸은 여전히 어둡다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "AI는 기록이 쌓인 곳에서 강하다. 증명의 앞과 뒤는 아직 텅 비어 있다."
+      }
+     ],
+     "charCount": 41,
+     "minReadSec": 4.93
+    },
+    {
+     "cutId": "V19_C03",
+     "durationSec": 5.5,
+     "frames": 165,
+     "visualAction": "빈 칸마다 작은 노란 X 자리 표시가 하나씩 켜지고, X가 빈 칸에 분필로 첫 줄을 긋는다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "그 첫 기록을 쓰는 일, 새 가치를 만드는 일. 거기가 우리의 새 자리다."
+      }
+     ],
+     "charCount": 41,
+     "minReadSec": 4.93
+    },
+    {
+     "cutId": "V19_C04",
+     "durationSec": 4.5,
+     "frames": 135,
+     "visualAction": "4층 왼쪽 끝 상승 바람. 5층 진자 2개와 보스 게이트.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "마지막 바람이 분다. 옛 시상대의 파수꾼을 만나러 갈 시간이다."
+      }
+     ],
+     "charCount": 35,
+     "minReadSec": 4.43
+    }
+   ],
+   "notes": [
+    "자동 승리 묘사 금지."
+   ]
+  },
+  {
+   "sceneId": "V20",
+   "gameTransition": "공포 → 보스",
+   "runtimeTriggerReference": "두 정답과 바람/사다리 경로, 꼭대기 게이트 E",
+   "theme": "공포 → 보스: 세 가지 반대와 세 가지 대답",
+   "durationSec": 34.5,
+   "frames": 1035,
+   "approvedDurationSec": 12,
+   "firstViewRequired": true,
+   "skipBehavior": "첫 시청 완료 후 스킵 허용 (승리 판정 생성 금지)",
+   "cuts": [
+    {
+     "cutId": "V20_C01",
+     "durationSec": 4.5,
+     "frames": 135,
+     "visualAction": "창문이 닫힌 홀. 1인용 시상대와 기록판 앞에 보라 망토 파수꾼이 떠오른다.",
+     "lines": [
+      {
+       "speaker": "boss",
+       "style": "bubble_boss",
+       "text": "이곳엔 최초의 증명만 새겨진다! 기계 따위는 믿을 수 없다!"
+      }
+     ],
+     "charCount": 33,
+     "minReadSec": 4.27
+    },
+    {
+     "cutId": "V20_C02",
+     "durationSec": 4.5,
+     "frames": 135,
+     "visualAction": "X가 몸을 기울여 홈의 분필 끝을 돋보기처럼 비춘다. 사람이 쓴 증명 두루마리에도 빨간 수정 표시가 군데군데 보인다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "그래서 확인하는 거야. 사람 증명도 검토하다 틀린 게 나왔잖아!"
+      }
+     ],
+     "charCount": 35,
+     "minReadSec": 4.43
+    },
+    {
+     "cutId": "V20_C03",
+     "durationSec": 3.5,
+     "frames": 105,
+     "visualAction": "파수꾼이 읽을 수 없이 빽빽한 파란 기호 두루마리를 내던진다.",
+     "lines": [
+      {
+       "speaker": "boss",
+       "style": "bubble_boss",
+       "text": "기계의 증명은 사람이 읽을 수조차 없다!"
+      }
+     ],
+     "charCount": 22,
+     "minReadSec": 3.33
+    },
+    {
+     "cutId": "V20_C04",
+     "durationSec": 6,
+     "frames": 180,
+     "visualAction": "X가 옛 증명 두루마리를 펼친다. ‘자명하다’, ‘문득 떠올랐다’, ‘쉽게 보인다’ 글자 뒤로 구멍이 숭숭 뚫려 있다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "사람 증명은 다 읽혔어? ‘자명하다’ 뒤엔 빈칸투성이였잖아. 그래서 풀어 줄 사람이 필요해!"
+      }
+     ],
+     "charCount": 51,
+     "minReadSec": 5.77
+    },
+    {
+     "cutId": "V20_C05",
+     "durationSec": 3.5,
+     "frames": 105,
+     "visualAction": "파수꾼이 망토를 펄럭이며 기록판을 가리킨다.",
+     "lines": [
+      {
+       "speaker": "boss",
+       "style": "bubble_boss",
+       "text": "기계가 한 증명에 무슨 의미가 있단 말이냐!"
+      }
+     ],
+     "charCount": 24,
+     "minReadSec": 3.5
+    },
+    {
+     "cutId": "V20_C06",
+     "durationSec": 5,
+     "frames": 150,
+     "visualAction": "X 뒤로 네 가지 색으로 칠해지는 지도가 펼쳐진다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "4색 정리 때도 다들 그랬어. 지금은 그 컴퓨터 증명을 다 받아들이잖아!"
+      }
+     ],
+     "charCount": 40,
+     "minReadSec": 4.83
+    },
+    {
+     "cutId": "V20_C07",
+     "durationSec": 3.5,
+     "frames": 105,
+     "visualAction": "파수꾼이 기록판 조각들로 보호막을 두르고 촛불을 흔든다.",
+     "lines": [
+      {
+       "speaker": "boss",
+       "style": "bubble_boss",
+       "text": "닥쳐라! 기록은 이미 새겨졌다!"
+      }
+     ],
+     "charCount": 17,
+     "minReadSec": 2.93
+    },
+    {
+     "cutId": "V20_C08",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "X가 몸을 쭉 펴 홈의 분필을 높이 세우고, 머리 위에 빛 두 개(● + ●)를 띄운다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "그럼 직접 보여 줄게! 지금까지 모은 빛으로!"
+      }
+     ],
+     "charCount": 25,
+     "minReadSec": 3.6
+    }
+   ],
+   "notes": [
+    "첫 공격 예고 시간을 보장한다. 영상이 승리를 만들지 않는다.",
+    "마지막 컷의 빛 두 개는 Q(합친 빛) 힌트로 유지.",
+    "넷째 컷의 “풀어 줄 사람”은 엔딩으로 이어지는 복선."
+   ]
+  },
+  {
+   "sceneId": "V21",
+   "gameTransition": "보스 → 엔딩",
+   "runtimeTriggerReference": "현재 전투에서 bossHP=0인 실제 victory",
+   "theme": "보스 → 엔딩: 마지막 칸",
+   "durationSec": 31,
+   "frames": 930,
+   "approvedDurationSec": 15,
+   "firstViewRequired": true,
+   "skipBehavior": "첫 시청 완료 후 스킵 허용 (패배/취소 시 호출 절대 금지)",
+   "cuts": [
+    {
+     "cutId": "V21_C01",
+     "durationSec": 4,
+     "frames": 120,
+     "visualAction": "합친 빛이 파수꾼을 감싸고 망토의 어둠이 걷힌다.",
+     "lines": [
+      {
+       "speaker": "boss",
+       "style": "bubble_boss",
+       "text": "아… 최초가 아니면 잊힐까 봐, 두려웠던 거구나."
+      }
+     ],
+     "charCount": 27,
+     "minReadSec": 3.77
+    },
+    {
+     "cutId": "V21_C02",
+     "durationSec": 4.5,
+     "frames": 135,
+     "visualAction": "파수꾼이 빛 입자로 X에게 스며든다. 1인용 시상대가 무너져 넓은 길로 펼쳐지고 아치 창문 5개가 동시에 열린다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "혼자 서는 시상대가 무너지자, 닫혀 있던 창들이 한꺼번에 열렸다."
+      }
+     ],
+     "charCount": 36,
+     "minReadSec": 4.5
+    },
+    {
+     "cutId": "V21_C03",
+     "durationSec": 5.5,
+     "frames": 165,
+     "visualAction": "X가 맵마다 그어 온 분필 길(갸루 거리, 무인도 돌다리, 아이스 조명길)이 성당까지 이어져 V17의 고리와 같은 둥근 트랙이 된다. 기호 주자들 곁으로 파란 빛줄기가 함께 흐른다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "X가 그어 온 선들이 하나로 이어졌다. 혼자 달리는 경주가 아니라, 이어달리기였다."
+      }
+     ],
+     "charCount": 46,
+     "minReadSec": 5.33
+    },
+    {
+     "cutId": "V21_C04",
+     "durationSec": 6.5,
+     "frames": 195,
+     "visualAction": "어둡던 넷째 칸에 불이 들어온다. X가 분필로 허공에 움직이는 그림을 그려 설명한다(자라는 곡선, 화살표, 웃는 기호들. 실제 서비스 로고 없음). 화면 밖 관객 쪽 작은 빛들이 하나둘 켜진다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "그리고 끝까지 어둡던 마지막 칸. 수학을 재미있게, 눈에 보이게, 왜 필요한지 쉽게 풀어 전하는 일."
+      }
+     ],
+     "charCount": 56,
+     "minReadSec": 6.17
+    },
+    {
+     "cutId": "V21_C05",
+     "durationSec": 6,
+     "frames": 180,
+     "visualAction": "켜진 빛들이 트랙을 따라 갸루, 무인도, 아이스로 퍼져 나간다.",
+     "lines": [
+      {
+       "speaker": "narration",
+       "style": "subtitle_monologue",
+       "text": "사람들이 이해할 때 수학은 세상을 바꾼다. 이제 모든 수학자가 함께 해야 할 일이다."
+      }
+     ],
+     "charCount": 47,
+     "minReadSec": 5.43
+    },
+    {
+     "cutId": "V21_C06",
+     "durationSec": 4.5,
+     "frames": 135,
+     "visualAction": "완성된 분필이 바통처럼 빛난다. 노란 X가 화면 밖 관객에게 내민다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "1등이 아니어도 괜찮아. 이번엔 네가 전할 차례야. 바통 받아!"
+      }
+     ],
+     "charCount": 35,
+     "minReadSec": 4.43
+    }
+   ],
+   "notes": [
+    "실제 bossHP=0 이후에만 재생. 패배·게이트 나가기 때 호출 금지.",
+    "관객은 빛으로만 표현(사람 모습 금지)."
+   ]
+  },
+  {
+   "sceneId": "V22",
+   "gameTransition": "스도쿠 연습 → 실전",
+   "runtimeTriggerReference": "gyaru.math의 연습 정답을 실제 검증한 뒤 내부 단계 전환",
+   "theme": "스도쿠 연습 → 실전",
+   "durationSec": 3,
+   "frames": 90,
+   "approvedDurationSec": 3,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용 (월드 solved 생성 금지)",
+   "cuts": [
+    {
+     "cutId": "V22_C01",
+     "durationSec": 3,
+     "frames": 90,
+     "visualAction": "연습 격자가 접히고 실전 격자가 펼쳐진다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "몸풀기 끝! 미리보기 없이 간다!"
+      }
+     ],
+     "charCount": 18,
+     "minReadSec": 3
+    }
+   ],
+   "notes": [
+    "월드 solved를 만들지 않는다."
+   ]
+  },
+  {
+   "sceneId": "V23",
+   "gameTransition": "전력망 연습 → 실전",
+   "runtimeTriggerReference": "island.power_console의 연습 정답을 실제 검증한 뒤 내부 단계 전환",
+   "theme": "전력망 연습 → 실전",
+   "durationSec": 3,
+   "frames": 90,
+   "approvedDurationSec": 3,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용 (월드 solved 생성 금지)",
+   "cuts": [
+    {
+     "cutId": "V23_C01",
+     "durationSec": 3,
+     "frames": 90,
+     "visualAction": "작은 연습 회로가 섬 전체 회로도로 넓어진다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "몸풀기 끝! 섬 전체를 잇자!"
+      }
+     ],
+     "charCount": 16,
+     "minReadSec": 2.83
+    }
+   ],
+   "notes": [
+    "월드 solved를 만들지 않는다."
+   ]
+  },
+  {
+   "sceneId": "V24",
+   "gameTransition": "아카리 연습 → 실전",
+   "runtimeTriggerReference": "ice.light_console의 연습 정답을 실제 검증한 뒤 내부 단계 전환",
+   "theme": "아카리 연습 → 실전",
+   "durationSec": 3,
+   "frames": 90,
+   "approvedDurationSec": 3,
+   "firstViewRequired": false,
+   "skipBehavior": "즉시 스킵 허용 (월드 solved 생성 금지)",
+   "cuts": [
+    {
+     "cutId": "V24_C01",
+     "durationSec": 3,
+     "frames": 90,
+     "visualAction": "연습 칸이 꺼지고 진짜 조명 격자가 나타난다.",
+     "lines": [
+      {
+       "speaker": "char_x",
+       "style": "bubble_casual",
+       "text": "몸풀기 끝! 진짜 조명을 켜자!"
+      }
+     ],
+     "charCount": 17,
+     "minReadSec": 2.93
+    }
+   ],
+   "notes": [
+    "월드 solved를 만들지 않는다."
+   ]
+  }
+ ],
+ "bossDialogue": {
+  "status": "NOT_IMPLEMENTED_IN_GAME",
+  "fixed": [
+   {
+    "id": "D01",
+    "when": "보스전 시작",
+    "speaker": "boss",
+    "text": "최초의 증명만이 수학이다!"
+   },
+   {
+    "id": "D02",
+    "when": "보호막에 첫 공격이 막힘",
+    "speaker": "boss",
+    "text": "소용없어! 기록은 못 고친다!"
+   },
+   {
+    "id": "D05",
+    "when": "패배 후 재진입",
+    "speaker": "char_x",
+    "text": "아직 끝이 아니야! 빈틈을 다시 읽자!"
+   },
+   {
+    "id": "D06",
+    "when": "실제 승리 순간",
+    "speaker": "boss",
+    "text": "나머지 길을 못 봤구나…"
+   }
+  ],
+  "hpBands": [
+   {
+    "id": "A1",
+    "hpAtOrBelow": 26,
+    "claim": "기계는 못 믿는다!",
+    "rebuttal": "그래서 확인하는 거야!",
+    "link": "V20"
+   },
+   {
+    "id": "A2",
+    "hpAtOrBelow": 22,
+    "claim": "사람이 못 읽는다!",
+    "rebuttal": "그래서 풀어 줄 거야!",
+    "link": "V20 · 엔딩"
+   },
+   {
+    "id": "A3",
+    "hpAtOrBelow": 18,
+    "claim": "기계 증명은 무의미해!",
+    "rebuttal": "4색 정리도 그랬지!",
+    "link": "V20"
+   },
+   {
+    "id": "A4",
+    "hpAtOrBelow": 15,
+    "claim": "내 평생이 사라지잖아…!",
+    "rebuttal": "사라지지 않아!",
+    "link": "격앙(기존 D03·D04 자리)"
+   },
+   {
+    "id": "A5",
+    "hpAtOrBelow": 11,
+    "claim": "그럼 우린 실업자다!",
+    "rebuttal": "앞뒤에 빈자리가 많아!",
+    "link": "맵 1 · 맵 4"
+   },
+   {
+    "id": "A6",
+    "hpAtOrBelow": 7,
+    "claim": "증명 못 하면 끝이다!",
+    "rebuttal": "묻는 것도 수학이야!",
+    "link": "맵 2"
+   },
+   {
+    "id": "A7",
+    "hpAtOrBelow": 3,
+    "claim": "수학은 수학자의 것!",
+    "rebuttal": "모두에게 전할 거야!",
+    "link": "맵 3 · 엔딩"
+   }
+  ],
+  "rules": [
+   "보스의 말은 체력이 해당 값 이하로 내려간 뒤 다음 공격 바퀴가 시작될 때 순서대로 한 번씩 띄운다. 한 바퀴에 하나만.",
+   "보스의 말은 예고와 공격이 끝날 때까지 유지한다.",
+   "X의 대답은 그 뒤 빈틈에서 공격이 명중하는 순간 띄우고 다음 예고 전까지 유지한다.",
+   "기존 조작 안내 글자(예고·빈틈 표시)와 체력바, 3가시 예고, 초록 빈틈, 보스 본체를 가리지 않는 별도 줄에 쓴다.",
+   "각 줄 14자 이내.",
+   "게임 코드 추가가 필요하므로 별도 승인 후 새 체크포인트에서 구현한다."
+  ]
+ },
+ "sources": [
+  {
+   "claim": "뉴턴의 사과: 떨어지는 사과를 보고 달에 대해 물었다는 이야기. 스터클리가 1726년 뉴턴에게 직접 듣고 1752년에 기록. 머리에 맞았다는 내용은 없음",
+   "url": "https://physics.info/gravitation/quote-newton.shtml"
+  },
+  {
+   "claim": "아인슈타인이 16세에 빛줄기를 쫓아가는 상상을 했다고 자전적 기록에서 회고",
+   "url": "https://sites.pitt.edu/~jdnorton/Goodies/Chasing_the_light/"
+  },
+  {
+   "claim": "그로스만이 아인슈타인에게 리만 기하학과 텐서 미적분을 소개",
+   "url": "https://en.wikipedia.org/wiki/Marcel_Grossmann"
+  },
+  {
+   "claim": "리만의 기하학 강연은 1854년 6월 10일. 일반 상대성 이론(1915)의 수학적 바탕",
+   "url": "https://mathshistory.st-andrews.ac.uk/SH/riemann_sh.pdf"
+  },
+  {
+   "claim": "4색 정리(1976, 아펠·하켄): 컴퓨터 증명이라 처음엔 많은 수학자가 거부. 이후 널리 받아들여졌으나 일부 유보는 남아 있음",
+   "url": "https://en.wikipedia.org/wiki/Four_color_theorem"
+  },
+  {
+   "claim": "와일스의 1993년 증명은 심사 중 빈틈이 발견되어 1994년 테일러와 함께 보완, 1995년 출판",
+   "url": "https://arxiv.org/pdf/2106.07269"
+  }
+ ],
+ "totalDurationSec": 337,
+ "firstViewRequiredSec": 183,
+ "approvedTotalDurationSec": 150,
+ "approval": {
+  "date": "2026-11-12",
+  "quote": "이대로 진행",
+  "scope": "docs/planning/XETOPIA_DIALOGUE_V5_DRAFT.md: 새 16컷 오프닝, 3인칭 내레이션, V01–V24 대사, 화면 규칙 S1–S7. 컷 단위 화면 지시는 컨셉 선택 뒤 다시 다듬을 수 있다."
+ },
+ "supersedes": {
+  "file": "docs/planning/XETOPIA_STORY_V4.json",
+  "sha256": "55bea42b9c73bfb15fe1c5b30c0d64fbfd75de2337599c9b57a2f0c790fd447e"
+ },
+ "narrationVoice": "내레이션은 3인칭 이야기꾼(“X는…”). “우리”는 관객과 수학자 모두. X의 말은 말풍선으로만.",
+ "screenRules": [
+  "S1 X는 팔다리가 없다. 분필은 X 위쪽 V자 홈에 끼워져 다닌다. 쓸 때는 몸을 기울여 분필 끝을 댄다.",
+  "S2 AI는 몸이 없다. 파란 결과물·파란 빛·이미 끝나 있는 흔적으로만 보인다. 떠다니는 큐브·로봇·구체 금지.",
+  "S3 화면 글자는 한국어 효과음과 V00_C11 제목 카드만. 영어 문구·디지털 타이머 금지.",
+  "S4 비유 축은 분필(X의 길)·칸(비어 있는 몫)·빛(이해) 셋. 시상대·시계는 보스 맵 안에서만, 바통·이어달리기는 엔딩에서 한 번.",
+  "S5 감정 컷(늙은 X, 분필이 깨짐)에서 X는 화면 높이 30% 이상.",
+  "S6 진짜처럼 보이는 가짜 수식 금지. 손글씨 줄과 도형 낙서로.",
+  "S7 화면 속 글자와 자막이 같은 높이에서 겹치지 않게.",
+  "파랑·청록은 AI와 AI가 만든 것에만."
+ ],
+ "totals": {
+  "scenes": 25,
+  "cuts": 78,
+  "durationSec": 350.5,
+  "frames": 10515
+ }
+}

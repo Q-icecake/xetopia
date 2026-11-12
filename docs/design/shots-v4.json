@@ -1,0 +1,873 @@
+{
+ "documentType": "XETOPIA_SHOT_DESIGN",
+ "version": "shots-v4-1",
+ "storySha256": "55bea42b9c73bfb15fe1c5b30c0d64fbfd75de2337599c9b57a2f0c790fd447e",
+ "author": "Claude design",
+ "date": "2026-11-11",
+ "cuts": [
+  {
+   "cutId": "V00_C01",
+   "sceneId": "V00",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "칠판 방(분필 세계)",
+   "shot": "검은 화면에서 시작해 카메라가 뒤로 빠진다(확대 3 → 1). 배경 칠판 / 가운데 아래 XGlyph(age 0) / 앞쪽 분필 가루",
+   "beats": "0–20 분필 ? 그어짐 · 20–80 카메라 빠지며 칠판의 장식 기호와 한가운데 Blank가 드러나 반짝 · 80–120 X가 까치발 두 번",
+   "sfx": "chalk_write@0, room_tone",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C02",
+   "sceneId": "V00",
+   "startInScene": 120,
+   "frames": 120,
+   "stage": "칠판 방",
+   "shot": "X와 칠판 아래쪽을 잡은 중간 크기",
+   "beats": "0–30 X가 분필을 집는다 · 30–90 첫 줄을 긋는다(ChalkStroke, 가루 톡톡) · 90–110 머리 위 ?가 !로",
+   "sfx": "chalk_tap@25, chalk_write@30, icon_pop@95",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C03",
+   "sceneId": "V00",
+   "startInScene": 240,
+   "frames": 150,
+   "stage": "칠판 방",
+   "shot": "세 칸 만화: 창밖 계절 / 넘어가는 달력 / 자라는 노트 탑. X는 가운데 칸 아래에서 계속 쓰고 있다",
+   "beats": "계절이 30프레임마다 바뀌며 네 번 돈다 · 달력 6번 넘김 · 노트 탑이 자람 · 칠판이 두 번 찼다 지워짐 · XGlyph age 0 → 0.6, 분필이 짧아짐",
+   "sfx": "page_flip 반복, chalk_write 잔잔히",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C04",
+   "sceneId": "V00",
+   "startInScene": 390,
+   "frames": 150,
+   "stage": "칠판 방",
+   "shot": "세로로 긴 구도. 노트 탑 계단과 꼭대기 Blank. 낮은 각도",
+   "beats": "0–50 X가 계단을 오름 · 50 무너짐(SfxWord 탁!) · 60–115 다시 쌓아 오름 · 115 또 무너짐(글자 없이 소리만) · age 0.6 → 0.85",
+   "sfx": "hop, tower_fall@50, tower_fall@115",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C05",
+   "sceneId": "V00",
+   "startInScene": 540,
+   "frames": 120,
+   "stage": "칠판 방",
+   "shot": "Blank 아래 앉은 늙은 X(age 1). 아주 느린 밀기(1 → 1.04). 램프 빛이 유일한 광원",
+   "beats": "램프 빛 가늘게 흔들림 · 분필 가루 떠다님 · X는 숨만 쉰다(±1%)",
+   "sfx": "room_tone, lamp_buzz(작게)",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C06",
+   "sceneId": "V00",
+   "startInScene": 660,
+   "frames": 120,
+   "stage": "칠판 방",
+   "shot": "넓은 구도. X는 왼쪽 아래 작게, 뒤돌아본다. AI는 화면 높이의 1/3",
+   "beats": "0–20 구석 어둠에 파란 점 · 20–35 AI 등장(SfxWord 휙—!) · 35–110 AI가 칠판을 위에서 아래로 훑고 파란 기호가 폭포처럼 채워짐 · 벽시계 바늘 고속 회전, 구석 타이머가 달림",
+   "sfx": "ai_appear@20, ai_scan@35",
+   "labels": [
+    "00:00:00",
+    "00:40:00"
+   ]
+  },
+  {
+   "cutId": "V00_C07",
+   "sceneId": "V00",
+   "startInScene": 780,
+   "frames": 135,
+   "stage": "칠판 방",
+   "shot": "칠판 전체 + Blank를 확대한 작은 칸 하나",
+   "beats": "20 Blank에 ProofBlock이 박힘(SfxWord 쨍!, Shake 4px) · 40 완료 글자 표시 · 70 이름판에 파란 표식. X의 자리는 비어 있다",
+   "sfx": "ai_stamp@20",
+   "labels": [
+    "PROOF COMPLETE 00:40:00"
+   ]
+  },
+  {
+   "cutId": "V00_C08",
+   "sceneId": "V00",
+   "startInScene": 915,
+   "frames": 75,
+   "stage": "칠판 방",
+   "shot": "같은 구도, 대사 없음",
+   "beats": "0–15 AI가 오른쪽 위로 직선으로 떠남 · 15–75 파란 잔광이 식고 먼지만 움직임. X 혼자",
+   "sfx": "ai_pass@0, 이후 거의 무음(의도된 침묵)",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C09",
+   "sceneId": "V00",
+   "startInScene": 990,
+   "frames": 120,
+   "stage": "칠판 방",
+   "shot": "X의 손과 바닥을 잡은 확대",
+   "beats": "0–60 분필이 느리게 떨어짐 · 60 바닥에서 깨짐(SfxWord 쨍!, 빛 조각) · 60–120 화면 채도가 빠짐",
+   "sfx": "chalk_snap@60(울림 길게)",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C10",
+   "sceneId": "V00",
+   "startInScene": 1110,
+   "frames": 105,
+   "stage": "칠판 방",
+   "shot": "카메라가 뒤로. X는 작게",
+   "beats": "노트 탑이 천천히 무너지고 초고지가 흩날림",
+   "sfx": "paper_swirl",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C11",
+   "sceneId": "V00",
+   "startInScene": 1215,
+   "frames": 150,
+   "stage": "칠판 방 → 꿈 구름",
+   "shot": "두 세계가 겹치는 유일한 컷",
+   "beats": "0–50 종이 소용돌이 · 50 X가 눈을 감음 · 60–80 원이 줄었다 열림 · 80–150 보라 구름 사이로 낙하, X가 천천히 돈다",
+   "sfx": "fall_wind@60",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C12",
+   "sceneId": "V00",
+   "startInScene": 1365,
+   "frames": 105,
+   "stage": "갸루 M01",
+   "shot": "시작 바닥을 2배 확대",
+   "beats": "12 착지(SfxWord 퐁, 먼지 퍼프). 이 순간 XGlyph가 XSprite로 바뀐다 · 30–105 몸을 좌우로 기우뚱",
+   "sfx": "land_pong@12",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C13",
+   "sceneId": "V00",
+   "startInScene": 1470,
+   "frames": 150,
+   "stage": "갸루 M01",
+   "shot": "1.4배로 물러나 위층 상자 두 개가 보이게",
+   "beats": "발밑 ChalkPath는 X까지만 · 40, 60 분필 조각이 포물선으로 상자에 들어감(SfxWord 쏙은 60에 한 번) · 상자 반짝",
+   "sfx": "piece_in@40, piece_in@60",
+   "labels": []
+  },
+  {
+   "cutId": "V00_C14",
+   "sceneId": "V00",
+   "startInScene": 1620,
+   "frames": 195,
+   "stage": "갸루 M01",
+   "shot": "1.4배 → 기본 시점",
+   "beats": "10 X 통! · 글자 다 나온 뒤 1초 유지 · 150–195 분필 선과 효과가 사라지고 기본 시점 복원. 마지막 프레임은 게임 시작 화면과 픽셀 일치",
+   "sfx": "hop@10",
+   "labels": []
+  },
+  {
+   "cutId": "V01_C01",
+   "sceneId": "V01",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "갸루 M01",
+   "shot": "첫 상자 근처 1.6배",
+   "beats": "0–15 분홍 리본 상자 열림 · 15–45 큰 ?가 튀어나와 거꾸로 · 45–75 옆으로 · 90–120 기본 시점. 왕관 모양 금지",
+   "sfx": "ribbon_pop@5, icon_pop@15",
+   "labels": []
+  },
+  {
+   "cutId": "V02_C01",
+   "sceneId": "V02",
+   "startInScene": 0,
+   "frames": 150,
+   "stage": "갸루 M01",
+   "shot": "기본 시점에서 출구 쪽으로 살짝",
+   "beats": "0–60 분홍 빛이 분필 반쪽이 되어 출구 홈의 절반만 채움 · 60–100 X 빙글. 문은 닫힌 채",
+   "sfx": "piece_in@55, hop",
+   "labels": []
+  },
+  {
+   "cutId": "V02_C02",
+   "sceneId": "V02",
+   "startInScene": 150,
+   "frames": 180,
+   "stage": "갸루 M01",
+   "shot": "X와 머리 위 생각 거품",
+   "beats": "20, 50, 80, 110 아이콘이 하나씩 켜지고 X가 그쪽으로 몸을 기울임 · 150–180 거품을 둔 채 기본 시점",
+   "sfx": "icon_pop ×4",
+   "labels": []
+  },
+  {
+   "cutId": "V03_C01",
+   "sceneId": "V03",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "갸루 M01",
+   "shot": "둘째 상자 앞",
+   "beats": "분필 선으로 된 숫자 없는 9×9 격자가 그어짐 · 머리 위 왜? 반짝",
+   "sfx": "grid_hum",
+   "labels": [
+    "왜?"
+   ]
+  },
+  {
+   "cutId": "V04_C01",
+   "sceneId": "V04",
+   "startInScene": 0,
+   "frames": 90,
+   "stage": "갸루 M01",
+   "shot": "X 가까이",
+   "beats": "20 금빛과 분홍 반쪽이 맞물려 분필 조각 완성 · 머리 위 !",
+   "sfx": "piece_join@20",
+   "labels": []
+  },
+  {
+   "cutId": "V04_C02",
+   "sceneId": "V04",
+   "startInScene": 90,
+   "frames": 180,
+   "stage": "갸루 M01",
+   "shot": "오른쪽에 분필로 그려지는 Podium",
+   "beats": "0–40 Podium이 그어짐 · 70, 90, 110 금화·명패·문패가 이름판으로 빨려 듦 · 100 X가 뛰어 잡으려다 놓침 · 130–180 남은 !만 꼭 안음. X는 시상대에 올라가지 않는다",
+   "sfx": "suck_in ×3",
+   "labels": []
+  },
+  {
+   "cutId": "V04_C03",
+   "sceneId": "V04",
+   "startInScene": 270,
+   "frames": 120,
+   "stage": "갸루 M01",
+   "shot": "출구까지 보이는 기본 시점",
+   "beats": "0–30 Podium 그림이 가루로 흩어짐 · 15 분필 조각이 출구 홈에 꽂힘 · 20–90 ChalkPath가 아치 문 앞까지 그어지고 문에 빛이 들어옴. 문이 실제로 열리는 모습은 그리지 않는다(게임 출구에는 다른 조건도 있다)",
+   "sfx": "slot_click@15, path_draw@20",
+   "labels": []
+  },
+  {
+   "cutId": "V05_C01",
+   "sceneId": "V05",
+   "startInScene": 0,
+   "frames": 150,
+   "stage": "갸루 M01 문 너머 길",
+   "shot": "두 칸: 왼쪽 큰 칸 X가 옆모습으로 걷는다 / 오른쪽 위 작은 칸 Podium과 파란 이름판(기억)",
+   "beats": "X 걷기 · 작은 칸이 20에 나타남",
+   "sfx": "hop(작게)",
+   "labels": []
+  },
+  {
+   "cutId": "V05_C02",
+   "sceneId": "V05",
+   "startInScene": 150,
+   "frames": 120,
+   "stage": "같은 길",
+   "shot": "한 칸으로 확대, 발밑이 보이게",
+   "beats": "ChalkPath가 물결처럼 울렁(진폭 3px) · X 걸음 느려짐, 머리 위 …",
+   "sfx": "낮은 한 음",
+   "labels": []
+  },
+  {
+   "cutId": "V05_C03",
+   "sceneId": "V05",
+   "startInScene": 270,
+   "frames": 90,
+   "stage": "같은 길",
+   "shot": "X 가까이",
+   "beats": "0–30 고개 도리도리 · 40 통!",
+   "sfx": "hop@40",
+   "labels": []
+  },
+  {
+   "cutId": "V05_C04",
+   "sceneId": "V05",
+   "startInScene": 360,
+   "frames": 120,
+   "stage": "길 → 무인도 M02 전경",
+   "shot": "가로로 넓은 칸",
+   "beats": "10 AI가 왼쪽에서 오른쪽으로 직선으로 지나감(SfxWord 휙—!), X가 살짝 밀림 · 40–120 섬 전경: ProofBlock 더미, 끊긴 돌다리",
+   "sfx": "ai_pass@10, 파도",
+   "labels": []
+  },
+  {
+   "cutId": "V05_C05",
+   "sceneId": "V05",
+   "startInScene": 480,
+   "frames": 105,
+   "stage": "무인도 M02",
+   "shot": "기본 시점, 1층 통나무 앞",
+   "beats": "20 X 통! · 마지막 1초는 덧그림 없이",
+   "sfx": "hop@20",
+   "labels": []
+  },
+  {
+   "cutId": "V06_C01",
+   "sceneId": "V06",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "무인도 M02",
+   "shot": "첫 상자 앞",
+   "beats": "분필 선으로 그린 숫자 없는 저울이 기운 채 흔들림",
+   "sfx": "wood_creak",
+   "labels": []
+  },
+  {
+   "cutId": "V07_C01",
+   "sceneId": "V07",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "무인도 M02",
+   "shot": "3층 석비가 보이는 구도",
+   "beats": "0–60 청록 빛 반쪽이 석비 문양의 절반만 밝힘. 돌다리 빈칸은 그대로",
+   "sfx": "stele_wake",
+   "labels": []
+  },
+  {
+   "cutId": "V07_C02",
+   "sceneId": "V07",
+   "startInScene": 120,
+   "frames": 180,
+   "stage": "무인도 M02 · 석비 = 분필 판",
+   "shot": "석비 확대, X는 왼쪽 아래",
+   "beats": "0–40 사과가 X 옆에 툭(머리에 맞지 않는다) · 40–90 X가 사과와 달을 번갈아 봄 · 90–110 큰 ? · 110–160 땅과 하늘을 묶는 곡선이 그어짐",
+   "sfx": "apple_drop@30, chalk_write@110",
+   "labels": []
+  },
+  {
+   "cutId": "V08_C01",
+   "sceneId": "V08",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "무인도 M02",
+   "shot": "둘째 상자 앞, 바다 건너가 보이게",
+   "beats": "불 꺼진 시설 · 점만 있고 선이 없는 회로도 · 건너편 창문 깜깜",
+   "sfx": "파도, 정적",
+   "labels": []
+  },
+  {
+   "cutId": "V09_C01",
+   "sceneId": "V09",
+   "startInScene": 0,
+   "frames": 105,
+   "stage": "무인도 M02",
+   "shot": "석비",
+   "beats": "40 전류 빛이 닿아 석비 완전 점등 · 70 청록 분필 조각 완성",
+   "sfx": "power_on@40, piece_join@70",
+   "labels": []
+  },
+  {
+   "cutId": "V09_C02",
+   "sceneId": "V09",
+   "startInScene": 105,
+   "frames": 150,
+   "stage": "석비 = 분필 판",
+   "shot": "분필 판 확대",
+   "beats": "노란 분필 선 빛줄기 위에 작은 X 그림이 올라타 달린다 · 주변 풍경 선이 길게 늘어짐",
+   "sfx": "chalk_write, 맑은 한 음",
+   "labels": []
+  },
+  {
+   "cutId": "V09_C03",
+   "sceneId": "V09",
+   "startInScene": 255,
+   "frames": 105,
+   "stage": "석비 = 분필 판",
+   "shot": "같은 판",
+   "beats": "0–60 ?에서 길이 여러 갈래로 뻗음 · 40–100 작은 AI가 갈래마다 ProofBlock을 채움",
+   "sfx": "path_draw, ai_scan(작게)",
+   "labels": []
+  },
+  {
+   "cutId": "V09_C04",
+   "sceneId": "V09",
+   "startInScene": 360,
+   "frames": 165,
+   "stage": "무인도 M02",
+   "shot": "기본 시점",
+   "beats": "0–60 돌다리 블록이 차례로 솟음 · 60–120 육지 창문이 하나둘 켜짐 · 100–165 X와 AI가 다리 위에 나란히",
+   "sfx": "bridge_rise ×4, window_on",
+   "labels": []
+  },
+  {
+   "cutId": "V10_C01",
+   "sceneId": "V10",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "돌다리",
+   "shot": "옆에서 따라가는 카메라",
+   "beats": "X가 다리를 건넌다 · 뒤에서 AI가 ProofBlock을 나른다",
+   "sfx": "hop, ai_hum",
+   "labels": []
+  },
+  {
+   "cutId": "V10_C02",
+   "sceneId": "V10",
+   "startInScene": 120,
+   "frames": 135,
+   "stage": "아이스 M03 입구",
+   "shot": "눈보라 칸",
+   "beats": "20 X 미끄러짐",
+   "sfx": "ice_wind, slip@20",
+   "labels": []
+  },
+  {
+   "cutId": "V10_C03",
+   "sceneId": "V10",
+   "startInScene": 255,
+   "frames": 135,
+   "stage": "아이스 M03 성벽",
+   "shot": "위로 훑는 카메라",
+   "beats": "맨 위 단원 도입 칸(작은 분필 그림 문제) · 아래로 빽빽한 글씨 · 둘 사이 선이 끊겨 있음",
+   "sfx": "ice_wind",
+   "labels": [
+    "단원 도입",
+    "정의 1.1",
+    "정리 1.2",
+    "따름정리",
+    "예제",
+    "연습문제 1~40"
+   ]
+  },
+  {
+   "cutId": "V10_C04",
+   "sceneId": "V10",
+   "startInScene": 390,
+   "frames": 150,
+   "stage": "아이스 M03 성벽",
+   "shot": "아래로 내려오는 카메라",
+   "beats": "0–100 연습문제 글씨가 고드름처럼 자람 · 출구 앞 꺼진 결정 조명 3개",
+   "sfx": "icicle_grow",
+   "labels": []
+  },
+  {
+   "cutId": "V10_C05",
+   "sceneId": "V10",
+   "startInScene": 540,
+   "frames": 135,
+   "stage": "아이스 M03",
+   "shot": "기본 시점",
+   "beats": "X가 고드름을 올려다봄",
+   "sfx": "ice_wind(잦아듦)",
+   "labels": []
+  },
+  {
+   "cutId": "V11_C01",
+   "sceneId": "V11",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "아이스 M03",
+   "shot": "첫 상자 앞",
+   "beats": "영하에 얼어붙은 초기 상태 온도계 · X 입김",
+   "sfx": "breath",
+   "labels": []
+  },
+  {
+   "cutId": "V12_C01",
+   "sceneId": "V12",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "아이스 M03 성벽",
+   "shot": "성벽 일부",
+   "beats": "온기가 퍼져 글씨 일부가 녹아 온도계 분필 그림이 됨. 결정 조명은 꺼진 그대로",
+   "sfx": "ice_melt",
+   "labels": []
+  },
+  {
+   "cutId": "V12_C02",
+   "sceneId": "V12",
+   "startInScene": 120,
+   "frames": 150,
+   "stage": "얼음 속 연표(가로로 긴 분필 판)",
+   "shot": "연표 전체",
+   "beats": "0–40 왼쪽 끝 그어짐(휘어진 격자) · 40–80 오른쪽 끝(휘어진 공간 위의 공) · 80–150 가운데 긴 구간이 Blank로 텅 빔",
+   "sfx": "chalk_write",
+   "labels": [
+    "1854 휘어진 공간의 기하학",
+    "60년",
+    "1915 중력 이론"
+   ]
+  },
+  {
+   "cutId": "V12_C03",
+   "sceneId": "V12",
+   "startInScene": 270,
+   "frames": 165,
+   "stage": "같은 연표",
+   "shot": "가운데 구간 확대",
+   "beats": "0–60 빈 구간 위에 작은 다리가 그어져 양끝이 이어짐(60 반짝) · 90–165 X가 올려다보고 끄덕",
+   "sfx": "chalk_write, piece_join@60",
+   "labels": []
+  },
+  {
+   "cutId": "V13_C01",
+   "sceneId": "V13",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "아이스 M03",
+   "shot": "둘째 상자 앞",
+   "beats": "전구 없는 어두운 칸과 숫자 벽 격자(초기 상태)",
+   "sfx": "낮은 방 울림",
+   "labels": []
+  },
+  {
+   "cutId": "V14_C01",
+   "sceneId": "V14",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "아이스 M03",
+   "shot": "X 가까이 → 출구",
+   "beats": "40 흰금 분필 조각 완성 · 60–110 출구로 날아감",
+   "sfx": "piece_join@40",
+   "labels": []
+  },
+  {
+   "cutId": "V14_C02",
+   "sceneId": "V14",
+   "startInScene": 120,
+   "frames": 165,
+   "stage": "아이스 M03 성벽",
+   "shot": "출구와 성벽이 함께 보이게",
+   "beats": "15 결정 조명 3개가 같은 프레임에 켜짐 · 30–140 글씨가 그림과 화살표로 녹아 맨 위 도입 그림과 선으로 이어짐",
+   "sfx": "lamp_trio@15, ice_melt",
+   "labels": []
+  },
+  {
+   "cutId": "V14_C03",
+   "sceneId": "V14",
+   "startInScene": 285,
+   "frames": 150,
+   "stage": "아이스 M03",
+   "shot": "분필로 그린 3단 서랍장",
+   "beats": "0–70 AI가 서랍 세 개를 차례로 열지만 모두 Blank · 80–120 X가 빈 서랍에 분필로 첫 줄 · 120–150 얼음벽 열림",
+   "sfx": "drawer_empty ×3, chalk_write@80, wall_open@120",
+   "labels": []
+  },
+  {
+   "cutId": "V15_C01",
+   "sceneId": "V15",
+   "startInScene": 0,
+   "frames": 150,
+   "stage": "아이스 출구 → 공포 M04",
+   "shot": "옆모습 걷기, 멀리 보라 성당",
+   "beats": "X가 3색 조각 분필을 들고 걷는다",
+   "sfx": "hop, 먼 종",
+   "labels": []
+  },
+  {
+   "cutId": "V15_C02",
+   "sceneId": "V15",
+   "startInScene": 150,
+   "frames": 180,
+   "stage": "공포 M04 성당 내부",
+   "shot": "위로 훑는 칸",
+   "beats": "꼭대기 Podium과 기록판 · 멈춘 시계들은 역광 실루엣(바늘·숫자 보이지 않게) · 망토 실루엣",
+   "sfx": "clock_stop_tone, 낮은 종",
+   "labels": []
+  },
+  {
+   "cutId": "V15_C03",
+   "sceneId": "V15",
+   "startInScene": 330,
+   "frames": 120,
+   "stage": "공포 M04",
+   "shot": "기본 시점",
+   "beats": "움츠렸다 크게 튐",
+   "sfx": "hop",
+   "labels": []
+  },
+  {
+   "cutId": "V16_C01",
+   "sceneId": "V16",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "공포 M04",
+   "shot": "첫 상자 앞",
+   "beats": "멈춘 시계(퍼즐 초기 상태 그대로) · X가 태엽으로 다가감",
+   "sfx": "태엽 삐걱",
+   "labels": []
+  },
+  {
+   "cutId": "V17_C01",
+   "sceneId": "V17",
+   "startInScene": 0,
+   "frames": 165,
+   "stage": "공포 M04",
+   "shot": "빨간 버튼이 보이는 구도",
+   "beats": "30 빨간 버튼 솟음(게임 표시 0.0/3초 그대로) · 점선 다리는 점선 유지",
+   "sfx": "button_rise@30, clock_tick",
+   "labels": []
+  },
+  {
+   "cutId": "V17_C02",
+   "sceneId": "V17",
+   "startInScene": 165,
+   "frames": 150,
+   "stage": "시계판 → RingMap",
+   "shot": "고리 확대",
+   "beats": "0–40 시계판이 숫자·바늘 없는 네 칸 고리로 · 50, 70, 90 이름표 세 개 · 90–150 빛이 고리를 돌기 시작. 넷째 칸은 어둡고 이름표 없음",
+   "sfx": "ring_turn@90",
+   "labels": [
+    "질문",
+    "증명",
+    "현실과 잇기"
+   ]
+  },
+  {
+   "cutId": "V17_C03",
+   "sceneId": "V17",
+   "startInScene": 315,
+   "frames": 90,
+   "stage": "RingMap 앞",
+   "shot": "X와 넷째 칸",
+   "beats": "X 갸웃, 머리 위 ? · 마지막 1초 기본 시점",
+   "sfx": "icon_pop",
+   "labels": []
+  },
+  {
+   "cutId": "V18_C01",
+   "sceneId": "V18",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "공포 M04",
+   "shot": "둘째 상자 앞",
+   "beats": "선택하지 않은 초기 상태의 구슬들",
+   "sfx": "구슬 또르르",
+   "labels": []
+  },
+  {
+   "cutId": "V19_C01",
+   "sceneId": "V19",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "공포 M04",
+   "shot": "X 가까이",
+   "beats": "40 보라 빛이 분필 마지막 홈에. 4색 분필이 거의 완성",
+   "sfx": "piece_join@40",
+   "labels": []
+  },
+  {
+   "cutId": "V19_C02",
+   "sceneId": "V19",
+   "startInScene": 120,
+   "frames": 150,
+   "stage": "RingMap",
+   "shot": "고리 전체",
+   "beats": "증명 칸만 ProofBlock으로 빽빽 · 질문 칸과 현실 칸은 Blank로 희미 · 넷째 칸 어둠",
+   "sfx": "ai_hum(증명 칸에서만)",
+   "labels": []
+  },
+  {
+   "cutId": "V19_C03",
+   "sceneId": "V19",
+   "startInScene": 270,
+   "frames": 165,
+   "stage": "RingMap",
+   "shot": "빈 칸 쪽으로 다가감",
+   "beats": "20, 50 빈 칸에 작은 노란 X 자리 표시가 켜짐 · 70–130 X가 빈 칸에 분필로 첫 줄",
+   "sfx": "icon_pop ×2, chalk_write@70",
+   "labels": []
+  },
+  {
+   "cutId": "V19_C04",
+   "sceneId": "V19",
+   "startInScene": 435,
+   "frames": 135,
+   "stage": "공포 M04",
+   "shot": "위로 올라가는 카메라",
+   "beats": "4층 왼쪽 끝 상승 바람 · 5층 진자 2개 · 보스 게이트. 영상이 X를 올려 보내지 않는다",
+   "sfx": "wind_up",
+   "labels": []
+  },
+  {
+   "cutId": "V20_C01",
+   "sceneId": "V20",
+   "startInScene": 0,
+   "frames": 135,
+   "stage": "보스 M05",
+   "shot": "홀 전경. 닫힌 창문 5개, Podium과 기록판",
+   "beats": "0–50 파수꾼이 떠오름",
+   "sfx": "boss_rise",
+   "labels": []
+  },
+  {
+   "cutId": "V20_C02",
+   "sceneId": "V20",
+   "startInScene": 135,
+   "frames": 135,
+   "stage": "보스 M05",
+   "shot": "X의 칸(왼쪽에서 오른쪽을 봄)",
+   "beats": "X가 분필을 돋보기처럼 듦 · 뒤의 사람 손 증명 두루마리에 빨간 교정 표시 세 곳(빨강은 여기만)",
+   "sfx": "chalk_tap",
+   "labels": []
+  },
+  {
+   "cutId": "V20_C03",
+   "sceneId": "V20",
+   "startInScene": 270,
+   "frames": 105,
+   "stage": "보스 M05",
+   "shot": "파수꾼의 칸",
+   "beats": "0–30 빽빽한 파란 기호 두루마리를 내던져 화면을 가로질러 펼쳐짐",
+   "sfx": "scroll_throw@0",
+   "labels": []
+  },
+  {
+   "cutId": "V20_C04",
+   "sceneId": "V20",
+   "startInScene": 375,
+   "frames": 180,
+   "stage": "보스 M05",
+   "shot": "X의 칸, 옛 두루마리 확대",
+   "beats": "0–30 두루마리 펼침 · 40–100 세 낱말이 들리며 뒤의 구멍(Blank)이 드러남",
+   "sfx": "paper_swirl(작게)",
+   "labels": [
+    "자명하다",
+    "문득 떠올랐다",
+    "쉽게 보인다"
+   ]
+  },
+  {
+   "cutId": "V20_C05",
+   "sceneId": "V20",
+   "startInScene": 555,
+   "frames": 105,
+   "stage": "보스 M05",
+   "shot": "파수꾼의 칸",
+   "beats": "망토 펄럭, 기록판을 가리킴",
+   "sfx": "망토 바람",
+   "labels": []
+  },
+  {
+   "cutId": "V20_C06",
+   "sceneId": "V20",
+   "startInScene": 660,
+   "frames": 150,
+   "stage": "보스 M05",
+   "shot": "X의 칸, 뒤에 큰 지도",
+   "beats": "0–90 구역 열두 개가 네 색(분홍·청록·흰금·보라)으로 차례로 칠해짐",
+   "sfx": "map_color",
+   "labels": []
+  },
+  {
+   "cutId": "V20_C07",
+   "sceneId": "V20",
+   "startInScene": 810,
+   "frames": 105,
+   "stage": "보스 M05",
+   "shot": "파수꾼의 칸",
+   "beats": "게임과 같은 타원 보호막이 켜짐(기록판 조각은 그리지 않는다) · 촛불 흔들림",
+   "sfx": "shield_up",
+   "labels": []
+  },
+  {
+   "cutId": "V20_C08",
+   "sceneId": "V20",
+   "startInScene": 915,
+   "frames": 120,
+   "stage": "보스 M05",
+   "shot": "게임 보스전 시작 구도",
+   "beats": "30, 50 X 머리 위에 빛 두 개(● + ●). 영상이 승리를 만들지 않는다",
+   "sfx": "lights_charge",
+   "labels": []
+  },
+  {
+   "cutId": "V21_C01",
+   "sceneId": "V21",
+   "startInScene": 0,
+   "frames": 120,
+   "stage": "보스 M05",
+   "shot": "파수꾼 가까이",
+   "beats": "합친 빛이 감싸고 망토의 어둠이 걷힘",
+   "sfx": "cloak_clear",
+   "labels": []
+  },
+  {
+   "cutId": "V21_C02",
+   "sceneId": "V21",
+   "startInScene": 120,
+   "frames": 135,
+   "stage": "보스 M05",
+   "shot": "홀 전경",
+   "beats": "0–50 빛 입자가 X에게 스며듦 · 60 Podium 무너짐(SfxWord 탁!) · 60–110 넓은 길로 펼쳐짐 · 110 창문 5개 동시 개방",
+   "sfx": "podium_fall@60, windows_open@110",
+   "labels": []
+  },
+  {
+   "cutId": "V21_C03",
+   "sceneId": "V21",
+   "startInScene": 255,
+   "frames": 165,
+   "stage": "네 맵을 내려다본 전경",
+   "shot": "높은 시점",
+   "beats": "0–90 맵마다 그어 온 ChalkPath가 성당으로 모여 RingMap과 같은 둥근 트랙이 됨 · 90–165 Runner 4종과 AI가 함께 달림",
+   "sfx": "track_join@80",
+   "labels": []
+  },
+  {
+   "cutId": "V21_C04",
+   "sceneId": "V21",
+   "startInScene": 420,
+   "frames": 195,
+   "stage": "트랙의 넷째 구간",
+   "shot": "X와 허공의 분필 그림",
+   "beats": "15 넷째 칸 점등 · 40 이름표 처음 표시 · 60–150 X가 허공에 자라는 곡선, 화살표, 웃는 기호를 그림 · 120–195 화면 아래 관객의 빛이 하나둘",
+   "sfx": "glow_last@15, chalk_write@60, crowd_lights@120",
+   "labels": [
+    "풀어서 전하기"
+   ]
+  },
+  {
+   "cutId": "V21_C05",
+   "sceneId": "V21",
+   "startInScene": 615,
+   "frames": 180,
+   "stage": "트랙 → 세 맵",
+   "shot": "오른쪽에서 왼쪽으로 가는 파노라마",
+   "beats": "빛들이 트랙을 따라 퍼지고 갸루·무인도·아이스 배경이 차례로 밝아짐",
+   "sfx": "crowd_lights(번짐)",
+   "labels": []
+  },
+  {
+   "cutId": "V21_C06",
+   "sceneId": "V21",
+   "startInScene": 795,
+   "frames": 135,
+   "stage": "트랙 위",
+   "shot": "정면의 X",
+   "beats": "20 완성된 4색 분필이 바통처럼 빛남 · 40–80 X가 카메라 쪽으로 내밀어 분필이 화면 앞으로 커짐",
+   "sfx": "baton_shine@20",
+   "labels": []
+  },
+  {
+   "cutId": "V22_C01",
+   "sceneId": "V22",
+   "startInScene": 0,
+   "frames": 90,
+   "stage": "스도쿠 화면",
+   "shot": "격자",
+   "beats": "0–30 연습 격자 접힘 · 30–70 실전 격자 펼침",
+   "sfx": "ui_fold",
+   "labels": []
+  },
+  {
+   "cutId": "V23_C01",
+   "sceneId": "V23",
+   "startInScene": 0,
+   "frames": 90,
+   "stage": "전력망 화면",
+   "shot": "회로도",
+   "beats": "작은 연습 회로가 섬 전체 회로도로 넓어짐",
+   "sfx": "ui_fold",
+   "labels": []
+  },
+  {
+   "cutId": "V24_C01",
+   "sceneId": "V24",
+   "startInScene": 0,
+   "frames": 90,
+   "stage": "아카리 화면",
+   "shot": "격자",
+   "beats": "연습 칸이 꺼지고 진짜 조명 격자가 나타남",
+   "sfx": "ui_fold",
+   "labels": []
+  }
+ ]
+}
