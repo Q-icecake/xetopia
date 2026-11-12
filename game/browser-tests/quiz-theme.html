@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T14 퀴즈 맵 테마 · 독립 검수</title>
+<link rel="stylesheet" href="../minigames/choice.css">
+<style>html,body{margin:0;min-height:100%;background:#100f19;color:#fff;font-family:'Malgun Gothic',sans-serif}body{box-sizing:border-box;padding:12px}nav{display:flex;flex-wrap:wrap;gap:8px}nav a,nav button{color:inherit;background:#302c40;border:1px solid #9188a7;border-radius:6px;padding:8px;font:inherit}output{display:block;white-space:pre-wrap;margin-top:12px}</style>
+<nav aria-label="독립 검수 퀴즈"><a href="?quiz=gyaru">갸루</a><a href="?quiz=island">무인도</a><a href="?quiz=ice">아이스</a><a href="?quiz=horror-clock">공포 시계</a><a href="?quiz=horror-marbles">공포 빛</a><button id="resume">닫은 퀴즈 재개</button></nav>
+<main id="host"></main><output id="result"></output>
+<script type="module">
+import {mountChoice,GYARU_RIDDLE} from '../minigames/choice.mjs';
+import {TERRACE_QUESTIONS} from '../minigames/terrace-questions.mjs';
+import {HORROR_QUESTIONS} from '../minigames/horror-questions.mjs';
+const cases={gyaru:['gyaru',GYARU_RIDDLE],island:['island',TERRACE_QUESTIONS.island],ice:['ice',TERRACE_QUESTIONS.ice],'horror-clock':['horror',HORROR_QUESTIONS.first],'horror-marbles':['horror',HORROR_QUESTIONS.second]};
+const key=new URLSearchParams(location.search).get('quiz')||'gyaru';
+const [stageId,puzzle]=cases[key]||cases.gyaru;
+let mounted,snapshot;const results=[];
+function open(){mounted?.destroy();mounted=mountChoice(document.querySelector('#host'),{puzzle,snapshot,stageId,slotId:key,attemptId:'t14-preview'},(result,saved)=>{snapshot=saved;results.push({result,snapshot:saved});document.querySelector('#result').textContent=JSON.stringify(results,null,2);mounted.destroy();});}
+document.querySelector('#resume').addEventListener('click',open);
+window.quizTheme={key,puzzle,results,getSnapshot:()=>mounted.getSnapshot(),getSaved:()=>snapshot,resume:open};
+open();
+</script></html>

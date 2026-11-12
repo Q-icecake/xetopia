@@ -1,0 +1,21 @@
+XETOPIA 전력망 독립 가이드 · 확정본 grid-round-4 · 2026-11-12 사용자 확정("확정, 원본 반영")
+
+실행: builds/grid-round-4/run-latest.html (?mode=beginner|practice|challenge)
+소스: work/grid-round-4/   검사: work/grid-round-4/tests/course.test.mjs, builds/grid-round-4/SELF_TEST.html
+인수 원본(source/, data/, tools/, tests/, 루트 문서, round-4~9)은 수정하지 않음. MANIFEST 503개 해시 일치.
+
+흐름
+1. 소개(클릭 체크포인트): 전력망 = 모든 시설에 불을, 예산 안에서 → 발전소를 눌러 전기가 전선 따라 흐르는 것 보기
+   → 공사비를 눌러 전선 값이 하나씩 더해지는 것 보기(공사비 = 전선 값의 합).
+2. 규칙 3개: 연결 / 공사비(직접 7 vs 거쳐 가면 2+3) / 돌아가는 길(고리에서 비싼 전선 빼기)
+3. 연습(예산 12) → 실전(예산 18, 정답·위치·자동 완성 없음, 요청형 도움만)
+화면 원칙(글 줄이기): 지시 한 줄 · 반응은 말풍선(행동했을 때만) · 맨 위 "★ 실전 혼자 완성" + 진행 점 6개 + 단계 이름
+· 계기판은 아이콘(전구·공사비, 이름은 첫 규칙 화면에서만) · 무인도 유적 배경(XETOPIA_MAP_ASSETS) · 양쪽 끝이 켜진 전선만 금색.
+
+검사 (이 PC, Windows 11, Node 26.12.1, 기존 Playwright 캐시, 설치된 Edge headless, 설치 없음)
+core 7/0 · 데이터 검산 통과(최소 비용 12/18, 최적해 각 1개) · course 2,481 통과/0 실패(1280×800·960×600·390×844·320×568, 144 화면) · SELF_TEST 240/0
+· check_package 1,071/0 · 외부 요청 0 · 스크립트 오류 0. 결과: test-results/port-akari-grid-fix-20261112-233728/
+반영 중 발견·수정: 화면 보임 신호가 한꺼번에 오면 소개 애니메이션이 멈출 수 있던 결함(가장 최신 신호 사용 + 실제 위치 재확인).
+
+작업 기록: 작업 사본 C:\Users\q_ice\Desktop\XETOPIA_GUIDE_CODEX_WORKSPACE (git 28303e4, 태그 akari-r5-grid-r4-confirmed), Codex 보고서 docs/codex/101~113.
+미검증: 실제 학생 이해도·소요 시간·애니메이션 속도의 적정성, 화면 읽기 도구, 실제 터치 기기, 다른 브라우저/OS/PC.

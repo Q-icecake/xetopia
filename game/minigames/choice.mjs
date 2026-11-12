@@ -9,6 +9,12 @@ export function validateChoiceResult(puzzle,context,result){return !!result&&res
   ['stageId','slotId','attemptId'].every(k=>result[k]===context[k])&&['solved','cancelled'].includes(result.outcome)&&
   (result.outcome!=='solved'||evaluateChoice(puzzle,result.answerEvidence?.choice).solved);}
 
+export function choiceLocation(puzzle){
+  const parts=(puzzle.location??'갸루 · 첫 번째 상자').split(' · ');
+  if(puzzle.title.includes(parts.at(-1)))parts.pop();
+  return [...parts,puzzle.title].join(' · ');
+}
+
 export function mountChoice(container,{puzzle,snapshot,stageId,slotId,attemptId},onComplete){
   const toy=restoreToy(snapshot?.puzzleId===puzzle.puzzleId?snapshot.toy:null);
   let choice=null,submitted=false,hint=false,disposed=false,ended=false,timer=null,activeMs=0,baseMs=0,started=null,hintsUsed=0;
@@ -17,7 +23,7 @@ export function mountChoice(container,{puzzle,snapshot,stageId,slotId,attemptId}
     submitted=snapshot.submitted===true&&evaluateChoice(puzzle,choice).solved;
     hint=snapshot.hint===true;baseMs=Number.isFinite(snapshot.activeMs)&&snapshot.activeMs>=0?snapshot.activeMs:0;
   }
-  const dialog=document.createElement('dialog');dialog.className='story-quiz';dialog.dataset.toyKind=toyKind(puzzle);dialog.setAttribute('aria-labelledby','choice-title');
+  const dialog=document.createElement('dialog');dialog.className='story-quiz';dialog.dataset.stage=stageId;dialog.dataset.toyKind=toyKind(puzzle);dialog.setAttribute('aria-labelledby','choice-title');
   const abort=new AbortController();
   const sync=()=>{if(started!==null){const now=performance.now();activeMs+=Math.max(0,now-started);started=now;}};
   const setActive=()=>{sync();started=!document.hidden&&document.hasFocus()&&!ended&&!submitted&&!disposed?performance.now():null;};
@@ -31,7 +37,7 @@ export function mountChoice(container,{puzzle,snapshot,stageId,slotId,attemptId}
   let message='';
   const render=()=>{
     const focused=dialog.querySelector(':focus')?.getAttribute('data-focus');
-    dialog.innerHTML=`<header><div><small>${puzzle.location??'갸루 · 첫 번째 상자'}</small><h2 id="choice-title" tabindex="-1">${puzzle.title}</h2></div><button type="button" data-choice-act="close" data-focus="close" aria-label="닫기">닫기 ×</button></header><div class="choice-layout"><section class="choice-toy">${renderToy(puzzle,toy,choice,submitted)}</section><form><p class="choice-question">${puzzle.question}</p><div class="choice-options">${puzzle.options.map(o=>`<label class="${submitted&&choice===o.id?'correct':''}"><input type="radio" name="riddle" value="${o.id}" data-focus="${o.id}" ${choice===o.id?'checked':''} ${submitted?'disabled':''}><span>${o.label}</span></label>`).join('')}</div><p role="status">${submitted?puzzle.explanation:message||'장치를 만져 보고, 답을 골라 확인해 봐.'}</p>${hint&&!submitted?`<p class="choice-hint">${puzzle.hint}</p>`:''}<footer><button type="button" data-choice-act="hint" data-focus="hint" ${submitted?'disabled':''}>힌트</button><button type="submit" data-focus="submit" ${submitted?'disabled':''}>정답 확인</button></footer></form></div>`;
+    dialog.innerHTML=`<header class="choice-header"><h2 class="choice-location" id="choice-title" tabindex="-1">${choiceLocation(puzzle)}</h2><button type="button" data-choice-act="close" data-focus="close" aria-label="닫기">닫기 ×</button></header><div class="choice-content"><p class="choice-question" id="choice-question">${puzzle.question}</p><div class="choice-layout"><section class="choice-toy">${renderToy(puzzle,toy,choice,submitted)}</section><form aria-labelledby="choice-question"><div class="choice-options">${puzzle.options.map(o=>`<label class="${submitted&&choice===o.id?'correct':''}"><input type="radio" name="riddle" value="${o.id}" data-focus="${o.id}" ${choice===o.id?'checked':''} ${submitted?'disabled':''}><span>${o.label}</span></label>`).join('')}</div><div class="choice-feedback"><p class="choice-bubble" role="status">${submitted?puzzle.explanation:message}</p>${hint&&!submitted?`<p class="choice-bubble choice-hint">${puzzle.hint}</p>`:''}</div><footer><button type="button" data-choice-act="hint" data-focus="hint" ${submitted?'disabled':''}>힌트</button><button type="submit" data-focus="submit" ${submitted?'disabled':''}>정답 확인</button></footer></form></div></div>`;
     if(focused)dialog.querySelector(`[data-focus="${focused}"]`)?.focus({preventScroll:true});
     if(submitted&&timer===null)timer=setTimeout(end,700);
   };

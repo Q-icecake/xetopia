@@ -1,0 +1,10 @@
+dialog.xeto-guide-dialog{box-sizing:border-box;width:min(1280px,100vw);height:100dvh;max-width:100vw;max-height:100dvh;margin:auto;padding:0;border:0;border-radius:0;background:#241c2b;color:#fff;font:16px/1.4 'Malgun Gothic',sans-serif;overflow:hidden}
+dialog.xeto-guide-dialog[open]{display:grid;grid-template-rows:44px minmax(0,1fr)}
+dialog.xeto-guide-dialog::backdrop{background:#100b19db}
+.xeto-guide-bar{display:flex;align-items:center;gap:8px;padding:4px 8px;min-width:0;background:#241c2b}
+.xeto-guide-bar>span{margin-right:auto;font-size:14px;white-space:nowrap}
+.xeto-guide-bar>button{font:inherit;font-size:14px;min-height:34px;padding:4px 12px;border:1px solid #d8bedb;border-radius:8px;color:#fff;background:#513a58;cursor:pointer}
+.xeto-guide-bar>button:focus-visible{outline:3px solid #ffe3a1;outline-offset:1px}
+.xeto-guide-bar>[hidden]{display:none}
+.xeto-guide-frame{display:block;box-sizing:border-box;width:100%;height:100%;min-height:0;border:0;background:#241c2b}
+body:has(dialog.xeto-guide-dialog[open]){overflow:hidden}

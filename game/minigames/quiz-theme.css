@@ -1,0 +1,152 @@
+/* T14: map tokens from the approved gyaru/ice/island guides; horror from T14.
+   All overrides are scoped to mountChoice's stage, including shared toy styles. */
+dialog.story-quiz[data-stage] {
+  --quiz-base:#29172f; --quiz-panel:#342039e8; --quiz-line:#d2abc8;
+  --quiz-ink:#fff0fa; --quiz-accent:#f6b5e4; --quiz-accent-ink:#4e2c54;
+  --quiz-light:#f4e6f1; --quiz-dark:#53305e; --quiz-primary:#ffe7f5;
+  --quiz-bubble:#ffe7f5; --quiz-shadow:#180c22; --quiz-ok:#62e3a7;
+  --quiz-backdrop:url('./assets/quiz/gyaru-backdrop.webp');
+  --toy-accent:var(--quiz-dark); --toy-pale:var(--quiz-light);
+  box-sizing:border-box; width:min(1180px,calc(100vw - 24px));
+  height:min(760px,calc(100dvh - 24px)); min-height:0;
+  max-width:calc(100vw - 24px); max-height:calc(100dvh - 24px);
+  margin:auto; padding:34px clamp(24px,5vw,64px) 30px;
+  border:2px solid var(--quiz-line); border-radius:18px;
+  background:linear-gradient(#0002,#0002),var(--quiz-backdrop) center/cover no-repeat,var(--quiz-base);
+  color:var(--quiz-ink); font:16px/1.5 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;
+  color-scheme:dark; overflow:auto; overscroll-behavior:contain;
+  box-shadow:inset 0 0 0 4px #ffffff18,0 18px 80px #140d2880;
+}
+dialog.story-quiz[data-stage=island] {
+  --quiz-base:#1d4a3f; --quiz-panel:#0b2a24e6; --quiz-line:#c9b47e;
+  --quiz-ink:#fbfaf2; --quiz-accent:#ffd66b; --quiz-accent-ink:#2a1a00;
+  --quiz-light:#f7f2e2; --quiz-dark:#173a31; --quiz-primary:#fff1bf;
+  --quiz-bubble:#fff7d6; --quiz-shadow:#01100c;
+  --quiz-backdrop:url('./assets/quiz/island-backdrop.webp');
+}
+dialog.story-quiz[data-stage=ice] {
+  --quiz-base:#163c78; --quiz-panel:#0c1f44e6; --quiz-line:#6f9fd6;
+  --quiz-ink:#f4f9fe; --quiz-accent:#ffd66b; --quiz-accent-ink:#2a1a00;
+  --quiz-light:#dde9f5; --quiz-dark:#17305a; --quiz-primary:#fff1bf;
+  --quiz-bubble:#fff7d6; --quiz-shadow:#04102a;
+  --quiz-backdrop:url('./assets/quiz/ice-backdrop.webp');
+}
+dialog.story-quiz[data-stage=horror] {
+  --quiz-base:#1e1030; --quiz-panel:#2a1640e6; --quiz-line:#b48ad8;
+  --quiz-ink:#f6ecff; --quiz-accent:#ffb45c; --quiz-accent-ink:#1e1030;
+  --quiz-light:#f6ecff; --quiz-dark:#2a1640; --quiz-primary:#ffb45c;
+  --quiz-bubble:#f6ecff; --quiz-shadow:#1e1030;
+  --quiz-backdrop:url('./assets/quiz/horror-backdrop.webp');
+}
+dialog.story-quiz[data-stage] *,dialog.story-quiz[data-stage] *::before,dialog.story-quiz[data-stage] *::after { box-sizing:border-box; }
+dialog.story-quiz[data-stage] .choice-header { align-items:start; gap:12px; }
+dialog.story-quiz[data-stage] .choice-location {
+  margin:0; padding:9px 15px; border:1px solid var(--quiz-line); border-radius:999px;
+  background:var(--quiz-panel); color:var(--quiz-ink); font-size:14px; font-weight:600;
+  line-height:1.5; word-break:keep-all;
+}
+dialog.story-quiz[data-stage] button {
+  padding:9px 18px; min-height:44px; font:600 16px/1.4 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;
+  border:1px solid var(--quiz-line); border-radius:9px; background:var(--quiz-panel);
+  color:var(--quiz-ink); cursor:pointer; touch-action:manipulation;
+}
+dialog.story-quiz[data-stage] [data-choice-act=close] { flex:none; white-space:nowrap; }
+dialog.story-quiz[data-stage] button:disabled { cursor:default; }
+dialog.story-quiz[data-stage] button:focus-visible,dialog.story-quiz[data-stage] .choice-options label:has(:focus-visible) {
+  outline:3px solid var(--quiz-accent); outline-offset:4px; box-shadow:0 0 0 2px var(--quiz-dark);
+}
+dialog.story-quiz[data-stage] .choice-question {
+  margin:22px 0; padding:12px 18px; background:var(--quiz-panel); border-radius:12px;
+  color:#fff; text-shadow:0 2px 6px var(--quiz-shadow); text-align:center;
+  font-size:28px; font-weight:600; line-height:1.45; word-break:keep-all;
+}
+dialog.story-quiz[data-stage] .choice-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:26px; align-items:start; margin:0; }
+dialog.story-quiz[data-stage] .choice-layout > * { min-width:0; }
+dialog.story-quiz[data-stage] .choice-toy {
+  padding:18px; min-height:320px; background:var(--quiz-light); color:var(--quiz-dark);
+  border:4px solid var(--quiz-line); border-radius:18px;
+  box-shadow:0 0 0 3px var(--quiz-panel),0 8px 20px #0006; overflow:visible;
+  font-size:15px; color-scheme:light;
+}
+dialog.story-quiz[data-stage] .choice-toy h3 { font-size:17px; line-height:1.5; word-break:keep-all; }
+dialog.story-quiz[data-stage] .choice-toy p,dialog.story-quiz[data-stage] .choice-toy small,
+dialog.story-quiz[data-stage] .toy-step-dots i,dialog.story-quiz[data-stage] .thermo-zero { font-size:15px!important; color:var(--quiz-dark); }
+dialog.story-quiz[data-stage] .choice-toy button { background:#fff!important; color:var(--quiz-dark)!important; border-color:var(--quiz-dark)!important; }
+dialog.story-quiz[data-stage] .toy-controls { gap:8px; flex-wrap:wrap; }
+dialog.story-quiz[data-stage] .scale-beam > i { color:var(--quiz-dark); }
+dialog.story-quiz[data-stage] .toy-controls button { padding:8px 10px; }
+dialog.story-quiz[data-stage] .toy-ledger > button { margin:4px 3px 0 0; padding:8px 10px; }
+dialog.story-quiz[data-stage] .toy-step-dots { flex-wrap:wrap; }
+dialog.story-quiz[data-stage] .toy-temperature,dialog.story-quiz[data-stage] .toy-clock-layout { gap:18px; }
+dialog.story-quiz[data-stage] .king-sound { color:var(--quiz-dark); }
+dialog.story-quiz[data-stage] .choice-toy .king-toy { background:transparent!important; }
+dialog.story-quiz[data-stage] .thermometer b,dialog.story-quiz[data-stage] .thermo-zero { background:#eef9ff; color:#193a4f; }
+dialog.story-quiz[data-stage] .marble-tray { gap:8px; }
+dialog.story-quiz[data-stage] .marble { flex:0 1 51px; width:51px; height:auto; aspect-ratio:1; min-width:0; padding:0; position:relative; border-radius:50%; }
+dialog.story-quiz[data-stage] .marble.red { background:radial-gradient(circle at 30% 25%,#ffa59d,#cb5559)!important; }
+dialog.story-quiz[data-stage] .marble.blue { background:radial-gradient(circle at 30% 25%,#acf3ff,#2e7db6)!important; }
+/* The check has its own solid backing, so it is legible over both marble gradients. */
+dialog.story-quiz[data-stage] .marble.counted { color:#fff!important; background:var(--quiz-dark)!important; border-color:var(--quiz-accent)!important; }
+dialog.story-quiz[data-stage] .choice-options { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+dialog.story-quiz[data-stage] .choice-options label {
+  min-height:76px; padding:14px 12px; gap:10px; border:2px solid var(--quiz-line);
+  border-radius:12px; background:var(--quiz-panel); color:var(--quiz-ink);
+  font-size:20px; line-height:1.45; font-weight:600; word-break:keep-all;
+  box-shadow:0 4px 12px #0003;
+}
+dialog.story-quiz[data-stage] .choice-options input { flex:none; margin:0; width:18px; height:18px; accent-color:var(--quiz-dark); }
+dialog.story-quiz[data-stage] .choice-options label:has(:checked) { background:var(--quiz-accent); color:var(--quiz-accent-ink); border-color:var(--quiz-ink); box-shadow:0 0 0 2px var(--quiz-accent); color-scheme:light; }
+dialog.story-quiz[data-stage] .choice-options label.correct { background:var(--quiz-ok); color:#06301f; border-color:#c9f5df; box-shadow:0 0 0 2px var(--quiz-ok); }
+dialog.story-quiz[data-stage] .choice-feedback { display:grid; gap:12px; }
+dialog.story-quiz[data-stage] .choice-feedback:has(.choice-bubble:not(:empty)) { margin-top:16px; }
+dialog.story-quiz[data-stage] .choice-bubble {
+  position:relative; margin:0; padding:12px 16px; min-height:0; border-radius:12px;
+  background:var(--quiz-bubble); color:var(--quiz-accent-ink); font-size:16px;
+  font-weight:600; line-height:1.65; word-break:keep-all; box-shadow:0 4px 12px #0006;
+  animation:quiz-bubble-in .18s ease-out;
+}
+dialog.story-quiz[data-stage] .choice-bubble:empty { display:none; }
+dialog.story-quiz[data-stage] .choice-bubble::before { content:''; position:absolute; left:24px; top:-7px; border:7px solid transparent; border-top:0; border-bottom-color:var(--quiz-bubble); }
+dialog.story-quiz[data-stage] footer { display:flex; gap:12px; margin-top:18px; justify-content:space-between; }
+dialog.story-quiz[data-stage] button[type=submit] { min-height:52px; padding:10px 24px; background:var(--quiz-primary); color:var(--quiz-accent-ink); border:2px solid var(--quiz-ink); box-shadow:0 0 0 4px #ffffff22,0 0 20px #0002; }
+@keyframes quiz-bubble-in { from { opacity:0; transform:translateY(4px); } to { opacity:1; transform:none; } }
+@media (min-width:651px) {
+  dialog.story-quiz[data-stage][open] { display:flex; flex-direction:column; }
+  dialog.story-quiz[data-stage] .choice-header { flex:none; position:sticky; top:0; z-index:2; }
+  dialog.story-quiz[data-stage] .choice-content { display:flow-root; flex:none; margin-block:auto; }
+}
+@media (min-width:651px) and (max-width:1050px) {
+  dialog.story-quiz[data-stage] { padding:22px 30px; }
+  dialog.story-quiz[data-stage] .choice-question { font-size:26px; margin:16px 0; }
+  dialog.story-quiz[data-stage] .choice-layout { gap:20px; }
+  dialog.story-quiz[data-stage] .toy-clock-layout { flex-direction:column; min-height:0; }
+  dialog.story-quiz[data-stage] .toy-clock { width:160px; height:160px; flex-basis:160px; }
+}
+@media (max-width:650px) {
+  dialog.story-quiz[data-stage] { padding:16px 12px 24px; border-radius:14px; background-position:center,center top; background-attachment:local; }
+  dialog.story-quiz[data-stage] .choice-header { gap:8px; }
+  dialog.story-quiz[data-stage] .choice-location { border-radius:12px; padding:7px 9px; font-size:14px; }
+  dialog.story-quiz[data-stage] [data-choice-act=close] { padding:8px 10px; }
+  dialog.story-quiz[data-stage] .choice-question { font-size:20px; margin:16px 0; padding:12px; }
+  dialog.story-quiz[data-stage] .choice-layout { grid-template-columns:minmax(0,1fr); gap:20px; }
+  dialog.story-quiz[data-stage] .choice-toy { min-height:0; padding:14px; }
+  dialog.story-quiz[data-stage] .king-toy { width:120px; height:120px!important; transform-origin:50% 65%; }
+  dialog.story-quiz[data-stage] .king-toy span { font-size:70px; }
+  dialog.story-quiz[data-stage] .choice-options { gap:10px; }
+  dialog.story-quiz[data-stage] .choice-options label { min-height:68px; font-size:17px; padding:12px 9px; gap:7px; }
+  dialog.story-quiz[data-stage] .choice-options input { width:16px; height:16px; }
+  dialog.story-quiz[data-stage] .toy-clock-layout { flex-direction:column; min-height:0; }
+  dialog.story-quiz[data-stage] .toy-temperature { gap:12px; }
+  dialog.story-quiz[data-stage] .thermometer { width:58px; flex-basis:58px; }
+  dialog.story-quiz[data-stage] .toy-step-dots i { width:30px; }
+  dialog.story-quiz[data-stage] .marble-tray { gap:6px; }
+  dialog.story-quiz[data-stage] .scale-second { font-size:18px; padding:10px 6px; }
+  dialog.story-quiz[data-stage] .fraction { gap:12px; font-size:38px; }
+  dialog.story-quiz[data-stage] footer { gap:10px; }
+  dialog.story-quiz[data-stage] button[type=submit] { padding:10px 18px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  dialog.story-quiz[data-stage] *,dialog.story-quiz[data-stage] *::before,dialog.story-quiz[data-stage] *::after { animation:none!important; transition:none!important; }
+}
+[data-motion=off] dialog.story-quiz[data-stage] *,[data-motion=off] dialog.story-quiz[data-stage] *::before,[data-motion=off] dialog.story-quiz[data-stage] *::after,
+dialog.story-quiz[data-stage][data-motion=off] *,dialog.story-quiz[data-stage][data-motion=off] *::before,dialog.story-quiz[data-stage][data-motion=off] *::after { animation:none!important; transition:none!important; }

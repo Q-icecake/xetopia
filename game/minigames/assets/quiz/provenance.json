@@ -1,0 +1,56 @@
+{
+  "method": "Chromium Canvas2D resize + image/webp quality 0.73",
+  "channel": "msedge",
+  "browser": "157.0.4341.46",
+  "script": "game/browser-tests/quiz-theme-assets.mjs",
+  "assets": [
+    {
+      "stage": "gyaru",
+      "source": "game/art/generated/gyaru-background-v1.png",
+      "sourceSha256": "9fd11b51e2ef7016a867d9f009b0207cf96ac80a62378932f33048bc90591a0a",
+      "destination": "game/minigames/assets/quiz/gyaru-backdrop.webp",
+      "sha256": "e8b026b1a972f8f92dace5748b227a77608b834f86609c27f50af8f00149a290",
+      "bytes": 155328,
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "width": 1280,
+      "height": 801
+    },
+    {
+      "stage": "island",
+      "source": "game/art/generated/island-background-v1.png",
+      "sourceSha256": "c6103064d8c1082563517b40dc283687078ee6e587f182c55a8ed886dcadf404",
+      "destination": "game/minigames/assets/quiz/island-backdrop.webp",
+      "sha256": "adbd3d89e8356da5db10cbb514a33a3258f5e28bb7c6c83c77b182fa411bc48d",
+      "bytes": 134142,
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "width": 1280,
+      "height": 801
+    },
+    {
+      "stage": "ice",
+      "source": "game/art/generated/ice-background-v1.png",
+      "sourceSha256": "17b43e1c2a7a69b1a741fadfc2742d3829b43934dda0de0070d9d132e185296d",
+      "destination": "game/minigames/assets/quiz/ice-backdrop.webp",
+      "sha256": "435415543ed78968675a7234c9c90f208dc37a7920dc56b724dd23a6625c12d8",
+      "bytes": 100728,
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "width": 1280,
+      "height": 801
+    },
+    {
+      "stage": "horror",
+      "source": "game/art/generated/horror-background-v2.png",
+      "sourceSha256": "6d441715be165d192431b57ac0a2251cc288335d1bbb627df6d57b536aac7ccb",
+      "destination": "game/minigames/assets/quiz/horror-backdrop.webp",
+      "sha256": "9e1e9f9469fd83a6b8528651fa1168b59b4afa2901aeaf96c94a6d3637e31318",
+      "bytes": 82560,
+      "sourceWidth": 1585,
+      "sourceHeight": 992,
+      "width": 1280,
+      "height": 801
+    }
+  ]
+}

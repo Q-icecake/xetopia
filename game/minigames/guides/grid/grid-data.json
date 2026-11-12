@@ -1,0 +1,242 @@
+{
+  "practice": {
+    "puzzleId": "grid_main_v1",
+    "allNodesRequired": true,
+    "nodes": [
+      {
+        "id": "P",
+        "row": 0,
+        "col": 0,
+        "label": "발전소"
+      },
+      {
+        "id": "A",
+        "row": 0,
+        "col": 4,
+        "label": "대피소"
+      },
+      {
+        "id": "B",
+        "row": 2,
+        "col": 0,
+        "label": "응급실"
+      },
+      {
+        "id": "C",
+        "row": 2,
+        "col": 4,
+        "label": "통신소"
+      },
+      {
+        "id": "D",
+        "row": 4,
+        "col": 0,
+        "label": "급수시설"
+      },
+      {
+        "id": "E",
+        "row": 4,
+        "col": 4,
+        "label": "제어실"
+      }
+    ],
+    "edges": [
+      {
+        "id": "PA",
+        "a": "P",
+        "b": "A",
+        "cost": 3
+      },
+      {
+        "id": "PB",
+        "a": "P",
+        "b": "B",
+        "cost": 7
+      },
+      {
+        "id": "AB",
+        "a": "A",
+        "b": "B",
+        "cost": 5
+      },
+      {
+        "id": "AC",
+        "a": "A",
+        "b": "C",
+        "cost": 2
+      },
+      {
+        "id": "BC",
+        "a": "B",
+        "b": "C",
+        "cost": 6
+      },
+      {
+        "id": "BD",
+        "a": "B",
+        "b": "D",
+        "cost": 4
+      },
+      {
+        "id": "CD",
+        "a": "C",
+        "b": "D",
+        "cost": 1
+      },
+      {
+        "id": "CE",
+        "a": "C",
+        "b": "E",
+        "cost": 8
+      },
+      {
+        "id": "DE",
+        "a": "D",
+        "b": "E",
+        "cost": 2
+      }
+    ],
+    "budget": 12,
+    "minimumCost": 12,
+    "oneOptimalAnswer": [
+      "PA",
+      "AC",
+      "BD",
+      "CD",
+      "DE"
+    ],
+    "optimalSolutionCount": 1,
+    "source": "reference/submitted/XETOPIA_전력망.html",
+    "sourceSHA256": "fda289c48a82067063409999b9e33c8ecd8b8beb5c586837b53e3930603782e8",
+    "gameSource": "work/grid-round-4/reference-data/power-grid.json",
+    "gameSourceSHA256": "cd723bff7be00458e16e8ad3eb534ad6476cfdb3f573916b99c79f32e28ea210"
+  },
+  "challenge": {
+    "puzzleId": "grid_challenge_v1",
+    "provenance": "CP14 provisional original arrangement using the submitted connectivity and shared-cost rules. Not team-final content.",
+    "allNodesRequired": true,
+    "budget": 18,
+    "nodes": [
+      {
+        "id": "P",
+        "row": 0,
+        "col": 0,
+        "label": "발전소"
+      },
+      {
+        "id": "A",
+        "row": 0,
+        "col": 2,
+        "label": "대피소"
+      },
+      {
+        "id": "B",
+        "row": 0,
+        "col": 4,
+        "label": "응급실"
+      },
+      {
+        "id": "C",
+        "row": 2,
+        "col": 0,
+        "label": "통신소"
+      },
+      {
+        "id": "D",
+        "row": 2,
+        "col": 2,
+        "label": "급수시설"
+      },
+      {
+        "id": "E",
+        "row": 2,
+        "col": 4,
+        "label": "제어실"
+      },
+      {
+        "id": "F",
+        "row": 4,
+        "col": 2,
+        "label": "관측소"
+      }
+    ],
+    "edges": [
+      {
+        "id": "PA",
+        "a": "P",
+        "b": "A",
+        "cost": 3
+      },
+      {
+        "id": "AB",
+        "a": "A",
+        "b": "B",
+        "cost": 5
+      },
+      {
+        "id": "PC",
+        "a": "P",
+        "b": "C",
+        "cost": 6
+      },
+      {
+        "id": "AD",
+        "a": "A",
+        "b": "D",
+        "cost": 2
+      },
+      {
+        "id": "BE",
+        "a": "B",
+        "b": "E",
+        "cost": 4
+      },
+      {
+        "id": "CD",
+        "a": "C",
+        "b": "D",
+        "cost": 4
+      },
+      {
+        "id": "DE",
+        "a": "D",
+        "b": "E",
+        "cost": 3
+      },
+      {
+        "id": "CF",
+        "a": "C",
+        "b": "F",
+        "cost": 7
+      },
+      {
+        "id": "DF",
+        "a": "D",
+        "b": "F",
+        "cost": 2
+      },
+      {
+        "id": "EF",
+        "a": "E",
+        "b": "F",
+        "cost": 5
+      },
+      {
+        "id": "PD",
+        "a": "P",
+        "b": "D",
+        "cost": 8
+      },
+      {
+        "id": "AE",
+        "a": "A",
+        "b": "E",
+        "cost": 8
+      }
+    ],
+    "source": "reference/submitted/XETOPIA_전력망.html",
+    "sourceSHA256": "fda289c48a82067063409999b9e33c8ecd8b8beb5c586837b53e3930603782e8",
+    "gameSource": "work/grid-round-4/reference-data/power-grid-challenge.json",
+    "gameSourceSHA256": "a62c863407de345a8f02de41a858d3a4a272aec27c8ff1c9df803e868e2d7058"
+  }
+}

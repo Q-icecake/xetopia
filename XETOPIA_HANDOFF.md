@@ -1,18 +1,20 @@
-# XETOPIA 인수인계 — CP15-r1
+# XETOPIA 인수인계 — CP16-r2
 
-2026-11-09. **최신 실행본은 cp15-r1**이다. 말랑형 X, 스도쿠의 필수 원리 체험, 스도쿠·전력망·아카리의 연습→새 실전, 전체 경로 검사까지 마쳤다. [검증 보고](docs/CP15_VERIFICATION.md)와 실제 JSON/화면이 이 문서의 근거다. 이전 인수인계는 [archive](docs/archive/XETOPIA_HANDOFF_PRE_CP15.md)에 보존했다. 현재 폴더는 Git 저장소가 아니며 원격 저장소·외부 배포는 없다.
+2026-11-13. **최신 실행본은 cp16-r2**다. 가이드의 페이지 틀을 단독본과 일치시키고 퀴즈 장치 애니메이션·위치 칩·넓은 화면 배치를 수정했다. [CP16 검증 보고](docs/CP16_VERIFICATION.md)와 [T15 구현 보고](docs/specs/T15_GUIDE_FRAME_QUIZ_POLISH.report.md)가 최신 근거다. cp16-r1과 이전 고정본·원본·승인 이야기는 보존했다. 최초 기준 커밋은 공통 규칙에 기록돼 있으며 이번 stage·commit·push는 없다.
+
+CP16의 세 퍼즐은 소개 → 규칙 → 연습 → 실전 → 결과를 확정 빌드 그대로 실행한다. 스도쿠 해제 문제는 공개 3칸의 “가려진 4 + 가려진 9”이며 독립 계산 답은 3이다. 전력망·아카리 판은 CP15의 연습/실전 데이터와 같다. 결과 화면은 자동 종료하지 않고 검증 후 상단의 장치로 돌아가기 또는 닫기로 solved를 한 번 전달한다. 아래 CP15의 학습·검사 이력은 역사 기록이며 현재 연결은 이 문단과 §5의 CP16 계약을 따른다.
 
 ## 1. 다른 컴퓨터에서 실행
 
 1. OneDrive 동기화 후 이 폴더를 **항상 이 장치에 유지**로 내려받는다. 온라인 전용 파일의 다운로드까지 끝나야 한다.
-2. Node.js를 설치한다. 이번 검수는 Windows / Node26.12.1 / npm11.20.0 / Chrome에서 했다. 다른 버전·OS에서 직접 실행하지 않았다.
+2. Node.js를 설치한다. 최신 검수는 Windows / Node26.12.1 / 기존 Playwright / Edge(msedge)에서 했다. 다른 버전·OS에서 직접 실행하지 않았다.
 3. 루트의 **START_XETOPIA.cmd**를 더블클릭한다. 또는 이 폴더를 터미널의 현재 위치로 열고 실행한다.
 
 ~~~powershell
 node .\game\server.mjs
 ~~~
 
-4. [최신 전체 한 판](http://127.0.0.1:5173/checkpoints/cp15-r1/)을 연다. 터미널은 열어 두고, 종료는 Ctrl+C다. **고정본 실행에는 npm 설치·빌드·Python·이미지 생성 도구가 필요 없다.**
+4. [최신 전체 한 판](http://127.0.0.1:5173/checkpoints/cp16-r2/)을 연다. 터미널은 열어 두고, 종료는 Ctrl+C다. **고정본 실행에는 npm 설치·빌드·Python·이미지 생성 도구가 필요 없다.**
 
 HTML을 file://로 열지 않는다. localhost는 각 컴퓨터 자신이므로 새 컴퓨터에서 서버를 다시 실행한다. 포트5173이 사용 중이면 기존 프로세스를 임의 종료하지 말고 다른 포트를 쓴다.
 
@@ -21,7 +23,7 @@ $env:PORT = '5176'
 node .\game\server.mjs
 ~~~
 
-이때 주소는 `http://127.0.0.1:5176/checkpoints/cp15-r1/`이다. 서버는127.0.0.1에만 열린다.
+이때 주소는 `http://127.0.0.1:5176/checkpoints/cp16-r2/`이다. 서버는127.0.0.1에만 열린다.
 
 **OneDrive는 파일을 동기화한다. 서버 프로세스·브라우저 세션·Goal 실행 상태·플레이 진행은 동기화되지 않는다.** 같은 페이지에서는 퍼즐 닫기·사망·재도전 후 이어가며, 새로고침/새 게임은 초기화한다. 두 PC에서 같은 소스를 동시에 수정하지 않는다. 실제 다른 PC와 OneDrive 동기화 완료 여부는 아직 검수하지 않았다.
 
@@ -29,11 +31,11 @@ node .\game\server.mjs
 
 | 주소 | 용도 |
 |---|---|
-| [CP15 전체 게임](http://127.0.0.1:5173/checkpoints/cp15-r1/) | 갸루→무인도→아이스→공포→보스→엔딩 |
-| [스도쿠](http://127.0.0.1:5173/checkpoints/cp15-r1/puzzles.html?puzzle=sudoku) | 실제 코스의 독립 점검 |
-| [전력망](http://127.0.0.1:5173/checkpoints/cp15-r1/puzzles.html?puzzle=grid) | 실제 코스의 독립 점검 |
-| [아카리](http://127.0.0.1:5173/checkpoints/cp15-r1/puzzles.html?puzzle=akari) | 실제 코스의 독립 점검 |
-| [개발실](http://127.0.0.1:5173/dev/) | CP01–15 고정본 목록, 소스 스도쿠, 보스 제출본 비교 |
+| [CP16 전체 게임](http://127.0.0.1:5173/checkpoints/cp16-r2/) | 갸루→무인도→아이스→공포→보스→엔딩 |
+| [스도쿠](http://127.0.0.1:5173/checkpoints/cp16-r2/puzzles.html?puzzle=sudoku) | 실제 코스의 독립 점검 |
+| [전력망](http://127.0.0.1:5173/checkpoints/cp16-r2/puzzles.html?puzzle=grid) | 실제 코스의 독립 점검 |
+| [아카리](http://127.0.0.1:5173/checkpoints/cp16-r2/puzzles.html?puzzle=akari) | 실제 코스의 독립 점검 |
+| [개발실](http://127.0.0.1:5173/dev/) | CP01–16 고정본 목록, 소스 스도쿠, 보스 제출본 비교 |
 | [개발 빌드](http://127.0.0.1:5173/world/dist/) | 새로 빌드하면 바뀌는 주소 |
 | [소스 스도쿠](http://127.0.0.1:5173/) | 연습·실전 호스트/시간/결과 확인 |
 
@@ -59,7 +61,7 @@ A/D·좌우 이동, Space 점프, E 상호작용, F 스윙, W/S·상하 사다�
 
 보스는 스윙당1회 피해, 재공격 간격,2초 빈틈,1초 무적, 반복 패배 도움을 유지한다. CP10에서 추가한 Q는 빛2개를 소비해1+1=2 투사체를 쏘며 실제 빈틈 명중에 피해2, 보호막에는 막힌다. 무피격 회피/유효 F 명중으로 빛을 회복한다. HP15 이하 후반 가시 예고도 유지한다. **CP12–15에서는 무기·난이도·스토리를 변경하지 않았다.**
 
-## 4. 이번에 바뀐 X와 퍼즐
+## 4. CP15의 X·퍼즐 변경 이력 (코드·고정본 보존)
 
 X는 같은 기준 프레임을 유지한다. 이동 시 작은 기울기, 도약/착지 시 짧은 탄성으로 표현하고 반복 alpha 점멸을 없앴다. 피격은 실제 피해 수치와 보호 테두리로 알린다. 발 기준점/충돌/속도/점프/공격 범위는 유지한다. 정지·퍼즐·일시정지에는 애니메이션 시계도 멈추며 동작 줄이기 설정을 반영한다.
 
@@ -78,6 +80,13 @@ X는 같은 기준 프레임을 유지한다. 이동 시 작은 기울기, 도�
 짧은 선택형5개는 그대로다. 넌센스·저울·온도·시계·구슬의 조작 장난감/힌트와 답 제출을 유지한다. **짧은 퀴즈의 연습/실전 분리나 무작위 문제 묶음은 이번에 하지 않았다.** 새 실전 데이터와 기존 임시 퀴즈는 검산한 시제품이며 팀의 최종 문제 확정이 아니다. 스도쿠 기획 인터뷰를 했다고 기록하지 않는다.
 
 ## 5. 변경하면 안 되는 것과 상태 계약
+
+**CP16-r2 페이지 틀:** guide-host는 run-latest.html의 앞뒤 페이지 틀과 원본 fragment를 그대로 사용한다. localStorage 포터블 어댑터만 호스트 API로 대체하며 키 이관 스크립트·원본 스타일은 보존한다. 레이아웃 비교 60개와 정답 후 다음 버튼 비교 12개가 0px 차이로 일치했다.
+
+**CP16 가이드 계약:** story-main.ts와 puzzle-preview.ts는 guide-host.mjs를 사용한다. 기존 course 모듈과 검증기는 CP15 호환용으로 그대로 남았다. snapshot은 courseVersion:2, courseId, stageId, slotId, widget, practiceEvidence, timing, hintsUsed를 저장한다. 호스트가 privateContent의 연습 답과 실전 답을 기존 게임 검증기로 확인하며 위조 solved 표시를 사용하지 않는다. 스도쿠는 guide-definition의 판과 공개 칸에서 직접 센다. 결과는 기존 XETO-10M-2.0 envelope와 새 course id이며 bridge.ts의 context·attemptId·중복 방어는 변경하지 않았다.
+
+같은 페이지 닫기/재개는 widget 상태와 독립 검증된 연습 증거를 보존한다. 새로고침/새 게임은 초기화한다. iframe은 키보드 이벤트를 분리하고 부모 툴바는 이벤트 전파를 차단하며 Enter/Space 기본 버튼 조작을 유지한다. 내부 Esc는 호스트 닫기로 전달한다. guideMs, practiceMs, challengeMs는 각각 안내, 두 연습/연습판, 실전 활성 시간으로 따로 누적한다. 아래 courseVersion:1 설명과 practiceMs에 안내 시간이 포함되는 계산은 **보존된 CP15 코스**에 관한 것이다.
+
 
 - 원본 `1차수집/`, `xetopia_sudoku_starter/`, `보충자료/`는 수정·삭제·이동하지 않는다. 원본 안의 생성/검사 스크립트가 원본 출력을 덮어쓸 수 있으므로 실행하지 않는다.
 - 비교용 `game/reference/seunghan-boss.html`과 `game/checkpoints/cp*-r*/`는 보존한다. 수정판은 새 ID로 만든다.
@@ -108,7 +117,7 @@ X는 같은 기준 프레임을 유지한다. 이동 시 작은 기울기, 도�
 | game/minigames/grid-ui.mjs, akari-ui.mjs, challenge-style.mjs, course.css | 연습/실전 UI 분리, 실전은 표현만 연결 |
 | game/minigames/data/*challenge.json, akari-solver.mjs | 새 실전 데이터·오프라인 해 탐색 |
 | game/minigames/scene-guidance.*, scene-adapters.mjs | 연습의 말풍선·호흡 빛길·미리보기 |
-| game/minigames/choice.mjs, toys.mjs, *-questions.mjs | 변경하지 않은 짧은 퀴즈/조작 장난감/임시 문항 |
+| game/minigames/choice.mjs, toys.mjs, *-questions.mjs | 퀴즈 표시/보존된 장난감 동작/임시 문항 |
 | game/world/src/guidance.ts, guidance.css | 맵 목표 물체 안내·짧은 시제품 이야기 |
 | game/boss/ | 제출본에서 분리한 실제 전투·그리기·수명주기·출처 |
 | game/art/reference/, generated/, runtime/ | 원본 복사본, 생성 배경/아틀라스, 프레임 JSON |
@@ -122,50 +131,26 @@ X는 같은 기준 프레임을 유지한다. 이동 시 작은 기울기, 도�
 
 해상도: 월드 논리960×600/버퍼1920×1200, 보스 논리1000×560/버퍼2000×1120. 생성된 맵 배경은1586×992, 보스 배경1499×1049이므로 네이티브1920×1200 원화라고 주장하지 않는다. 주요 소품은 표시 크기2배 이상이며 기존 이미지의 글자/HUD/작동 오브젝트를 분리해 실제 게임 상태로 표시한다. 이번 CP12–15에서 새 미술 생성은 하지 않았다.
 
-## 7. 개발·검사·새 고정본
+## 7. CP16-r2 개발·검사·고정본
 
-아래 명령은 프로젝트 루트 기준이다. 고정본 실행만 할 때는 필요 없다. 개발 PC에서는 동기화된 node_modules에 의존하지 말고 잠금 파일로 설치한다.
-
-~~~powershell
-npm --prefix game/world ci --cache ./game/.npm-cache
-npm --prefix game/browser-tests ci --cache ./game/.npm-cache
-npm --prefix game test
-npm --prefix game/world test
-npm --prefix game/world run build
-~~~
-
-개발 빌드는 `/world/dist/`, Vite 직접 실행은 `npm --prefix game/world run dev`로127.0.0.1:5174이다. 자동 검사는 설치된 Chrome을 사용한다. Playwright는1.65.0-alpha-2026-10-30으로 고정했다.
+고정본 실행에는 설치·빌드가 필요 없다. 이번 작업은 기존 의존성과 설치된 Edge(msedge)를 사용했다. 기존 dist를 덮어쓰지 않도록 Vite 출력을 docs/evidence/cp16-r2/build에 두었다. checkpoint 명령은 실행 시에만 적용되는 guide-checkpoint-source.mjs 로더로 입력 디렉터리만 그 위치로 바꾸고 기존 복사·해시·ID 중복 방어를 그대로 실행했다. package/lock과 기존 checkpoint 스크립트는 수정하지 않았다. cp16-r1과 cp16-r2는 이미 존재하므로 같은 ID로 재생성하지 않는다. T15는 XETOPIA_CHECKPOINT_BUILD로 분리 빌드 경로를 넘겼으며 기존 dist를 보존했다.
 
 ~~~powershell
-# 별도 터미널에서 서버를 실행해 둔 상태
-$env:XETOPIA_URL = 'http://127.0.0.1:5173/checkpoints/cp15-r1/'
-$env:XETOPIA_EVIDENCE = 'docs/evidence/my-review'
-node game/browser-tests/run.mjs all
+node --test game/verification/guide-integration.test.mjs game/world/tests/guide-bridge.test.mjs
+node game/world/scripts/verify-checkpoint.mjs cp16-r2
+$env:XETOPIA_URL = 'http://127.0.0.1:5173/checkpoints/cp16-r2/'
+$env:XETOPIA_EVIDENCE = 'docs/evidence/cp16-r2/my-review'
+node game/browser-tests/guide-browser.mjs
+node game/browser-tests/guide-campaign.mjs
 ~~~
 
-선택 검사: `campaign`, `qa`, `courses`, `course-sudoku`, `course-boards`, `course-lifecycle`, `scene`, `motion`, `visual`, `regressions`, `puzzles`, `experience`. `campaign`은 동일 페이지의 맵 전체→보스 승패/재도전/엔딩을 실행한다. `all`은 코스→캠페인→회귀 등을 모두 실행한다. 일부 수명주기 검사만 가짜 콜백을 사용하며 실제 캠페인 증거와 구분한다.
+가이드 단독 브라우저 검사는 전체 코스·오답·재개·네 크기의 화면을 확인한다. 캠페인 검사는 xetopiaInspect()를 읽어 실제 키·포인터로 맵을 통과하며 위치·체력·완료를 주입하지 않는다. 결과 폴더는 위 환경 변수로 분리한다. source-only 입력 해시 테스트는 원래 인수 패키지의 경로가 필요하지만 고정본 실행에는 필요 없다.
 
-`XETOPIA_HEADLESS='0'`은 보이는 브라우저, `XETOPIA_DPR='2'`, `XETOPIA_WIDTH='1280'`, `XETOPIA_HEIGHT='800'`은 화면 설정이다. 스크립트별 작은 화면 검사 중 뷰포트가 바뀔 수 있다. `XETOPIA_BROWSER`는 기본chrome이며 다른 채널은 별도 설치·검수가 필요하다. 결과 폴더는 다시 실행하면 갱신하므로 보존할 기록은 다른 폴더를 지정한다.
+기존 game/browser-tests/run.mjs는 CP15 UI 시나리오다. CP15 재검사에는 명시적으로 cp15-r1 URL과 별도 evidence를 사용한다. npm --prefix game test, 기존 build, 보존/휴대성 검사 일부는 출력 파일을 갱신하므로 작업 범위를 먼저 확인한다.
 
-~~~powershell
-node game/world/scripts/verify-checkpoint.mjs cp15-r1
-node game/verification/verify-preservation.mjs cp15-r1
-node game/browser-tests/portable.mjs cp15-r1
-~~~
+## 8. CP15 검사 이력과 남은 확인
 
-보존 검사는 지정 CP의 evidence를 갱신한다. 휴대성 검사는 서버와 고정본을 별도 임시 경로/포트에서 실행하고 자신의 임시 파일만 정리한다. **같은 PC에서의 경로 이동 검사이며 실제 다른 컴퓨터 검사는 아니다.** Python은 기존 자료 분석/이미지 메타데이터 생성 때만 필요하다. 원본 생성기를 다시 실행할 필요는 없다.
-
-다음 수정은 새 ID로 만든다. 아래 cp16-r1은 예시이며 아직 만들지 않았다.
-
-~~~powershell
-npm --prefix game/world run build
-npm --prefix game/world run checkpoint -- cp16-r1
-node game/world/scripts/verify-checkpoint.mjs cp16-r1
-~~~
-
-새 고정본에서 실제 검사를 마친 뒤 `game/checkpoints/index.json`, 개발실 안내, 서버 출력, README/인수인계를 갱신한다. 기존 ID는 생성기가 거부한다. 구형8단위 증명·원본 연습 모듈·CP09 경로 스크립트는 호환/역사 기록으로 남아 있다. 현재 공개 호스트의 기본 흐름은 course 모듈이다.
-
-## 8. 검사 결과와 남은 확인
+현재 CP16 검사 결과는 [CP16_VERIFICATION.md](docs/CP16_VERIFICATION.md)를 본다. 이하 수치·DPR·터치·휴대성 검사는 CP15 당시 기록이며 CP16 검증으로 확대 해석하지 않는다.
 
 - 스도쿠18개 수학 검사군 +45개 단위 테스트, 통합57개 테스트, TypeScript/Vite 빌드 통과.
 - 실전 전력망4096조합, 아카리 제약 탐색 유일해, 스도쿠 새225답 벡터를 검산했다. 아카리 전체2^25 배치를 모두 나열한 검사는 아니다.
@@ -191,7 +176,9 @@ node game/world/scripts/verify-checkpoint.mjs cp16-r1
 | CP12-r1 | 말랑형 X, 반복 점멸 제거. |
 | CP13-r1 | 영상 원리 필수 체험 + 별도 스도쿠 실전. |
 | CP14-r2 | 전력망/아카리 새 실전, 작은 창 높이 보완. r1은 초기 후보로 보존. |
-| CP15-r1 | 위 변경을 담은 최종 고정본, 전체 경로/회귀/보존/휴대성/인수인계. |
+| CP15-r1 | 위 변경을 담은 이전 고정본, 전체 경로/회귀/보존/휴대성/인수인계. |
+| CP16-r1 | 확정 가이드 3개 연결, 독립 답 검증, 상태 재개, 전체 경로·보스·엔딩, 네 화면 크기 검사. |
+| CP16-r2 | 단독본과 동일한 가이드 틀, 퀴즈 장치 애니메이션·위치 칩·본문 배치, 72개 비교 및 실제 캠페인. |
 
 임시 이야기: 이름이 비어 있는 X가 꺼진 길을 밝히며 역할을 찾는다. 파수꾼은 빛을 잃을까 두려워 혼자 가뒀고 X는 모은 빛을 나눈다. **사용자가 확정한 대본이 아니다.** Gemini와 주제·컨셉을 상의하고 승인 대본을 Claude 영상 제작에 전달하는 작업은 별도다.
 
@@ -210,7 +197,7 @@ node game/world/scripts/verify-checkpoint.mjs cp16-r1
 
 새 대화에 붙일 요청:
 
-> XETOPIA_HANDOFF.md와 docs/CP15_VERIFICATION.md를 읽고 실제 파일과 최신 cp15-r1을 확인해 줘. 말랑형 X, 첫 스도쿠 원리 체험, 세 퍼즐의 연습→실전까지 구현했다. 원본 세 폴더·보스 비교본·기존 고정본을 보존하고, 실전의 실제 정답만 본편 장치를 해제하는 계약을 유지해. 먼저 내가 주는 플레이 피드백을 반영할 범위를 정한 뒤 새로운 점검본과 검사 결과를 남겨 줘. 기존 기록의 자동 통과를 사람의 이해도나 재미 검증으로 해석하지 마.
+> XETOPIA_HANDOFF.md와 docs/CP16_VERIFICATION.md를 읽고 실제 파일과 최신 cp16-r2을 확인해 줘. 확정 가이드 3개와 독립 검증·재개·결과 복귀를 구현했다. 원본 세 폴더·보스 비교본·기존 고정본을 보존하고, 실전의 실제 정답만 본편 장치를 해제하는 계약을 유지해. 먼저 내가 주는 플레이 피드백을 반영할 범위를 정한 뒤 새로운 점검본과 검사 결과를 남겨 줘. 기존 기록의 자동 통과를 사람의 이해도나 재미 검증으로 해석하지 마.
 
-![현재 스도쿠 원리 체험](docs/evidence/cp15/qa/sudoku-four-units.png)
-![실제 경로의 엔딩](docs/evidence/cp15/campaign/campaign-ending.png)
+![CP15 스도쿠 원리 체험 참고](docs/evidence/cp15/qa/sudoku-four-units.png)
+![CP15 엔딩 참고](docs/evidence/cp15/campaign/campaign-ending.png)

@@ -1,0 +1,145 @@
+{
+  "inputRoot": "C:/Users/q_ice/Desktop/XETOPIA_GUIDE_HANDOFF_2026-11-12",
+  "files": [
+    {
+      "input": "builds/round-9/guide-fragment.html",
+      "copy": "sudoku/guide-fragment.html",
+      "bytes": 888333,
+      "sha256": "f36b66002b08c3145a0a3e550b65e22ba0e836281b10046978c3e2bfb7654ade",
+      "copyMatches": true
+    },
+    {
+      "input": "builds/round-9/run-latest.html",
+      "copy": "sudoku/run-latest.html",
+      "bytes": 892796,
+      "sha256": "782d4da18706add37963bb9eedbe76320d25151a0bc0f302218cc203c92a86f9",
+      "copyMatches": true
+    },
+    {
+      "input": "work/round-9/CONFIRMED.txt",
+      "copy": "sudoku/CONFIRMED.txt",
+      "bytes": 3665,
+      "sha256": "87662e08d92cd91377f2398ace6677e3d40a31ed1721bde691d49535f8ce75d5",
+      "copyMatches": true
+    },
+    {
+      "input": "builds/akari-round-5/guide-fragment.html",
+      "copy": "akari/guide-fragment.html",
+      "bytes": 354288,
+      "sha256": "a0784ccff9d86d016d75b84592810182c1cc7c8739dda158c674bc479f0d5b5b",
+      "copyMatches": true
+    },
+    {
+      "input": "builds/akari-round-5/run-latest.html",
+      "copy": "akari/run-latest.html",
+      "bytes": 356634,
+      "sha256": "7228b0950100201a27d10543e078127420d25b48da5aa36cac40aa88c663f684",
+      "copyMatches": true
+    },
+    {
+      "input": "work/akari-round-5/CONFIRMED.txt",
+      "copy": "akari/CONFIRMED.txt",
+      "bytes": 2112,
+      "sha256": "2e0f5651a1332cf28b1fde95b413c1646b7510bf0d38f97b9b6061c6a1bfbd0d",
+      "copyMatches": true
+    },
+    {
+      "input": "builds/grid-round-4/guide-fragment.html",
+      "copy": "grid/guide-fragment.html",
+      "bytes": 239368,
+      "sha256": "317c42ddd0554d3aa903417be9a79cb96e5c50166ef1b48b19b3c8c8ded016b3",
+      "copyMatches": true
+    },
+    {
+      "input": "builds/grid-round-4/run-latest.html",
+      "copy": "grid/run-latest.html",
+      "bytes": 241717,
+      "sha256": "92eb3356f5a1401fedfc147a22cdd2e912ad6d047a769b21a1a5263ae578768b",
+      "copyMatches": true
+    },
+    {
+      "input": "work/grid-round-4/CONFIRMED.txt",
+      "copy": "grid/CONFIRMED.txt",
+      "bytes": 2211,
+      "sha256": "c2b73326aa0b5ec1d11f1baeb858eb701d84452df18de83a943e7b0a62e26769",
+      "copyMatches": true
+    }
+  ],
+  "data": [
+    {
+      "input": "work/akari-round-5/akari-data.json",
+      "sha256": "2023c74d879459e4c438a97de5301ea6edb658c6bba39b39b09baecba1c7538d",
+      "comparisons": [
+        {
+          "phase": "practice",
+          "gamePath": "game/minigames/data/akari-main.json",
+          "gameSHA256": "dd4eee55e9c50bd84863fb163ee343b6091e4a7609d09a28e7d40f629148b9fb",
+          "fields": [
+            "puzzleId",
+            "board"
+          ],
+          "equal": true,
+          "source": "reference/submitted/XETOPIA_아카리.html",
+          "sourceSHA256": "8b0ae468c2659b06954d96721a988a015121ef32d087e314407838ee449548de",
+          "submittedHashMatches": true,
+          "gameSourceHashMatches": null
+        },
+        {
+          "phase": "challenge",
+          "gamePath": "game/minigames/data/akari-challenge.json",
+          "gameSHA256": "4faca754be053ce3c11b6b1738837c3f363b9f7915c525e83900d1ad5c840137",
+          "fields": [
+            "puzzleId",
+            "board"
+          ],
+          "equal": true,
+          "source": "reference/submitted/XETOPIA_아카리.html",
+          "sourceSHA256": "8b0ae468c2659b06954d96721a988a015121ef32d087e314407838ee449548de",
+          "submittedHashMatches": true,
+          "gameSourceHashMatches": null
+        }
+      ]
+    },
+    {
+      "input": "work/grid-round-4/grid-data.json",
+      "sha256": "f2c925af6d866ee1f5c76aa79a0fa8612f13b3c953576fc8dab6cbd49cb597ff",
+      "comparisons": [
+        {
+          "phase": "practice",
+          "gamePath": "game/minigames/data/power-grid.json",
+          "gameSHA256": "cd723bff7be00458e16e8ad3eb534ad6476cfdb3f573916b99c79f32e28ea210",
+          "fields": [
+            "puzzleId",
+            "nodes",
+            "edges",
+            "budget",
+            "allNodesRequired"
+          ],
+          "equal": true,
+          "source": "reference/submitted/XETOPIA_전력망.html",
+          "sourceSHA256": "fda289c48a82067063409999b9e33c8ecd8b8beb5c586837b53e3930603782e8",
+          "submittedHashMatches": true,
+          "gameSourceHashMatches": true
+        },
+        {
+          "phase": "challenge",
+          "gamePath": "game/minigames/data/power-grid-challenge.json",
+          "gameSHA256": "a62c863407de345a8f02de41a858d3a4a272aec27c8ff1c9df803e868e2d7058",
+          "fields": [
+            "puzzleId",
+            "nodes",
+            "edges",
+            "budget",
+            "allNodesRequired"
+          ],
+          "equal": true,
+          "source": "reference/submitted/XETOPIA_전력망.html",
+          "sourceSHA256": "fda289c48a82067063409999b9e33c8ecd8b8beb5c586837b53e3930603782e8",
+          "submittedHashMatches": true,
+          "gameSourceHashMatches": true
+        }
+      ]
+    }
+  ],
+  "sudokuDefinition": "46e7b872c0bf64b4924702af9cd7c427ee497237497588a60d8db950e22b22da"
+}

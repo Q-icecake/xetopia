@@ -29,4 +29,4 @@ server.on('error', error => {
   console.error(error.code === 'EADDRINUSE' ? `포트 ${port} 사용 중. 기존 서버를 확인하거나 PORT 환경 변수로 변경하세요.` : error.message);
   process.exitCode = 1;
 });
-server.listen(port, '127.0.0.1', () => console.log(`Xetopia 전체 게임: http://127.0.0.1:${port}/checkpoints/cp15-r1/\n세 퍼즐 바로 점검: http://127.0.0.1:${port}/checkpoints/cp15-r1/puzzles.html\n점검본 목록: http://127.0.0.1:${port}/dev/\n스도쿠 단독: http://127.0.0.1:${port}/\n종료: Ctrl+C`));
+server.listen(port, '127.0.0.1', () => console.log(`Xetopia 전체 게임: http://127.0.0.1:${port}/checkpoints/cp16-r2/\n세 퍼즐 바로 점검: http://127.0.0.1:${port}/checkpoints/cp16-r2/puzzles.html\n점검본 목록: http://127.0.0.1:${port}/dev/\n스도쿠 단독: http://127.0.0.1:${port}/\n종료: Ctrl+C`));

@@ -2,8 +2,9 @@ import '../../sudoku.css';
 import '../../minigames/grid.css';
 import '../../minigames/akari.css';
 import './puzzle-preview.css';
-import { mountMinigame, validateHostResult } from '../../minigames/sudoku-course.mjs';
-import { mountGrid, validateGridResult,mountAkari,validateAkariResult } from '../../minigames/board-courses.mjs';
+import { mountSudokuGuide as mountMinigame, validateSudokuGuide as validateHostResult,
+ mountGridGuide as mountGrid, validateGridGuide as validateGridResult,
+ mountAkariGuide as mountAkari, validateAkariGuide as validateAkariResult } from '../../minigames/guide-host.mjs';
 import fixtures from '../../data/puzzles.proposed.json';
 import grid from '../../minigames/data/power-grid.json';
 import akari from '../../minigames/data/akari-main.json';
@@ -27,9 +28,6 @@ function open(next:Kind){
   if(attempt!==context.attemptId||!validator(puzzle,context,result))return;
   attempt='';handle?.destroy();handle=null;saved[kind]=snapshot;
   status.textContent=names[kind]+(result.outcome==='solved'?' · 정답 확인 완료! 다른 퍼즐도 골라보세요.':' · 닫은 위치를 보관했어요. 다시 누르면 이어집니다.');
-  if(result.outcome==='solved'){
-   saved[kind]={...snapshot,phase:'challenge',challenge:null};
-  }
   document.querySelector<HTMLButtonElement>(`[data-puzzle="${kind}"]`)?.focus();
  });
  status.textContent=names[kind]+' · 연습을 마친 뒤 새 실전으로 이어집니다.';

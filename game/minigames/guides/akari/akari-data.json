@@ -1,0 +1,124 @@
+{
+  "practice": {
+    "puzzleId": "akari_main_v1",
+    "board": [
+      [
+        ".",
+        ".",
+        "#",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        "#",
+        "#",
+        1
+      ],
+      [
+        ".",
+        0,
+        "#",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        0,
+        "."
+      ],
+      [
+        2,
+        ".",
+        ".",
+        ".",
+        "."
+      ]
+    ],
+    "oneSolution": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "solutionCount": 1,
+    "whiteCellCount": 17,
+    "source": "reference/submitted/XETOPIA_아카리.html",
+    "sourceSHA256": "8b0ae468c2659b06954d96721a988a015121ef32d087e314407838ee449548de"
+  },
+  "challenge": {
+    "puzzleId": "akari_challenge_v1",
+    "board": [
+      [
+        "#",
+        "#",
+        ".",
+        2,
+        ".",
+        "#"
+      ],
+      [
+        ".",
+        "#",
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        3,
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        "#",
+        ".",
+        "#"
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        0
+      ],
+      [
+        0,
+        0,
+        ".",
+        ".",
+        ".",
+        "."
+      ]
+    ],
+    "provenance": "CP14 provisional authored 6x6 board, seed1314; independent constraint solver verifies unique solution. Not team-final content.",
+    "source": "reference/submitted/XETOPIA_아카리.html",
+    "sourceSHA256": "8b0ae468c2659b06954d96721a988a015121ef32d087e314407838ee449548de"
+  }
+}
