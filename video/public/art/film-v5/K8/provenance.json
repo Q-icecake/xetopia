@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "tool": "image_gen",
+  "generationLimit": 24,
+  "assets": [
+    {
+      "number": 1,
+      "id": "room",
+      "file": "originals/01-room.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cd13-4f13-7c90-9f8d-d06ad797a7db/exec-8490cef5-58e1-4f7c-aad4-94d1c872fad4.png",
+      "sha256": "b01eec7e8a889b49ae3f1ae0bb1f5e22a29d1add9cad732f790798f038296bd3",
+      "copiedWithoutModification": true,
+      "requestedTransparency": false,
+      "promptNumber": 1,
+      "createdAt": "2026-11-12T00:11:17.947Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K8_M1_a1.png",
+          "sha256": "a13c7e03df1cd15580ef53c01bddaf8782cb135abe26325e69dfc19d0cee9fb8"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "desk",
+      "file": "originals/02-desk.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-d985efeb-eb9f-4ab5-abdd-07a322164289.png",
+      "sha256": "8ddc5083ec2be15530047e16c50b21e72f623f05443f3dac02c36825ff8ee05c",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 2,
+      "createdAt": "2026-11-12T00:12:05.328Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K8_M1_a1.png",
+          "sha256": "a13c7e03df1cd15580ef53c01bddaf8782cb135abe26325e69dfc19d0cee9fb8"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "foreground",
+      "file": "originals/03-foreground.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-b10d9ecf-e302-4bbd-8d03-097cde3ccaf4.png",
+      "sha256": "20829893d8b1b46122221e98f7edf39b39203910230563eb8759bbbf7741130a",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 3,
+      "createdAt": "2026-11-12T00:12:31.499Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K8_M1_a1.png",
+          "sha256": "a13c7e03df1cd15580ef53c01bddaf8782cb135abe26325e69dfc19d0cee9fb8"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "city-night",
+      "file": "originals/04-city-night.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-0ab1d478-f173-455c-82ce-28f7e5607661.png",
+      "sha256": "f7a641cc011fb914494fb6cd5c22fb728bfe26038f8ed9ea14ad9a218442ef6c",
+      "copiedWithoutModification": true,
+      "requestedTransparency": false,
+      "promptNumber": 4,
+      "createdAt": "2026-11-12T00:13:03.829Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K3_M4_a1.png",
+          "sha256": "f28d5e738fb756ab8797d80ea28ff772e0f1a117743afcc4c936b5ec7d6fb3ae"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "city-blue",
+      "file": "originals/05-city-blue.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-8190bdaa-67d6-4d33-b4f1-5d74da2a9a18.png",
+      "sha256": "ce7a2956e84749cc69c09b27e0fca328c35a6074dca288410e3eac5a5b5d75dc",
+      "copiedWithoutModification": true,
+      "requestedTransparency": false,
+      "promptNumber": 5,
+      "createdAt": "2026-11-12T00:13:34.427Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v5/K8/originals/04-city-night.png",
+          "sha256": "f7a641cc011fb914494fb6cd5c22fb728bfe26038f8ed9ea14ad9a218442ef6c"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "marks-yellow",
+      "file": "originals/06-marks-yellow.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-66abe78c-eaa4-4b11-a855-442c9acbf15c.png",
+      "sha256": "8ad9334097b41088c83e1ff6f5a276d8675210c3820c752ca86bb6e4ab7b12ab",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 6,
+      "createdAt": "2026-11-12T00:15:36.725Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K8_M1_a1.png",
+          "sha256": "a13c7e03df1cd15580ef53c01bddaf8782cb135abe26325e69dfc19d0cee9fb8"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "marks-blue",
+      "file": "originals/07-marks-blue.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-c3d3ebeb-8012-4c02-b76c-ee648b94fe74.png",
+      "sha256": "2ff984701d5f3d93a785a293dfdbefaeb0cd55d71d7e71209f1576a45ef58e43",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 7,
+      "createdAt": "2026-11-12T00:16:18.498Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v5/K8/originals/06-marks-yellow.png",
+          "sha256": "8ad9334097b41088c83e1ff6f5a276d8675210c3820c752ca86bb6e4ab7b12ab"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "notebooks",
+      "file": "originals/08-notebooks.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-a0497a16-4516-4829-9a02-4a72b683c999.png",
+      "sha256": "0025736b86c913c5ad10579a52f428060fc437de42798e00b7f9632ee1c0aaae",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 8,
+      "createdAt": "2026-11-12T00:17:00.979Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K8_M1_a1.png",
+          "sha256": "a13c7e03df1cd15580ef53c01bddaf8782cb135abe26325e69dfc19d0cee9fb8"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "id": "x-young",
+      "file": "originals/09-x-young.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-c9423f19-72f5-4c4e-a1de-7d272cfe0605.png",
+      "sha256": "e7c477d3c91ebcbfec884be75e68cb1962e8d952d709905d85734ae0c4fd15a8",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 9,
+      "createdAt": "2026-11-12T00:18:52.493Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K8_M1_a1.png",
+          "sha256": "a13c7e03df1cd15580ef53c01bddaf8782cb135abe26325e69dfc19d0cee9fb8"
+        },
+        {
+          "path": "video/public/art/film-v4/concepts/references/x-idle.png",
+          "sha256": "227ba021eec3972b2578277afcc93ef27f93a4953a2fd051e4450b4d968f5cb9"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "id": "x-old",
+      "file": "originals/10-x-old.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-234560a3-11d7-470a-a65c-532a41fc0675.png",
+      "sha256": "af4039b192e39c1ed2bec81df261379101c50c042ae3e2cb844ccab4482ed557",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 10,
+      "createdAt": "2026-11-12T00:21:35.228Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v5/K8/originals/09-x-young.png",
+          "sha256": "e7c477d3c91ebcbfec884be75e68cb1962e8d952d709905d85734ae0c4fd15a8"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "id": "x-startled",
+      "file": "originals/11-x-startled.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-71cb6263-9ad9-406d-80e8-d9e0b21ecb97.png",
+      "sha256": "04171e1cf303cb109418a5eea0a1e748923b8c51e3d3bf028bf7252228aa0d52",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 11,
+      "createdAt": "2026-11-12T00:38:01.076Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v5/K8/originals/10-x-old.png",
+          "sha256": "af4039b192e39c1ed2bec81df261379101c50c042ae3e2cb844ccab4482ed557"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "id": "chalk",
+      "file": "originals/12-chalk.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd13-4f13-7c90-9f8d-d06ad797a7db\\exec-705cc052-25d5-42dc-80c4-912020a0e5ed.png",
+      "sha256": "0fcbb70685fc61601cde05f0be4ca16f3df1d941323ec6242f697414e419bc72",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 12,
+      "createdAt": "2026-11-12T00:40:07.283Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K8_M1_a1.png",
+          "sha256": "a13c7e03df1cd15580ef53c01bddaf8782cb135abe26325e69dfc19d0cee9fb8"
+        }
+      ]
+    }
+  ]
+}

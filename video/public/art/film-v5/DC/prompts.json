@@ -1,0 +1,28 @@
+{
+  "tool": "image_gen",
+  "generationLimit": 12,
+  "generations": [
+    {
+      "id": "blue-writing",
+      "transparent": true,
+      "references": [
+        "video/public/art/film-v5/K8/originals/01-room.png"
+      ],
+      "prompt": "Use case: game-asset. Asset type: one transparent chalk writing overlay for a wide classroom blackboard in an animated film. Reference image: painterly room, material and color harmony ONLY; do not reproduce the room or frame. Primary request: a dense rectangular field of blue chalk handwriting, clearly written on a board by someone: 9 closely spaced horizontal rows of many short varied pseudo-handwriting strokes with generous line separation, interspersed with 5 hand-drawn geometry diagrams (triangles, circles with construction lines, branching arrows) and bold directional arrows. Across the center as well as edges: no empty central square. Wide 2:1 composition filling most of canvas with a small clear margin, front-on flat view, blue dry chalk texture with grainy pressure variation and subtle dusty smudges. Medium muted cornflower and pale periwinkle blue, no neon cyan. Tiny separate illegible letterlike strokes, not continuous waves. It must read as dense WRITING and diagrams even when reduced to 526x257. No actual letters, no legible words, no numerals, no equations, no formula, no symbols resembling a solved puzzle. Absolutely no water, ripples, puddles, swirls, abstract liquid texture, people, hands, character, room, blackboard border or black fill. Real transparent alpha background throughout the gaps between chalk marks. One overlay only.",
+      "number": 1,
+      "status": "generated"
+    },
+    {
+      "number": 2,
+      "id": "painted-city-r2",
+      "task": "T15_DC_R2",
+      "run": "r2",
+      "transparent": false,
+      "references": [
+        "video/public/art/film-v5/K8/originals/05-city-blue.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Asset type: painterly city window lighting plate for an animated film. EDIT TARGET: the supplied city image. Preserve the exact canvas aspect ratio, camera framing, all building silhouettes and rooftop shapes, rooftop water tank, dark walls, burgundy sky, exact location, number, spacing and proportions of EVERY rectangular window. Change ONLY the flat cyan light INSIDE the existing windows plus a subtle soft spill immediately around each window. Replace flat cyan rectangles with genuinely hand-painted BLUE window light: layered cobalt and cornflower dry brush pigment, visible irregular broad brush strokes and grain, deeper blue near pane edges, occasional soft dusty pale blue highlights, soft feathered glow that bleeds gently onto nearby dark walls. Vary brightness noticeably between individual windows (some dim cobalt, some middle blue, some softly brighter), avoiding repeated identical texture. Keep every window illuminated in this master plate; animation will reveal only the lower portion first. Clearly blue, not turquoise/cyan, not neon, not white rectangles. The light should feel brushed onto aged painted material, with natural uneven luminance within every window, not a flat fill with added noise. Keep window boundaries and all geometry precisely aligned with the input. No extra windows, no people, no hands, no characters, no text, no letters, no logos, no extra objects, no photographic effects. Opaque image. Match the input composition exactly.",
+      "status": "generated"
+    }
+  ]
+}

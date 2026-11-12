@@ -1,0 +1,86 @@
+{
+  "tool": "image_gen",
+  "generationLimit": 24,
+  "generations": [
+    {
+      "id": "city",
+      "prompt": "Use case: illustration-story. K3 CITY CUTAWAY background, 16:10, full bleed. Match the reference's bold graphic poster composition: flat frontal silhouettes of dark charcoal-brown apartment buildings against a rich muted brick-red night sky. Tactile screenprint/gouache grain, subtle brush texture, strong architectural rectangles, no perspective vanishing point. Five main building masses with straight vertical facades: left 0-16% width top at 18% height, 18-34% width top 30%, central 36-64% width tallest top at 8%, right 66-81% width top 25%, far right 83-100% width top 12%; all continue down to bottom edge. Rooftop chimneys and a small water tank silhouette. CRITICAL: all facades are blank continuous dark surfaces WITHOUT WINDOWS, doors or openings, because architectural windows and protagonist room will be animated as separate layers. No X, characters, blue, lights, lettering, captions, text, numbers, people, hands, clock or logo. Red sky visible in skyline gaps. Bold painted graphic city, not photorealistic, no border.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K3_M1.png"
+      ],
+      "transparent": false,
+      "number": 1,
+      "status": "generated"
+    },
+    {
+      "id": "warm-room",
+      "prompt": "Use case: illustration-story. A single large front-facing rectangular apartment WINDOW ROOM opening, isolated on transparent background, portrait 4:5 canvas. Bold hand-painted graphic poster / screenprint texture matching reference. Thick dark charcoal brown architectural frame, warm ochre-yellow painted interior wall softly illuminated by a small simple ceiling light not a realistic bulb, and a low dark brown deep horizontal sill at bottom. The room is an empty illuminated cutaway stage for an X character, NO glass panes or mullion crossing the central opening. Clear large warm golden empty center, slightly uneven brush texture, firm flat shapes, one-point shadows minimal, front elevation. Leave narrow transparent margin around exterior frame. NO character, X, people, human furniture, desk, chair, text, symbols, clock, blue, papers or scenery. Window frame and lit EMPTY room only. Full object within canvas.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K3_M1.png"
+      ],
+      "transparent": true,
+      "number": 2,
+      "status": "generated"
+    },
+    {
+      "id": "blue-window",
+      "prompt": "Use case: illustration-story. ONE illuminated BLUE architectural window panel isolated on genuine transparent alpha. Reference for bold graphic poster/screenprint city shape language, but improve its flat neon blue: use textured painted blue light, softly mottled cornflower and indigo pane with pale powder blue brush strokes and slightly diffused reflected edge. Portrait rectangular window with thick dark charcoal brown frame and a fine vertical mullion. Closed two-pane window with light ON behind the glass, physically readable as a window. Straight frontal elevation, clear geometric silhouette and tactile dry brush, no perspective depth. No people, X, figure, furniture, sky, building, ground, text, numbers, symbols or logo. No fluorescent cyan or pure electric blue, no abstract wave or watery pattern. Isolated entire window with narrow transparent margin; blue is the visible light inside it.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K3_M4.png"
+      ],
+      "transparent": true,
+      "number": 3,
+      "status": "generated"
+    },
+    {
+      "id": "x-young",
+      "prompt": "Use case: illustration-story. Single isolated YOUNG X sprite in bold graphic poster / painted screenprint style of the reference city. True transparent alpha, square canvas. A squat rounded golden-yellow X formed of exactly two crossing thick diagonal bars and four round lobes, thick dark charcoal-brown outline, two narrow dark vertical dot eyes in the center. Flat warm yellow planes with soft ochre shadows and subtle paper grain, handmade painted edge, simple graphic silhouette. Frontal pose facing slightly right, upright curious. No mouth, eyebrows, arms, hands, legs, feet or other appendages, no chalk (separate animated prop). Clear open V notch at top. Fill 85% of square canvas, whole silhouette visible. No scenery, windows, ground shadow, blue, text, letters, numbers, logos or border.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K3_M1.png"
+      ],
+      "transparent": true,
+      "number": 4,
+      "status": "generated"
+    },
+    {
+      "id": "x-old",
+      "prompt": "Use case: identity-preserve. Make an OLD state of this exact graphic screenprint X. Keep the dark charcoal-brown outline, flat graphic shapes, paper grain, four-lobed crossing X silhouette and framing. Faded dusty mustard color instead of bright gold, one lobe sags a little, worn rough pigment and two tiny age cracks. Two narrow eyes half closed, tired without eyebrows or mouth. Body subtly stoops. Do not add limbs, hands, legs, feet, beard, glasses, chalk, scenery, props, shadows, text, blue or extra symbols. Genuine transparent alpha. Entire X on same square canvas and same scale. No gradient plastic shading; keep hand-painted graphic poster style.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K3/originals/04-x-young.png"
+      ],
+      "transparent": true,
+      "number": 5,
+      "status": "generated"
+    },
+    {
+      "id": "x-startled",
+      "prompt": "Use case: identity-preserve. Edit only the eyes on this OLD graphic poster X into a quietly startled expression: two simple open vertical dark oval eyes looking a little up-right. Keep the identical dusty mustard yellow body, wear, tiny cracks, flat ochre shadows, charcoal brown heavy outline, paper grain, four rounded lobes and top V notch. No mouth, eyebrows, limbs, feet, hands, chalk, symbols, scenery, shadow, blue or text. Preserve exact framing, proportions and size on the same square genuine transparent background. Do not make younger, glossy, realistic or smiling.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K3/originals/05-x-old.png"
+      ],
+      "transparent": true,
+      "number": 6,
+      "status": "generated"
+    },
+    {
+      "id": "papers",
+      "prompt": "Use case: illustration-story. One isolated stack of old warm cream PAPER sheets, on true transparent background. Match the reference's bold graphic poster/screenprint aesthetic: dark warm brown outlines, flat ochre shadows, visible paper grain and softly imperfect hand-painted edges. Compact uneven pile of loose blank papers in frontal slight top view, about twice as wide as high, many thin horizontal layers, a few corners curling gently. No writing, words, numbers, formulas or symbols on any sheet. No book spine, binding, character, X, hands, desk, window, ground, blue, shadow outside object or other props. Entire stack centered with transparent margins, square canvas.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K3_M3.png"
+      ],
+      "transparent": true,
+      "number": 7,
+      "status": "generated"
+    },
+    {
+      "id": "foreground",
+      "prompt": "Use case: illustration-story. Separate soft FOREGROUND layer for this graphic poster city, genuine transparent alpha, wide 16:10. Two faint out-of-focus warm charcoal-brown brick-wall edge silhouettes entering only from extreme left and right edges, and a few soft burgundy atmospheric brush wisps along bottom corners. Bold flat graphic masses softened by dry-brush grain, screenprint paper texture. Keep central 85% and upper central area entirely transparent. No windows, light, blue, X, character, text, numbers, sky, full scene, solid rectangle or obvious frame. Sparse quiet depth layer only, matching muted red-black palette of reference.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K3/originals/01-city.png"
+      ],
+      "transparent": true,
+      "number": 8,
+      "status": "generated"
+    }
+  ]
+}

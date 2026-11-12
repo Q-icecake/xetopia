@@ -1,0 +1,414 @@
+{
+  "task": "T10",
+  "inputs": {
+    "AGENTS.md": "b05429bd6db7f3187785144df479c5e986602d186c91a62b6284170a686ae6ff",
+    "docs/roles/engineering.md": "8e47984d4eef4b70f907624f2ea069ec3ee2059f4eee3e1d3a5b75a755686492",
+    "docs/design/08_CONCEPT_DIVERGENCE.md": "d6737720a11e64623fbc15da1a9b993e782ba9f36f9a6986a4c6950428f36ddb",
+    "docs/specs/T10_CONCEPT_FRAMES.md": "8e394f27841d08c50b941d581130712e41aa05b62871057778698975200fc5b2",
+    "video/src/story/story-v4.json": "55bea42b9c73bfb15fe1c5b30c0d64fbfd75de2337599c9b57a2f0c790fd447e",
+    "game/art/generated/island-atlas-v1.png": "49b2cba68f97e4931c6b6c8de82606f41517adb6f981690776c7dc4e8737855a",
+    "game/art/runtime/island-frames.json": "edbcea3047971fe54b39216f9337f9e61deffa7afca190451fbaa4da3cd82037",
+    "video/public/art/film-v4/gen/gen-01-room-wide.png": "6884c5cc1a08695f1fc06c6bc84841701451cfec8ee89bf7450e451c80a24c09"
+  },
+  "referenceCrop": {
+    "source": "game/art/generated/island-atlas-v1.png",
+    "sourceSha256": "49b2cba68f97e4931c6b6c8de82606f41517adb6f981690776c7dc4e8737855a",
+    "xywh": [
+      90,
+      89,
+      189,
+      195
+    ],
+    "path": "video/public/art/film-v4/concepts/references/x-idle.png",
+    "sha256": "227ba021eec3972b2578277afcc93ef27f93a4953a2fd051e4450b4d968f5cb9",
+    "size": [
+      189,
+      195
+    ],
+    "mode": "RGBA",
+    "bytes": 64153
+  },
+  "generated": [
+    {
+      "attemptNumber": 1,
+      "frame": "K1_M1",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K1_M1_a1.png",
+      "sha256": "012b6517ffdf1affe90f0ee0d69569503cc1edc9e4058b2c02b42c41fa09a72b",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2225135
+    },
+    {
+      "attemptNumber": 2,
+      "frame": "K1_M3",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K1_M3_a1.png",
+      "sha256": "26b00fca4a4f65128bd4d14005eb40e09b23bb22f553da549ae6272242884ea5",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2643514
+    },
+    {
+      "attemptNumber": 3,
+      "frame": "K1_M4",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K1_M4_a1.png",
+      "sha256": "75e0c1e4c69bdd6308537790bb3f95b1fba97c868a8bd0e0817c1f6de8699fde",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2241018
+    },
+    {
+      "attemptNumber": 4,
+      "frame": "K1_M4",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K1_M4_a2.png",
+      "sha256": "9bd22ea2c3ec4ed3b80b5dca87f0f4cb2eced9caa93bbdbfb5943d26f23579f4",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2176527
+    },
+    {
+      "attemptNumber": 5,
+      "frame": "K2_M1",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K2_M1_a1.png",
+      "sha256": "7358f4d6dc4e5e43c3b692e3cc160d85b83dad05515eb44608b410e45e588313",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2808994
+    },
+    {
+      "attemptNumber": 6,
+      "frame": "K2_M3",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K2_M3_a1.png",
+      "sha256": "eefe6a8cf54ec56848b978543fe5867cebfced1cbef051ed4176993ceab1500a",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2833008
+    },
+    {
+      "attemptNumber": 7,
+      "frame": "K2_M4",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K2_M4_a1.png",
+      "sha256": "b47844aa0334b6ce6c3c4b29e7bed3b95c3d83717c1cb7d860798c451c4cc11d",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2721479
+    },
+    {
+      "attemptNumber": 8,
+      "frame": "K2_M4",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K2_M4_a2.png",
+      "sha256": "3b78ceca6d0748c31cfceed4c85566bf218f215d4f345bdf2fb39083ba3210b8",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2923099
+    },
+    {
+      "attemptNumber": 9,
+      "frame": "K3_M1",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K3_M1_a1.png",
+      "sha256": "038b276b2bd22868fd8f140a7e68f1cd1282f7925224804f02fa9bcfe45425bf",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 1855960
+    },
+    {
+      "attemptNumber": 10,
+      "frame": "K3_M3",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K3_M3_a1.png",
+      "sha256": "5fcba014105a473d2288031121b9c3e68c15d04c63b7b905d075c3c9b23a4d44",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 1615358
+    },
+    {
+      "attemptNumber": 11,
+      "frame": "K3_M4",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K3_M4_a1.png",
+      "sha256": "f28d5e738fb756ab8797d80ea28ff772e0f1a117743afcc4c936b5ec7d6fb3ae",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2304970
+    },
+    {
+      "attemptNumber": 12,
+      "frame": "K4_M1",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K4_M1_a1.png",
+      "sha256": "fcc4ff1f2cf3776c0f457020d3f850489a41b0751cfc21b825f811518c585b5d",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 3261346
+    },
+    {
+      "attemptNumber": 13,
+      "frame": "K4_M3",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K4_M3_a1.png",
+      "sha256": "d79302da884e0d4dd2a507a41109d3150a3a54b8ee956c79842dceb3573bf3f0",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 3730025
+    },
+    {
+      "attemptNumber": 14,
+      "frame": "K4_M3",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K4_M3_a2.png",
+      "sha256": "f626b66bfdb2e146bb6709a3071e70677c7fb688072fba0e8e3bf123852ef813",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 4009443
+    },
+    {
+      "attemptNumber": 15,
+      "frame": "K4_M4",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K4_M4_a1.png",
+      "sha256": "b682806e3aeaedfaf4b6dd144cf26d83dd32475107dce7219547a39544fc40b7",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 3969409
+    },
+    {
+      "attemptNumber": 16,
+      "frame": "K5_M1",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K5_M1_a1.png",
+      "sha256": "7eb9ce63c6b58bba44cbf25c9f45826f1557c028e2be189706887631847b3f4e",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2225141
+    },
+    {
+      "attemptNumber": 17,
+      "frame": "K5_M3",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K5_M3_a1.png",
+      "sha256": "4eab756c7157ebae7f18c32dd6a8b40ee3cd020b0c1acd77e9806cc091950bba",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2069653
+    },
+    {
+      "attemptNumber": 18,
+      "frame": "K5_M3",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K5_M3_a2.png",
+      "sha256": "229e0673f8d62d49497d5549745fcda28af3cb2c6c223cd5c36f14717407a387",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2097295
+    },
+    {
+      "attemptNumber": 19,
+      "frame": "K5_M4",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K5_M4_a1.png",
+      "sha256": "d01a19345ff78cdd72c0ecc4c6382add9236250fed73bc3e882fa72e73a1e249",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2614087
+    },
+    {
+      "attemptNumber": 20,
+      "frame": "K6_M1",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K6_M1_a1.png",
+      "sha256": "ba0a37b5405d99d2d72498bb07031fc401416a284325d6960b6af6ea6f275771",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2994411
+    },
+    {
+      "attemptNumber": 21,
+      "frame": "K6_M3",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K6_M3_a1.png",
+      "sha256": "4b8937655221728ea3f680698932333c33088037d9a30b661b7a939b24501273",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 3172774
+    },
+    {
+      "attemptNumber": 22,
+      "frame": "K6_M4",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K6_M4_a1.png",
+      "sha256": "8e4910a7ff9326ebc2950341e709e08347d6329f38018af87ab481c0933e23b9",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2983380
+    },
+    {
+      "attemptNumber": 23,
+      "frame": "K7_M1",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K7_M1_a1.png",
+      "sha256": "43472e93e0a6cb31f60f1ebf839ef421f6bde191542f0f4c526d446141a0e093",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 3196052
+    },
+    {
+      "attemptNumber": 24,
+      "frame": "K7_M1",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K7_M1_a2.png",
+      "sha256": "2e4534c49429ed3730a5a56c66088403e3cc7ad4b6f4257460a91716c2f75bea",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 3173054
+    },
+    {
+      "attemptNumber": 25,
+      "frame": "K7_M3",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K7_M3_a1.png",
+      "sha256": "77d6e0bd5837c804ee1c417b54301288d520f5c30639c073a1ac07e6cfd005e2",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 3051134
+    },
+    {
+      "attemptNumber": 26,
+      "frame": "K7_M4",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K7_M4_a1.png",
+      "sha256": "1a3fd2efe371b4d1e02b437c5136b42e14f71437a3d807d3a57e14f37bcc42b9",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 3263704
+    },
+    {
+      "attemptNumber": 27,
+      "frame": "K8_M1",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K8_M1_a1.png",
+      "sha256": "a13c7e03df1cd15580ef53c01bddaf8782cb135abe26325e69dfc19d0cee9fb8",
+      "size": [
+        1586,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2109446
+    },
+    {
+      "attemptNumber": 28,
+      "frame": "K8_M3",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K8_M3_a1.png",
+      "sha256": "fa4598aaf8ef2fd4ea1df67d0d48f4109286727cd331a8cb437506f88be99cc1",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2158264
+    },
+    {
+      "attemptNumber": 29,
+      "frame": "K8_M4",
+      "untouchedCopy": true,
+      "path": "video/public/art/film-v4/concepts/originals/K8_M4_a1.png",
+      "sha256": "304df2ece0805727c76ddab083e350cc7ec59bb597c8207a7282f52d493a1e23",
+      "size": [
+        1585,
+        992
+      ],
+      "mode": "RGB",
+      "bytes": 2391530
+    }
+  ],
+  "tool": "image_gen__imagegen (built-in)",
+  "originalPolicy": "All 29 returned PNG files copied unchanged, including 5 rejected generations. Native output dimensions retained.",
+  "derivedPolicy": "24 clean reductions at 960x600; 24 captioned panels at 960x600. Full 832x520 art is contained above an 80-pixel caption band.",
+  "selectionManifest": "video/out/film-v4/CONCEPTS/r1/selection.json"
+}

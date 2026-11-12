@@ -1,0 +1,20 @@
+{
+  "task": "T09",
+  "revision": "r1",
+  "tool": "image_gen__imagegen",
+  "imageLimit": 16,
+  "attempts": [
+    {
+      "id": "gen-01",
+      "purpose": "G1 연구실 전체 배경 원본",
+      "prompt": "Use case: style-transfer.\nAsset type: G1 master background plate for a layered silent cartoon film, landscape 8:5, preferably 1920x1200 or higher.\nInputs: Images 1 and 2 are XETOPIA draft-10 references only for lived-in scholar's laboratory, plum night and amber lamplight, not layouts to trace; image 3 is a game background reference for rich hand-painted cartoon material rendering only. Do not copy the gothic architecture, symbols, UI, actors or writing from any reference.\nPrimary request: Paint a NEW inhabited-looking old mathematics study at night, polished hand-painted game illustration with warm worn wooden furniture, curved paper edges, tactile brushwork, deliberate dark outlines, deep plum and indigo-violet shadows and honey amber light. A believable intimate room, not a photo or photorealistic render.\nComposition: wide whole-room establishing shot, mild three-quarter perspective, floor visible. Left tall mullioned window at x6-28% with a completely quiet dark purple sky, no moon or sun baked in. A broad flat EMPTY charcoal-plum chalkboard occupies x32-67%, y8-48%, with a simple wooden frame and a clean uninterrupted dark interior for later code-drawn equations. Right bookshelf filled with unmarked brown, ochre, wine-red book spines, worn storage boxes and terracotta plant; a small completely blank clock face high at right with no hands or marks. Warm brown plaster walls, baseboards and wooden floor with perspective. A broad heavy scholar's desk extends x12-83%, top surface around y66%, legs into lower frame; an amber-shaded brass desk lamp sits on its left end. Keep the central desk surface and area in front of the chalkboard clear for an animated yellow X character and separately animated paper stacks. Add dense lived-in detail at outer shelves and room edges, but do not fill the focal space with clutter. Bottom 20% mainly quiet floor, for subtitles later.\nLighting: small amber lamp with restrained local illumination, muted violet-purple night fill, visible shadow detail. Not too dark. Warm material highlights and painted texture. Lamp is warm amber, never green or cyan.\nConstraints: EXACTLY one background plate. No characters, no X shape, no AI, no people, no hands, no faces, no letters, no numerals, no equations, no decorative pseudo-writing, no logos, no watermark, no arrows, no borders, no dashed square, no puzzle solutions, no news screen or arena. All papers and book spines unmarked. No blue, cyan, teal or turquoise objects or lights. Keep all cold night tones distinctly violet/plum. Paper towers, mugs and chalk will be separately added later, so do not include these on the central desk. Do not include labels or contact-sheet layout.",
+      "transparent_background": false,
+      "referenceCopies": [
+        "references/draft10-B1c.png",
+        "references/draft10-B2b.png",
+        "references/game-horror-background-v1.png"
+      ],
+      "status": "prepared"
+    }
+  ]
+}

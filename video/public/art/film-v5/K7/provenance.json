@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "tool": "image_gen",
+  "generationLimit": 24,
+  "assets": [
+    {
+      "number": 1,
+      "id": "workshop",
+      "file": "originals/01-workshop.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-d3c3c7a8-e717-4aba-a718-883e2b3a6b13.png",
+      "sha256": "4e5abd2f667800b8d44533f23a474722f856c7860fa0b0723512ea7e1c9d31c9",
+      "copiedWithoutModification": true,
+      "requestedTransparency": false,
+      "promptNumber": 1,
+      "createdAt": "2026-11-12T04:13:40.975Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K7_M1_a2.png",
+          "sha256": "2e4534c49429ed3730a5a56c66088403e3cc7ad4b6f4257460a91716c2f75bea"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "composing-board",
+      "file": "originals/02-composing-board.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-070026a4-a534-4104-8c8b-c57853b5d873.png",
+      "sha256": "4cc9bb16501b5f90bc2ff5c27466cb6f660a1a8b71c8d3117a817043db4887a8",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 2,
+      "createdAt": "2026-11-12T04:14:38.016Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K7_M1_a2.png",
+          "sha256": "2e4534c49429ed3730a5a56c66088403e3cc7ad4b6f4257460a91716c2f75bea"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "blue-press",
+      "file": "originals/03-blue-press.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-102c4161-7a53-4117-bb03-1232141eecc0.png",
+      "sha256": "c7ce9ee584bb6577b0147d370c5d905ebca78dbca6ce4e729c89464fbb0a6658",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 3,
+      "createdAt": "2026-11-12T04:16:00.135Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K7_M4_a1.png",
+          "sha256": "1a3fd2efe371b4d1e02b437c5136b42e14f71437a3d807d3a57e14f37bcc42b9"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "paper",
+      "file": "originals/04-paper.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-aea3976b-4ee5-4b82-b517-f28de74b63b3.png",
+      "sha256": "67ca39e790cc451e7b8b30c4c823f28b564362cd2517c46be6ed9a9bf99028d2",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 4,
+      "createdAt": "2026-11-12T04:16:53.922Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K7_M1_a2.png",
+          "sha256": "2e4534c49429ed3730a5a56c66088403e3cc7ad4b6f4257460a91716c2f75bea"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "blue-paper",
+      "file": "originals/05-blue-paper.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-2ee32361-e658-433d-88b2-e93a3116e7fc.png",
+      "sha256": "ca488b36d2c50567861b416a89b208b6b6005031f0383636a50344bb9bc71485",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 5,
+      "createdAt": "2026-11-12T04:17:48.946Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v5/K7/originals/04-paper.png",
+          "sha256": "67ca39e790cc451e7b8b30c4c823f28b564362cd2517c46be6ed9a9bf99028d2"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "type-block",
+      "file": "originals/06-type-block.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-eb45093c-2920-4e32-8a3d-bf11beecddd7.png",
+      "sha256": "9fd5200ce7562ffbf81a0c39951f2aa819b18e26043fef424fb9e7227f2c917d",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 6,
+      "createdAt": "2026-11-12T04:18:30.225Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v5/K7/originals/02-composing-board.png",
+          "sha256": "4cc9bb16501b5f90bc2ff5c27466cb6f660a1a8b71c8d3117a817043db4887a8"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "x-young",
+      "file": "originals/07-x-young.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-e6669221-2eea-401b-ad14-036c43457dda.png",
+      "sha256": "64b936a91cf7a88301831a8517c2ca26b109802abb155232764e26b5cf4ea21d",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 7,
+      "createdAt": "2026-11-12T04:19:19.215Z",
+      "references": [
+        {
+          "path": "game/art/generated/island-atlas-v1.png",
+          "sha256": "49b2cba68f97e4931c6b6c8de82606f41517adb6f981690776c7dc4e8737855a"
+        },
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K7_M1_a2.png",
+          "sha256": "2e4534c49429ed3730a5a56c66088403e3cc7ad4b6f4257460a91716c2f75bea"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "x-old",
+      "file": "originals/08-x-old.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-e8d51dd6-d6ef-44da-9831-6ffbbba2a4d2.png",
+      "sha256": "e82b7860907a2aab6b977c09969596d17fe5c51fedf220982050e918dfb604da",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 8,
+      "createdAt": "2026-11-12T04:19:57.385Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v5/K7/originals/07-x-young.png",
+          "sha256": "64b936a91cf7a88301831a8517c2ca26b109802abb155232764e26b5cf4ea21d"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "id": "x-startled",
+      "file": "originals/09-x-startled.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-2bdf6e1a-d25f-436f-87c4-f5ca409979ec.png",
+      "sha256": "ca41673ce10ce54845e3397dbe7cd26b053848eb288bb108bb082b91327fdf0c",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 9,
+      "createdAt": "2026-11-12T04:21:04.165Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v5/K7/originals/08-x-old.png",
+          "sha256": "e82b7860907a2aab6b977c09969596d17fe5c51fedf220982050e918dfb604da"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "id": "workbench",
+      "file": "originals/10-workbench.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-9eea4b5c-fd4b-40cc-ab41-5f96086d61a9.png",
+      "sha256": "5ec3d3e992a3cb3a357ed55e9b92c541b6bd8f901dccafdc9a22ba29896cfb9b",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 10,
+      "createdAt": "2026-11-12T04:23:21.152Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v4/concepts/originals/K7_M1_a2.png",
+          "sha256": "2e4534c49429ed3730a5a56c66088403e3cc7ad4b6f4257460a91716c2f75bea"
+        }
+      ]
+    }
+  ]
+}

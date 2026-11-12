@@ -1,0 +1,106 @@
+{
+  "tool": "image_gen",
+  "generationLimit": 24,
+  "generations": [
+    {
+      "id": "meadow",
+      "prompt": "Use case: illustration-story. Asset: K2 garden-world distant FIELD background, wide 16:10 full bleed. Reference for warm hand-painted gouache picture-book texture only. Low eye-level view over a gently rolling golden-green meadow that stretches from lower foreground to distant warm olive tree line and warm pale peach sky in upper third. Rich thick dry-brush gouache marks on textured paper, friendly storybook garden atmosphere with soft morning light from upper left. Field is EMPTY grass, no flowers yet; separate glass flowers and a garden wall will be animated on top. Open clear depth from foreground to horizon. No pot, no wall, no character, X, chalk, watering can, no blue anywhere, text, letters, captions, numbers, people, hands, clock, buildings or logos. One continuous landscape with no borders or black margins.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K2_M1.png"
+      ],
+      "transparent": false,
+      "number": 1,
+      "status": "generated"
+    },
+    {
+      "id": "wall-terrace",
+      "prompt": "Use case: illustration-story. Create one wide 16:10 garden WALL AND TERRACE layer on genuine transparent background for animation. Reference image sets the thick warm gouache picture-book style, terracotta stone texture and ivy. Across the full canvas, a low warm ochre stone garden wall, its uneven horizontal top at 35% image height; wall extends down to 67% height, and a broad warm terracotta paving terrace occupies the bottom third all the way to bottom edge. A little ivy clings to far left and far right wall edges, leaving center clean. The entire area ABOVE the wall is completely transparent to reveal a separately composited distant meadow. Low eye-level frontal view, clearly flat terrace for placing a pot and character, no perspective doorway or window. No pot, characters, X, chalk, watering can, flowers, text, numbers, blue, people, sky or painted background above the wall. Soft warm afternoon illumination and detailed hand-painted stone, no black margins.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K2_M1.png"
+      ],
+      "transparent": true,
+      "number": 2,
+      "status": "generated"
+    },
+    {
+      "id": "pot",
+      "prompt": "Use case: illustration-story. A single isolated aged TERRACOTTA FLOWERPOT with dark soil but NOTHING growing, genuine transparent background. Reference sets warm thick gouache storybook brushwork, cracked orange terracotta, cream blank hanging label. Frontal slightly elevated view so oval soil surface is visible, wide rim, tapered rounded body, a few fine weather cracks and dry mineral marks. A small CREAM RECTANGULAR BLANK LABEL hangs on two twine loops at the front center, truly blank no lettering or marks. Full pot fills 85% of square image, warm light upper left, dark soil visible as a broad oval in the top. No sprout, flower, X, character, chalk, watering can, wall, ground or shadow outside pot; no blue, text, numbers, hands, people, logo or background. Keep entire object and label within frame; genuine alpha.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K2_M3.png"
+      ],
+      "transparent": true,
+      "number": 3,
+      "status": "generated"
+    },
+    {
+      "id": "glass-flower",
+      "prompt": "Use case: illustration-story. One isolated BLUE GLASS FLOWER for the reference's warm gouache storybook garden, on true transparent alpha. A clearly manufactured beautiful blue glass flower, single upright stem with two glass leaves, an open cup blossom with five distinct sculpted faceted blue petals, pale powder-blue highlights, cobalt shadows, lightly luminous edges with brushy bloom. Frontal three-quarter view, entire stem and flower visible from base to tip. Tactile painted translucent glass, visible dry brush and paper grain; do not turn into photoreal crystal, neon, water, flame, glitter or an abstract wave. Portrait canvas. No pot, grass, ground, character, people, text, letters, shadow, labels, border or background. One recognisable flower object only, readable when repeated at small sizes.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K2_M4.png"
+      ],
+      "transparent": true,
+      "number": 4,
+      "status": "generated"
+    },
+    {
+      "id": "watering-can",
+      "prompt": "Use case: illustration-story. Single old EMPTY garden watering can on genuine transparent alpha. Match reference's warm thick gouache storybook illustration. Rounded aged muted olive-brown metal can, large open handle and long spout with round perforated rose facing left, weathered surface with tiny rust and dry paint marks. Empty, no pouring water. Entire object centered and clearly legible in a landscape canvas, warm light upper left. No characters, X, pot, flowers, ground, scenery, sky, blue paint, text, digits, logos or hands. A tangible painted garden prop, no shadow beyond object, no dark rectangle.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K2_M3.png"
+      ],
+      "transparent": true,
+      "number": 5,
+      "status": "generated"
+    },
+    {
+      "id": "x-young",
+      "prompt": "Use case: illustration-story. Single YOUNG X sprite in the reference's warm gouache picture-book garden style, genuine transparent background, square canvas. Body is exactly a thick rounded yellow X with four rounded lobes, dark burnt umber outline, two simple vertical dark dot eyes, no mouth, no eyebrows, no arms, hands, legs, feet or appendages. Open top V notch, no chalk (separate prop). Cheery attentive upright pose, frontal slight rightward angle, golden yellow with thick tactile dry-brushed gouache texture and imperfect hand-painted outline, soft warm light. Entire X occupies 85% of canvas, balanced centered framing and no cropping. No scenery, pot, flowers, shadow, blue, words, numbers, border or logo. Only the X on clean alpha.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K2_M1.png"
+      ],
+      "transparent": true,
+      "number": 6,
+      "status": "generated"
+    },
+    {
+      "id": "x-old",
+      "prompt": "Use case: identity-preserve. Edit the supplied gouache X into OLD age. Keep its thick dark burnt-umber painted outline, exact four-lobed X body, two eyes, framing and square transparent canvas. Desaturate bright golden yellow to faded straw ochre, rough chalky dry-brush patches and a few tiny fine cracks, one upper lobe slightly sagging. Eyes half closed with tired simple eyelids, no eyebrows or mouth. A quiet slight slump, not a different pose or extra body parts. NO arms, hands, legs, feet, beard, glasses, chalk, props, scenery, shadow or blue. Whole aged X isolated on genuine alpha, same scale, about 85% canvas. Warm gouache picture-book garden texture.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K2/originals/06-x-young.png"
+      ],
+      "transparent": true,
+      "number": 7,
+      "status": "generated"
+    },
+    {
+      "id": "x-startled",
+      "prompt": "Use case: identity-preserve. Change ONLY the eye expression of this aged gouache X from tired half-closed eyes to two simple fully open taller dark oval dot eyes looking a little upward-right, quietly startled. Retain worn pale ochre color, tiny cracks, thick warm brown outline, asymmetrical old X silhouette and dry-brushed texture exactly. No eyebrows or mouth, no hands, limbs, feet, tears, symbols or props. Do not make youthful or shiny. Identical framing, square canvas, all four lobes and top V notch visible, genuine transparent background without scenery or shadow. No chalk, blue, text or other objects.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K2/originals/07-x-old.png"
+      ],
+      "transparent": true,
+      "number": 8,
+      "status": "generated"
+    },
+    {
+      "id": "sprout",
+      "prompt": "Use case: illustration-story. A single tiny fragile garden seedling, isolated on genuine transparent alpha. Warm handmade gouache picture-book texture matching reference. One short thin curved pale olive-green stem with TWO small tender leaves barely opened, a tiny sprouting plant, no flower or bud. Full object visible centered, portrait canvas, simple readable silhouette with tactile dry-brushed texture. No roots, soil, pot, scenery, blue, text, water, hands, character or other objects. The base should end cleanly to plant into separately composited dark soil. No ground shadow or rectangle.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K2_M1.png"
+      ],
+      "transparent": true,
+      "number": 9,
+      "status": "generated"
+    },
+    {
+      "id": "foreground",
+      "prompt": "Use case: illustration-story. Foreground frame layer only, wide 16:10, true transparent background. Match reference's warm gouache storybook garden. A few large softly out-of-focus olive ivy leaves, warm ochre leaf shapes and small cream flowers very close to camera, tucked strictly into the extreme bottom left and bottom right corners. The CENTER and entire upper 80% must be completely transparent and empty. Sparse asymmetrical framing, tactile brush grain, soft edges, luminous warm sunlight. No pot, character, blue, sky, wall, ground, text, solid rectangular backdrop or border. This is a gentle separate foreground parallax layer, not a complete scene.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K2_M1.png"
+      ],
+      "transparent": true,
+      "number": 10,
+      "status": "generated"
+    }
+  ]
+}

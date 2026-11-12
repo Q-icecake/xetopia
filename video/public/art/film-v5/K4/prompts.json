@@ -1,0 +1,97 @@
+{
+  "tool": "image_gen",
+  "generationLimit": 24,
+  "generations": [
+    {
+      "id": "map",
+      "prompt": "Use case: illustration-story. Asset type: layered animation background for XETOPIA K4 map world. Input image 1 is a STYLE AND MATERIAL reference only, not a text or character source. Create a full-bleed landscape 1536x1024 hand painted gouache and fine sepia ink antique parchment map on a dark walnut desk, viewed perfectly overhead. A large single cream parchment sheet fills 95% of the image, with curled corners, delicate fiber texture, warm ochre edges. Only a lightly drawn imaginary coastline and a few islands near the outer perimeter; the entire inland region remains untouched light cream parchment. Reserve a large clearly blank central inland area at 55% width, 43% height, 28% width by 30% height. Warm amber desk lighting, edges darker, center soft cream not white. Broad quiet surfaces for subsequent animated hand-drawn routes. No character X, no chalk, no writing, no letters, no numbers, no labels, no symbols, no compass, no map legend, no blue, no hands or people, no captions, no borders or graphic panels. Use painterly fibers and ink, not photorealism. One background only.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K4_M1.png"
+      ],
+      "transparent": false,
+      "world": "K4",
+      "number": 1,
+      "status": "generated"
+    },
+    {
+      "world": "K4",
+      "id": "aged-map",
+      "transparent": false,
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K4/originals/01-map.png"
+      ],
+      "prompt": "Use case: lighting-weather and precise-object-edit. This image is the edit target: keep the identical parchment coastline, camera, curled corners and broad composition exactly. Create the much older worn version for a lifetime montage. Deep amber and tobacco fibers, strongly visible multiple diagonal and vertical fold creases and rubbed edges, a few soft cup-stain rings near edges, tired evening lamplight. Add delicate miniature hand-drawn sepia hill clusters and little village roofs over the inland outer region, EXCEPT leave a large untouched light cream empty irregular land region at 55% width and 43% height about 28% of image width and 30% of image height. Blank land should be unmistakable at thumbnail size. The mountains and tiny roofs are a map, not writing. No roads yet, no rivers yet, no lettering, labels, numbers, compass or symbols, no X, no people or chalk, no blue. Keep painterly ink and gouache, full bleed landscape 1536x1024.",
+      "number": 2,
+      "status": "generated"
+    },
+    {
+      "world": "K4",
+      "id": "low-map",
+      "transparent": false,
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K4/originals/02-aged-map.png"
+      ],
+      "prompt": "Use case: illustration-story. Reference is the same parchment world. Change the camera to an EXTREME LOW GRAZING ANGLE at the surface of this folded parchment map, as if a tiny character stands on it. Landscape 1536x1024, painterly gouache and sepia ink. The foreground map surface is broad warm muted amber, with large visible fibers and a fold ridge crossing diagonally, the blank cream inland land opens on the RIGHT. A curled paper edge recedes toward a distant dark brown blurred desk background occupying top 25%. A few miniature ink hills and tiny village line drawings are on the distant map, with empty left foreground for a large X actor. Map reads as paper at ground level, not aerial view. Atmospheric shallow depth with soft foreground corner blur; retain enough detailed ground for a broken chalk prop around 70% width 70% height. No character, no chalk, no blue, no text, no numbers or letters, no human or hand, no graphic frames.",
+      "number": 3,
+      "status": "generated"
+    },
+    {
+      "world": "K4",
+      "id": "x-young",
+      "transparent": true,
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v4/concepts/references/x-idle.png",
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K4_M1.png"
+      ],
+      "prompt": "Use case: identity-preserve. Image 1 is the exact CHARACTER IDENTITY edit reference. Image 2 only provides hand painted parchment/ink material style. Create ONE isolated X mascot animation sprite, 1024 square, genuinely TRANSPARENT background. Preserve image 1 silhouette: rounded fat capital X, four short equal rounded diagonal lobes, deep V notch on top, TWO vertical dark brown capsule eyes. Bright saturated sunny yellow body (#f6cf3a to golden yellow), thick dark chocolate brown outline, warm highlight, subtle painted paper grain. NOT tan, beige, bread, cookie or wood. Front facing, upright, neutral alert eyes; centered fills 88% of square with even small margin, keep whole silhouette. No limbs, no arms, no legs, no hands, no mouth, no eyebrows, no extra face, no hair, no chalk or accessory, no ground, no shadow outside body, no labels, no text. Same game character with finely painted ink texture for a parchment world.",
+      "number": 4,
+      "status": "generated"
+    },
+    {
+      "world": "K4",
+      "id": "x-old",
+      "transparent": true,
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K4/originals/04-x-young.png",
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v4/concepts/references/x-idle.png"
+      ],
+      "prompt": "Use case: identity-preserve. Edit image 1 into its OLD/TIRED animation state. Image 2 is exact game identity reference. Keep EXACT identical X outline silhouette, V notch, lobe proportions, thick dark brown edge, framing and transparent background. Change only the paint slightly faded golden YELLOW, still clearly yellow, reduced gloss, very subtle worn paper grain. Eyes are still the same two vertical dark capsule eyes, upper half softly lowered by yellow lids, no eyebrows. Upright neutral placement; the animation code will lean the sprite. NOT tan, beige, white, gray, brown bread or cookie. No wrinkles that resemble extra features. No limbs, no mouth, no hair, no prop, no chalk, no ground, no external shadow or text. One centered fully visible isolated sprite on genuine alpha transparency.",
+      "number": 5,
+      "status": "failed",
+      "failure": "No image returned for more than ten minutes; orchestration cell terminated. No output file observed. Count retained."
+    },
+    {
+      "world": "K4",
+      "id": "x-old",
+      "transparent": true,
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K4/originals/04-x-young.png"
+      ],
+      "prompt": "Edit this X mascot to a tired old state. Keep exactly the same rounded X silhouette, two vertical brown eyes, dark brown outline and centered framing. Slightly fade the bright golden yellow paint but keep it yellow, reduce shine, lower the upper eyelids halfway. No other change. No limbs, mouth, eyebrows, hair, chalk or props. One isolated sprite on genuine transparent background, 1024 square.",
+      "number": 6,
+      "status": "generated"
+    },
+    {
+      "world": "K4",
+      "id": "x-startled",
+      "transparent": true,
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K4/originals/06-x-old.png"
+      ],
+      "prompt": "Edit this same old yellow X sprite into a quietly STARTLED state. Keep exact silhouette, same faded golden yellow paint, same dark brown outline and paper texture, same framing. Only open the two existing dark vertical capsule eyes fully, slightly taller in surprise. No other face features. No eyebrows, mouth, limbs, hair, props, chalk, ground, shadow or text. One isolated sprite on genuine transparent background, 1024 square. Do not brighten it back into a young character.",
+      "number": 7,
+      "status": "generated"
+    },
+    {
+      "world": "K4",
+      "id": "foreground",
+      "transparent": true,
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K4/originals/01-map.png"
+      ],
+      "prompt": "Create a separate animation FOREGROUND layer matching this hand painted antique parchment reference. Landscape 1536x1024 genuine transparent background, most of the canvas fully transparent. Only the extreme lower left and lower right corners contain soft out-of-focus curled cream parchment edges with fibrous brush texture, and a few diffuse pale warm paper dust wisps along bottom edge. The center and top 80% must be fully transparent. No map, no characters, no text, no symbols, no blue. Warm subdued cream and ochre, painterly soft layered edges. These curls will float apart into cloudlike paper folds in an animation.",
+      "number": 8,
+      "status": "generated"
+    }
+  ]
+}

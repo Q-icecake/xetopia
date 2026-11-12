@@ -1,0 +1,86 @@
+{
+  "tool": "image_gen",
+  "generationLimit": 24,
+  "generations": [
+    {
+      "id": "mountains",
+      "prompt": "Use case: illustration-story. Asset type: K1 mountain-world background matte for a layered animated film. Input image is a STYLE and broad landscape reference, not text to reproduce. Create one beautiful wide 16:10 hand-painted cinematic mountain range at warm dawn, the monumental main snowy pointed summit in the upper right at about 70% width 25% height, smaller peaks on the left, valleys of soft ivory cloud, ochre and muted olive lower mountain rock. Visible brush texture and atmospheric depth like a premium painted game cinematic, the reference's epic scale. Foreground left lower quarter must be open mist, no close ledge; a separate ledge and actor will be composited later. No character, no X, no chalk, no flag, no blue anywhere, no text, subtitle bar, border, numbers, clock, people, hands, buildings or logo. Full-bleed environment only, no opaque black margins.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K1_M1.png"
+      ],
+      "transparent": false,
+      "number": 1,
+      "status": "generated"
+    },
+    {
+      "id": "ridge",
+      "prompt": "Use case: illustration-story. Create one isolated wide snow-covered rocky mountain ridge foreground layer on a truly transparent background for layered cinematic animation. Reference image is only for hand-painted mountain rock and snow style. Side view with a clear walkable diagonal top edge ascending from 5% width 75% height on the left to 75% width 30% height on the right, then a broad mostly flat snowy summit plateau ending at right edge 30% height. Rugged ochre rocks underneath, thick ivory snow and subtle ice highlights, no blue tint. Detailed painterly matte painting, warm golden rimlight from upper left. Entire ridge fits within landscape 16:10 canvas. All sky and surrounding space must have transparent alpha. No sky painting, horizon, clouds, characters, X, footprints, flag, clock, text, letters, people or hands. Ridge will support a climbing character and chalk break on the plateau.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K1_M3.png"
+      ],
+      "transparent": true,
+      "number": 2,
+      "status": "generated"
+    },
+    {
+      "id": "x-young",
+      "prompt": "Use case: illustration-story. Asset: a single isolated young X character sprite on genuine transparent alpha, square canvas. Use reference for identity and painted mountain-world material only. A plump rounded yellow letter X made of exactly two crossing diagonal bars with four rounded lobes, two simple narrow dark oval dot eyes in its center, absolutely NO mouth, eyebrows, arms, hands, legs, feet or added appendages. Symmetric readable silhouette and open V notch between the top two lobes. No chalk yet: it is animated separately. Warm buttery golden yellow, fine hand-painted gouache grain and dark warm umber outline, gentle light upper-left, slight sculpted volume but not plastic. Upright youthful attentive pose, frontal three-quarter angle facing a little to the right. Fill about 85% of square canvas with the X, all four lobes fully visible. No ground, scenery, drop shadow, props, blue, writing, letters other than the X body, logos, border or checkerboard.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K1_M3.png"
+      ],
+      "transparent": true,
+      "number": 3,
+      "status": "generated"
+    },
+    {
+      "id": "x-old",
+      "prompt": "Use case: identity-preserve. Edit this exact X sprite into its OLD age state. Preserve the four rounded crossing lobes, exact two-bar X body identity, dark umber painterly outline, frontal view, scale and transparent canvas. Make its ochre yellow paler and desaturated with worn chalky dry brush, tiny age cracks and very subdued sheen. Half-close the two simple eyes with quiet exhausted eyelids, no eyebrows or mouth. Its body is slightly slumped and one top lobe sags modestly, but the X silhouette remains clearly legible. NO limbs, feet, hands, face parts beyond two half-closed eyes, extra objects, chalk, beard, glasses, text, scenery, shadow or blue. One complete isolated old X, genuine transparent alpha, with all four lobes visible. Match previous sprite framing.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K1/originals/03-x-young.png"
+      ],
+      "transparent": true,
+      "number": 4,
+      "status": "generated"
+    },
+    {
+      "id": "x-startled",
+      "prompt": "Use case: identity-preserve. Edit the supplied OLD X sprite to a quietly STARTLED OLD X. Preserve the exact aged pale ochre body, cracks, drooping asymmetric four-lobed rounded X silhouette, brown painted edge and grain. Change only the eyes to two open slightly taller dark oval dot eyes looking up-right, and straighten the body a tiny amount. No mouth, eyebrows, tears, hands, limbs, feet, chalk or extra symbols. Keep worn low-saturation color (do not make young again), all four lobes within square canvas at the same scale, genuine transparent background without shadow or ground. Painterly mountain cinematic sprite, no blue, text, border or scene.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K1/originals/04-x-old.png"
+      ],
+      "transparent": true,
+      "number": 5,
+      "status": "generated"
+    },
+    {
+      "id": "blue-flag",
+      "prompt": "Use case: illustration-story. One isolated mountain summit FLAG on a pole, genuine transparent background, portrait canvas. Match the reference's painterly cinematic cloth and warm worn brass pole. A clearly recognizable cobalt and muted cornflower BLUE cloth flag blowing to the right, attached to a slender dark warm bronze vertical pole. Heavy visible brush texture, soft painterly edges and pale blue scattered reflected light, no fluorescent flat cyan. The flag is unmistakably a MADE physical cloth object, rectangular with natural curled edge, soft folds. Pole occupies full height with its foot visible, cloth in top half. Blue is allowed only on the cloth. No clock, timer, digits, text, logo, character, X, mountain, ground, snow, rope, people, sky or scenery. All surrounding space genuine alpha. Keep flag and pole entirely inside canvas. Single object only.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K1_M4.png"
+      ],
+      "transparent": true,
+      "number": 6,
+      "status": "generated"
+    },
+    {
+      "id": "mist",
+      "prompt": "Use case: illustration-story. Create a soft PAINTED FOREGROUND CLOUD / spindrift layer for this mountain cinematic, wide 16:10, genuine transparent background. Reference is for the warm ivory light and brush texture only. Feathery pale ivory and dusty mauve cloud wisps curl in from the bottom left and bottom right edges, most of the top and entire central 60% of the image completely transparent. Natural irregular atmospheric masses and soft translucent fading edges, multiple delicate brush washes, not solid cutout blobs or graphic ellipses. No environment, sky rectangle, mountains, characters, props, blue, text or dark background. Translucent cloud vapor only, real alpha, suitable to composite gently over a mountain scene.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K1/originals/01-mountains.png"
+      ],
+      "transparent": true,
+      "number": 7,
+      "status": "generated"
+    },
+    {
+      "id": "chalk",
+      "prompt": "Use case: illustration-story. Asset: one short yellow CHALK stick, isolated on genuine transparent background. Reference is only for painterly golden material. A single vertical cylindrical stick of warm pale golden chalk, rounded slightly chipped flat ends, powdery fine grain, subtle darker ochre on right side, hand-painted game cinematic object, no shiny plastic. About 1:4 width to height ratio, centered with 10% margin, portrait canvas. This is a separate prop inserted into an X character's top V notch; do NOT include any X or character. No hands, limbs, face, wrapper, label, lines, letters, text, background, ground shadow or other objects. Alpha transparent.",
+      "references": [
+        "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K1/originals/03-x-young.png"
+      ],
+      "transparent": true,
+      "number": 8,
+      "status": "generated"
+    }
+  ]
+}

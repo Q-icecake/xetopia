@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "path": "video/public/art/film-v5/K1/originals/08-chalk.png",
+      "sha256": "ea77bbe95c02775e1019cf02175dd61dcaebfd9c6b266e045d07c7bb9f768df5",
+      "use": "read-only import of transparent chalk; same V-notch prop",
+      "sourceTask": "T12 K1"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "tool": "image_gen",
+  "generationLimit": 24,
+  "assets": [
+    {
+      "number": 1,
+      "id": "city",
+      "file": "originals/01-city.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd63-40aa-7b60-98ba-27e460b304c2\\exec-69962b5a-4e11-4ab8-9eb6-966cdad96f77.png",
+      "sha256": "229bb54caf6bbf7c479d27f3212262b2d0bcbe6260f33b1125ef0353dd7ae095",
+      "copiedWithoutModification": true,
+      "requestedTransparency": false,
+      "promptNumber": 1,
+      "createdAt": "2026-11-12T02:04:02.308Z",
+      "references": [
+        {
+          "path": "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K3_M1.png",
+          "sha256": "8ce50bf6193f7e884c27caafcea35b04c6f9a02ba4def7280af486f3b191a179"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "warm-room",
+      "file": "originals/02-warm-room.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd63-40aa-7b60-98ba-27e460b304c2\\exec-153175e6-fdf8-49d8-8f71-fa3172645120.png",
+      "sha256": "903bb3e48063e3469a0452658100e127950e84f66ab08b52aad49b96ba8edaa8",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 2,
+      "createdAt": "2026-11-12T02:05:22.382Z",
+      "references": [
+        {
+          "path": "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K3_M1.png",
+          "sha256": "8ce50bf6193f7e884c27caafcea35b04c6f9a02ba4def7280af486f3b191a179"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "blue-window",
+      "file": "originals/03-blue-window.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd63-40aa-7b60-98ba-27e460b304c2\\exec-4c01f573-0727-4ff3-b98b-197677680960.png",
+      "sha256": "bc9592c2c6b630c7b532667502fe07169ce694f59d2d92b437c21b064ce47c63",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 3,
+      "createdAt": "2026-11-12T02:06:25.808Z",
+      "references": [
+        {
+          "path": "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K3_M4.png",
+          "sha256": "3bae27bcd138dd07addbda0d10c36b12baff20f40745a54ce6d34ac05e43e265"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "x-young",
+      "file": "originals/04-x-young.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd63-40aa-7b60-98ba-27e460b304c2\\exec-1c749687-28ec-41bc-afd8-a7f0b7f69ae3.png",
+      "sha256": "7a00d131dc879e6a8482fa205b78a0daf9846c62b94951b9ecdbf32a85b4fbae",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 4,
+      "createdAt": "2026-11-12T02:07:35.424Z",
+      "references": [
+        {
+          "path": "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K3_M1.png",
+          "sha256": "8ce50bf6193f7e884c27caafcea35b04c6f9a02ba4def7280af486f3b191a179"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "x-old",
+      "file": "originals/05-x-old.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd63-40aa-7b60-98ba-27e460b304c2\\exec-73e3198d-49e2-4e82-8747-a4801234c13f.png",
+      "sha256": "5258440648335ac7faef054998193607b9fccccba53dfd0618e4d90039b80877",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 5,
+      "createdAt": "2026-11-12T02:08:35.412Z",
+      "references": [
+        {
+          "path": "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K3/originals/04-x-young.png",
+          "sha256": "7a00d131dc879e6a8482fa205b78a0daf9846c62b94951b9ecdbf32a85b4fbae"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "x-startled",
+      "file": "originals/06-x-startled.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd63-40aa-7b60-98ba-27e460b304c2\\exec-c39e9a56-5068-4a58-aefe-652d81555b04.png",
+      "sha256": "5d660c4d5ae6385defd5804b118752e0123c3d876cfa3c0f06d344b08efe74f3",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 6,
+      "createdAt": "2026-11-12T02:10:02.566Z",
+      "references": [
+        {
+          "path": "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K3/originals/05-x-old.png",
+          "sha256": "5258440648335ac7faef054998193607b9fccccba53dfd0618e4d90039b80877"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "papers",
+      "file": "originals/07-papers.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd63-40aa-7b60-98ba-27e460b304c2\\exec-36a71c84-18c5-40ef-9ebd-3e35ee98c6fa.png",
+      "sha256": "03ce7756d245afd5454642f7546b046c16eb18a05bbecada5880a0bc085265ba",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 7,
+      "createdAt": "2026-11-12T02:11:10.651Z",
+      "references": [
+        {
+          "path": "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/out/film-v4/CONCEPTS/r1/K3_M3.png",
+          "sha256": "1a42887ec8fa9eca4a9cb0610d882b0bd258bd9d9ede297f0862b1075994417b"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "foreground",
+      "file": "originals/08-foreground.png",
+      "generatedSource": "C:\\Users\\q_ice\\.codex\\generated_images\\01a1cd63-40aa-7b60-98ba-27e460b304c2\\exec-47678d49-73c8-418a-9587-b41c19d9bdd1.png",
+      "sha256": "fcddb303b6f670d3381d62f34d82454a99d57c3f29cb617d5eb18a082fb59b08",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 8,
+      "createdAt": "2026-11-12T02:13:20.093Z",
+      "references": [
+        {
+          "path": "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/video/public/art/film-v5/K3/originals/01-city.png",
+          "sha256": "229bb54caf6bbf7c479d27f3212262b2d0bcbe6260f33b1125ef0353dd7ae095"
+        }
+      ]
+    }
+  ]
+}

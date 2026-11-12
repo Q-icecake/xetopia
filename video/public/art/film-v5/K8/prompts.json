@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "tool": "image_gen",
+  "limit": 24,
+  "generations": [
+    {
+      "number": 1,
+      "id": "room",
+      "prompt": "Edit the supplied K8 room reference into a clean BACKGROUND PLATE for a layered 2D animated film. Keep the reference's rich hand-painted storybook videogame art, warm amber light, plum-brown wooden study, painterly texture. Landscape 8:5. The enormous EMPTY dark chalkboard must occupy the middle 58 percent of the image, from x=28% to 86%, y=8% to 60%, with a wooden border. Keep the tall arched window at the left (x=6% to 26%), the bookshelves and leafy plants at the edges, wood floor below. Remove the X character, chalk, all chalkboard marks, desk, lamp, notebooks, and ALL clocks or round clock-like objects. The bottom 35% is open floor for a separate desk layer. Window is dark plum, no blue. Straight-on camera, no extreme perspective. No text, letters, numbers, equations, logos, people, hands, faces, characters, blue objects or blue light. This is an empty stage, not a finished scene. Preserve the illustration style of the provided input exactly.",
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K8_M1_a1.png"
+      ],
+      "transparent": false,
+      "status": "generated"
+    },
+    {
+      "number": 2,
+      "id": "desk",
+      "prompt": "Match the supplied K8 hand-painted game illustration: rich painterly brush texture, amber yellow highlights, plum-brown shadows, dark umber outlines. No text, letters, numbers, equations, logos, people, hands, limbs, faces with mouths, clocks, blue objects (except explicitly requested AI light). Extract and recreate ONLY the long wooden desk with its warm amber brass reading lamp at the far left from the reference. An animation layer on a genuinely transparent background. Front-on view, broad horizontal desktop, two carved wooden legs, empty clean top, wood grain, painterly light. No X, no chalk, no paper, no board, no room. Show the complete object with 4% transparent margin. Landscape 8:3 composition. Lamp top rises above desk on the left; center and right of desktop completely empty.",
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K8_M1_a1.png"
+      ],
+      "transparent": true,
+      "status": "generated"
+    },
+    {
+      "number": 3,
+      "id": "foreground",
+      "prompt": "Match the supplied K8 hand-painted game illustration: rich painterly brush texture, amber yellow highlights, plum-brown shadows, dark umber outlines. No text, letters, numbers, equations, logos, people, hands, limbs, faces with mouths, clocks, blue objects (except explicitly requested AI light). Create one transparent atmospheric FOREGROUND layer for this study: a few very soft out-of-focus golden dust motes and subtle amber haze near the lower left and lower right corners. Very sparse, center and top completely transparent. No scene, no objects, no characters. 8:5 landscape, actual alpha transparency, soft faded edges, no border. For parallax animation over a room.",
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K8_M1_a1.png"
+      ],
+      "transparent": true,
+      "status": "generated"
+    },
+    {
+      "number": 4,
+      "id": "city-night",
+      "prompt": "Edit the provided K3 city reference into the NIGHT BEFORE plate. Keep exactly its bold graphic, painterly woodblock-style apartment-building silhouettes and rows of rectangular windows, landscape 8:5. Remove the X character and all papers. ALL window interiors must be unlit dark plum-brown, with only a handful of very faint warm amber glows. Sky is deep muted wine-purple night, no red daytime sky. No blue anywhere. No people, hands, text, logos, numbers, equations, clock, moon, floating objects. Preserve the architecture so a subsequent blue-light version can align precisely.",
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K3_M4_a1.png"
+      ],
+      "transparent": false,
+      "status": "generated"
+    },
+    {
+      "number": 5,
+      "id": "city-blue",
+      "prompt": "Edit this exact night city plate. Change ONLY the window interiors: every rectangular window now emits the same calm electric blue / cyan light, the evidence of unseen AI. Preserve each building, window coordinate, dark plum sky, texture and camera exactly. No character or AI body, no floating shapes, no text, no people, no clock. Do not brighten the sky or change the architectural outlines. This must align with the night plate for a bottom-to-top row-by-row reveal.",
+      "references": [
+        "video/public/art/film-v5/K8/originals/04-city-night.png"
+      ],
+      "transparent": false,
+      "status": "generated"
+    },
+    {
+      "number": 6,
+      "id": "marks-yellow",
+      "prompt": "Match the supplied K8 hand-painted game illustration: rich painterly brush texture, amber yellow highlights, plum-brown shadows, dark umber outlines. No text, letters, numbers, equations, logos, people, hands, limbs, faces with mouths, clocks, blue objects (except explicitly requested AI light). One isolated animation texture layer: a WIDE RECTANGULAR FIELD of thin warm yellow chalk dashes, flowing curved scribbles, open loops and small simple triangles on actual transparent background. Loose uneven rows and scattered chalk dust with varied pressure, hand-drawn. Absolutely no readable letters, symbols, digits, mathematical equations, words or regular grid. Leave a completely empty square in the exact center about 18 percent of the field width. Do not draw a border around this empty square. Marks occupy a 2:1 rectangle centered on a landscape canvas with 5% transparent margin. No blackboard or wood. This is abstract mark-making, NOT writing.",
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K8_M1_a1.png"
+      ],
+      "transparent": true,
+      "status": "generated"
+    },
+    {
+      "number": 7,
+      "id": "marks-blue",
+      "prompt": "Create a second state of this exact transparent abstract chalk scribble layer. The strokes are now calm luminous cyan-blue AI traces, slightly denser, and the central empty square is filled with the same abstract strokes. Actual transparent background. Keep marks as nonlinguistic curved dashes, open loops and small shapes only. No readable letters, words, numbers, mathematical equations, grid, board, frame, character, hands, floating AI body. Same size and layout as reference; preserve brush texture, soft dust and margins.",
+      "references": [
+        "video/public/art/film-v5/K8/originals/06-marks-yellow.png"
+      ],
+      "transparent": true,
+      "status": "generated"
+    },
+    {
+      "number": 8,
+      "id": "notebooks",
+      "prompt": "Match the supplied K8 hand-painted game illustration: rich painterly brush texture, amber yellow highlights, plum-brown shadows, dark umber outlines. No text, letters, numbers, equations, logos, people, hands, limbs, faces with mouths, clocks, blue objects (except explicitly requested AI light). An isolated stack of five old closed notebooks and loose BLANK ivory paper sheets, uneven but stable, a small staircase profile rising left to right. Genuine transparent background. Horizontal dark brown leather notebooks with warm muted red spines and ochre page edges, no markings, no cover writing. Front/very slightly above view matching the desk reference. Full stack within frame, generous transparent margin. No room, table, lamp, chalk, X or any other objects. Rich hand-painted game prop.",
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K8_M1_a1.png"
+      ],
+      "transparent": true,
+      "status": "generated"
+    },
+    {
+      "number": 9,
+      "id": "x-young",
+      "prompt": "Match the supplied K8 hand-painted game illustration: rich painterly brush texture, amber yellow highlights, plum-brown shadows, dark umber outlines. No text, letters, numbers, equations, logos, people, hands, limbs, faces with mouths, clocks, blue objects (except explicitly requested AI light). Create ONLY the young golden X character as one large isolated animation sprite, genuine transparent background. Exact silhouette of the second reference: two fat diagonal rounded strokes with four round ends and the V-shaped notch on top, two small vertical dark oval eyes, no mouth, no arms or legs, no eyebrows. Match the first reference's hand-painted amber wax/chalk surface and dark warm brown bevel outline. Symmetrical front view, alert neutral pose. No chalk included, nothing above the V notch. No clothing, props, ground or shadow cast outside the body. Centered, square canvas, character fills 85 percent with clear transparent margin.",
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K8_M1_a1.png",
+        "video/public/art/film-v4/concepts/references/x-idle.png"
+      ],
+      "transparent": true,
+      "status": "generated"
+    },
+    {
+      "number": 10,
+      "id": "x-old",
+      "prompt": "Match the supplied K8 hand-painted game illustration: rich painterly brush texture, amber yellow highlights, plum-brown shadows, dark umber outlines. No text, letters, numbers, equations, logos, people, hands, limbs, faces with mouths, clocks, blue objects (except explicitly requested AI light). Edit this isolated X sprite into its OLD version. Same silhouette, scale, position and transparent canvas. Desaturated warm ochre gold, faint worn chalk texture and two very fine hairline cracks, no extra details. The two eyes are softly half-closed as short dark ovals. One diagonal stroke sags very slightly, body gently leans with fatigue. No mouth, eyebrows, human anatomy, hair, beard, limbs, glasses, clothing, cane, chalk, or background. It is the same golden X, tired from a lifetime of work, not a different character.",
+      "references": [
+        "video/public/art/film-v5/K8/originals/09-x-young.png"
+      ],
+      "transparent": true,
+      "status": "generated"
+    },
+    {
+      "number": 11,
+      "id": "x-startled",
+      "prompt": "Match the supplied K8 hand-painted game illustration: rich painterly brush texture, amber yellow highlights, plum-brown shadows, dark umber outlines. No text, letters, numbers, equations, logos, people, hands, limbs, faces with mouths, clocks, blue objects (except explicitly requested AI light). Create the startled state of this SAME old X character. Preserve its worn ochre color, same four-ended rounded X silhouette and fine cracks, identical transparent canvas and body scale. Only the body straightens slightly and the two dark oval eyes open to the young sprite's size. No mouth, no eyebrows, no added symbols, no tears, no limbs, no chalk, no background. Readable restrained shock, not exaggerated comedy. Genuine alpha transparency.",
+      "references": [
+        "video/public/art/film-v5/K8/originals/10-x-old.png"
+      ],
+      "transparent": true,
+      "status": "generated"
+    },
+    {
+      "number": 12,
+      "id": "chalk",
+      "prompt": "Match the supplied K8 hand-painted game illustration: rich painterly brush texture, amber yellow highlights, plum-brown shadows, dark umber outlines. No text, letters, numbers, equations, logos, people, hands, limbs, faces with mouths, clocks, blue objects (except explicitly requested AI light). An isolated single short yellow chalk stick as a hand-painted 2D game prop, true transparent background. Vertical orientation, rounded blunt tip, slightly crumbly angled lower end, ochre side shading and cream highlight, rich chalk grain. No wrapper or print. Whole stick centered with transparent margin, no ground or cast shadow outside object. No hand, no character, no other props. It must fit into the top V notch of a rounded X character. Tall narrow composition.",
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K8_M1_a1.png"
+      ],
+      "transparent": true,
+      "status": "generated"
+    }
+  ]
+}

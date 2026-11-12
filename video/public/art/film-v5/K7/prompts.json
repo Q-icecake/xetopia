@@ -1,0 +1,107 @@
+{
+  "tool": "image_gen",
+  "generationLimit": 24,
+  "generations": [
+    {
+      "id": "workshop",
+      "transparent": false,
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K7_M1_a2.png"
+      ],
+      "prompt": "Use case: game-asset. Reference is style and setting only. Create the BACKGROUND LAYER of this monochrome woodcut print workshop, landscape 16:10. Rich black charcoal and subdued warm gray ink, hand carved hatching, worn cream paper grain. Eye-level mechanical side-view, left third contains an old small screw printing press with obvious separate platen and wheel, back wall has sparse shadowed shelves, two EMPTY drying lines across upper left and middle. Right half a tall CLOSED pair of plain dark wooden sliding wall panels, easy to open in animation; only thin seams. Floor under work area visible. Lower middle and front 45% kept dark, clear, empty for a separate large composing board and yellow X sprite to be overlaid later. Simplify details and keep rear wall one full value darker than foreground subjects will be. No characters, no yellow, no blue, no paper sheets, no composing board in front, no human hands, no people, no readable letters or digits or equations, no logos. Painterly linocut with strong but sparse carved texture, stage environment for animated short.",
+      "number": 1,
+      "status": "generated"
+    },
+    {
+      "id": "composing-board",
+      "transparent": true,
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K7_M1_a2.png"
+      ],
+      "prompt": "Use case: game-asset. One isolated prop layer, real transparent background. Reference for monochrome woodcut style only. A large rectangular letterpress COMPOSING TRAY, frontal three-quarter shallow overhead view so front edge and top surface are visible. Wide 3:2 canvas, entire prop fits with margin. Heavy cream wood frame, dark graphite metal type blocks in tightly fitted rows, every block face has only one abstract carved slash or arc, NEVER any actual letter, numeral, equation, or readable text. At center of tray leave ONE LARGE perfectly empty square socket, dark recess with visible inside walls, about 24% of tray width and 40% of tray depth. It must read as a missing physical printing block, clearly the central focal point. The rest of tray is full. Bright warm ivory ink highlights against dark near-black hatching, grainy hand-carved print on aged paper feel. No color, no yellow, no blue. No character, person, hands, tabletop, workshop background, loose tiles or extra empty holes. Keep whole prop opaque except outside silhouette; genuine alpha outside.",
+      "number": 2,
+      "status": "generated"
+    },
+    {
+      "id": "blue-press",
+      "transparent": true,
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K7_M4_a1.png"
+      ],
+      "prompt": "Use case: game-asset. Create ONE isolated large mechanical blue letterpress machine as a separate animation sprite with actual transparent background. Reference: use the printing machine on the right for style and engineering, no room, no X, no papers. Full machine fits landscape 3:2 canvas, mechanical side view slightly facing left. Massive paired rollers, clearly recognizable metal housings, large side flywheel, delivery chute pointing down and left. Indigo and medium cornflower blue with cream blue ink highlights, black hand-carved woodcut hatching and speckling, muted painted ink, not fluorescent or plastic. It is an autonomous manufactured printing machine, no operator, no humanoid robot. Leave one side flywheel visible for an animated wheel overlay. Empty delivery chute, no printed sheets yet, no paper piles. Transparent alpha all around silhouette. No floor, no background, no lettering, no numerals, no equations, no logos, no people or hands. Crisp strong silhouette with few large shapes for readability at 500px wide.",
+      "number": 3,
+      "status": "generated"
+    },
+    {
+      "id": "paper",
+      "transparent": true,
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K7_M1_a2.png"
+      ],
+      "prompt": "Use case: game-asset. One separate animation prop sprite on genuine transparent alpha background: ONE rectangular warm ivory sheet of handmade paper, portrait 3:4 shape centered on square canvas, nearly straight-on with a tiny curled lower corner, subtle thick edge and fibers. Inside it, three rows of small NON-LINGUISTIC carved marks: broken arcs, tapering slash shapes and scattered ink flecks. Clear careful regular PRINTED arrangement, but absolutely no letters, numbers, punctuation, equations, symbols or readable words. Black and cream woodcut linocut style matching reference. The sheet will be hung on drying lines and animated flying. Keep it FLAT and fully visible, minimal perspective, no background shadow or glow. No clothes pegs, no strings, no objects, no characters, no hands, no blue, no yellow. No extra sheets. Transparent outside its irregular rectangle.",
+      "number": 4,
+      "status": "generated"
+    },
+    {
+      "id": "blue-paper",
+      "transparent": true,
+      "references": [
+        "video/public/art/film-v5/K7/originals/04-paper.png"
+      ],
+      "prompt": "Edit this isolated sheet only: preserve the exact paper rectangle silhouette, portrait proportions, corner curl, hand-carved linocut grain and non-linguistic ink slash/arc marks. Change the ivory paper to medium muted cornflower BLUE paper with pale blue highlights and deep indigo ink marks. Clearly a manufactured rectangular printed paper sheet, no water, no ripples. Keep the background genuinely transparent and fully preserve alpha outside the sheet. No actual letters, numerals, equations, readable words, symbols or logos. No objects or characters. One isolated blue sheet only.",
+      "number": 5,
+      "status": "generated"
+    },
+    {
+      "id": "type-block",
+      "transparent": true,
+      "references": [
+        "video/public/art/film-v5/K7/originals/02-composing-board.png"
+      ],
+      "prompt": "Use case: game-asset. Isolated square metal letterpress printing type BLOCK prop, front-on slight top view, square canvas. Match the thick cream and charcoal linocut hatching of the reference tray. One thick rectangular block of warm ivory metal with black sides and a single abstract curved tapering ink slash carved onto its flat square face. Shape plainly a manufactured solid block with visible shallow side thickness. No readable letters, no numbers, no actual symbols, no equations. NOT a cube character: no face, eyes, limbs, robot. No blue. Centered fully visible with a generous transparent margin, genuine transparent alpha background and no background shadow or glow. One object only, no tray, no scenery.",
+      "number": 6,
+      "status": "generated"
+    },
+    {
+      "id": "x-young",
+      "transparent": true,
+      "references": [
+        "game/art/generated/island-atlas-v1.png",
+        "video/public/art/film-v4/concepts/originals/K7_M1_a2.png"
+      ],
+      "prompt": "Use case: game-asset. ONE young X character sprite on actual transparent background. Reference 1 is IDENTITY: use only the FIRST yellow X at top left of the game atlas, ignore every other object. Reference 2 is SURFACE STYLE only, monochrome hand-carved woodcut workshop. Make that same plump rounded bright YELLOW X, four broad rounded lobes forming one continuous X silhouette, deep V-notch at top, dark brown thick outline, exactly two vertical dark oval eyes in center, no mouth, no eyebrows, no arms, no legs, no hands. Rich luminous lemon yellow #f6cf3a, golden highlights, dark brown edge #3e240d. Keep the game silhouette and color, add restrained fine linocut grain and a few dark hatching marks in shadows. Centered upright neutral alert pose, full body 86% of square canvas. Empty top notch; chalk will be separate. No props, no scenery, no paper rectangle, no halo, no text, no labels, no human. Transparent outside silhouette. Not beige, not orange, not a cookie or wooden object.",
+      "number": 7,
+      "status": "generated"
+    },
+    {
+      "id": "x-old",
+      "transparent": true,
+      "references": [
+        "video/public/art/film-v5/K7/originals/07-x-young.png"
+      ],
+      "prompt": "Edit this X into its OLD weary state for the same animated film. Preserve exact recognizable rounded X silhouette, dark brown outline, top V notch, woodcut texture, scale and centering. Same yellow material but moderately faded golden yellow (still recognizably yellow, not beige or gray), less glossy highlight, two thin dry cracks in surface, TWO half-closed vertical eyes with small dark lower oval portions, no eyebrows, no mouth. A mild tired lean is okay but keep full figure in the same square canvas and same size. No arms legs hands props chalk scenery text or additional symbols. Actual transparent alpha outside silhouette, no halo or background. One X only.",
+      "number": 8,
+      "status": "generated"
+    },
+    {
+      "id": "x-startled",
+      "transparent": true,
+      "references": [
+        "video/public/art/film-v5/K7/originals/08-x-old.png"
+      ],
+      "prompt": "Edit this exact OLD yellow X into a quietly STARTLED alert state. Preserve its exact silhouette, four round lobes, dark brown border, faded golden yellow woodcut grain and two fine cracks, all proportions and scale. Change ONLY the two eyes from half closed to two fully open plain dark vertical ovals, slightly larger than the young state; remove the eyelids. No pupil highlights or whites, no eyebrows, no mouth, no extra marks. No arms legs hands chalk props or human. Same transparent alpha background, one isolated centered character, no halo. Keep the top V-notch empty.",
+      "number": 9,
+      "status": "generated"
+    },
+    {
+      "id": "workbench",
+      "transparent": true,
+      "references": [
+        "video/public/art/film-v4/concepts/originals/K7_M1_a2.png"
+      ],
+      "prompt": "Use case: game-asset. Isolate ONE long wooden printer workbench as a transparent foreground layer in black and warm ivory woodcut linocut style. Wide horizontal 3:1 canvas. Front-facing with a shallow top surface seen from slightly above, thick scratched wood top edge straight across, darker front fascia and two stubby legs. Entire bench fits canvas. Empty upper tabletop, absolutely no objects, no printing blocks, no character, no paper, no ink bottles. Large simple shapes, worn engraved linear hatching and wood grain, center front surface darker to keep overlaid yellow character readable. Transparent alpha above and around silhouette, no floor, no room, no scene background. No blue, no yellow, no text, no letters or numbers or logos. Use reference only for materials and carved print texture.",
+      "number": 10,
+      "status": "generated"
+    }
+  ]
+}

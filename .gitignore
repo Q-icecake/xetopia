@@ -59,3 +59,8 @@ credentials.json
 # Keep original assets, game/art/generated + runtime, all checkpoints,
 # docs/evidence and docs/references eligible: they are reference/runtime evidence.
 # Do not broadly ignore images, videos, archives, JSON or generated/ directories.
+
+# Local setup smoke renders and machine-specific MCP launch configuration.
+/video/out/
+/video/.remotion/
+/.codex/config.toml

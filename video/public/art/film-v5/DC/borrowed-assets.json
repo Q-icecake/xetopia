@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "path": "video/public/art/film-v5/K8/originals/01-room.png",
+      "sha256": "b01eec7e8a889b49ae3f1ae0bb1f5e22a29d1add9cad732f790798f038296bd3",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K8/originals/02-desk.png",
+      "sha256": "8ddc5083ec2be15530047e16c50b21e72f623f05443f3dac02c36825ff8ee05c",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K8/originals/03-foreground.png",
+      "sha256": "20829893d8b1b46122221e98f7edf39b39203910230563eb8759bbbf7741130a",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K8/originals/04-city-night.png",
+      "sha256": "f7a641cc011fb914494fb6cd5c22fb728bfe26038f8ed9ea14ad9a218442ef6c",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K8/originals/05-city-blue.png",
+      "sha256": "ce7a2956e84749cc69c09b27e0fca328c35a6074dca288410e3eac5a5b5d75dc",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K8/originals/06-marks-yellow.png",
+      "sha256": "8ad9334097b41088c83e1ff6f5a276d8675210c3820c752ca86bb6e4ab7b12ab",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K8/originals/08-notebooks.png",
+      "sha256": "0025736b86c913c5ad10579a52f428060fc437de42798e00b7f9632ee1c0aaae",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K8/originals/09-x-young.png",
+      "sha256": "e7c477d3c91ebcbfec884be75e68cb1962e8d952d709905d85734ae0c4fd15a8",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K8/originals/10-x-old.png",
+      "sha256": "af4039b192e39c1ed2bec81df261379101c50c042ae3e2cb844ccab4482ed557",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K8/originals/11-x-startled.png",
+      "sha256": "04171e1cf303cb109418a5eea0a1e748923b8c51e3d3bf028bf7252228aa0d52",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K8/originals/12-chalk.png",
+      "sha256": "0fcbb70685fc61601cde05f0be4ca16f3df1d941323ec6242f697414e419bc72",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K1/originals/01-mountains.png",
+      "sha256": "33ccecd5a2fb96a076bc4609b424709636ff10f059de394487126c087e5fee75",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K1/originals/06-blue-flag.png",
+      "sha256": "b3ac46478133f7b36c50a7f97950049e746cb6e0d2043d71842d227d834772b2",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K1/originals/07-mist.png",
+      "sha256": "90af68d8ae3617241c317271adaa08604a368001ad28aa7f3f624c65456f062f",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K2/originals/01-meadow.png",
+      "sha256": "f90236b845c4949a5d465fa20a4322912235c6b9b31a4c30a6b029d7ff544e70",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K2/originals/02-wall-terrace.png",
+      "sha256": "1d9506c220ca08aa70bf570fce821f2868175cc8bb0936b5e18c4df32dcc35f4",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K2/originals/04-glass-flower.png",
+      "sha256": "bc750c1cf6309536598e2dfbf26da05938845dd0148bdc729c11391beb84b893",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K3/originals/01-city.png",
+      "sha256": "229bb54caf6bbf7c479d27f3212262b2d0bcbe6260f33b1125ef0353dd7ae095",
+      "readOnly": true
+    },
+    {
+      "path": "video/public/art/film-v5/K3/originals/03-blue-window.png",
+      "sha256": "bc9592c2c6b630c7b532667502fe07169ce694f59d2d92b437c21b064ce47c63",
+      "readOnly": true
+    }
+  ]
+}

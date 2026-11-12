@@ -1,0 +1,34 @@
+{
+  "name": "xetopia-video",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "render:scene": "node scripts/render-scene.mjs",
+    "verify:scene": "node scripts/verify-scene.mjs",
+    "kit:gallery": "node scripts/kit-gallery.mjs",
+    "sync:story": "node scripts/sync-story.mjs",
+    "render:animatic": "node scripts/render-animatic.mjs",
+    "verify:animatic": "node scripts/verify-animatic.mjs",
+    "render:v00-draft10": "node src/v00/render-draft10.mjs",
+    "render:v00-draft9": "node src/v00/render-draft9.mjs",
+    "render:v00-draft8": "node src/v00/render-draft8.mjs",
+    "render:v00-draft7": "node src/v00/render-draft7.mjs",
+    "render:v00": "node src/v00/render.mjs",
+    "studio": "remotion studio src/index.ts --port=3100",
+    "typecheck": "tsc --noEmit",
+    "render:silent": "remotion render src/index.ts SetupSilent out/setup-silent.mp4 --concurrency=1",
+    "render:smoke": "remotion render src/index.ts SetupAudio out/setup-audio.mp4 --concurrency=1",
+    "finalize:smoke": "ffmpeg -nostdin -v error -n -i out/setup-audio.mp4 -map 0:v:0 -map 0:a:0 -c:v copy -c:a aac -t 3 -movflags +faststart out/setup-audio-delivery.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.542",
+    "remotion": "4.0.542",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}

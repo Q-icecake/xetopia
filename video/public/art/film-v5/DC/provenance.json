@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "tool": "image_gen",
+  "generationLimit": 12,
+  "assets": [
+    {
+      "number": 1,
+      "id": "blue-writing",
+      "file": "originals/01-blue-writing.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1cde8-0264-7cf2-a537-999cd6324d87/exec-fba7dc96-c735-41b1-88d7-1d3c2a751d21.png",
+      "sha256": "ae54aebd9eff8afb756afd63f9708f9a3eb880973bed1683c2d861ce29b479ec",
+      "copiedWithoutModification": true,
+      "requestedTransparency": true,
+      "promptNumber": 1,
+      "createdAt": "2026-11-12T04:02:23.098Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v5/K8/originals/01-room.png",
+          "sha256": "b01eec7e8a889b49ae3f1ae0bb1f5e22a29d1add9cad732f790798f038296bd3"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "painted-city-r2",
+      "file": "originals/02-painted-city-r2.png",
+      "generatedSource": "C:/Users/q_ice/.codex/generated_images/01a1ce1a-0b7e-7332-9a73-b549d240bfbe/exec-3d7aeaed-7e6f-4b06-b8da-8e8b6ee2bcc7.png",
+      "sha256": "032e534c6114cddfe218ad6867367142989ef9524ddddd72876ac676aef2f8f5",
+      "copiedWithoutModification": true,
+      "requestedTransparency": false,
+      "promptNumber": 2,
+      "createdAt": "2026-11-12T04:56:46.625Z",
+      "references": [
+        {
+          "path": "video/public/art/film-v5/K8/originals/05-city-blue.png",
+          "sha256": "ce7a2956e84749cc69c09b27e0fca328c35a6074dca288410e3eac5a5b5d75dc"
+        }
+      ]
+    }
+  ]
+}
