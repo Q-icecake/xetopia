@@ -64,3 +64,6 @@ credentials.json
 /video/out/
 /video/.remotion/
 /.codex/config.toml
+
+# Control Plane generated output (cp.mjs status/check)
+/docs/control/out/

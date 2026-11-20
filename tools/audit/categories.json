@@ -1,0 +1,19 @@
+[
+  {"tag":"node_modules","globs":["**/node_modules/**"]},
+  {"tag":"build","globs":["**/dist/**","**/build/**","**/builds/**","**/.vite/**","**/.next/**","**/coverage/**"]},
+  {"tag":"cache","globs":["**/.cache/**","**/cache/**","**/__pycache__/**","**/.pytest_cache/**","**/.mypy_cache/**","**/.npm/**"]},
+  {"tag":"temp","globs":["**/tmp/**","**/temp/**","**/.tmp/**","**/.temp/**","**/*.tmp","**/*.temp"]},
+  {"tag":"test-evidence","globs":["**/evidence/**","**/test-results/**","**/playwright-report/**","**/playwright-results/**","**/.playwright-mcp/**"]},
+  {"tag":"run-log","globs":["**/.codex-runs/**"]},
+  {"tag":"video-render","globs":["video/out/**"]},
+  {"tag":"video-source","globs":["video/src/**","video/public/**"]},
+  {"tag":"audio","globs":["video/public/audio/**","game-audio-staging/**","**/audio-inbox/**","**/audio_inbox/**","**/audio/inbox/**","**/오디오/inbox/**"]},
+  {"tag":"checkpoint","globs":["game/checkpoints/*/**"]},
+  {"tag":"handoff","globs":["docs/handoff/**"]},
+  {"tag":"spec-report","globs":["docs/specs/**"]},
+  {"tag":"design-doc","globs":["docs/design/**"]},
+  {"tag":"control","globs":["docs/control/**","tools/control/**"]},
+  {"tag":"archive","globs":["_보관_필요없음/**","docs/archive/**"],"guideGlobs":["archive/**"]},
+  {"tag":"preserved","globs":["1차수집/**","보충자료/**","xetopia_sudoku_starter/**","game/reference/**","story_handoff_cp15/**"]},
+  {"tag":"source","globs":["game/world/src/**","game/minigames/**","game/boss/**"],"guideGlobs":["src/**","source/**"]}
+]
