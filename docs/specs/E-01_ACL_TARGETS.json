@@ -1,0 +1,686 @@
+{
+ "schema": 1,
+ "task": "E-01",
+ "measuredAt": "2026-11-20",
+ "measuredBy": "tools/env/acl-measure.ps1 (user account, read-only, both repos)",
+ "note": "Targets = every non-.git file in the main repo that lacks a CodexSandbox allow entry. Guide repo: 0. .git internals (101) excluded by plan. Type A = inheritance off (re-enable, keep explicit entries). Type B = inheritance on but stale inherited entries, no explicit entries (recompute from parent).",
+ "counts": {
+  "A": 18,
+  "B": 94,
+  "total": 112
+ },
+ "targets": [
+  {
+   "path": ".codex-runs/t13-guide-integration-r2.events.jsonl",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": ".codex-runs/t13-guide-integration-r2.log",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": ".codex-runs/t13-guide-integration-r2.progress.log",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": ".codex-runs/t14-quiz-map-theme-r2.progress.log",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "docs/handoff/MINIGAME_SESSION_HANDOFF_2026-11-13.md",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "docs/specs/T13_GUIDE_INTEGRATION.md",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "docs/specs/T13_GUIDE_INTEGRATION.report.md",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "docs/specs/T14_QUIZ_MAP_THEME.md",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "docs/specs/T14_QUIZ_MAP_THEME.report.md",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/index.json",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/dev/index.html",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/choice.css",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/choice.mjs",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/server.mjs",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/world/src/puzzle-preview.ts",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/world/src/story-main.ts",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "README.md",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "XETOPIA_HANDOFF.md",
+   "type": "A",
+   "action": "/inheritance:e",
+   "expectedSddl": "D:P(A;;FA;;;SY)(A;;FA;;;BA)(A;;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "_보관_필요없음/2026-11-13_CP16_검사기록.zip",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "_보관_필요없음/읽어주세요.txt",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "docs/CP16_VERIFICATION.md",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "docs/evidence/CP16_검사기록_ZIP으로_보관됨.txt",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "docs/handoff/MINIGAME_SESSION_TRANSCRIPT_2026-11-13.zip",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "docs/specs/T15_GUIDE_FRAME_QUIZ_POLISH.md",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "docs/specs/T15_GUIDE_FRAME_QUIZ_POLISH.report.md",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/guide-audit.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/guide-browser.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/guide-campaign.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/guide-checkpoint-source.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/guide-driver.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/guide-inputs.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/guide-layout.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/guide-preservation.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/guide-report.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/quiz-theme-assets.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/quiz-theme-motion.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/quiz-theme-review.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/quiz-theme.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/browser-tests/quiz-theme.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/boss-background-v1-A1nXhYQo.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/game-DahyqnT9.css",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/game-OfMPhwfn.js",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/gyaru-atlas-v1-CC3N3-L0.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/gyaru-backdrop-CQYmd7UE.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/gyaru-background-v1-DcU4sslS.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/horror-atlas-v1-CdhtbkYV.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/horror-backdrop-DMm1sRdB.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/horror-background-v2-Dhjgjl10.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/ice-atlas-v1-Bkdm2bLY.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/ice-backdrop-CEYXvYPt.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/ice-background-v1-B5WErWL8.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/island-atlas-v1-D0HYV0Al.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/island-backdrop-B5B85aZq.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/island-background-v1-B0JVj2C-.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/phaser-BdPmfaKR.js",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/puzzles-B2kwVj2v.css",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/puzzles-BBvT3yvK.css",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/puzzles-CnBBGQjd.js",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/puzzles.proposed-B1UV-3yS.js",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/assets/rolldown-runtime-WkwZ5CU-.js",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/checkpoint.json",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/index.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r1/puzzles.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/boss-background-v1-A1nXhYQo.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/game-BcLFBLV_.css",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/game-BNPlKW_o.js",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/gyaru-atlas-v1-CC3N3-L0.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/gyaru-backdrop-CQYmd7UE.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/gyaru-background-v1-DcU4sslS.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/horror-atlas-v1-CdhtbkYV.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/horror-backdrop-DMm1sRdB.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/horror-background-v2-Dhjgjl10.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/ice-atlas-v1-Bkdm2bLY.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/ice-backdrop-CEYXvYPt.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/ice-background-v1-B5WErWL8.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/island-atlas-v1-D0HYV0Al.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/island-backdrop-B5B85aZq.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/island-background-v1-B0JVj2C-.png",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/phaser-BdPmfaKR.js",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/puzzles-B2kwVj2v.css",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/puzzles-BBvT3yvK.css",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/puzzles-Dsu1JaXe.js",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/puzzles.proposed-DahsG_Ki.js",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/assets/rolldown-runtime-WkwZ5CU-.js",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/checkpoint.json",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/index.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/checkpoints/cp16-r2/puzzles.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/assets/quiz/gyaru-backdrop.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/assets/quiz/horror-backdrop.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/assets/quiz/ice-backdrop.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/assets/quiz/island-backdrop.webp",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/assets/quiz/provenance.json",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guide-contract.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guide-host.css",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guide-host.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/akari/akari-data.json",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/akari/CONFIRMED.txt",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/akari/guide-fragment.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/akari/run-latest.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/grid/CONFIRMED.txt",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/grid/grid-data.json",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/grid/guide-fragment.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/grid/run-latest.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/provenance.json",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/sudoku-definition.json",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/sudoku/CONFIRMED.txt",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/sudoku/guide-fragment.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/guides/sudoku/run-latest.html",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/minigames/quiz-theme.css",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/verification/guide-integration.test.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/world/tests/guide-bridge.test.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  },
+  {
+   "path": "game/world/tests/quiz-theme.test.mjs",
+   "type": "B",
+   "action": "/reset",
+   "expectedSddl": "D:AI(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;S-1-5-21-920590360-2823067759-2004004447-1001)"
+  }
+ ]
+}

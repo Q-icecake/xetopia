@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "id": "E-03",
+  "title": "Control Plane Phase 1: tools/control/cp.mjs (status, check) 구현",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "accepted",
+  "after": [
+    "E-00"
+  ],
+  "paths": {
+    "write": [
+      "tools/control/**",
+      "docs/control/out/**",
+      "docs/specs/E-03_CONTROL_PLANE_PHASE1.report.md"
+    ],
+    "read": [
+      "AGENTS.md",
+      "docs/roles/engineering.md",
+      "docs/control/**",
+      "docs/design/PREFERENCES.md",
+      ".codex-runs/**",
+      "docs/specs/E-03_CONTROL_PLANE_PHASE1.md"
+    ],
+    "protect": [
+      "docs/control/README.md",
+      "docs/control/config.json",
+      "docs/control/run-resolutions.json",
+      "docs/control/tasks/**",
+      "docs/control/LESSONS.md",
+      "docs/control/MIGRATION_PROMPTS.md",
+      "docs/design/PREFERENCES.md",
+      "game/**",
+      "video/**",
+      "AGENTS.md",
+      ".gitignore"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write"
+  },
+  "approval": {
+    "required": true,
+    "kinds": [
+      "codex-run"
+    ],
+    "status": "verified",
+    "quote": "E-03-r2의 개정 명세를 승인한다.",
+    "at": "2026-11-20",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "E-03",
+      "repo": "main",
+      "baseline": {
+        "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+        "checkpoint": null
+      },
+      "specPath": "docs/specs/E-03_CONTROL_PLANE_PHASE1.md",
+      "specSha256": "31a728b1ddda8637a6b194250fa7147bd91aeff90fa5b10145bc9778f9e5b462",
+      "dispatchText": "작업 ID E-03 재작업 r2. docs/specs/E-03_CONTROL_PLANE_PHASE1.md의 10절(재작업 r2)만 수행하고, 명세의 테스트와 8절 실제 환경 확인을 다시 실행한 뒤 보고서 끝에 r2 절을 덧붙여 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "e725ea252f700e6467fdc92eb34e2c32143034d200cd2400ac8d5cc846125f3f",
+      "write": [
+        "tools/control/**",
+        "docs/control/out/**",
+        "docs/specs/E-03_CONTROL_PLANE_PHASE1.report.md"
+      ],
+      "protect": [
+        "docs/control/README.md",
+        "docs/control/config.json",
+        "docs/control/run-resolutions.json",
+        "docs/control/tasks/**",
+        "docs/control/LESSONS.md",
+        "docs/control/MIGRATION_PROMPTS.md",
+        "docs/design/PREFERENCES.md",
+        "game/**",
+        "video/**",
+        "AGENTS.md",
+        ".gitignore"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "0ffe73f1cda606f851769ed75b406f7d37c9a0a0080640abe654b4443ee20dd3",
+    "legacy": null,
+    "quoteContext": "같은 메시지: “기존에 동작이 확인된 gpt-6.1-sol / high로 먼저 구현하라. CLI 업데이트와 동시에 진행하지 않는다.” “프로세스 확인은 해당 실행과 연결된 프로세스를 기준으로 한다.” “모델과 effort를 명시하지 않은 실행에 대한 차단도 적용한다.”"
+  },
+  "acceptance": {
+    "required": true,
+    "quote": "E-03, E-07a, E-07b의 구현 및 진단 결과를 승인한다.",
+    "quoteContext": "같은 메시지: “다만 보고서에 명시된 미검증 사항과 환경 문제는 계속 미해결 상태로 관리한다.”",
+    "at": "2026-11-20",
+    "session": "게임 개발 환경 종합 진단",
+    "run": "E-03-r2",
+    "artifact": "tools/control sha256(앞 16자): cp.mjs=d43269593c1b8eee, lib/runs.mjs=9d4fd7493281f72b, lib/checks.mjs=55d50c05816836fb, lib/status.mjs=b1a84435b2fb67d2, lib/io.mjs=5b6798869c0d5ff3, cp.test.mjs=ee4a6af1e0813474"
+  },
+  "next": "없음. 미검증 사항은 보고서·unverified대로 계속 관리",
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "design",
+      "note": "Phase 1 자리"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: owner.session 정리, owner.sessionId 추가(D-03 Master 지정)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "approved",
+      "by": "Master",
+      "note": "명세 작성, 승인 범위 기록(scope 해시 포함)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "수동 사전 검사 PASS"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "running",
+      "by": "Master",
+      "note": "DispatchDock 전달 E-03-r1 (gpt-6.1-sol/high, managed)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "awaiting_approval",
+      "by": "Master",
+      "note": "r1 검수 pass-notes, r2 재작업 범위 제안(재승인 대기)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "r2 범위 개정: 다중 근거 종료 판정(§10.1), 암묵적 모델 금지(§10.2), 회귀 테스트 R01~R10. 재승인 대기"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 r2 승인"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "r2 사전 검사, C05·C08 수동 판정 근거 기록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "E-03-r2 검수 pass. 실제 기록 15건 오판정 해소 확인"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "accepted",
+      "by": "Master",
+      "note": "사용자 결과 승인"
+    }
+  ],
+  "rev": 11,
+  "updated": "2026-11-20",
+  "repo": "main",
+  "baseline": {
+    "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+    "checkpoint": null
+  },
+  "spec": "docs/specs/E-03_CONTROL_PLANE_PHASE1.md",
+  "dispatch": {
+    "text": "작업 ID E-03 재작업 r2. docs/specs/E-03_CONTROL_PLANE_PHASE1.md의 10절(재작업 r2)만 수행하고, 명세의 테스트와 8절 실제 환경 확인을 다시 실행한 뒤 보고서 끝에 r2 절을 덧붙여 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+    "name": "E-03-r2"
+  },
+  "manualPreflight": {
+    "at": "2026-11-20",
+    "by": "Master",
+    "result": "PASS",
+    "items": "C02 레지스트리(15개, 중복·순환·누락 0), C03 선행(E-00 accepted), C04 승인 범위(scope·명세·문장 해시, HEAD=기준 커밋, 실제 model/effort/tier/sandbox 일치), C05 두 저장소 미해결 실행 0(다른 PC 기록 2건은 run-resolutions로 해결), C06 다른 활성 작업 0, C07 index.lock 없음·stage 0, C08 읽기·쓰기 경로 CodexSandbox 항목 있음, C09 Offline/Recall 속성 없음, C10 UTF-8·BOM 없음, C11 비밀값 0, C12 문장·이름 E-03-r1",
+    "evidence": "scratchpad preflight-E03.txt (Master 세션)"
+  },
+  "runs": [
+    {
+      "name": "E-03-r1",
+      "repo": "main",
+      "startedLocal": "2026-11-20",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20 runs.jsonl end exit=0 (22.1분) + .codex-runs/E-03-r1.md",
+      "evidence": "记录名：E-03-r1, 托管"
+    },
+    {
+      "name": "E-03-r2",
+      "repo": "main",
+      "startedLocal": "2026-11-20",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20 runs.jsonl end exit=0 (8.0분) + .md, cp.mjs 1.1.0 사용자 계정 판정 EXECUTED",
+      "evidence": "记录名：E-03-r2"
+    }
+  ],
+  "review": {
+    "verdict": "pass",
+    "at": "2026-11-20",
+    "by": "Master",
+    "run": "E-03-r2",
+    "artifact": "tools/control sha256(앞 16자): cp.mjs=d43269593c1b8eee, lib/runs.mjs=9d4fd7493281f72b, lib/checks.mjs=55d50c05816836fb, lib/status.mjs=b1a84435b2fb67d2, lib/io.mjs=5b6798869c0d5ff3, cp.test.mjs=ee4a6af1e0813474",
+    "evidence": "사용자 계정: node --test 42/42 통과; cp.mjs status exit 0, 막는 실행 0, 해결 기록 2 인정, processUnchecked 0; check E-03의 C05는 unlisted-run WARN만(이 기록으로 해소); 원본 221개 SHA-256 전후 동일. 코드 검토: 종료 판정이 같은 ID·단일 end·정수 exit·종료 표시 일치·허용 오차·보고서·해당 실행 pid/codexPid를 모두 요구",
+    "notes": "남은 FAIL은 C08(.codex-runs 다른 PC 기록 4개 ACL, E-01 대상)뿐. 샌드박스에서는 git·프로세스 정보 불가(사용자 계정 판정이 기준).",
+    "keepChecked": null
+  },
+  "approvalHistory": [
+    {
+      "required": true,
+      "kinds": [
+        "new-files",
+        "codex-run"
+      ],
+      "status": "verified",
+      "quote": "이번 승인은 Phase 1의 관리 도구 구현과 검증에 한정한다.",
+      "quoteContext": "같은 메시지: “추가 설계 보고서를 만들지 말고 아래 보완 사항을 반영하여 Phase 1 구현을 진행하라.” 권장 설정 Codex gpt-6.1-sol / high.",
+      "at": "2026-11-20",
+      "session": "게임 개발 환경 종합 진단",
+      "scope": {
+        "taskId": "E-03",
+        "repo": "main",
+        "baseline": {
+          "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+          "checkpoint": null
+        },
+        "specPath": "docs/specs/E-03_CONTROL_PLANE_PHASE1.md",
+        "specSha256": "7210ec4f05ea25579a81c4be9122842fb756db0a5fbe5a574ad602248b2388f2",
+        "dispatchText": "작업 ID E-03. docs/specs/E-03_CONTROL_PLANE_PHASE1.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+        "dispatchTextSha256": "2ab6d6890bd9c4ce6a9017c9d9e17a9162397d2a6000dc4bcfdd7f7a94b059c2",
+        "write": [
+          "tools/control/**",
+          "docs/control/out/**",
+          "docs/specs/E-03_CONTROL_PLANE_PHASE1.report.md"
+        ],
+        "protect": [
+          "docs/control/README.md",
+          "docs/control/config.json",
+          "docs/control/run-resolutions.json",
+          "docs/control/tasks/**",
+          "docs/control/LESSONS.md",
+          "docs/control/MIGRATION_PROMPTS.md",
+          "docs/design/PREFERENCES.md",
+          "game/**",
+          "video/**",
+          "AGENTS.md",
+          ".gitignore"
+        ],
+        "protectExceptions": [],
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "tier": null,
+        "sandbox": "workspace-write",
+        "costFlags": []
+      },
+      "scopeSha256": "654638e33ea60b9c51fd9bc973616b63b9d0fedb4bc2a4643c58494dc9b01fc3",
+      "legacy": null,
+      "closedAt": "2026-11-20",
+      "closedNote": "E-03-r1 실행으로 소진. r2는 명세 §10 추가로 범위가 바뀌어 재승인 필요"
+    }
+  ],
+  "manualPreflightR2": {
+    "at": "2026-11-20",
+    "by": "Master",
+    "result": "PASS (수동 판정 포함)",
+    "cpCheck": "cp.mjs r1: C04 PASS; C05 FAIL 15 = r1 결함(15건 모두 runs.jsonl end exit=0, 진행 로그 종료 표시, 보고서 있음을 Master가 확인); C08 FAIL = .codex-runs 다른 PC 기록 4개(E-01 대상, r1 때와 같음, 이 작업의 쓰기와 무관)",
+    "process": "codex-task.mjs·codex exec 프로세스 0"
+  },
+  "reviewHistory": [
+    {
+      "verdict": "pass-notes",
+      "at": "2026-11-20",
+      "by": "Master",
+      "run": "E-03-r1",
+      "artifact": "tools/control sha256(앞 16자): cp.mjs=d43269593c1b8eee, lib/checks.mjs=9d0e8cfdff8aae87, lib/io.mjs=78973f5fedae9466, lib/providers.mjs=575b83aabd5626e1, lib/registry.mjs=f67f5a21f70c2898, lib/runs.mjs=0383209ce1051515, lib/status.mjs=01ee8e980b19c536, cp.test.mjs=1ea67934db4f5407",
+      "evidence": "Master가 사용자 계정에서 node --test 32/32 통과 재확인, cp.mjs status·check E-03·I-01·G-03 실제 실행, 원본 해시 205개 전후 동일",
+      "notes": "구현은 명세와 일치. 실제 기록에서 명세 결함 발견: 종료 뒤 진행 로그 허용 오차 없음 → 정상 종료 15건이 UNKNOWN으로 모든 실행을 막음. r2 필요. 그 밖: STATUS 5.9KB(8KB 상한 안), 샌드박스에서는 git·프로세스 정보 불가.",
+      "keepChecked": null
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "id": "E-10",
+  "title": "C04 명시 검사 보완 + ACL 복구 파일 실제 읽기 확인",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "done",
+  "repo": "main",
+  "from": [
+    "E-09",
+    "E-01"
+  ],
+  "after": [],
+  "baseline": {
+    "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+    "checkpoint": null
+  },
+  "spec": "docs/specs/E-10_C04_EXPLICIT_EXEC.md",
+  "paths": {
+    "write": [
+      "tools/control/lib/checks.mjs",
+      "tools/control/cp.test.mjs",
+      "docs/specs/E-10_C04_EXPLICIT_EXEC.report.md"
+    ],
+    "read": [
+      "AGENTS.md",
+      "docs/roles/engineering.md",
+      "docs/control/README.md",
+      "docs/specs/E-10_C04_EXPLICIT_EXEC.md",
+      "docs/specs/E-03_CONTROL_PLANE_PHASE1.md",
+      "docs/specs/E-01_ACL_TARGETS.json",
+      "tools/control/**",
+      "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/docs/roles/design.md",
+      ".codex-runs/t13-guide-integration-r2.events.jsonl",
+      ".codex-runs/t13-guide-integration-r2.log",
+      ".codex-runs/t13-guide-integration-r2.progress.log",
+      ".codex-runs/t14-quiz-map-theme-r2.progress.log",
+      "docs/handoff/MINIGAME_SESSION_HANDOFF_2026-11-13.md",
+      "docs/specs/T13_GUIDE_INTEGRATION.md",
+      "docs/specs/T13_GUIDE_INTEGRATION.report.md",
+      "docs/specs/T14_QUIZ_MAP_THEME.md",
+      "docs/specs/T14_QUIZ_MAP_THEME.report.md",
+      "game/checkpoints/index.json",
+      "game/dev/index.html",
+      "game/minigames/choice.css",
+      "game/minigames/choice.mjs",
+      "game/server.mjs",
+      "game/world/src/puzzle-preview.ts",
+      "game/world/src/story-main.ts",
+      "README.md",
+      "XETOPIA_HANDOFF.md",
+      "_보관_필요없음/2026-11-13_CP16_검사기록.zip",
+      "_보관_필요없음/읽어주세요.txt",
+      "docs/CP16_VERIFICATION.md",
+      "docs/evidence/CP16_검사기록_ZIP으로_보관됨.txt",
+      "docs/handoff/MINIGAME_SESSION_TRANSCRIPT_2026-11-13.zip",
+      "docs/specs/T15_GUIDE_FRAME_QUIZ_POLISH.md",
+      "docs/specs/T15_GUIDE_FRAME_QUIZ_POLISH.report.md",
+      "game/browser-tests/guide-audit.mjs",
+      "game/browser-tests/guide-browser.mjs",
+      "game/browser-tests/guide-campaign.mjs",
+      "game/browser-tests/guide-checkpoint-source.mjs",
+      "game/browser-tests/guide-driver.mjs",
+      "game/browser-tests/guide-inputs.mjs",
+      "game/browser-tests/guide-layout.mjs",
+      "game/browser-tests/guide-preservation.mjs",
+      "game/browser-tests/guide-report.mjs",
+      "game/browser-tests/quiz-theme-assets.mjs",
+      "game/browser-tests/quiz-theme-motion.mjs",
+      "game/browser-tests/quiz-theme-review.mjs",
+      "game/browser-tests/quiz-theme.html",
+      "game/browser-tests/quiz-theme.mjs",
+      "game/checkpoints/cp16-r1/assets/boss-background-v1-A1nXhYQo.png",
+      "game/checkpoints/cp16-r1/assets/game-DahyqnT9.css",
+      "game/checkpoints/cp16-r1/assets/game-OfMPhwfn.js",
+      "game/checkpoints/cp16-r1/assets/gyaru-atlas-v1-CC3N3-L0.png",
+      "game/checkpoints/cp16-r1/assets/gyaru-backdrop-CQYmd7UE.webp",
+      "game/checkpoints/cp16-r1/assets/gyaru-background-v1-DcU4sslS.png",
+      "game/checkpoints/cp16-r1/assets/horror-atlas-v1-CdhtbkYV.png",
+      "game/checkpoints/cp16-r1/assets/horror-backdrop-DMm1sRdB.webp",
+      "game/checkpoints/cp16-r1/assets/horror-background-v2-Dhjgjl10.png",
+      "game/checkpoints/cp16-r1/assets/ice-atlas-v1-Bkdm2bLY.png",
+      "game/checkpoints/cp16-r1/assets/ice-backdrop-CEYXvYPt.webp",
+      "game/checkpoints/cp16-r1/assets/ice-background-v1-B5WErWL8.png",
+      "game/checkpoints/cp16-r1/assets/island-atlas-v1-D0HYV0Al.png",
+      "game/checkpoints/cp16-r1/assets/island-backdrop-B5B85aZq.webp",
+      "game/checkpoints/cp16-r1/assets/island-background-v1-B0JVj2C-.png",
+      "game/checkpoints/cp16-r1/assets/phaser-BdPmfaKR.js",
+      "game/checkpoints/cp16-r1/assets/puzzles-B2kwVj2v.css",
+      "game/checkpoints/cp16-r1/assets/puzzles-BBvT3yvK.css",
+      "game/checkpoints/cp16-r1/assets/puzzles-CnBBGQjd.js",
+      "game/checkpoints/cp16-r1/assets/puzzles.proposed-B1UV-3yS.js",
+      "game/checkpoints/cp16-r1/assets/rolldown-runtime-WkwZ5CU-.js",
+      "game/checkpoints/cp16-r1/checkpoint.json",
+      "game/checkpoints/cp16-r1/index.html",
+      "game/checkpoints/cp16-r1/puzzles.html",
+      "game/checkpoints/cp16-r2/assets/boss-background-v1-A1nXhYQo.png",
+      "game/checkpoints/cp16-r2/assets/game-BcLFBLV_.css",
+      "game/checkpoints/cp16-r2/assets/game-BNPlKW_o.js",
+      "game/checkpoints/cp16-r2/assets/gyaru-atlas-v1-CC3N3-L0.png",
+      "game/checkpoints/cp16-r2/assets/gyaru-backdrop-CQYmd7UE.webp",
+      "game/checkpoints/cp16-r2/assets/gyaru-background-v1-DcU4sslS.png",
+      "game/checkpoints/cp16-r2/assets/horror-atlas-v1-CdhtbkYV.png",
+      "game/checkpoints/cp16-r2/assets/horror-backdrop-DMm1sRdB.webp",
+      "game/checkpoints/cp16-r2/assets/horror-background-v2-Dhjgjl10.png",
+      "game/checkpoints/cp16-r2/assets/ice-atlas-v1-Bkdm2bLY.png",
+      "game/checkpoints/cp16-r2/assets/ice-backdrop-CEYXvYPt.webp",
+      "game/checkpoints/cp16-r2/assets/ice-background-v1-B5WErWL8.png",
+      "game/checkpoints/cp16-r2/assets/island-atlas-v1-D0HYV0Al.png",
+      "game/checkpoints/cp16-r2/assets/island-backdrop-B5B85aZq.webp",
+      "game/checkpoints/cp16-r2/assets/island-background-v1-B0JVj2C-.png",
+      "game/checkpoints/cp16-r2/assets/phaser-BdPmfaKR.js",
+      "game/checkpoints/cp16-r2/assets/puzzles-B2kwVj2v.css",
+      "game/checkpoints/cp16-r2/assets/puzzles-BBvT3yvK.css",
+      "game/checkpoints/cp16-r2/assets/puzzles-Dsu1JaXe.js",
+      "game/checkpoints/cp16-r2/assets/puzzles.proposed-DahsG_Ki.js",
+      "game/checkpoints/cp16-r2/assets/rolldown-runtime-WkwZ5CU-.js",
+      "game/checkpoints/cp16-r2/checkpoint.json",
+      "game/checkpoints/cp16-r2/index.html",
+      "game/checkpoints/cp16-r2/puzzles.html",
+      "game/minigames/assets/quiz/gyaru-backdrop.webp",
+      "game/minigames/assets/quiz/horror-backdrop.webp",
+      "game/minigames/assets/quiz/ice-backdrop.webp",
+      "game/minigames/assets/quiz/island-backdrop.webp",
+      "game/minigames/assets/quiz/provenance.json",
+      "game/minigames/guide-contract.mjs",
+      "game/minigames/guide-host.css",
+      "game/minigames/guide-host.mjs",
+      "game/minigames/guides/akari/akari-data.json",
+      "game/minigames/guides/akari/CONFIRMED.txt",
+      "game/minigames/guides/akari/guide-fragment.html",
+      "game/minigames/guides/akari/run-latest.html",
+      "game/minigames/guides/grid/CONFIRMED.txt",
+      "game/minigames/guides/grid/grid-data.json",
+      "game/minigames/guides/grid/guide-fragment.html",
+      "game/minigames/guides/grid/run-latest.html",
+      "game/minigames/guides/provenance.json",
+      "game/minigames/guides/sudoku-definition.json",
+      "game/minigames/guides/sudoku/CONFIRMED.txt",
+      "game/minigames/guides/sudoku/guide-fragment.html",
+      "game/minigames/guides/sudoku/run-latest.html",
+      "game/minigames/quiz-theme.css",
+      "game/verification/guide-integration.test.mjs",
+      "game/world/tests/guide-bridge.test.mjs",
+      "game/world/tests/quiz-theme.test.mjs"
+    ],
+    "protect": [
+      "docs/control/**",
+      "tools/env/**",
+      "docs/specs/E-01_ACL_TARGETS.json",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "docs/INDEX.md",
+      "docs/design/**",
+      "game/**",
+      "video/**",
+      ".gitignore"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write"
+  },
+  "dispatch": {
+    "text": "작업 ID E-10. docs/specs/E-10_C04_EXPLICIT_EXEC.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+    "name": "E-10-r1"
+  },
+  "approval": {
+    "required": true,
+    "kinds": [
+      "codex-run"
+    ],
+    "status": "verified",
+    "quote": "승인, 전달해줘",
+    "at": "2026-11-20T14:28:06.385Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "E-10",
+      "repo": "main",
+      "baseline": {
+        "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+        "checkpoint": null
+      },
+      "specPath": "docs/specs/E-10_C04_EXPLICIT_EXEC.md",
+      "specSha256": "79c72cedb682e6cf109c0260b35c2b2c2593944cb6caaa98d0b8f702d50bae35",
+      "dispatchText": "작업 ID E-10. docs/specs/E-10_C04_EXPLICIT_EXEC.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "95ad7fc45ca486a5ee39cf487af97fcaa4c4121b30407afd0485d0307fd72672",
+      "write": [
+        "tools/control/lib/checks.mjs",
+        "tools/control/cp.test.mjs",
+        "docs/specs/E-10_C04_EXPLICIT_EXEC.report.md"
+      ],
+      "protect": [
+        "docs/control/**",
+        "tools/env/**",
+        "docs/specs/E-01_ACL_TARGETS.json",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "docs/INDEX.md",
+        "docs/design/**",
+        "game/**",
+        "video/**",
+        ".gitignore"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "754a09ea0e03724ce404f847baaada4d88f17f87d7258686f2d0b541ec123e48",
+    "legacy": null
+  },
+  "acceptance": {
+    "required": true,
+    "quote": "E-01, E-09, E-10의 결과를 승인하고 완료 처리한다.",
+    "at": "2026-11-20T14:54:05.415Z",
+    "session": "게임 개발 환경 종합 진단",
+    "run": "E-10-r1",
+    "artifact": {
+      "tools/control/lib/checks.mjs": "2bc04e9270b26ec78536c4307604bfc87f67fbe9b043a8930b458721bd8bdff7",
+      "tools/control/cp.test.mjs": "7a0a068202435cbb88b7e1d082a8643dba27bd75ca3c37fef5fecbab580d4709"
+    }
+  },
+  "runs": [
+    {
+      "name": "E-10-r1",
+      "repo": "main",
+      "startedLocal": "2026-11-20T14:28:30.730Z",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20T14:32:38.309Z",
+      "evidence": ".codex-runs/E-10-r1.md, docs/specs/E-10_C04_EXPLICIT_EXEC.report.md"
+    }
+  ],
+  "next": "없음",
+  "sources": [
+    "tools/control/lib/checks.mjs:31,46",
+    "tools/control/cp.test.mjs:425-442 (R10)",
+    "docs/specs/E-03_CONTROL_PLANE_PHASE1.md §10.2"
+  ],
+  "unverified": [
+    "gpt-6.2-sol/high는 E-07a에서 확인됐지만 cp.mjs 코드 수정 작업에는 처음 쓴다"
+  ],
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": "awaiting_approval",
+      "by": "Master",
+      "note": "사용자 “다음 작업 준비”에 따라 명세·작업 파일 작성. 전달하지 않음"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "읽기 범위를 ** 대신 필요한 파일로 좁힘(.git 내부 C08 해당 없음)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 승인, 대상 파일 백업"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "running",
+      "by": "Master",
+      "note": "DispatchDock 전달, 기록명 E-10-r1(관리 모드)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "E-10-r1 exit 0(3.1분), 검수 통과"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "done",
+      "by": "Master",
+      "note": "사용자 승인·완료 처리"
+    }
+  ],
+  "rev": 6,
+  "updated": "2026-11-20",
+  "preRunBackup": {
+    "at": "2026-11-20T14:28:06.389Z",
+    "dir": "%LOCALAPPDATA%/xetopia-acl-backup/E-10-before",
+    "files": [
+      "tools/control/lib/checks.mjs",
+      "tools/control/cp.test.mjs"
+    ],
+    "reason": "두 파일이 커밋 전이라 git 복구 지점이 없음"
+  },
+  "review": {
+    "verdict": "pass",
+    "at": "2026-11-20T14:32:38.309Z",
+    "by": "Master Claude",
+    "run": "E-10-r1",
+    "artifact": {
+      "tools/control/lib/checks.mjs": "2bc04e9270b26ec78536c4307604bfc87f67fbe9b043a8930b458721bd8bdff7",
+      "tools/control/cp.test.mjs": "7a0a068202435cbb88b7e1d082a8643dba27bd75ca3c37fef5fecbab580d4709"
+    },
+    "evidence": [
+      "diff: checks.mjs 46행 한 줄(exec만 검사), cp.test.mjs A5 fixture·R10 두 단언 강화·R11~R13 추가",
+      "사용자 계정 재실행 node --test 45/45",
+      "ACL 112개 읽기 성공 112 실패 0(Codex 샌드박스)",
+      "가이드 저장소 기준 상대 경로로 메인 README 읽기 성공",
+      "규칙 파일 해시 불변, HEAD 712214e, stage 0",
+      "DispatchDock 기본 모델 적용 뒤 E-02 C04 implicit-model·implicit-effort FAIL, E-10 C04 PASS"
+    ],
+    "notes": "A5는 단언을 유지하고 fixture에 모델·강도를 명시(명세 허용 방식). 샌드박스에서 브랜치 ref 읽기 거부는 기존 한계"
+  }
+}

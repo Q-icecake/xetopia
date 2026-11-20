@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "E-11",
+  "title": "quiz-theme.test.mjs 입력 파일 복원(회귀 1건)",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "file-restore"
+    ],
+    "status": "verified",
+    "quote": "quiz-theme.test.mjs의 기존 회귀 테스트 실패 1건을 해결한다. 기존 ZIP과 검증 기준을 보존하고 104개 테스트를 다시 확인한다.",
+    "at": "2026-11-20T14:56:09.711Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": null,
+    "scopeSha256": null,
+    "legacy": null
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "result": {
+    "at": "2026-11-20T14:56:09.711Z",
+    "cause": "테스트가 top-level에서 docs/evidence/t14-quiz-theme/input-baseline.json을 읽는데 2026-11-13 보관 때 ZIP으로 옮겨져 ENOENT",
+    "action": "ZIP의 그 항목 하나(61,704B, sha256 3f7ed705…, ZIP manifest와 일치)를 원래 경로에 새로 만듦. 테스트 코드·단언·ZIP 불변",
+    "checks": [
+      "복원 전 스크래치에서 테스트의 비교 8개 모두 일치 확인",
+      "회귀 명령: tests 107 pass 107 fail 0 (예전 104 = 103 통과 + 파일 로드 실패 1건, 복원 뒤 그 파일의 테스트 4개가 실행됨)",
+      "ZIP sha256 c467e622… = E-04 백업 시점과 같음, quiz-theme.test.mjs sha256 0c477875… 불변"
+    ]
+  },
+  "next": "사용자 확인 후 done. 장기안(선택): 테스트 입력을 fixture로 옮기는 일은 게임 테스트 코드 변경이라 별도 승인",
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "복원·검증"
+    }
+  ],
+  "rev": 1,
+  "updated": "2026-11-20"
+}

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "id": "E-08a",
+  "title": "GPT-6.2 시험: gpt-6.2-sol / low (읽기 전용)",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15",
+    "machine": "executor"
+  },
+  "state": "reviewed",
+  "after": [
+    "E-08"
+  ],
+  "repo": "main",
+  "baseline": {
+    "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+    "checkpoint": null
+  },
+  "spec": "docs/specs/E-08_GPT62_SMOKE.md",
+  "paths": {
+    "write": [],
+    "read": [
+      "AGENTS.md",
+      "docs/control/README.md",
+      "docs/specs/E-08_GPT62_SMOKE.md"
+    ],
+    "protect": []
+  },
+  "exec": {
+    "model": "gpt-6.2-sol",
+    "effort": "low",
+    "tier": null,
+    "sandbox": "read-only"
+  },
+  "dispatch": {
+    "text": "작업 ID E-08a. docs/specs/E-08_GPT62_SMOKE.md를 읽고 그 내용을 모두 수행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 파일을 쓰지 않는다.",
+    "name": "E-08a-r1"
+  },
+  "approval": {
+    "required": true,
+    "kinds": [
+      "codex-run"
+    ],
+    "status": "verified",
+    "quote": "GPT-6.2 Sol과 Astra를 각각 Low 강도의 최소 읽기 전용 작업으로 시험하는 것을 승인한다.",
+    "at": "2026-11-20",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "E-08a",
+      "repo": "main",
+      "baseline": {
+        "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+        "checkpoint": null
+      },
+      "specPath": "docs/specs/E-08_GPT62_SMOKE.md",
+      "specSha256": "6c61369bac66b680d1ebcac87ab41f5f23bbbc7c474c768ed267fa2910e77e5d",
+      "dispatchText": "작업 ID E-08a. docs/specs/E-08_GPT62_SMOKE.md를 읽고 그 내용을 모두 수행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 파일을 쓰지 않는다.",
+      "dispatchTextSha256": "98cc0c3db7e266663fe4a3a5eaa7ebdc27adb72f95afe7e11a416ff973e96f97",
+      "write": [],
+      "protect": [],
+      "protectExceptions": [],
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "tier": null,
+      "sandbox": "read-only",
+      "costFlags": []
+    },
+    "scopeSha256": "5efbc2f3bf146a14b2ebac8e9b21707b11c2ebfda550ffeed89a76b0420eeca3",
+    "legacy": null
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "next": "없음",
+  "rev": 2,
+  "updated": "2026-11-20",
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 승인으로 등록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "시험 실행 정상 종료, 검수 pass"
+    }
+  ],
+  "runs": [
+    {
+      "name": "E-08a-r1",
+      "repo": "main",
+      "startedLocal": "2026-11-20",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20 cp.mjs 1.1.0 (사용자 계정)",
+      "evidence": "runs.jsonl start: model gpt-6.2-sol, effort low, sandbox read-only, agentVersion codex-cli 0.170.0; end exit=0; 0.7분, 입력 151,399 / 출력 724 토큰"
+    }
+  ],
+  "review": {
+    "verdict": "pass",
+    "at": "2026-11-20",
+    "by": "Master",
+    "run": "E-08a-r1",
+    "artifact": ".codex-runs/E-08a-r1.md",
+    "evidence": "두 파일 첫 줄을 정확히 보고, 파일 변경 0, git 상태·stage 0 불변, 주요 ACL 7곳 SDDL 불변. 이벤트·진행 로그 형식은 0.164 실행과 같음(DispatchDock 정규화 형식)",
+    "notes": "응답 자체에는 모델 이름이 없다. 실제 모델은 “전달 인자를 서버가 받아 정상 처리”로만 확인. medium·high·xhigh는 실행하지 않음",
+    "keepChecked": null
+  }
+}

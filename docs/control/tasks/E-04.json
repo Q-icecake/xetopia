@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "id": "E-04",
+  "title": "백업 범위·위치 결정과 실행",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "done",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "backup-location"
+    ],
+    "status": "verified",
+    "quote": "E 드라이브의 제안된 위치와 범위로 초기 전체 스냅샷 백업을 승인한다.",
+    "at": "2026-11-20",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": null,
+    "scopeSha256": null,
+    "legacy": null
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "userAction": {
+    "who": "사용자 결정. 실행도 사용자 또는 승인 후 Master",
+    "scope": [
+      {
+        "what": "메인 저장소 Git 이력",
+        "how": "git bundle create <OneDrive 밖 경로>\\xetopia-main-<날짜>.bundle --all",
+        "note": "커밋 4개뿐이며 원격 없음"
+      },
+      {
+        "what": "메인 저장소 미커밋 파일",
+        "how": "파일 복사(robocopy /E, /MIR 금지) + SHA-256 목록",
+        "note": "git status 71줄: docs/, deliverables/, .agents/, .claude/, game-audio-staging/, 루트 문서 등. 커밋 대상인지 여부는 D-02"
+      },
+      {
+        "what": "가이드 저장소",
+        "how": "git bundle --all + 미커밋 33개 파일 복사",
+        "note": "../XETOPIA_가이드_원본 (인수 패키지 포함)"
+      },
+      {
+        "what": "확정 영상",
+        "how": "파일 복사 + SHA-256",
+        "note": "video/out/film-v5/V00/DC/r3/ (V00-DC.mp4 등). video/out은 Git 제외"
+      },
+      {
+        "what": "음원",
+        "how": "파일 복사 + 출처 sidecar 함께",
+        "note": "video/public/audio, game-audio-staging, ../XETOPIA_AUDIO_INBOX_20261112(.zip)"
+      },
+      {
+        "what": "이미지 생성 결과와 프롬프트 기록",
+        "how": "파일 복사",
+        "note": "video/public/art 아래 생성 원본·provenance"
+      },
+      {
+        "what": "실행·검사 기록",
+        "how": "선택",
+        "note": ".codex-runs(.md·.progress.log), docs/evidence"
+      }
+    ],
+    "exclude": "node_modules, dist, test-results, 시안 렌더 등 다시 만들 수 있는 것",
+    "restoreTest": "임시 폴더에 git clone <bundle> 후 AGENTS.md 비덮어쓰기 회귀 검사 1회"
+  },
+  "next": "두 번째 사본(외장·외부 위치)은 사용자 결정. 다음 백업은 새 날짜 폴더",
+  "unverified": [
+    "각 항목 크기(측정 결과는 Phase 0 보고 참조)",
+    "OneDrive 버전 기록 보관 기간"
+  ],
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "design",
+      "note": "사용자 결정으로 등록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: owner.session 정리, owner.sessionId 추가(D-03 Master 지정)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "awaiting_approval",
+      "by": "Master",
+      "note": "백업 위치·공간·범위 확인, 계획 작성"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "done",
+      "by": "Master",
+      "note": "초기 전체 스냅샷 백업과 복구 시험 성공"
+    }
+  ],
+  "rev": 4,
+  "updated": "2026-11-20",
+  "plan": {
+    "at": "2026-11-20",
+    "by": "Master",
+    "status": "사용자 승인 대기",
+    "location": {
+      "recommended": "E:XETOPIA_Backup6-11-20_initial (새 폴더, 기존 백업 덮어쓰기 없음)",
+      "why": "C:와 다른 물리 디스크(HDD 1TB, 여유 570GB), OneDrive 밖, 건강 상태 Healthy",
+      "alternative": "D: (다른 SSD, 여유 41GB — 25GB 스냅샷은 가능하나 복구 시험 공간 부족)",
+      "limit": "같은 PC 안의 디스크라 PC 분실·도난·랜섬웨어에는 보호되지 않음. 외장 장치나 다른 위치의 두 번째 사본을 이후 권장"
+    },
+    "scope": {
+      "repos": "메인 22.09GB·60,620파일(.git 포함), 가이드 2.90GB·8,451파일(.git 포함) — 추적·미추적·무시·미커밋 전부 그대로",
+      "gitBundles": "두 저장소 git bundle --all (이력 검증용 보조. 전체 백업을 대신하지 않음)",
+      "settings": [
+        "%APPDATA%/codex-dispatch (config, runs.jsonl, backups; 0.2MB)",
+        "~/.claude/skills/codex-dispatch, dual-role-workflow (0.1MB)",
+        "Claude 프로젝트 auto memory 폴더 memory/ (작음)",
+        "~/.codex/config.toml, ~/.codex/memories (비밀값 모양 0)",
+        "%LOCALAPPDATA%/XetopiaTools/sound-85a3715 (0.5MB), one-shot-20261111의 backups·manifest만 (venv·모델 캐시 2.7GB는 docs/setup 잠금 파일로 재설치 가능해 제외)"
+      ],
+      "excluded": [
+        "~/.claude.json (MCP 설정에 토큰 포함 가능)",
+        "~/.codex/auth.json 등 로그인 정보",
+        "Claude 대화 기록 236MB (노출 토큰 포함 — E-02 폐기 뒤 별도 백업 가능)"
+      ],
+      "total": "약 25GB + 설정 약 1MB"
+    },
+    "method": [
+      "실행 중 Codex 0건·STATUS 막는 실행 0 확인",
+      "robocopy <원본> <대상> /E /COPY:DAT /DCOPY:DAT /XJ /R:1 /W:1 (원본 읽기만, /MIR·/PURGE 없음, ACL은 복사하지 않음 — SDDL은 E-01에서 별도)",
+      "git bundle create --all + git bundle verify",
+      "원본·백업 전체 파일 SHA-256 목록 대조(수·크기·해시), MANIFEST와 RESTORE.md(비밀 설정 복구 방법 포함) 작성",
+      "복구 시험: 백업 → E:XETOPIA_RestoreTest6-11-20 로 복원, git fsck·status 대조, 회귀 테스트(비덮어쓰기) 실행, V00 r3 해시 확인. 시험 사본 삭제는 사용자 결정"
+    ],
+    "estimate": {
+      "space": "약 51GB (스냅샷 25 + 복구 시험 25 + bundle 0.3)",
+      "time": "추정 30~60분 (HDD, 파일 69,000개)"
+    }
+  },
+  "result": {
+    "location": "E:XETOPIA_Backup6-11-20_initial (RESTORE.md, MANIFEST.json, repos/, git-bundles/, settings/, _meta/)",
+    "restoreTest": "E:XETOPIA_RestoreTest6-11-20 (원본·백업과 분리, 삭제는 사용자 결정)",
+    "copied": "메인 60,638파일 22.11GB, 가이드(작업 공간+인수인계) 9,092파일 3.00GB, 설정 1,290파일, bundle 2개",
+    "verification": "원본↔백업 SHA-256 전수 대조 불일치 0, 실패·접근 오류·링크 0, 백업 중 원본 변경 0. 복구 시험: 해시 불일치 0, git fsck exit 0(dangling만), HEAD·git status 원본과 동일, bundle clone 성공, 회귀 104 중 103(알려진 quiz-theme 1건, 새 실패 0), V00 r3 해시 일치",
+    "secrets": "문서·실행 로그 텍스트 4,662개 + zip 3개 검사, 인증값 0(검출 68건은 slug·해시·경로). ~/.claude.json, Codex 인증, Claude 대화 기록(노출 토큰 포함)은 제외",
+    "limits": "같은 PC 안의 HDD — 분실·도난·랜섬웨어 대비 두 번째 사본 필요. 다른 PC에서 복원은 미시험"
+  }
+}

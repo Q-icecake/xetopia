@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "note": "Control Plane 설정. Master만 고친다. 경로는 메인 저장소 루트 기준 상대경로 또는 %ENV% 확장. PC 이름·비밀값을 넣지 않는다.",
+  "repos": {
+    "main": ".",
+    "guide": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE"
+  },
+  "runsLog": "%APPDATA%/codex-dispatch/runs.jsonl",
+  "dispatch": {
+    "skillDir": "%USERPROFILE%/.claude/skills/codex-dispatch",
+    "config": "%APPDATA%/codex-dispatch/config.json",
+    "managedDir": "%APPDATA%/codex-dispatch/managed"
+  },
+  "serial": {
+    "scope": "all-repos",
+    "maxActiveRuns": 1,
+    "note": "Phase 0~1: main+guide 합쳐 신규 Codex 실행은 동시에 하나. 협조 규칙이며 기술적 잠금이 아니다."
+  },
+  "staleMinutes": 120,
+  "endGraceSeconds": 120,
+  "executorEnv": "XETOPIA_EXECUTOR",
+  "alwaysProtect": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "docs/roles/**",
+    "docs/control/README.md",
+    "docs/control/config.json",
+    "docs/control/run-resolutions.json",
+    "docs/control/tasks/**",
+    "docs/control/LESSONS.md",
+    "docs/control/MIGRATION_PROMPTS.md",
+    "docs/design/PREFERENCES.md",
+    "1차수집/**",
+    "보충자료/**",
+    "xetopia_sudoku_starter/**",
+    "game/reference/**",
+    "game/checkpoints/**",
+    "story_handoff_cp15/**"
+  ],
+  "generated": ["docs/control/out/**"],
+  "approvalMarker": "<!-- cp:approval-end -->"
+}

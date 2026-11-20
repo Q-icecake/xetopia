@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "id": "E-12",
+  "title": "Remotion 번들·임시 렌더 산출물을 OneDrive 밖 작업 폴더로",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "findings": {
+    "measuredAt": "2026-11-20",
+    "video/out": "18.65GB(E-07b): 번들 12.46GB, QA 프레임 3.48GB, mp4 1.81GB",
+    "bundleDirs": 96,
+    "cause": "video/scripts의 렌더 스크립트 6개(render-scene·render-v5·render-animatic·render-styles·render-styles2·compare-stage)가 실행마다 video/out/<run>/bundle에 Remotion 번들 전체(public 포함, 약 46~130MB)를 새로 만든다",
+    "disk": "C: 여유 206GB"
+  },
+  "proposal": [
+    "새 환경변수 XETOPIA_RENDER_WORK(기본 %LOCALAPPDATA%XETOPIA\render-work). 6개 스크립트의 serveUrl(bundle)과 임시 프레임을 <work>/<스크립트>/<실행명>/ 아래로",
+    "video/out 실행 폴더에는 최종 mp4·render-plan·검사 JSON·대조표·해시를 지금처럼 남기고, bundle-location.json(번들 경로·입력 해시·생성 시각)을 추가해 재현 근거를 남김",
+    "QA 정지 프레임(stills)은 검수 페이지가 참조하므로 1단계에서는 그대로 두고, 2단계에서 따로 결정",
+    "기존 video/out 산출물(번들 12.46GB 포함)은 삭제·이동하지 않음. E: 백업에 이미 있음. 정리는 재현 확인과 사용자 승인 뒤 별도 작업",
+    "작업 폴더 정리(오래된 번들 삭제)도 자동으로 하지 않음"
+  ],
+  "approvalNeeded": [
+    "Codex 코드 수정(video/scripts 6개, gpt-6.2-sol/high)",
+    "검증용 임시 렌더 1회(작은 composition, 새 출력 폴더, 기존 파일 덮어쓰기 없음)"
+  ],
+  "verify": [
+    "임시 렌더 뒤 video/out 새 실행 폴더에 bundle 폴더가 없고 작업 폴더에 생김",
+    "같은 composition의 기존 결과와 프레임 수·해상도·정지 프레임 비교",
+    "기존 산출물 해시 불변"
+  ],
+  "approval": {
+    "required": true,
+    "kinds": [
+      "codex-run",
+      "render"
+    ],
+    "status": "verified",
+    "quote": "승인, 전달해줘",
+    "at": "2026-11-20T16:05:27.326Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "E-12",
+      "repo": "main",
+      "baseline": {
+        "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+        "checkpoint": null
+      },
+      "specPath": "docs/specs/E-12_RENDER_WORK_DIR.md",
+      "specSha256": "573b701dd09bb035c601060e2e3bf5870f555790ea2d30db3a88444b2cfba06b",
+      "dispatchText": "작업 ID E-12. docs/specs/E-12_RENDER_WORK_DIR.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "780d44441b4cec7a7e9f986fcf303cc43d64a5722ca9a03f965f5f298f3b7148",
+      "write": [
+        "video/scripts/render-scene.mjs",
+        "video/scripts/render-v5.mjs",
+        "video/scripts/render-animatic.mjs",
+        "video/scripts/render-styles.mjs",
+        "video/scripts/render-styles2.mjs",
+        "video/scripts/compare-stage.mjs",
+        "video/scripts/render-work.mjs",
+        "docs/specs/E-12_RENDER_WORK_DIR.report.md",
+        "video/out/film-v4/GALLERY/r5/**",
+        "video/out/film-v4/render.lock"
+      ],
+      "protect": [
+        "video/src/**",
+        "video/public/**",
+        "video/package.json",
+        "video/package-lock.json",
+        "game/**",
+        "docs/control/**",
+        "docs/roles/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "docs/INDEX.md"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "f2c9f1404d23728ee0859cdc7830612a07b15d9e297354e3fb6250758b8abbfa",
+    "legacy": {
+      "quote": "네 가지 모두 승인",
+      "at": "2026-11-20T15:28:59.177Z",
+      "scopeSha256": "035d479a448200e4829e1e5fd0bb91906997d383d15121725b09b4aabcb7ae64",
+      "note": "범위 축소 전 승인"
+    }
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "next": "사용자 확인 후 done. 기존 번들 12.46GB 정리는 별도 결정",
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": "draft",
+      "by": "Master",
+      "note": "조사·제안"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "approved",
+      "by": "Master",
+      "note": "승인 “네 가지 모두 승인”, 명세 작성"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "C11 오탐(옛 번들 JS의 token=createToken 등 라이브러리 변수) 때문에 읽기 범위에서 video/out 번들 제외. 승인 범위(write/protect) 불변"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "awaiting_approval",
+      "by": "Master",
+      "note": "C11 오탐 때문에 쓰기 범위를 GALLERY/r5와 render.lock으로 좁히고 시험 렌더를 고정. 승인 범위가 바뀌어 재승인 필요"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "next 갱신(새 세션 시험 지적)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "approved",
+      "by": "Master",
+      "note": "좁힌 범위로 재승인, 스크립트 백업"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "running",
+      "by": "Master",
+      "note": "DispatchDock 전달 E-12-r1"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "E-12-r1 검수 pass-notes"
+    }
+  ],
+  "rev": 8,
+  "updated": "2026-11-20",
+  "spec": "docs/specs/E-12_RENDER_WORK_DIR.md",
+  "baseline": {
+    "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+    "checkpoint": null
+  },
+  "paths": {
+    "write": [
+      "video/scripts/render-scene.mjs",
+      "video/scripts/render-v5.mjs",
+      "video/scripts/render-animatic.mjs",
+      "video/scripts/render-styles.mjs",
+      "video/scripts/render-styles2.mjs",
+      "video/scripts/compare-stage.mjs",
+      "video/scripts/render-work.mjs",
+      "docs/specs/E-12_RENDER_WORK_DIR.report.md",
+      "video/out/film-v4/GALLERY/r5/**",
+      "video/out/film-v4/render.lock"
+    ],
+    "read": [
+      "AGENTS.md",
+      "docs/roles/engineering.md",
+      "docs/specs/E-12_RENDER_WORK_DIR.md",
+      "video/scripts/**",
+      "video/src/**",
+      "video/public/**",
+      "video/package.json",
+      "video/package-lock.json",
+      "game/art/**",
+      "video/out/film-v4/GALLERY/r4/*.json",
+      "video/out/film-v4/GALLERY/r4/*.png",
+      "video/out/film-v4/GALLERY/r4/*.mp4",
+      "video/out/film-v4/GALLERY/r4/stills/**"
+    ],
+    "protect": [
+      "video/src/**",
+      "video/public/**",
+      "video/package.json",
+      "video/package-lock.json",
+      "game/**",
+      "docs/control/**",
+      "docs/roles/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "docs/INDEX.md"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write"
+  },
+  "dispatch": {
+    "text": "작업 ID E-12. docs/specs/E-12_RENDER_WORK_DIR.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+    "name": "E-12-r1"
+  },
+  "runs": [
+    {
+      "name": "E-12-r1",
+      "repo": "main",
+      "startedLocal": "2026-11-20T16:05:53.587Z",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20T16:13:51.693Z",
+      "evidence": ".codex-runs/E-12-r1.md, docs/specs/E-12_RENDER_WORK_DIR.report.md"
+    }
+  ],
+  "preRunSnapshot": "scratchpad/videoout-before.json (video/out 파일 목록·크기·수정 시각)",
+  "preRunBackup": "%LOCALAPPDATA%/xetopia-acl-backup/E-12-before (스크립트 6개)",
+  "review": {
+    "verdict": "pass-notes",
+    "at": "2026-11-20T16:13:51.693Z",
+    "by": "Master Claude",
+    "run": "E-12-r1",
+    "artifact": {
+      "video/scripts/render-work.mjs": "95d1af10283f8f780c3ccfd2cec3f60b8aed48d8cc5f012f13f5d6cc2cd8c799",
+      "video/scripts/render-scene.mjs": "89f9ef0cfd1d6e0bb718dae9355a35d1e519edba684d884784c67f967409aaae",
+      "video/scripts/render-v5.mjs": "ccb816c8f8d2deb36b9dd7e0de773af3dcad746b5624985fd96c28874e1823bf",
+      "video/scripts/render-animatic.mjs": "bbeddcfe514e51236058694a6251d7bbd84960edb8aa97c9c5e685bf31159804",
+      "video/scripts/render-styles.mjs": "19d1e67019d90da85343c1ecbc758691cb27268aafc6077e73afefe7acb73ecc",
+      "video/scripts/render-styles2.mjs": "9689a27e9a8989061629a3de5f7c3e5e8a7744874d10437aff37e136c6d6fcfc",
+      "video/scripts/compare-stage.mjs": "e3409532e6b7167b8fff79b52cf1c8e240260db47a77a5490995e2f3c79aedb5"
+    },
+    "evidence": [
+      "exit 0, 7.4분",
+      "GALLERY r5: 66.7초, r4와 MP4 SHA-256 동일, 정지 프레임 6쌍 픽셀 차 0",
+      "r5 폴더 2.0MB(번들 없음), r4는 49MB",
+      "사용자 계정 재확인: video/out 기존 파일 36,806개 누락·변경 0, 새 파일 15개(r5만)",
+      "스크립트 node --check 전부 통과, package-lock 해시 불변, HEAD 712214e, stage 0"
+    ],
+    "notes": "남은 한계: render-styles2의 REAL·WIDE 분기는 video/src/film/styles2의 별도 렌더러라 여전히 OneDrive 안에 번들을 만든다(이번 쓰기 금지 범위). GALLERY 외 실제 렌더·환경변수 지정 경로·animatic 재사용은 미검증. 임시 작업 폴더는 Windows 정리 대상이고 정리 코드는 넣지 않음"
+  }
+}

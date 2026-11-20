@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "E-05",
+  "title": "실행 PC 표시 환경변수와 OneDrive 로컬 유지 설정",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "awaiting_approval",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "user-setting"
+    ],
+    "status": "none",
+    "quote": null,
+    "at": null,
+    "session": null,
+    "scope": null,
+    "scopeSha256": null,
+    "legacy": null
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "userAction": {
+    "who": "사용자 (David PC)",
+    "steps": [
+      "David PC에서만: [Environment]::SetEnvironmentVariable('XETOPIA_EXECUTOR', $env:COMPUTERNAME, 'User') — 사용자 범위 환경변수 1개, 새로 연 프로그램부터 보인다",
+      "다른 PC에서는 설정하지 않는다(그 PC의 cp.mjs 점검은 WARN unset → 읽기 전용으로만 쓴다)",
+      "OneDrive 항상 유지: 이미 켜져 있어 할 일 없음"
+    ],
+    "purpose": "쓰기·Git·Codex 실행을 David PC에서만 한다는 규칙(방안 1)을 Phase 1 점검이 확인할 수 있게 하고, 클라우드 전용 파일 때문에 Codex가 실패하는 일을 줄인다",
+    "undo": "[Environment]::SetEnvironmentVariable('XETOPIA_EXECUTOR', $null, 'User') / OneDrive 메뉴에서 “공간 확보”",
+    "measured": {
+      "at": "2026-11-20",
+      "computerName": "DAVID",
+      "XETOPIA_EXECUTOR": "미설정(사용자·시스템 모두)",
+      "oneDrivePinned": "메인·가이드 폴더 모두 “항상 유지” 이미 켜짐(Pinned 속성), 파일 단위도 모두 고정(E-04 측정)"
+    }
+  },
+  "next": "사용자 설정 뒤 Phase 1 점검에서 사용한다.",
+  "unverified": [
+    "OneDrive 동기화 진행 상태를 읽는 공개 인터페이스"
+  ],
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "design",
+      "note": "사용자 조치로 등록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: owner.session 정리, owner.sessionId 추가(D-03 Master 지정)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "측정: 환경변수 미설정, OneDrive 고정은 이미 완료. 남은 조치는 환경변수 1개"
+    }
+  ],
+  "rev": 3,
+  "updated": "2026-11-20"
+}

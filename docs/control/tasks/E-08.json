@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "E-08",
+  "title": "Codex CLI 0.164.0 → 0.170.0 업데이트 (npm 전역)",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15",
+    "machine": "executor"
+  },
+  "state": "done",
+  "after": [
+    "E-03"
+  ],
+  "approval": {
+    "required": true,
+    "kinds": [
+      "install"
+    ],
+    "status": "verified",
+    "quote": "E-03-r2가 정상적으로 완료되면 npm 전역 Codex CLI를 0.170.0으로 업데이트하는 것을 승인한다.",
+    "at": "2026-11-20",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": null,
+    "scopeSha256": null,
+    "legacy": null
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "change": {
+    "before": {
+      "version": "0.164.0",
+      "package": "%APPDATA%/npm/node_modules/@openai/codex",
+      "shims": "%APPDATA%/npm/codex, codex.cmd, codex.ps1 (2026-10-24)",
+      "dispatchDockResolution": "adapters/codex.mjs가 PATH에서 codex.exe → codex.cmd 순으로 찾음(config agents.codex.path 없음) → %APPDATA%/npm/codex.cmd",
+      "dispatchDockConfig": "model null, effort high, tier null, sandbox workspace-write, managed true",
+      "codexGlobalConfig": "model gpt-6-astra, model_reasoning_effort max, service_tier default (변경 안 함)",
+      "runningCodex": "codex-task.mjs·npm codex 프로세스 0, managed 0. ChatGPT 앱 자체 codex.exe(0.169.0-alpha, 별도 경로)는 실행 중이었고 이번 변경과 무관"
+    },
+    "precheck": "npm: 0.170.0 공개 2026-11-18 정식 버전(알파 아님). 당시 latest는 0.171.0(2026-11-20 공개) — 승인 범위가 0.170.0이라 0.170.0 설치",
+    "command": "npm install -g @openai/codex@0.170.0 → changed 2 packages",
+    "after": {
+      "version": "codex-cli 0.170.0",
+      "path": "%APPDATA%/npm/codex.cmd (같은 경로)"
+    },
+    "rollback": "npm install -g @openai/codex@0.164.0",
+    "aclSnapshot": "업데이트 전 저장소 루트·docs/control·story-main.ts·AGENTS.md·가이드 루트·OneDrive·사용자 폴더 SDDL을 Master 임시 폴더에 저장(시험 실행 뒤 비교)",
+    "notChanged": "인증, DispatchDock 코드·설정, Codex 전역 설정",
+    "verifiedBy": "E-08a-r1·E-08b-r1의 runs.jsonl agentVersion = codex-cli 0.170.0 → DispatchDock이 업데이트된 CLI를 실제로 사용",
+    "aclAfter": "저장소 루트·docs/control·story-main.ts·AGENTS.md·가이드 루트·OneDrive·사용자 폴더 SDDL 전후 동일, cap_sid 크기 동일"
+  },
+  "next": "E-08a·E-08b 시험 결과로 DispatchDock 실제 사용 버전 확인",
+  "rev": 2,
+  "updated": "2026-11-20",
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": "done",
+      "by": "Master",
+      "note": "E-03-r2 검수 뒤 사용자 승인 범위대로 설치"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "업데이트 뒤 DispatchDock 실제 사용 버전 확인"
+    }
+  ]
+}

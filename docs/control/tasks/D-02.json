@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "id": "D-02",
+  "title": "커밋 범위와 마일스톤(미커밋 문서·산출물, Control Plane 파일)",
+  "area": "decision",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "awaiting_approval",
+  "approval": {
+    "required": true,
+    "kinds": [],
+    "status": "verified",
+    "quote": "승인, 커밋해줘",
+    "at": "2026-11-20T16:27:55.204Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "commits": [
+        {
+          "id": "C1",
+          "title": "[design] Reorganize XETOPIA rules, docs index and Control Plane registry",
+          "files": 62
+        },
+        {
+          "id": "C2",
+          "title": "[engineering] Add Control Plane checks, audit inventory and ACL tools",
+          "files": 17
+        },
+        {
+          "id": "C3",
+          "title": "[engineering] Build Remotion bundles outside OneDrive",
+          "files": 7
+        },
+        {
+          "id": "C4",
+          "title": "[engineering] Restore quiz-theme regression input from archive",
+          "files": 1
+        }
+      ],
+      "push": false
+    },
+    "scopeSha256": null,
+    "legacy": null
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "next": "사용자 승인 뒤 Master가 C1~C4를 파일 이름으로 stage해 순서대로 커밋, SHA·파일 목록 보고. push 없음",
+  "sources": [
+    "git status 71줄 (2026-11-20)",
+    "docs/design/05_PRODUCTION_PLAN.md §11"
+  ],
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "design",
+      "note": "미결 항목 등록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: owner.session 정리, owner.sessionId 추가(D-03 Master 지정)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "Master",
+      "note": "마일스톤 커밋 범위 제안"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "Master",
+      "note": "커밋 C1~C4 승인"
+    }
+  ],
+  "rev": 4,
+  "updated": "2026-11-20",
+  "proposal": {
+    "at": "2026-11-20T16:23:05.020Z",
+    "baseHead": "712214e",
+    "commits": [
+      {
+        "id": "C1",
+        "title": "[design] Reorganize XETOPIA rules, docs index and Control Plane registry",
+        "files": [
+          "AGENTS.md",
+          "CLAUDE.md",
+          "docs/INDEX.md",
+          "docs/roles/design.md",
+          "docs/roles/engineering.md",
+          "docs/design/00_START_HERE.md",
+          "docs/design/05_PRODUCTION_PLAN.md",
+          "docs/design/PREFERENCES.md",
+          "docs/specs/PHASE2_READONLY_DISPATCH.md",
+          "docs/archive/rules-2026-11-20/AGENTS_before-E-09.md",
+          "docs/archive/rules-2026-11-20/CLAUDE_before-E-09.md",
+          "docs/archive/rules-2026-11-20/control-README-rev2.md",
+          "docs/archive/rules-2026-11-20/roles-design_before-E-06.md",
+          "docs/archive/rules-2026-11-20/roles-engineering_before-E-06.md",
+          "docs/control/README.md",
+          "docs/control/LESSONS.md",
+          "docs/control/MIGRATION_PROMPTS.md",
+          "docs/control/config.json",
+          "docs/control/run-resolutions.json",
+          "docs/control/tasks/A-11.json",
+          "docs/control/tasks/D-01.json",
+          "docs/control/tasks/D-02.json",
+          "docs/control/tasks/D-03.json",
+          "docs/control/tasks/D-04.json",
+          "docs/control/tasks/E-00.json",
+          "docs/control/tasks/E-01.json",
+          "docs/control/tasks/E-02.json",
+          "docs/control/tasks/E-03.json",
+          "docs/control/tasks/E-04.json",
+          "docs/control/tasks/E-05.json",
+          "docs/control/tasks/E-06.json",
+          "docs/control/tasks/E-07.json",
+          "docs/control/tasks/E-07a.json",
+          "docs/control/tasks/E-07b.json",
+          "docs/control/tasks/E-08.json",
+          "docs/control/tasks/E-08a.json",
+          "docs/control/tasks/E-08b.json",
+          "docs/control/tasks/E-09.json",
+          "docs/control/tasks/E-10.json",
+          "docs/control/tasks/E-11.json",
+          "docs/control/tasks/E-12.json",
+          "docs/control/tasks/G-02.json",
+          "docs/control/tasks/G-03.json",
+          "docs/control/tasks/I-01.json",
+          "docs/specs/A10_AUDIO_PROCESSED.md",
+          "docs/specs/A11_GAME_AUDIO_STAGING.md",
+          "docs/specs/E-01_ACL_REPAIR.md",
+          "docs/specs/E-01_ACL_TARGETS.json",
+          "docs/specs/E-03_CONTROL_PLANE_PHASE1.md",
+          "docs/specs/E-03_CONTROL_PLANE_PHASE1.report.md",
+          "docs/specs/E-07a_HEALTH_AUDIT_INVENTORY.md",
+          "docs/specs/E-07a_HEALTH_AUDIT_INVENTORY.report.md",
+          "docs/specs/E-07b_HEALTH_AUDIT_ANALYSIS.md",
+          "docs/specs/E-07b_HEALTH_AUDIT_ANALYSIS.report.md",
+          "docs/specs/E-08_GPT62_SMOKE.md",
+          "docs/specs/E-09_DOCS_CONTEXT.md",
+          "docs/specs/E-10_C04_EXPLICIT_EXEC.md",
+          "docs/specs/E-10_C04_EXPLICIT_EXEC.report.md",
+          "docs/specs/E-12_RENDER_WORK_DIR.md",
+          "docs/specs/E-12_RENDER_WORK_DIR.report.md",
+          "docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md",
+          "docs/specs/T17_V00_GAME_LINK.md"
+        ]
+      },
+      {
+        "id": "C2",
+        "title": "[engineering] Add Control Plane checks, audit inventory and ACL tools",
+        "files": [
+          "tools/control/cp.mjs",
+          "tools/control/cp.test.mjs",
+          "tools/control/lib/checks.mjs",
+          "tools/control/lib/io.mjs",
+          "tools/control/lib/providers.mjs",
+          "tools/control/lib/registry.mjs",
+          "tools/control/lib/runs.mjs",
+          "tools/control/lib/status.mjs",
+          "tools/audit/categories.json",
+          "tools/audit/git-inventory.mjs",
+          "tools/audit/inventory.mjs",
+          "tools/audit/inventory.test.mjs",
+          "tools/audit/metadata.mjs",
+          "tools/audit/windows-metadata.ps1",
+          "tools/env/acl-measure.ps1",
+          "tools/env/e01-acl-apply.ps1",
+          ".gitignore"
+        ],
+        "gitignoreAdd": "/docs/control/out/"
+      },
+      {
+        "id": "C3",
+        "title": "[engineering] Build Remotion bundles outside OneDrive",
+        "files": [
+          "video/scripts/compare-stage.mjs",
+          "video/scripts/render-animatic.mjs",
+          "video/scripts/render-scene.mjs",
+          "video/scripts/render-styles.mjs",
+          "video/scripts/render-styles2.mjs",
+          "video/scripts/render-v5.mjs",
+          "video/scripts/render-work.mjs"
+        ]
+      },
+      {
+        "id": "C4",
+        "title": "[engineering] Restore quiz-theme regression input from archive",
+        "files": [
+          "docs/evidence/t14-quiz-theme/input-baseline.json"
+        ]
+      }
+    ],
+    "secretScan": "4묶음 87개 파일, 비밀값 모양 0건",
+    "excluded": [
+      "docs/evidence/** 약 550MB(C4 한 파일 제외)",
+      "video/public/** 159MB(음원 라이선스 검토 전)",
+      "_보관_필요없음/ ZIP",
+      "docs/handoff 대화 기록 ZIP",
+      "docs/references 영상",
+      "story_handoff/ 이미지",
+      "deliverables/",
+      "docs/control/out/(생성물, .gitignore 추가)",
+      "docs/specs/E-09_drafts(반영본과 중복)",
+      "tools/control 증거 파일(live-verification.json, r2-evidence/, verify-*.mjs, test-results.txt)",
+      ".agents/skills·.claude/skills·skills-lock.json·tools/sound.py(외부 스킬 코드, Sound 라이선스 미확인)",
+      "docs/setup/**(설치 기록)",
+      "game-audio-staging/(오디오 세션 소유)",
+      "루트 69·77(pip 출력이 잘못 저장된 파일로 보임), 루트 프롬프트 txt 3개, docs 루트 기타"
+    ]
+  }
+}

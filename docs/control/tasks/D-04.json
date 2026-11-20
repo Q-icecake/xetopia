@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "D-04",
+  "title": "게임 런타임 작업 우선순위 (I-01, G-02 후속, A-11, G3 보스 대사)",
+  "area": "decision",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "awaiting_approval",
+  "approval": {
+    "required": false,
+    "kinds": [],
+    "status": "none",
+    "quote": null,
+    "at": null,
+    "session": null,
+    "scope": null,
+    "scopeSha256": null,
+    "legacy": null
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "next": "사용자 결정 대기. 같은 파일(story-main.ts 등)과 체크포인트 번호를 쓰므로 직렬이 기본. 설계서 권장안: E-01 → I-01 → G-02 후속 → A-11 → 영상 재생 지점.",
+  "sources": [
+    "XETOPIA_Control_Plane_Architecture.html §13"
+  ],
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "design",
+      "note": "미결 항목 등록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: owner.session 정리, owner.sessionId 추가(D-03 Master 지정)"
+    }
+  ],
+  "rev": 2,
+  "updated": "2026-11-20"
+}

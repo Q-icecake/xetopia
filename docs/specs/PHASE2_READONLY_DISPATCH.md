@@ -16,3 +16,14 @@
 ## 수락 기준
 
 exit=0, Git HEAD가 전달 전과 동일, 프로젝트 파일 해시 변동 없음, 결과에 요청한 네 항목과 미검증 범위 포함. wrapper의 시작·진행 로그·종료 이벤트·최종 `.md` 보고서가 있어야 한다. Claude design이 결과를 직접 읽고 판정한다. 단순 dry-run이나 Codex 단독 검수로 전체 연결 합격 처리하지 않는다.
+
+## 실행 기록 (Claude design, 2026-11-11)
+
+상태: prepared → dispatched → running → reported → **reviewed (조건부 합격)**.
+
+- 전달: 데스크톱 앱 Claude Code 세션(설계 역할)에서 `codex-task.mjs ... --role engineering --sandbox read-only --name phase2-readonly`. 사용자 터미널의 Claude CLI는 여전히 `loggedIn:false`이며, 사용자가 이번 대화에서 실제 연결 시험을 직접 지시했다.
+- DispatchDock 호스트 인수 출력 확인("任务已交给 DispatchDock"). 시작 07:21:16 → 종료 exit=0, 1.5분. `.codex-runs/phase2-readonly.{md,progress.log,log,events.jsonl}` 생성.
+- Claude 외부 검증: HEAD `93f5e9f` 동일, `git status --porcelain` 해시 및 `git diff` 해시 전후 동일, 승인 JSON/TXT SHA-256 동일. Codex 직접 변경 0개.
+- 보고서 수락: 엔진/실행 명령, 승인 JSON(version/status/25장면/150초), 두 해시, 미검증 범위 포함.
+- 결함: Codex 샌드박스 계정 `CodexSandboxOffline`이 저장소 소유자와 달라 Git 조회가 `dubious ownership`(exit 128)로 실패. 명세 항목 1·4는 Codex가 아닌 Claude가 외부에서 확인했다. 보안 설정은 변경하지 않았다.
+- 판정: Claude→DispatchDock→Codex 전달·진행·종료·보고 경로는 **실제 동작 확인**. Codex 내부 Git 사용은 미해결 — 후속 작업에서 Git 전후 확인과 커밋은 Claude가 사용자 계정으로 수행하는 것을 기본으로 한다.

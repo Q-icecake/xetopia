@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "id": "A-11",
+  "legacy": [
+    "A10",
+    "A11"
+  ],
+  "title": "게임 소리 staging(46개 이벤트) → 게임 연결 준비",
+  "area": "audio",
+  "owner": {
+    "role": "design",
+    "session": "XETOPIA 오디오 준비 작업",
+    "machine": "executor",
+    "sessionId": "local_9946d762-3b6e-4af9-9081-0099e59ceddf"
+  },
+  "state": "reviewed",
+  "spec": "docs/specs/A11_GAME_AUDIO_STAGING.md",
+  "runs": [
+    {
+      "name": "a10-audio-processed",
+      "repo": "main",
+      "startedLocal": "2026-11-12 14:16",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20",
+      "evidence": "runs.jsonl end exit=0"
+    },
+    {
+      "name": "a11-game-audio-staging",
+      "repo": "main",
+      "startedLocal": "2026-11-13 07:22",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20",
+      "evidence": "runs.jsonl end exit=0, 보고서 있음"
+    }
+  ],
+  "blockers": [
+    {
+      "kind": "decision",
+      "since": "2026-11-13",
+      "note": "게임 연결(83개 파일 복사·훅 연결)은 승인 전. 병합 직전 해시 기준 재확인 필요(MERGE_PLAN)",
+      "unblock": "D-04 순서 결정 + 별도 승인"
+    },
+    {
+      "kind": "env-acl",
+      "since": "2026-11-13",
+      "note": "계획 작성 때 guide-host 등 4개 파일 EPERM",
+      "unblock": "E-01"
+    }
+  ],
+  "approval": {
+    "required": true,
+    "kinds": [
+      "game-code",
+      "checkpoint"
+    ],
+    "status": "none",
+    "quote": null,
+    "at": null,
+    "session": null,
+    "scope": null,
+    "scopeSha256": null,
+    "legacy": null
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "next": "게임 연결(MERGE_PLAN 83개 복사·46개 훅, server.mjs에 ogg/mp3 MIME)은 사용자 승인 대기. 병합 직전 game/ 해시 재확인과 EPERM 4개 파일 재읽기 필요. 보스 예고음 길이·성공음 꼬리는 TODO(design).",
+  "handoff": "game-audio-staging/MERGE_PLAN.md",
+  "sources": [
+    "docs/specs/A11_GAME_AUDIO_STAGING.md",
+    "game-audio-staging/MERGE_PLAN.md",
+    "runs.jsonl",
+    "docs/handoff/audio-20261112/README.md",
+    "docs/specs/A10_AUDIO_PROCESSED.md",
+    ".codex-runs/a10-audio-processed.md",
+    ".codex-runs/a11-game-audio-staging.md"
+  ],
+  "unverified": [
+    "사람 귀 청취(데모·조정본 전체)",
+    "병합 시점의 game/ 코드 변경(2026-11-13 이후)",
+    "guide-host 등 EPERM 4개 파일 내용"
+  ],
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "design",
+      "note": "레지스트리 이관. 현재 단계 확인 불가로 unknown"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: owner.session 정리, owner.sessionId 추가(D-03 Master 지정)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: repo, design.prefs/keep 추가(README §3·§9)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "design",
+      "note": "소유 세션이 2026-11-13에 한 검수 기록을 반영. 실행 지시 원문: A10 \"2번 진행. codex를 써.\", A11 \"넌 먼저 따로 진행을 하는 거 어때? 나중에 합치는 식으로\". 게임 연결 승인·acceptance는 없음."
+    }
+  ],
+  "rev": 4,
+  "updated": "2026-11-20",
+  "repo": "main",
+  "design": {
+    "prefs": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "keep": [],
+    "keepNote": "유지할 장점은 소유 세션이 다음 명세 때 채운다(Master가 추측하지 않음)"
+  },
+  "review": {
+    "verdict": "pass-notes",
+    "at": "2026-11-13",
+    "by": "design (이 세션)",
+    "run": [
+      "a10-audio-processed",
+      "a11-game-audio-staging"
+    ],
+    "artifact": [
+      "video/public/audio/game-20261112/processed/",
+      "game-audio-staging/"
+    ],
+    "evidence": [
+      "docs/specs/A10_AUDIO_PROCESSED.md 「Claude 검수 기록」·「사용자 결정」",
+      "docs/specs/A11_GAME_AUDIO_STAGING.md 「Claude 검수 기록」"
+    ],
+    "notes": "A10: 47개 ID 처리(명세 46은 Claude 계산 오류), 원본 52개 해시 보존, verify 7/7, 표본 측정 목표 일치. 사용자 결정: B02·B04·B06·B15는 끝난 뒤 1.5초 쉬고 반복(사용자 \"1. a\"), B06 채택 후 −2dB 재생성(사용자 \"아주 살짝만 작게\", 이전본 _build/superseded 보존, verify.json의 B06 해시는 갱신 전 값). A11: game-audio-staging 23개 파일, 테스트 25/25 Claude 재실행 통과, 데모 브라우저에서 음원 5개 200·콘솔 오류 0(귀 청취 아님). game/ 무수정.",
+    "keepChecked": null
+  }
+}

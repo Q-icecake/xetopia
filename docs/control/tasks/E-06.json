@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "E-06",
+  "title": "역할 문서를 Control Plane 방식에 맞춤 (AGENTS 부분은 E-09에서 완료)",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "paths": {
+    "write": [
+      "docs/roles/design.md",
+      "docs/roles/engineering.md"
+    ],
+    "read": [],
+    "protect": []
+  },
+  "approval": {
+    "required": true,
+    "kinds": [
+      "rule-docs"
+    ],
+    "status": "verified",
+    "quote": "네 가지 모두 승인",
+    "at": "2026-11-20T15:27:52.623Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "E-06",
+      "write": [
+        "docs/roles/design.md",
+        "docs/roles/engineering.md"
+      ],
+      "proposal": [
+        "design.md 담당 파일: “공통 규칙·공유 설정 변경은 engineering에 요청” → “공통 규칙·운영 문서 변경은 사용자 승인 뒤 Master가 한다”",
+        "design.md 전달: “승인된 한 작업씩 codex-dispatch로 전달… 사용자 인증과 Git 기준점이 없으면 실제 전달하지 않는다” → “실행이 필요하면 명세와 작업 파일을 만들어 ready로 두고 next에 Master 실행 요청. 신규 Codex 전달은 Master만(협조 규칙). Master는 cp.mjs check 통과 뒤 --role engineering과 exec의 모델·강도로 전달”",
+        "design.md 상태: “prepared → dispatched → running → reported → reviewed를 명세에” → “작업 파일 state(README §3)에 기록, 명세의 실행·검수 기록은 cp:approval-end 뒤에 덧붙임. 후속 단계 자동 시작 금지”",
+        "design.md 추가 1줄: 세션 시작·종료는 docs/INDEX.md 1절과 README §8. 디자인 명세에는 선호 ID와 유지할 장점(design.prefs·keep)",
+        "engineering.md: “이번 PHASE 2에서는 Remotion/오디오 도구 설치가 허용되지 않는다” → “설치·업데이트는 AGENTS §4대로 사용자 승인 뒤”",
+        "engineering.md: “첫 커밋은 별도 사용자 승인 후만 수행” → “stage·commit·push는 하지 않는다. Git은 Master가 사용자 승인 뒤 한다”",
+        "engineering.md 보고 첫 줄: 작업 ID와 실제 기록명(예: E-10-r1)"
+      ],
+      "costFlags": []
+    },
+    "scopeSha256": null,
+    "legacy": null
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "userAction": {
+    "who": "사용자 승인 후 Master",
+    "proposal": [
+      "design.md 담당 파일: “공통 규칙·공유 설정 변경은 engineering에 요청” → “공통 규칙·운영 문서 변경은 사용자 승인 뒤 Master가 한다”",
+      "design.md 전달: “승인된 한 작업씩 codex-dispatch로 전달… 사용자 인증과 Git 기준점이 없으면 실제 전달하지 않는다” → “실행이 필요하면 명세와 작업 파일을 만들어 ready로 두고 next에 Master 실행 요청. 신규 Codex 전달은 Master만(협조 규칙). Master는 cp.mjs check 통과 뒤 --role engineering과 exec의 모델·강도로 전달”",
+      "design.md 상태: “prepared → dispatched → running → reported → reviewed를 명세에” → “작업 파일 state(README §3)에 기록, 명세의 실행·검수 기록은 cp:approval-end 뒤에 덧붙임. 후속 단계 자동 시작 금지”",
+      "design.md 추가 1줄: 세션 시작·종료는 docs/INDEX.md 1절과 README §8. 디자인 명세에는 선호 ID와 유지할 장점(design.prefs·keep)",
+      "engineering.md: “이번 PHASE 2에서는 Remotion/오디오 도구 설치가 허용되지 않는다” → “설치·업데이트는 AGENTS §4대로 사용자 승인 뒤”",
+      "engineering.md: “첫 커밋은 별도 사용자 승인 후만 수행” → “stage·commit·push는 하지 않는다. Git은 Master가 사용자 승인 뒤 한다”",
+      "engineering.md 보고 첫 줄: 작업 ID와 실제 기록명(예: E-10-r1)"
+    ]
+  },
+  "next": "사용자 확인 후 done",
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "design",
+      "note": "제안으로 등록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: owner.session 정리, owner.sessionId 추가(D-03 Master 지정)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "AGENTS 부분은 E-09로 완료. 역할 문서 수정안 구체화"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "승인 “네 가지 모두 승인”, 보관 후 두 파일 수정"
+    }
+  ],
+  "rev": 4,
+  "updated": "2026-11-20",
+  "result": {
+    "at": "2026-11-20T15:27:52.623Z",
+    "archive": [
+      "docs/archive/rules-2026-11-20/roles-design_before-E-06.md",
+      "docs/archive/rules-2026-11-20/roles-engineering_before-E-06.md"
+    ],
+    "changed": {
+      "docs/roles/design.md": "b44dd8384e86c174ea43ab8e2157255366d79f561bcf5f4a3a13ef2dadeb87f2",
+      "docs/roles/engineering.md": "fc70032aca6125c33a05f5e5bbc8add266270ff37aabb5af09c66f179d002e63"
+    }
+  }
+}

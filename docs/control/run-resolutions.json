@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "note": "확인되지 않은 실행 기록(STALE·UNKNOWN)의 해결 기록. Master만 끝에 추가한다. 로그가 오래됐다는 이유만으로는 해결하지 않는다. RUNNING은 해결할 수 없다. 진행 로그 지문이 바뀌면 해결은 무효가 되고 다시 차단한다. ABANDONED는 사용자 원문이 있어야 한다. README §4.3.",
+  "entries": [
+    {
+      "repo": "main",
+      "name": "t13-guide-integration-r2",
+      "observedStatus": "UNKNOWN",
+      "observedReason": "runs.jsonl에 없음(다른 PC 실행), 보고서 .md 없음",
+      "resolvedAs": "ENDED",
+      "fingerprint": {
+        "progressSize": 14382,
+        "progressSha256": "44d6608910fa40f29523b563724e558bd665cadfa6e1a0501263a15818576d4e"
+      },
+      "evidence": [
+        { "kind": "progress-end-line", "ref": ".codex-runs/t13-guide-integration-r2.progress.log", "note": "마지막 줄이 DispatchDock 종료 표시(exit=0, 29.2분)" },
+        { "kind": "commit", "ref": "712214efacfa90ed6d9087a73fc39467920691ad", "note": "종료 약 40분 뒤 커밋에 docs/specs/T13_GUIDE_INTEGRATION.report.md 포함" },
+        { "kind": "process-check", "ref": "Get-CimInstance Win32_Process, %APPDATA%/codex-dispatch/managed (비어 있음)", "note": "2026-11-20 David PC에서 DispatchDock·codex exec 프로세스 없음. 다른 PC 프로세스는 확인 불가" }
+      ],
+      "processCheck": { "at": "2026-11-20", "result": "none-on-executor", "limit": "다른 PC 확인 불가" },
+      "by": "Master Claude (게임 개발 환경 종합 진단)",
+      "at": "2026-11-20",
+      "userQuote": null
+    },
+    {
+      "repo": "main",
+      "name": "t14-quiz-map-theme-r2",
+      "observedStatus": "UNKNOWN",
+      "observedReason": "runs.jsonl에 없음(다른 PC 실행), 보고서 .md 없음",
+      "resolvedAs": "ENDED",
+      "fingerprint": {
+        "progressSize": 9347,
+        "progressSha256": "d8da50d797de112ff99bf7852b918c66d0a89dbc0aff2320e58808f7d320533f"
+      },
+      "evidence": [
+        { "kind": "progress-end-line", "ref": ".codex-runs/t14-quiz-map-theme-r2.progress.log", "note": "마지막 줄이 DispatchDock 종료 표시(exit=0, 18.2분)" },
+        { "kind": "commit", "ref": "712214efacfa90ed6d9087a73fc39467920691ad", "note": "종료 약 50분 뒤 커밋에 docs/specs/T14_QUIZ_MAP_THEME.report.md 포함" },
+        { "kind": "process-check", "ref": "Get-CimInstance Win32_Process, %APPDATA%/codex-dispatch/managed (비어 있음)", "note": "2026-11-20 David PC에서 DispatchDock·codex exec 프로세스 없음. 다른 PC 프로세스는 확인 불가" }
+      ],
+      "processCheck": { "at": "2026-11-20", "result": "none-on-executor", "limit": "다른 PC 확인 불가" },
+      "by": "Master Claude (게임 개발 환경 종합 진단)",
+      "at": "2026-11-20",
+      "userQuote": null
+    }
+  ]
+}

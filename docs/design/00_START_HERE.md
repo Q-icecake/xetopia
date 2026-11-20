@@ -10,6 +10,8 @@ XETOPIA는 고등학교 축제 부스용 수학 퍼즐 게임(Phaser, 체크포�
 
 ## 2. 지금 상태 (2026-11-12 기준)
 
+> 아래 표는 2026-11-12 시점의 기록이다. 현재 상태는 `docs/control/out/STATUS.md`와 작업 파일, 문서 위치는 `docs/INDEX.md`를 본다.
+
 | 항목 | 상태 |
 |---|---|
 | 대본 | **`docs/planning/XETOPIA_STORY_V5.json`** (초안 5, 25장면 78컷, 350.5초, SHA-256 `2ab3d13e…8443fb`). 2026-11-12 사용자 승인 “이대로 진행”. 바뀐 점: 학생이 상황을 알 수 있게 V00을 16컷 74초로 새로 짬(x의 뜻 → 수학자 X → AI가 문제를 풀기 시작한 지금 → 게임의 질문), 내레이션은 3인칭, 대사 전면 다듬기, 화면 규칙 S1–S7(X는 팔다리 없음, AI는 몸 없음, 영어 문구 없음 등). 근거와 비교표는 `docs/planning/XETOPIA_DIALOGUE_V5_DRAFT.md`, 생성은 `tools_build-story-v5.mjs`. V4는 기록으로 남김. 영상 쪽 사본 `video/src/story/story-v5.json` 복사 완료(같은 해시). 아직 영상 코드는 V4를 읽는다 |
@@ -28,7 +30,7 @@ XETOPIA는 고등학교 축제 부스용 수학 퍼즐 게임(Phaser, 체크포�
 | 역할 | 사용자 지시 2026-11-12: 디자인과 설계는 Claude(Opus 5.5)가, 사용량이 많은 생성·렌더는 Codex가 맡는다 |
 | 소리 | 설계만(`03_AUDIO_DESIGN.md`). 작업 시작 전 |
 | 게임 수정 | 설계만(`04_GAME_INTEGRATION.md`). **승인되지 않음** |
-| Git | HEAD `93f5e9feec69dc9066000d43fe975b0ba82daf01`에서 커밋 없음. 영상·문서 작업 전체가 Git 밖 |
+| Git | 2026-11-12 사용자 승인 “커밋부터”로 두 커밋을 만들었다. `9ca5fdd` [design]: docs/design, docs/planning, 영상 작업 명세. `df4018e` [engineering]: video 소스·스크립트·그림·.gitignore. 넣지 않은 것: `video/out`(무시됨), `video/public/audio`(라이선스 검토 전), 그리고 다른 단계의 파일(.agents, .claude, docs/evidence, docs/setup, AGENTS.md 변경 등). 푸시 없음 |
 
 ## 3. 문서 지도
 
@@ -73,7 +75,7 @@ XETOPIA는 고등학교 축제 부스용 수학 퍼즐 게임(Phaser, 체크포�
 - 전체 5분 37초로 진행한다.
 - 성우·TTS 없음. 사람 모습 없음. 퍼즐 정답을 영상에 넣지 않는다. 퍼즐·판정·보스 규칙은 바꾸지 않는다.
 - 커밋, 게임 수정, 비용이 드는 일, 중요한 예술적 결정은 사용자 승인 뒤에만.
-- Codex 모델은 `gpt-6.1-sol`, `gpt-6-astra` × high·xhigh, astra는 max까지.
+- Codex 모델: 현재 정책은 `docs/control/README.md` §10만 따른다. (2026-11-11 당시 결정은 `gpt-6.1-sol`, `gpt-6-astra` × high·xhigh, astra는 max까지였다. 기록으로 남긴다.)
 
 ## 6. 아직 열려 있는 것
 

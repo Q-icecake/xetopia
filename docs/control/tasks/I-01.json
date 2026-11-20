@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "id": "I-01",
+  "legacy": [
+    "T17"
+  ],
+  "title": "확정 오프닝 V00을 게임에 연결 (cp17-r1)",
+  "area": "integration",
+  "owner": {
+    "role": "design",
+    "session": "게임 스토리 영상",
+    "machine": "executor",
+    "sessionId": "local_80683542-67b7-476e-b7ed-20e65157d167"
+  },
+  "state": "awaiting_approval",
+  "after": [
+    "E-01"
+  ],
+  "baseline": {
+    "commit": "712214e",
+    "checkpoint": "cp16-r2"
+  },
+  "output": {
+    "checkpoint": "cp17-r1"
+  },
+  "spec": "docs/specs/T17_V00_GAME_LINK.md",
+  "paths": {
+    "write": [
+      "game/world/src/story-main.ts",
+      "game/world/index.html",
+      "game/world/scripts/checkpoint.mjs",
+      "game/world/vite.config.mjs",
+      "game/server.mjs",
+      "game/checkpoints/cp17-r1/**",
+      "docs/evidence/cp17-r1/**",
+      "docs/specs/T17_V00_GAME_LINK.report.md"
+    ],
+    "read": [
+      "video/out/film-v5/V00/DC/r3/**"
+    ],
+    "protect": [
+      "game/checkpoints/cp0*/**",
+      "game/checkpoints/cp1*/**",
+      "story_handoff_cp15/**",
+      "docs/control/**"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write"
+  },
+  "runs": [
+    {
+      "name": "t17-v00-game-link",
+      "repo": "main",
+      "startedLocal": "2026-11-13 09:25",
+      "runStatus": "INTERRUPTED",
+      "observedAt": "2026-11-20",
+      "evidence": "runs.jsonl interrupted(stopped-by-command), progress.log 끝 줄 없음"
+    }
+  ],
+  "blockers": [
+    {
+      "kind": "env-acl",
+      "since": "2026-11-13",
+      "note": "story-main.ts, server.mjs 등 상속 꺼짐 포함 103개 파일에 Codex 권한 없음(2026-11-20 측정)",
+      "unblock": "E-01 완료 후 재측정 0개"
+    },
+    {
+      "kind": "decision",
+      "since": "2026-11-20",
+      "note": "게임 런타임 작업(I-01, G-02 후속, A-11)의 순서",
+      "unblock": "D-04"
+    }
+  ],
+  "approval": {
+    "required": true,
+    "kinds": [
+      "game-code",
+      "checkpoint"
+    ],
+    "status": "reconfirm-needed",
+    "quote": null,
+    "at": null,
+    "session": null,
+    "scope": null,
+    "scopeSha256": null,
+    "legacy": {
+      "quote": "우리의 v00오프닝을 일단 우리 게임에 연결 해줘.",
+      "recordedIn": "docs/specs/T17_V00_GAME_LINK.md",
+      "recordedAt": "2026-11-13",
+      "whyNotVerified": "명세가 Git 미추적이라 승인 당시 내용·해시를 확인할 수 없다. 이후 G-02 피드백(11-14)으로 게임 우선순위가 바뀌었을 수 있다"
+    }
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "next": "E-01 후 사용자에게 승인 범위(명세 해시, 쓰기 경로, astra/xhigh) 재확인 → Master가 I-01-r2로 전달.",
+  "handoff": "docs/specs/T17_V00_GAME_LINK.md",
+  "sources": [
+    "docs/specs/T17_V00_GAME_LINK.md",
+    "%APPDATA%/codex-dispatch/runs.jsonl",
+    "게임 스토리 영상 세션 마지막 정리(2026-11-13 01:28Z)"
+  ],
+  "unverified": [
+    "그 세션의 11-13 이후 활동(마지막 정리 이후 기록 없음)"
+  ],
+  "log": [
+    {
+      "at": "2026-11-13",
+      "to": "running",
+      "by": "design",
+      "note": "옛 기록: t17-v00-game-link 전달"
+    },
+    {
+      "at": "2026-11-13",
+      "to": "blocked",
+      "by": "design",
+      "note": "옛 기록: ACL로 --stop"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "awaiting_approval",
+      "by": "design",
+      "note": "레지스트리 이관. 과거 승인 검증 불가"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: owner.session 정리, owner.sessionId 추가(D-03 Master 지정)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: repo, design.prefs/keep 추가(README §3·§9)"
+    }
+  ],
+  "rev": 3,
+  "updated": "2026-11-20",
+  "repo": "main",
+  "design": {
+    "prefs": [
+      "V7",
+      "V8",
+      "P2",
+      "W4",
+      "W7"
+    ],
+    "keep": [],
+    "keepNote": "유지할 장점은 소유 세션이 다음 명세 때 채운다(Master가 추측하지 않음)"
+  }
+}

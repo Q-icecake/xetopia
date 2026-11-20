@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "id": "E-07a",
+  "title": "Health Audit 인벤토리 스크립트 (결정론적 수집)",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15",
+    "machine": "executor"
+  },
+  "state": "accepted",
+  "after": [],
+  "repo": "main",
+  "baseline": {
+    "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+    "checkpoint": null
+  },
+  "spec": "docs/specs/E-07a_HEALTH_AUDIT_INVENTORY.md",
+  "paths": {
+    "write": [
+      "tools/audit/**",
+      "docs/control/out/audit/**",
+      "docs/specs/E-07a_HEALTH_AUDIT_INVENTORY.report.md"
+    ],
+    "read": [
+      "**",
+      "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/**"
+    ],
+    "protect": [
+      "docs/control/README.md",
+      "docs/control/config.json",
+      "docs/control/run-resolutions.json",
+      "docs/control/tasks/**",
+      "docs/control/LESSONS.md",
+      "docs/control/MIGRATION_PROMPTS.md",
+      "docs/design/**",
+      "game/**",
+      "video/**",
+      "tools/control/**",
+      "AGENTS.md",
+      ".gitignore"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write"
+  },
+  "dispatch": {
+    "text": "작업 ID E-07a. docs/specs/E-07a_HEALTH_AUDIT_INVENTORY.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+    "name": "E-07a-r1"
+  },
+  "approval": {
+    "required": true,
+    "kinds": [
+      "codex-run",
+      "new-files"
+    ],
+    "status": "verified",
+    "quote": "E-07a는 GPT-6.2 Sol / High, E-07b는 GPT-6.2 Astra / XHigh로 실행하는 것을 승인한다.",
+    "at": "2026-11-20",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "E-07a",
+      "repo": "main",
+      "baseline": {
+        "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+        "checkpoint": null
+      },
+      "specPath": "docs/specs/E-07a_HEALTH_AUDIT_INVENTORY.md",
+      "specSha256": "ad4d3f85061704be669f2616e5c94f8dad7201aa3a02d19724b63276291029c5",
+      "dispatchText": "작업 ID E-07a. docs/specs/E-07a_HEALTH_AUDIT_INVENTORY.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "278c86ccdd9674315eda94c68faa7a7d5d4ba5d94c10e41bede27c0b20343538",
+      "write": [
+        "tools/audit/**",
+        "docs/control/out/audit/**",
+        "docs/specs/E-07a_HEALTH_AUDIT_INVENTORY.report.md"
+      ],
+      "protect": [
+        "docs/control/README.md",
+        "docs/control/config.json",
+        "docs/control/run-resolutions.json",
+        "docs/control/tasks/**",
+        "docs/control/LESSONS.md",
+        "docs/control/MIGRATION_PROMPTS.md",
+        "docs/design/**",
+        "game/**",
+        "video/**",
+        "tools/control/**",
+        "AGENTS.md",
+        ".gitignore"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "ae529939d99903d9caf88ff6e6e0e29cc9b9fd9dd4c9414455f6f4c0ff226e77",
+    "legacy": null,
+    "quoteContext": "같은 메시지: “단, 최신 모델의 실제 동작 확인이 선행되어야 한다.” → E-08a·E-08b(2026-11-20)로 확인"
+  },
+  "next": "없음. 미검증 사항은 보고서·unverified대로 계속 관리",
+  "acceptance": {
+    "required": true,
+    "quote": "E-03, E-07a, E-07b의 구현 및 진단 결과를 승인한다.",
+    "quoteContext": "같은 메시지: “다만 보고서에 명시된 미검증 사항과 환경 문제는 계속 미해결 상태로 관리한다.”",
+    "at": "2026-11-20",
+    "session": "게임 개발 환경 종합 진단",
+    "run": "E-07a-r1",
+    "artifact": "docs/control/out/audit/inventory.json sha256 7802d56bfa3171284395248b7e491e21a5b7f7fe79e6aeb21a6f2f889ef42306"
+  },
+  "rev": 7,
+  "updated": "2026-11-20",
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": "awaiting_approval",
+      "by": "Master",
+      "note": "사용자 지시 “XETOPIA Project Health Audit 및 AI 개발 환경 갱신”(2026-11-20)으로 등록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 승인, 모델 gpt-6.2-sol/high로 확정"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "선행 E-03 제거: 실제 선행 조건(C05 정상화)은 E-03-r2 검수 pass로 충족. E-03 사용자 최종 승인(acceptance)은 별도로 남김"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "사전 검사 판정 기록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "검수 pass-notes, 사용자 계정 인벤토리를 최종값으로"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "accepted",
+      "by": "Master",
+      "note": "사용자 결과 승인"
+    }
+  ],
+  "manualPreflight": {
+    "at": "2026-11-20",
+    "by": "Master",
+    "result": "진행",
+    "items": "C08 FAIL(읽기 범위 저장소 전체 중 Codex 항목 없는 파일: E-01 대상과 .git 내부 등)은 명세 §1이 예상한 샌드박스 한계. 최종 값은 Master가 사용자 계정으로 재실행. C09 WARN = .git/index-RBP14(충돌 사본 의심, 손대지 않음). C01 WARN = E-05 미설정"
+  },
+  "runs": [
+    {
+      "name": "E-07a-r1",
+      "repo": "main",
+      "startedLocal": "2026-11-20",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20 runs.jsonl end exit=0 (17.3분)",
+      "evidence": "gpt-6.2-sol/high, codex-cli 0.170.0"
+    }
+  ],
+  "review": {
+    "verdict": "pass-notes",
+    "at": "2026-11-20",
+    "by": "Master",
+    "run": "E-07a-r1",
+    "artifact": "docs/control/out/audit/inventory.json sha256 7802d56bfa3171284395248b7e491e21a5b7f7fe79e6aeb21a6f2f889ef42306",
+    "evidence": "사용자 계정: node --test tools/audit/inventory.test.mjs 11/11, inventory.mjs 93초 exit 0, git available(두 저장소), 접근 거부 0, 해시 4,083개(5GB 상한, 2,237개 미해시)",
+    "notes": "줄 수 집계에 node_modules 등 외부 코드가 섞여 있어 E-07b에서 분리 필요. 6.2-sol/high 첫 실제 사용 확인. 샌드박스 실행(git 불가, 93개 메타데이터 변동)은 참고용",
+    "keepChecked": null
+  }
+}

@@ -1,0 +1,708 @@
+{
+  "schema": 1,
+  "id": "E-01",
+  "title": "Windows ACL 복구: Codex 샌드박스 읽기 권한 누락 파일",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "done",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "permission"
+    ],
+    "status": "verified",
+    "quote": "승인, 실행해줘",
+    "at": "2026-11-20T10:22:30.270Z",
+    "session": "local_b7155708-47a5-4cc1-909c-be17c406da15",
+    "scope": {
+      "taskId": "E-01",
+      "repo": "main",
+      "specPath": "docs/specs/E-01_ACL_REPAIR.md",
+      "specSha256": "e7a679003bdd9871df1c1e8143f2fbe3e0ecb1ff8cdd74c0849531792e795325",
+      "targetsSha256": "f238ef2199f11a14e568121e27c08aa278913629f5348f8b248b1cb5bef6f0b7",
+      "scriptSha256": "6efe2d662119ed2d5e7b74e26168e4b6e1b0b2ca2483adbcb8e4d92e39d614c7",
+      "executor": "Master Claude (사용자 계정 PowerShell)",
+      "write": [
+        "112개 대상 파일의 ACL만"
+      ],
+      "protect": [
+        "파일 내용",
+        "저장소 루트·폴더 ACL",
+        "Everyone Deny",
+        "Codex capability SID",
+        ".git 내부",
+        ".git/index-RBP14"
+      ],
+      "costFlags": []
+    },
+    "scopeSha256": "1b1c6cd1291115d244c5df5cee317efa07a19767caa810d2775588604675db3e",
+    "legacy": null
+  },
+  "acceptance": {
+    "required": true,
+    "quote": "E-01, E-09, E-10의 결과를 승인하고 완료 처리한다.",
+    "at": "2026-11-20T14:54:05.415Z",
+    "session": "게임 개발 환경 종합 진단",
+    "run": null,
+    "artifact": null
+  },
+  "userAction": {
+    "who": "사용자 (David PC, 일반 PowerShell). 에이전트는 실행하지 않는다",
+    "measuredAt": "2026-11-20 (읽기 전용 Get-Acl, CodexSandbox 그룹 항목 유무)",
+    "measuredScope": "game/(node_modules·dist·test-results 제외), docs/specs, docs/roles, docs/design, docs/handoff, game-audio-staging, video/src, video/out/film-v5/V00/DC/r3, AGENTS.md, XETOPIA_HANDOFF.md, CLAUDE.md = 파일 3,224개",
+    "result": "권한 없음 103개 (상속 꺼짐 13개 + 상속은 켜졌지만 항목 없음 90개). 상위 폴더(<REPO>, game, game/world/src, game/minigames, docs/specs)에는 상속되는 CodexSandbox 항목이 있음 / 2026-11-20 추가: .codex-runs 다른 PC 기록 4개(상속 꺼짐) → 총 107개.",
+    "command": "tools/env/e01-acl-apply.ps1 -Mode Apply (기본값 DryRun). 기존 /reset 일괄 명령은 쓰지 않는다",
+    "preview": "먼저 한 파일을 icacls game\\world\\src\\story-main.ts 로 확인해 볼 수 있다",
+    "effect": "/reset은 각 파일의 명시적 권한을 지우고 상위 폴더 권한을 상속하게 한다. 파일 내용·해시는 바뀌지 않는다. 로컬 PC에서 사용자가 같은 방식으로 복구한 기록이 있다(docs/handoff/MINIGAME_SESSION_HANDOFF_2026-11-13.md §4.4)",
+    "caution": "game/checkpoints/cp16-r1, cp16-r2 안 파일이 포함된다(보존 대상이지만 권한만 바뀌고 내용은 그대로). 측정 범위 밖(video/out 나머지, docs/evidence 등)은 확인하지 않았다",
+    "files": [
+      {
+        "path": "game/server.mjs",
+        "inheritance": "off"
+      },
+      {
+        "path": "game/browser-tests/guide-audit.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/guide-browser.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/guide-campaign.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/guide-checkpoint-source.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/guide-driver.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/guide-inputs.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/guide-layout.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/guide-preservation.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/guide-report.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/quiz-theme-assets.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/quiz-theme-motion.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/quiz-theme-review.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/quiz-theme.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/browser-tests/quiz-theme.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/index.json",
+        "inheritance": "off"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/checkpoint.json",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/index.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/puzzles.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/boss-background-v1-A1nXhYQo.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/game-DahyqnT9.css",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/game-OfMPhwfn.js",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/gyaru-atlas-v1-CC3N3-L0.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/gyaru-backdrop-CQYmd7UE.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/gyaru-background-v1-DcU4sslS.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/horror-atlas-v1-CdhtbkYV.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/horror-backdrop-DMm1sRdB.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/horror-background-v2-Dhjgjl10.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/ice-atlas-v1-Bkdm2bLY.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/ice-backdrop-CEYXvYPt.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/ice-background-v1-B5WErWL8.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/island-atlas-v1-D0HYV0Al.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/island-backdrop-B5B85aZq.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/island-background-v1-B0JVj2C-.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/phaser-BdPmfaKR.js",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/puzzles-B2kwVj2v.css",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/puzzles-BBvT3yvK.css",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/puzzles-CnBBGQjd.js",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/puzzles.proposed-B1UV-3yS.js",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r1/assets/rolldown-runtime-WkwZ5CU-.js",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/checkpoint.json",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/index.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/puzzles.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/boss-background-v1-A1nXhYQo.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/game-BcLFBLV_.css",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/game-BNPlKW_o.js",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/gyaru-atlas-v1-CC3N3-L0.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/gyaru-backdrop-CQYmd7UE.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/gyaru-background-v1-DcU4sslS.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/horror-atlas-v1-CdhtbkYV.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/horror-backdrop-DMm1sRdB.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/horror-background-v2-Dhjgjl10.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/ice-atlas-v1-Bkdm2bLY.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/ice-backdrop-CEYXvYPt.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/ice-background-v1-B5WErWL8.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/island-atlas-v1-D0HYV0Al.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/island-backdrop-B5B85aZq.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/island-background-v1-B0JVj2C-.png",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/phaser-BdPmfaKR.js",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/puzzles-B2kwVj2v.css",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/puzzles-BBvT3yvK.css",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/puzzles-Dsu1JaXe.js",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/puzzles.proposed-DahsG_Ki.js",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/checkpoints/cp16-r2/assets/rolldown-runtime-WkwZ5CU-.js",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/dev/index.html",
+        "inheritance": "off"
+      },
+      {
+        "path": "game/minigames/choice.css",
+        "inheritance": "off"
+      },
+      {
+        "path": "game/minigames/choice.mjs",
+        "inheritance": "off"
+      },
+      {
+        "path": "game/minigames/guide-contract.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guide-host.css",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guide-host.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/quiz-theme.css",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/assets/quiz/gyaru-backdrop.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/assets/quiz/horror-backdrop.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/assets/quiz/ice-backdrop.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/assets/quiz/island-backdrop.webp",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/assets/quiz/provenance.json",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/provenance.json",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/sudoku-definition.json",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/akari/akari-data.json",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/akari/CONFIRMED.txt",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/akari/guide-fragment.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/akari/run-latest.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/grid/CONFIRMED.txt",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/grid/grid-data.json",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/grid/guide-fragment.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/grid/run-latest.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/sudoku/CONFIRMED.txt",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/sudoku/guide-fragment.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/minigames/guides/sudoku/run-latest.html",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/verification/guide-integration.test.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/world/src/puzzle-preview.ts",
+        "inheritance": "off"
+      },
+      {
+        "path": "game/world/src/story-main.ts",
+        "inheritance": "off"
+      },
+      {
+        "path": "game/world/tests/guide-bridge.test.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "game/world/tests/quiz-theme.test.mjs",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "docs/specs/T13_GUIDE_INTEGRATION.md",
+        "inheritance": "off"
+      },
+      {
+        "path": "docs/specs/T13_GUIDE_INTEGRATION.report.md",
+        "inheritance": "off"
+      },
+      {
+        "path": "docs/specs/T14_QUIZ_MAP_THEME.md",
+        "inheritance": "off"
+      },
+      {
+        "path": "docs/specs/T14_QUIZ_MAP_THEME.report.md",
+        "inheritance": "off"
+      },
+      {
+        "path": "docs/specs/T15_GUIDE_FRAME_QUIZ_POLISH.md",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "docs/specs/T15_GUIDE_FRAME_QUIZ_POLISH.report.md",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "docs/handoff/MINIGAME_SESSION_HANDOFF_2026-11-13.md",
+        "inheritance": "off"
+      },
+      {
+        "path": "docs/handoff/MINIGAME_SESSION_TRANSCRIPT_2026-11-13.zip",
+        "inheritance": "on-but-missing"
+      },
+      {
+        "path": "XETOPIA_HANDOFF.md",
+        "inheritance": "off"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration-r2.events.jsonl",
+        "inheritance": "off",
+        "addedBy": "cp.mjs check E-03 (2026-11-20, 사용자 계정 실행)"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration-r2.log",
+        "inheritance": "off",
+        "addedBy": "cp.mjs check E-03 (2026-11-20, 사용자 계정 실행)"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration-r2.progress.log",
+        "inheritance": "off",
+        "addedBy": "cp.mjs check E-03 (2026-11-20, 사용자 계정 실행)"
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme-r2.progress.log",
+        "inheritance": "off",
+        "addedBy": "cp.mjs check E-03 (2026-11-20, 사용자 계정 실행)"
+      }
+    ],
+    "classification": {
+      "note": "2026-11-20 분류. 유형 A = 상속 꺼짐(보호된 ACL), 유형 B = 상속은 켜져 있으나 CodexSandbox 항목 없음. icacls /reset은 두 유형 모두 상속을 다시 켠다(내용 불변).",
+      "A_inheritanceOff": {
+        "count": 17,
+        "gameCode": [
+          "game/server.mjs",
+          "game/world/src/story-main.ts",
+          "game/world/src/puzzle-preview.ts",
+          "game/minigames/choice.css",
+          "game/minigames/choice.mjs",
+          "game/dev/index.html"
+        ],
+        "checkpointIndex": [
+          "game/checkpoints/index.json"
+        ],
+        "docs": [
+          "XETOPIA_HANDOFF.md",
+          "docs/handoff/MINIGAME_SESSION_HANDOFF_2026-11-13.md",
+          "docs/specs/T13_GUIDE_INTEGRATION.md",
+          "docs/specs/T13_GUIDE_INTEGRATION.report.md",
+          "docs/specs/T14_QUIZ_MAP_THEME.md",
+          "docs/specs/T14_QUIZ_MAP_THEME.report.md"
+        ],
+        "runRecords": [
+          ".codex-runs/t13-guide-integration-r2.events.jsonl",
+          ".codex-runs/t13-guide-integration-r2.log",
+          ".codex-runs/t13-guide-integration-r2.progress.log",
+          ".codex-runs/t14-quiz-map-theme-r2.progress.log"
+        ]
+      },
+      "B_inheritOnButMissing": {
+        "count": 90,
+        "game/checkpoints/cp16-r1|cp16-r2": 48,
+        "game/minigames (guides·assets·guide-host·quiz-theme)": 22,
+        "game/browser-tests": 14,
+        "game/verification·game/world/tests": 3,
+        "docs (T15 2, handoff zip 1)": 3
+      },
+      "phase1Impact": "Phase 1(E-03) 쓰기·읽기 경로에는 없음. 단 E-03 읽기 범위 .codex-runs/**의 다른 PC 기록 4개는 Codex가 읽지 못함(r1 보고서에 미확인으로 기록).",
+      "blocks": "I-01(story-main.ts, server.mjs), G-02 후속(choice.*), 체크포인트 index"
+    },
+    "aclImpact": {
+      "measuredAt": "2026-11-20 (Get-Acl, 읽기 전용)",
+      "typeA": "17개 모두 보호된 ACL. 명시 항목은 SYSTEM·Administrators·사용자 계정 FullControl 3개뿐. /reset은 명시 항목을 보존하지 않는다 — 모두 지우고 상속 ACL로 교체한다. 이 17개에서는 상위 폴더 상속으로 같은 세 계정의 FullControl이 다시 생기므로 결과 권한이 실질적으로 같아질 뿐이다(측정 기반 추론). 명시 항목을 그대로 두려면 /inheritance:e(상속만 다시 켬)",
+      "typeB": "90개 모두 명시 항목 없음. /reset은 지울 명시 항목이 없고 상속 ACL을 다시 계산한다(상위 폴더의 CodexSandboxUsers 상속 항목이 새로 붙는다)",
+      "rootObservation": "정정(2026-11-20): Everyone 항목은 허용이 아니라 Deny DeleteSubdirectoriesAndFiles(폴더에만 상속)이다. OneDrive 루트에 명시로 있고 그 아래로 상속된다. 권한을 넓히는 노출이 아니라 하위 항목 삭제를 막는 거부 항목. 누가 설정했는지는 미확인. 해석되지 않는 SID 2개(...4208612797, ...573667737)는 %USERPROFILE%/.codex/cap_sid에 이 저장소 경로로 기록된 Codex 샌드박스 작업 공간 capability SID(workspace_by_cwd, writable_root_by_path)다. 계정이 아니라서 이름으로 바뀌지 않는다. 저장소 루트의 CodexSandboxUsers Modify와 함께 Codex workspace-write 권한을 이룬다",
+      "recommended": [
+        "1) 백업(읽기 전용 대상, 백업 파일은 OneDrive 밖): 107개 파일의 Get-Acl SDDL을 JSON으로 저장. 복구는 Set-Acl -AclObject(SDDL)",
+        "2) 유형 A 17개: icacls <파일> /inheritance:e",
+        "3) 유형 B 90개: icacls <파일> /reset",
+        "4) 같은 Get-Acl 방식으로 재측정해 CodexSandbox 누락 0 확인"
+      ],
+      "note": "명령은 사용자가 직접 실행. 에이전트는 실행하지 않는다. 기존 command 필드(/reset 일괄)는 대안으로 남김"
+    },
+    "candidatesFound": {
+      "at": "2026-11-20",
+      "by": "cp.mjs check E-07a (사용자 계정, 저장소 전체 읽기 범위, 5000개 상한에서 중단)",
+      "notInE01": [
+        "docs/CP16_VERIFICATION.md",
+        "docs/evidence/CP16_검사기록_ZIP으로_보관됨.txt",
+        "_보관_필요없음/2026-11-13_CP16_검사기록.zip",
+        "_보관_필요없음/읽어주세요.txt"
+      ],
+      "gitInternals": ".git 안 약 100개(objects, logs/HEAD, refs/heads, COMMIT_EDITMSG)에 CodexSandbox 항목 없음. Codex는 git을 쓰지 않으므로 복구 대상에서 제외 권장",
+      "oneDriveConflict": ".git/index-RBP14 — OneDrive 충돌 사본 의심. 손대지 않음(삭제·이동은 사용자 승인)",
+      "limit": "5000개 상한 때문에 저장소 전체를 다 보지 못함. 전체 측정은 E-07a 인벤토리 뒤"
+    },
+    "backupProcedure": {
+      "note": "실행하지 않음. ACL 변경은 이번에 승인되지 않았다(사용자 2026-11-20). 백업 파일은 OneDrive 밖 로컬 폴더에 둔다.",
+      "backup": "$out = \"$env:LOCALAPPDATA\\xetopia-acl-backup\\acl-$(Get-Date -Format yyyyMMdd-HHmmss).json\"; New-Item -ItemType Directory -Force (Split-Path $out) | Out-Null; (Get-Content -Encoding UTF8 -Raw docs\\control\\tasks\\E-01.json | ConvertFrom-Json).userAction.files | ForEach-Object { [pscustomobject]@{ path = $_.path; sddl = (Get-Acl -LiteralPath $_.path).Sddl } } | ConvertTo-Json | Out-File -Encoding utf8 $out",
+      "restore": "Get-Content -Encoding UTF8 -Raw <백업 파일> | ConvertFrom-Json | ForEach-Object { $a = Get-Acl -LiteralPath $_.path; $a.SetSecurityDescriptorSddlForm($_.sddl); Set-Acl -LiteralPath $_.path -AclObject $a }",
+      "verify": "복구·변경 뒤 같은 Get-Acl 측정으로 CodexSandbox 누락 0과 명시 항목 변화를 비교",
+      "minimalScope": "유형 A 17개: icacls <파일> /inheritance:e, 유형 B 90개: icacls <파일> /reset. .git 내부와 추가 후보 4개는 별도 결정"
+    }
+  },
+  "after": [],
+  "next": "없음",
+  "sources": [
+    "읽기 전용 Get-Acl 측정 2026-11-20",
+    "docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md",
+    "game-audio-staging/MERGE_PLAN.md"
+  ],
+  "unverified": [
+    "Codex 샌드박스 계정 이름은 기록마다 CodexSandboxUsers / CodexSandboxOffline으로 달라 CodexSandbox 포함 여부로 판정했다"
+  ],
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "design",
+      "note": "측정 결과로 등록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "Phase 0 보완: owner.session 정리, owner.sessionId 추가(D-03 Master 지정)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "ACL 분류(유형 A 17, 유형 B 90), cp.mjs 실제 검사로 4개 추가 발견"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "/reset 영향 분석, 백업 후 유형별 최소 복구로 권장안 변경"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "추가 후보 4개, .git 내부, 충돌 사본 의심 기록(목록 files는 사용자 확인 전이라 그대로)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "/reset 의미 구분 정정, Everyone=Deny 정정, SID=Codex capability SID 확인, SDDL 백업·복구 절차 준비(미실행)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "저장소 전체 재측정(112개), 유형별 최소 복구 스크립트·대상 목록·명세 작성, DryRun·자체 시험 통과. 실행하지 않음"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 승인(실행자 Master Claude)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "Apply 112/112 성공, 재측정 누락 0(.git 제외), 내용 해시 불변"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "상태 값을 레지스트리 규칙에 맞춤(approval granted→verified, executed→reviewed)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "사용자 지시: 다음 Codex 실행에서 ACL 대상 실제 읽기 확인"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "E-10-r1에서 112개 실제 읽기 성공"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "done",
+      "by": "Master",
+      "note": "사용자 승인·완료 처리"
+    }
+  ],
+  "rev": 13,
+  "updated": "2026-11-20",
+  "plan": {
+    "at": "2026-11-20",
+    "spec": "docs/specs/E-01_ACL_REPAIR.md",
+    "targets": "docs/specs/E-01_ACL_TARGETS.json",
+    "script": "tools/env/e01-acl-apply.ps1",
+    "measure": "tools/env/acl-measure.ps1",
+    "sha256": {
+      "targets": "f238ef2199f11a14e568121e27c08aa278913629f5348f8b248b1cb5bef6f0b7",
+      "script": "6efe2d662119ed2d5e7b74e26168e4b6e1b0b2ca2483adbcb8e4d92e39d614c7",
+      "measure": "b9294edb863b969b1ca83c2a28f1f9f403facd43f9e18a7e7fdf21da09f3ccce"
+    },
+    "fullMeasurement": "메인 64,947개 중 누락 213개(.git 101 제외 시 112: 유형 A 18, 유형 B 94), 가이드 9,020개 중 0. 폴더 누락 0. 기존 107 + 추가 후보 4 + README.md(새로 발견, 유형 A)",
+    "dryRun": "drift 0, 변경 없음",
+    "selfTest": "스크래치 임시 폴더: Apply 0 실패, 재실행 drift 정지, Restore 불일치 0, 내용 불변",
+    "excluded": [
+      ".git 내부 101개",
+      ".git/index-RBP14",
+      "저장소 루트·폴더 ACL",
+      "Everyone Deny",
+      "Codex capability SID"
+    ],
+    "restoreLimit": "유형 B의 예전 상속 항목은 그대로 되살릴 수 없어, 같은 계정·권한의 명시 항목으로 복구한다"
+  },
+  "result": {
+    "at": "2026-11-20T10:23:45.130Z",
+    "by": "Master Claude (사용자 계정 PowerShell)",
+    "command": "tools/env/e01-acl-apply.ps1 -Mode Apply",
+    "exit": 0,
+    "backup": "%LOCALAPPDATA%/xetopia-acl-backup/E-01-20261120-182239.json",
+    "resultFile": "%LOCALAPPDATA%/xetopia-acl-backup/E-01-20261120-182239.result.json",
+    "applied": 112,
+    "failed": 0,
+    "contentSame": 112,
+    "typeAExplicitKept": 18,
+    "remeasure": "메인 .git 제외 누락 0(.git 101은 계획대로 제외), 가이드 0",
+    "unchanged": "저장소 루트 ACL(규칙 8개, Everyone Deny 1, capability SID 2), .git/index-RBP14(크기·수정시각 동일), HEAD 712214e",
+    "restore": "tools/env/e01-acl-apply.ps1 -Mode Restore -BackupFile <backup>",
+    "codexRead": {
+      "at": "2026-11-20T14:32:38.309Z",
+      "run": "E-10-r1",
+      "read": 112,
+      "failed": 0
+    }
+  }
+}

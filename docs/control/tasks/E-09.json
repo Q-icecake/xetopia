@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "id": "E-09",
+  "title": "문서·컨텍스트 정리 (AGENTS·CLAUDE·INDEX·Control README·모델 포인터)",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "done",
+  "repo": "main",
+  "spec": "docs/specs/E-09_DOCS_CONTEXT.md",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "root-instructions",
+      "memory"
+    ],
+    "status": "verified",
+    "quote": "E-09 정리안의 전체 방향에 동의한다. 다음 보완 사항을 포함하여 반영하는 것을 승인한다.",
+    "at": "2026-11-20T14:15:13.886Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "E-09",
+      "repo": "main",
+      "specPath": "docs/specs/E-09_DOCS_CONTEXT.md",
+      "conditions": [
+        "원본 3개 archive 보존",
+        "baseline·승인 범위 검사 규칙 참조 유지",
+        "설치 사용자 승인 원칙 유지",
+        "CP15=보존 기준, V5=확인된 현재 영상 제작 기준, V4 기록 유지, 근거 불명확하면 확정 안 함",
+        "cp16-r2: 실행·최신 확인 후",
+        "Master 단일 전달(협조 규칙)",
+        "가이드 역할 문서 §10 포인터, 저장소 간 읽기 확인",
+        "DispatchDock 기본 gpt-6.2-sol/high, 설정 백업, 작업별 명시 규칙 유지, Codex 전역 설정 불변",
+        "과거 문서 이동·삭제 금지, 보관본 오적용 방지",
+        "참조·규칙 보존·모델 충돌·독립 세션 복원 검증"
+      ],
+      "limit": "E-09 문서와 지정된 설정 변경에 한정",
+      "costFlags": []
+    },
+    "scopeSha256": "7db73a17504221785723dd06dae970d925b9f181743c23f4c532357f5631ae71",
+    "legacy": null
+  },
+  "acceptance": {
+    "required": true,
+    "quote": "E-01, E-09, E-10의 결과를 승인하고 완료 처리한다.",
+    "at": "2026-11-20T14:54:05.415Z",
+    "session": "게임 개발 환경 종합 진단",
+    "run": null,
+    "artifact": null
+  },
+  "drafts": {
+    "docs/specs/E-09_drafts/AGENTS.md": "c6339ee59cb30fc74f013f05b2ada7c0aacb57780d7396ce18a2937424985da4",
+    "docs/specs/E-09_drafts/CLAUDE.md": "e4474aec633cd0000c1f631b05dd3047f4bb89491a0bec96a6a1d169d3697097",
+    "docs/specs/E-09_drafts/INDEX.md": "b1ac7318c4cc05ec82c617297e6fc23a5346dacaeea8266cd368e7592053db46",
+    "docs/specs/E-09_drafts/control_README.md": "f7769e070b2f46fa0807b7ca7a77626b8aa211efbd114a593c90ded92d181282"
+  },
+  "userDecisions": [
+    "이야기 원본 표기(CP15 보존 원본 / 영상 대본 V5)",
+    "기본 실행 주소 cp16-r2",
+    "Master 단일 전달을 AGENTS에 올림",
+    "선택: 가이드 저장소 역할 문서 포인터",
+    "선택: DispatchDock 기본 모델 gpt-6.2-sol"
+  ],
+  "next": "없음",
+  "sources": [
+    "docs/control/out/audit/analysis.json (E-07b)",
+    "docs/setup/SKILL_REGISTRY.md"
+  ],
+  "unverified": [
+    "새 세션의 맥락 복원은 7단계 시험 전까지 미확인"
+  ],
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": "awaiting_approval",
+      "by": "Master",
+      "note": "사용자 지시 “문서 및 Context 정리 제안 준비를 승인한다.”에 따라 제안·초안 작성. 실제 문서 수정 없음"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 승인(보완 10개). 원본 archive 복사, 해시 일치"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "반영·검증 완료. DispatchDock 기본 모델은 C04 결함 때문에 보류(백업만)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "DispatchDock 기본 모델 적용. README §10의 전역 설정 값 문구를 값 없는 표현으로 정정(실제 개인 설정이 바뀌어 있었음, 개인 설정은 변경 안 함)"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "done",
+      "by": "Master",
+      "note": "사용자 승인·완료 처리"
+    }
+  ],
+  "rev": 5,
+  "updated": "2026-11-20",
+  "result": {
+    "at": "2026-11-20T14:19:29.892Z",
+    "by": "Master Claude",
+    "changed": {
+      "AGENTS.md": "a1aa3bd830c0d7cd5d3d17a0d7a4ca010f3ebf737c973661221d692b40eba625",
+      "CLAUDE.md": "e4474aec633cd0000c1f631b05dd3047f4bb89491a0bec96a6a1d169d3697097",
+      "docs/control/README.md": "16512fe585e80fb03b3ead73a39ce39e412458a1f19b08f5c76c3a6dda281a82",
+      "docs/INDEX.md": "a165943df48bf0a768320a50b4f548519801977df181d770a900c2e1de04d40b",
+      "docs/design/00_START_HERE.md": "§2 기록 표시 1줄, §5 모델 포인터",
+      "docs/design/05_PRODUCTION_PLAN.md": "26행 아래 1줄",
+      "docs/control/MIGRATION_PROMPTS.md": "공통 7번",
+      "guide docs/roles/design.md": "13행 §10 포인터",
+      "memory": "codex-model-selection(포인터+기록 유지), xetopia-story-v4-workflow(시작 문서), MEMORY.md 2줄"
+    },
+    "sizes": {
+      "AGENTS.md": "10,399→7,605",
+      "CLAUDE.md": "201→258",
+      "docs/control/README.md": "20,149→8,983",
+      "docs/INDEX.md": "신규 4,413"
+    },
+    "archive": "docs/archive/rules-2026-11-20/{AGENTS_before-E-09.md,CLAUDE_before-E-09.md,control-README-rev2.md} 해시 원본과 일치. 파일 이름이 AGENTS.md·CLAUDE.md가 아니어서 자동 로드되지 않음",
+    "checks": {
+      "cp16r2": "index.json 최신(17개 중 첫 항목), PORT 5199에서 실제 실행·화면 표시·콘솔 오류 0, 서버 종료",
+      "paths": "참조 80개 중 누락 0(이름만 쓴 STATUS.md·cp.mjs 2개는 실제 파일 있음)",
+      "rules": "보존 대조 81개 항목 모두 새 위치에서 확인",
+      "model": "현재 문서의 옛 모델 문구 0(남은 2줄은 대체·폴백 설명과 당시 기록 표시)",
+      "crossRepo": "가이드 저장소에서 ../../수과탐게임/docs/control/README.md 경로 해석 확인, 경로 전체에 CodexSandboxUsers 읽기 권한 있음. Codex 실제 읽기는 다음 Codex 실행에서 확인",
+      "newSession": "맥락 없는 하위 에이전트가 CLAUDE.md→INDEX 순서로 8개 파일(약 54KB, 00_START_HERE는 일부)만 읽고 10개 질문 모두 출처와 함께 정답"
+    },
+    "held": {
+      "dispatchDockDefault": "적용됨 2026-11-20T14:32:38.309Z: model null→gpt-6.2-sol, effort high 유지. 백업 %APPDATA%/codex-dispatch/config.before-E-09.json. C04 보완(E-10) 뒤 적용, E-02 implicit FAIL 확인"
+    },
+    "findings": [
+      "docs/roles/design.md가 Control Plane 이전 상태 흐름(prepared→…)과 전달 문구를 유지 — E-06 범위",
+      "STATUS.md 작업 표가 일부 생략 표시(+N more)"
+    ]
+  }
+}

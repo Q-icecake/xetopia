@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "id": "E-07b",
+  "title": "Health Audit 구조·문서·코드·테스트 분석",
+  "area": "env",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15",
+    "machine": "executor"
+  },
+  "state": "accepted",
+  "after": [
+    "E-07a"
+  ],
+  "repo": "main",
+  "baseline": {
+    "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+    "checkpoint": null
+  },
+  "spec": "docs/specs/E-07b_HEALTH_AUDIT_ANALYSIS.md",
+  "paths": {
+    "write": [
+      "docs/control/out/audit/analysis.json",
+      "docs/control/out/audit/analysis.md",
+      "docs/control/out/audit/scripts/**",
+      "docs/specs/E-07b_HEALTH_AUDIT_ANALYSIS.report.md"
+    ],
+    "read": [
+      "**",
+      "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/**"
+    ],
+    "protect": [
+      "docs/control/README.md",
+      "docs/control/config.json",
+      "docs/control/run-resolutions.json",
+      "docs/control/tasks/**",
+      "docs/control/LESSONS.md",
+      "docs/control/MIGRATION_PROMPTS.md",
+      "docs/design/**",
+      "game/**",
+      "video/**",
+      "tools/control/**",
+      "AGENTS.md",
+      ".gitignore"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write"
+  },
+  "dispatch": {
+    "text": "작업 ID E-07b. docs/specs/E-07b_HEALTH_AUDIT_ANALYSIS.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+    "name": "E-07b-r1"
+  },
+  "approval": {
+    "required": true,
+    "kinds": [
+      "codex-run",
+      "new-files"
+    ],
+    "status": "verified",
+    "quote": "E-07a는 GPT-6.2 Sol / High, E-07b는 GPT-6.2 Astra / XHigh로 실행하는 것을 승인한다.",
+    "at": "2026-11-20",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "E-07b",
+      "repo": "main",
+      "baseline": {
+        "commit": "712214efacfa90ed6d9087a73fc39467920691ad",
+        "checkpoint": null
+      },
+      "specPath": "docs/specs/E-07b_HEALTH_AUDIT_ANALYSIS.md",
+      "specSha256": "9ac1f16e45b2b84897c97b9ed5a3e0b6f6e8907433591a9de71ba1d721748cb4",
+      "dispatchText": "작업 ID E-07b. docs/specs/E-07b_HEALTH_AUDIT_ANALYSIS.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "170623a800e1c4bd6c6d096607e308ddf0b1aa8223a9fcf62314e9fc5ccc620d",
+      "write": [
+        "docs/control/out/audit/analysis.json",
+        "docs/control/out/audit/analysis.md",
+        "docs/control/out/audit/scripts/**",
+        "docs/specs/E-07b_HEALTH_AUDIT_ANALYSIS.report.md"
+      ],
+      "protect": [
+        "docs/control/README.md",
+        "docs/control/config.json",
+        "docs/control/run-resolutions.json",
+        "docs/control/tasks/**",
+        "docs/control/LESSONS.md",
+        "docs/control/MIGRATION_PROMPTS.md",
+        "docs/design/**",
+        "game/**",
+        "video/**",
+        "tools/control/**",
+        "AGENTS.md",
+        ".gitignore"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "c71a3a53658f669fc21347f2e29bb026c3f067a1e3d77161168aae22d3284b1c",
+    "legacy": null,
+    "quoteContext": "같은 메시지: “단, 최신 모델의 실제 동작 확인이 선행되어야 한다.” → E-08a·E-08b(2026-11-20)로 확인"
+  },
+  "next": "없음. 미검증 사항은 보고서·unverified대로 계속 관리",
+  "acceptance": {
+    "required": true,
+    "quote": "E-03, E-07a, E-07b의 구현 및 진단 결과를 승인한다.",
+    "quoteContext": "같은 메시지: “다만 보고서에 명시된 미검증 사항과 환경 문제는 계속 미해결 상태로 관리한다.”",
+    "at": "2026-11-20",
+    "session": "게임 개발 환경 종합 진단",
+    "run": "E-07b-r1",
+    "artifact": "analysis.json 45721aea11db1efe, analysis.md bf9255db36adf775"
+  },
+  "rev": 7,
+  "updated": "2026-11-20",
+  "log": [
+    {
+      "at": "2026-11-20",
+      "to": "awaiting_approval",
+      "by": "Master",
+      "note": "사용자 지시 “XETOPIA Project Health Audit 및 AI 개발 환경 갱신”(2026-11-20)으로 등록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 승인, 모델 gpt-6.2-astra/xhigh로 확정"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "blocked",
+      "by": "Master",
+      "note": "E-07a와 쓰기 경로가 겹쳐(C06) 선행 대기로 둠. 승인 유지"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "approved",
+      "by": "Master",
+      "note": "E-07a 검수 완료로 차단 해제"
+    },
+    {
+      "at": "2026-11-20",
+      "to": null,
+      "by": "Master",
+      "note": "사전 검사 판정 기록"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "검수 pass-notes, 사용자 계정 보충 측정"
+    },
+    {
+      "at": "2026-11-20",
+      "to": "accepted",
+      "by": "Master",
+      "note": "사용자 결과 승인"
+    }
+  ],
+  "blockers": [],
+  "manualPreflight": {
+    "at": "2026-11-20",
+    "by": "Master",
+    "result": "진행",
+    "items": "C03 FAIL: E-07a가 reviewed(사용자 acceptance 전). E-07b가 쓰는 입력은 Master가 검수한 사용자 계정 인벤토리이고 E-07b 실행은 사용자가 직접 승인함. C08 FAIL: 저장소 전체 읽기 범위의 샌드박스 권한 한계(E-01 대상·.git 내부), 읽지 못한 파일은 명세대로 보고. C09 WARN: .git/index-RBP14"
+  },
+  "runs": [
+    {
+      "name": "E-07b-r1",
+      "repo": "main",
+      "startedLocal": "2026-11-20",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20 runs.jsonl end exit=0 (27.3분)",
+      "evidence": "gpt-6.2-astra/xhigh, codex-cli 0.170.0"
+    }
+  ],
+  "review": {
+    "verdict": "pass-notes",
+    "at": "2026-11-20",
+    "by": "Master",
+    "run": "E-07b-r1",
+    "artifact": "analysis.json 45721aea11db1efe, analysis.md bf9255db36adf775",
+    "evidence": "Master 보충(사용자 계정): 회귀 104개 중 103 통과 — 샌드박스 실패 5건 중 4건은 권한, 1건(quiz-theme.test.mjs)은 _보관_필요없음 zip으로 옮겨진 docs/evidence/t14-quiz-theme/input-baseline.json 의존(실제 결함). story-main.ts 145행·13.4KB·import 31(모든 맵·미니게임·보스를 묶는 구성 루트), Git 이력은 저장소 전체 4커밋뿐. 비밀값 모양 988건 중 985건 node_modules, 3건 CSS 선택자 오탐",
+    "notes": "6.2-astra/xhigh 첫 실제 사용 확인. 샌드박스 권한으로 story-main.ts·server.mjs·choice.mjs 본문 미열람은 Master가 보충",
+    "keepChecked": null
+  }
+}
