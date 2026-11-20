@@ -3,7 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {bundle} from '@remotion/bundler';
+import {bundleForRender, resolveRenderWork} from './render-work.mjs';
 import {openBrowser, selectComposition, renderStill, renderMedia} from '@remotion/renderer';
 import {makeTimeline} from '../src/animatic/timeline.mjs';
 
@@ -14,6 +14,7 @@ const mode = process.argv.includes('--stills') ? 'stills' : process.argv.include
 const story = JSON.parse(fs.readFileSync(path.join(root, 'src/story/story-v4.json'), 'utf8'));
 const timeline = makeTimeline(story);
 const sha = p => createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const work = resolveRenderWork(root, import.meta.url);
 fs.mkdirSync(out, {recursive: true});
 const lockPath = path.join(out, 'render.lock');
 const lock = fs.openSync(lockPath, 'wx');
@@ -48,13 +49,8 @@ try {
     fps: story.fps, frameConvention: 'zero-based inclusive start/end; first glyph at local frame 6; subsequent glyph i at 6+ceil(i*2.5); hold excludes final glyph appearance frame',
     totalFrames: timeline.at(-1).endFrame + 1, sceneCount: story.scenes.length, cutCount: timeline.length, cuts: timeline,
   });
-  const serveUrl = path.join(out, `bundle-${inputHash}`);
-  if (!fs.existsSync(path.join(serveUrl, 'index.html'))) {
-    await bundle({entryPoint: path.join(root, 'src/index.ts'), rootDir: root, outDir: serveUrl,
-      publicDir: path.join(root, 'public'), enableCaching: false, gitSource: null,
-      askAIEnabled: false, interactivityEnabled: false});
-    console.log('BUNDLE complete (local dependencies; Git metadata disabled)');
-  }
+  const serveUrl = await bundleForRender(work, out, {reuse: true});
+  console.log('BUNDLE ready (local dependencies; Git metadata disabled)');
   browser = await openBrowser('chrome', {browserExecutable});
   const common = {serveUrl, browserExecutable, puppeteerInstance: browser,
     onDownload: () => {throw Error('Remote asset downloads forbidden');}};

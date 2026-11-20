@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {createHash, randomUUID} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
 import assert from 'node:assert/strict';
-import {bundle} from '@remotion/bundler';
+import {bundleForRender, resolveRenderWork} from './render-work.mjs';
 import {getCompositions, selectComposition, openBrowser, renderStill, renderMedia, makeCancelSignal} from '@remotion/renderer';
 import {STAGE_SAMPLES} from '../src/kit/stage/samples.ts';
 import {gyaruState, islandState, iceState, horrorState, bossState, stageCamera, STAGE_DIFFERENCES} from '../src/kit/stage/state.ts';
@@ -27,9 +27,10 @@ for(let i=0;i<args.length;i++) {
   if(args[i]==='--run'){i++;continue;}
   if(!['--compare-only','--audit-only'].includes(args[i])) throw Error(`Unknown argument ${args[i]}`);
 }
+const readOnly=args.includes('--compare-only')||args.includes('--audit-only');
+const work=readOnly?null:resolveRenderWork(ROOT,import.meta.url);
 fs.mkdirSync(OUT,{recursive:true});
 const runs=fs.readdirSync(OUT).filter(n=>/^r\d+$/.test(n)).sort((a,b)=>Number(a.slice(1))-Number(b.slice(1)));
-const readOnly=args.includes('--compare-only')||args.includes('--audit-only');
 const latest=runs.at(-1);
 const run=requested??(readOnly?latest:latest&&!fs.existsSync(path.join(OUT,latest,'render-plan.json'))?latest:`r${Number(latest?.slice(1)??0)+1}`);
 if(!run) throw Error('No stage render to inspect');
@@ -119,9 +120,7 @@ async function render() {
     const inputFiles=[...walk(path.join(ROOT,'src')),...walk(path.join(ROOT,'public')),path.join(ROOT,'scripts/compare-stage.mjs'),
       ...['package.json','package-lock.json','remotion.config.ts','tsconfig.json'].map(p=>path.join(ROOT,p))];
     write(path.join(DIR,'render-inputs.json'),inputFiles.map(p=>({path:relative(p),sha256:sha(p)})));
-    const serveUrl=path.join(DIR,'bundle');
-    await bundle({entryPoint:path.join(ROOT,'src/index.ts'),rootDir:ROOT,outDir:serveUrl,publicDir:path.join(ROOT,'public'),
-      enableCaching:false,gitSource:null,askAIEnabled:false,interactivityEnabled:false});
+    const serveUrl=await bundleForRender(work,DIR);
     console.log(`BUNDLE ${run}; local assets and installed dependencies; Git metadata disabled`);
     browser=await openBrowser('chrome',{browserExecutable:BROWSER});
     const errors=[];

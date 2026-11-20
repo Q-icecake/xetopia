@@ -3,7 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash, randomUUID} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
-import {bundle} from '@remotion/bundler';
+import {bundleForRender, resolveRenderWork} from './render-work.mjs';
 import {getCompositions, openBrowser, renderMedia, renderStill} from '@remotion/renderer';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -47,6 +47,7 @@ export async function render5(worldId, {preview = false, pilot = false, run = 'r
   const plan = plan5(worldId);
   if (!/^r[1-9]\d*$/.test(run)) throw Error('Expected r<number>');
   if (!fs.existsSync(BROWSER)) throw Error('Installed Chrome required; browser download forbidden');
+  const work = resolveRenderWork(ROOT, import.meta.url);
   const parent = path.join(ROOT, `out/film-v5/V00/${worldId}/${run}`);
   fs.mkdirSync(parent, {recursive: true});
   let output = parent;
@@ -62,9 +63,7 @@ export async function render5(worldId, {preview = false, pilot = false, run = 'r
     const inputs = sourceManifest();
     writeNew(path.join(output,'render-inputs.json'),inputs);
     writeNew(path.join(output,'plan.json'), {...plan, run, preview, concurrency: 1, browser: BROWSER, imageFormat: 'png', crf: 10, pixelFormat: 'yuv420p', colorSpace: 'bt601'});
-    const serveUrl = path.join(output,'bundle');
-    await bundle({entryPoint:path.join(ROOT,'src/index.ts'),rootDir:ROOT,outDir:serveUrl,publicDir:path.join(ROOT,'public'),
-      enableCaching:false,gitSource:null,askAIEnabled:false,interactivityEnabled:false});
+    const serveUrl = await bundleForRender(work, output);
     browser=await openBrowser('chrome',{browserExecutable:BROWSER});
     const common={serveUrl,browserExecutable:BROWSER,puppeteerInstance:browser,
       onDownload:()=>{throw Error('External asset download forbidden');},onBrowserDownload:()=>{throw Error('Browser download forbidden');}};

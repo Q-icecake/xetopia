@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {createHash, randomUUID} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
 import {parse} from '@babel/parser';
-import {bundle} from '@remotion/bundler';
+import {bundleForRender, resolveRenderWork} from './render-work.mjs';
 import {getCompositions, openBrowser, renderMedia, renderStill, makeCancelSignal} from '@remotion/renderer';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -95,6 +95,7 @@ export async function renderScene(id, {stills = true} = {}) {
   if (path.resolve(process.cwd()) !== ROOT) throw Error('Run npm.cmd scripts from video/');
   const plan = contract(id);
   if (!fs.existsSync(BROWSER)) throw Error('Installed Chrome missing; downloads are forbidden');
+  const work = resolveRenderWork(ROOT, import.meta.url);
   const release = acquireLock();
   let browser, directory;
   const {cancelSignal, cancel} = makeCancelSignal();
@@ -107,10 +108,7 @@ export async function renderScene(id, {stills = true} = {}) {
     writeNew(path.join(directory, 'plan.json'), {...plan, story: undefined, allCuts: undefined,
       run: allocated.run, stills, sampleRule: 'floor(cut.frames * ratio), ratio 0.1/0.5/0.9, zero-based local frame',
       browser: BROWSER, concurrency: 1, width: 960, height: 600, fps: 30, storySha256: STORY_SHA});
-    const serveUrl = path.join(directory, 'bundle');
-    await bundle({entryPoint: path.join(ROOT, 'src/index.ts'), rootDir: ROOT, outDir: serveUrl,
-      publicDir: path.join(ROOT, 'public'), enableCaching: false, gitSource: null,
-      askAIEnabled: false, interactivityEnabled: false});
+    const serveUrl = await bundleForRender(work, directory);
     console.log(`BUNDLE ${id}/${allocated.run}; local dependencies, Git metadata disabled`);
     browser = await openBrowser('chrome', {browserExecutable: BROWSER});
     const common = {serveUrl, browserExecutable: BROWSER, puppeteerInstance: browser,

@@ -3,7 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {spawn, spawnSync} from 'node:child_process';
-import {bundle} from '@remotion/bundler';
+import {bundleForRender, resolveRenderWork} from './render-work.mjs';
 import {getCompositions, openBrowser, renderMedia, renderStill} from '@remotion/renderer';
 import {parse} from '@babel/parser';
 
@@ -50,15 +50,13 @@ function contract() {
   if (cuts.some(c => !c) || story.fps !== 30) throw Error('Study contract mismatch');
   return {story, cuts};
 }
-async function withBrowser(directory, action) {
+async function withBrowser(work, directory, action) {
   const lock = path.join(OUT, 'render.lock');
   const fd = fs.openSync(lock, 'wx'); fs.writeFileSync(fd, JSON.stringify({pid: process.pid, directory}));fs.closeSync(fd);
   let browser;
   try {
     const inputs = sourceManifest();write(path.join(directory, 'inputs.json'), inputs);
-    const serveUrl = path.join(directory, 'bundle');
-    await bundle({entryPoint: path.join(ROOT, 'src/index.ts'), rootDir: ROOT, outDir: serveUrl, publicDir: path.join(ROOT, 'public'),
-      enableCaching: false, gitSource: null, askAIEnabled: false, interactivityEnabled: false});
+    const serveUrl = await bundleForRender(work, directory);
     browser = await openBrowser('chrome', {browserExecutable: BROWSER});
     const common = {serveUrl, browserExecutable: BROWSER, puppeteerInstance: browser,
       onDownload: () => {throw Error('External media downloads forbidden');}, onBrowserDownload: () => {throw Error('Browser downloads forbidden');}};
@@ -96,10 +94,10 @@ async function stills(directory, common, compositions, cuts, thorough) {
   write(path.join(directory, 'stills.json'), rows);
   console.log(command('python', [path.join(ROOT, 'src/film/styles/contact-sheets.py'), directory]).trim());
 }
-async function render(directory, preview) {
+async function render(work, directory, preview) {
   const {cuts} = contract();
   fs.mkdirSync(directory, {recursive: false});
-  await withBrowser(directory, async (common, compositions) => {
+  await withBrowser(work, directory, async (common, compositions) => {
     await stills(directory, common, compositions, cuts, !preview);
     if (preview) return;
     for (const style of IDS) {
@@ -245,10 +243,12 @@ function deliver(directory) {
 try {
   const [mode, tag = 'c1'] = process.argv.slice(2);
   if(!['preview','render','verify','deliver'].includes(mode)||!/^[-a-zA-Z0-9]+$/.test(tag))throw Error('Usage: node scripts/render-styles.mjs preview|render|verify|deliver <tag>');
+  const rendering = mode === 'preview' || mode === 'render';
+  const work = rendering ? resolveRenderWork(ROOT, import.meta.url) : null;
   fs.mkdirSync(OUT,{recursive:true});
   const parent=path.join(OUT,mode==='preview'?'previews':'candidates');fs.mkdirSync(parent,{recursive:true});
   const directory=path.join(parent,tag);
-  if(mode==='preview'||mode==='render')await render(directory,mode==='preview');
+  if(rendering)await render(work,directory,mode==='preview');
   else if(mode==='verify'){if((await verify(directory)).status!=='PASS')process.exitCode=1;}
   else deliver(directory);
 } catch(e) {console.error(e.stack??String(e));process.exitCode=1;}
