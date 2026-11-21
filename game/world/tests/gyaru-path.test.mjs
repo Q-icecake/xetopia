@@ -8,7 +8,7 @@ const move=(w,x)=>{const right=w.player.x<x;until(w,()=>right?w.player.x>=x:w.pl
 const jump=(w,dir,landing)=>{frame(w,{jump:true,...dir});until(w,()=>w.support===landing,dir,240);};
 
 test('the full Gyaru physical route is playable without teleporting or skipping a device',()=>{
-  const w=new GyaruModel();move(w,600);jump(w,{right:true},'floor1b');assert.equal(w.player.hp,8);
+  const w=new GyaruModel();move(w,600);jump(w,{right:true},'floor1b');assert.equal(w.player.hp,4);
   move(w,848);assert(w.keys.key1);move(w,724);jump(w,{left:true},'floor1a');move(w,500);jump(w,{},'stair');jump(w,{left:true},'floor2');
   move(w,286);assert(w.lift.activated);move(w,90);until(w,()=>w.lift.state==='top'&&w.support==='lift');
   assert.equal(w.player.y+w.player.h,408);move(w,386);
@@ -22,8 +22,8 @@ test('the full Gyaru physical route is playable without teleporting or skipping 
   assert(w.beginPuzzle());w.finishPuzzle(true);move(w,900);assert(w.useExit());assert(w.completed);
 });
 test('lava respawns safely; invulnerability prevents repeated damage and solved flags survive',()=>{
-  const w=new GyaruModel();until(w,()=>w.player.hp<8,{right:true});assert.equal(w.player.hp,7);assert.equal(w.player.x,w.safe.x);
-  w.damage(4,true);assert.equal(w.player.hp,7);w.quiz.riddle=true;w.respawn();assert.equal(w.player.hp,8);assert(w.quiz.riddle);
+  const w=new GyaruModel();until(w,()=>w.player.hp<4,{right:true});assert.equal(w.player.hp,3);assert.equal(w.player.x,w.safe.x);
+  w.damage(1,true);assert.equal(w.player.hp,3);w.quiz.riddle=true;w.restartMap();assert.equal(w.player.hp,4);assert(w.quiz.riddle);
 });
 test('one swing cannot defeat a 2HP enemy; a new swing is required',()=>{
   const w=new GyaruModel();w.player.x=130;w.player.y=260;w.player.grounded=true;

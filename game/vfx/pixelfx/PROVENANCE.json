@@ -1,0 +1,180 @@
+{
+  "name": "pixelfx",
+  "version": "0.3.1",
+  "source": "https://github.com/patch-gg/pixelfx",
+  "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+  "license": "MIT; see LICENSE and NOTICE.md",
+  "modified": false,
+  "files": [
+    {
+      "path": "core/act.js",
+      "source": "third_party/pixelfx-5294518/src/core/act.js",
+      "sha256": "a889dc43a2a29b68ab81a8454037300548406cac06eb0fb11351dd0f5472d061"
+    },
+    {
+      "path": "core/actor.js",
+      "source": "third_party/pixelfx-5294518/src/core/actor.js",
+      "sha256": "be6db54805c24143d11ad7e56f5360515757e59fa1dca13891c68c39f920cf5b"
+    },
+    {
+      "path": "core/chain.js",
+      "source": "third_party/pixelfx-5294518/src/core/chain.js",
+      "sha256": "9aeaaa2b123f2f209432adb71473011aa970fea8cebb161e0808620eceaf910f"
+    },
+    {
+      "path": "core/color.js",
+      "source": "third_party/pixelfx-5294518/src/core/color.js",
+      "sha256": "7b66ada79a732bda905ecbce4612231e50f33f3b6bd961c22c03efde19beee5e"
+    },
+    {
+      "path": "core/font.js",
+      "source": "third_party/pixelfx-5294518/src/core/font.js",
+      "sha256": "5fdba0ac43f4886f3a80e39db35bf01c806953daf101c5bccee2592750fc9adc"
+    },
+    {
+      "path": "core/fx.js",
+      "source": "third_party/pixelfx-5294518/src/core/fx.js",
+      "sha256": "87ef1a49bfb09403860abf410f1fdbcf80d96bb0aedae6d73ccadf1a113ad0d7"
+    },
+    {
+      "path": "core/index.js",
+      "source": "third_party/pixelfx-5294518/src/core/index.js",
+      "sha256": "7f091ce296a10273cfe06d34219c0f809c062f9c3e7a218414e2efad320ef1ee"
+    },
+    {
+      "path": "core/math.js",
+      "source": "third_party/pixelfx-5294518/src/core/math.js",
+      "sha256": "d8a788209cbd3bd21fd5d6839d4d96a95a80e9743d4ecc9812f548901c5f275a"
+    },
+    {
+      "path": "core/painter.js",
+      "source": "third_party/pixelfx-5294518/src/core/painter.js",
+      "sha256": "7e6c6cf87f351abbf4519d2996c33dfcdfc44c8b6cdd158fde982408464c1e86"
+    },
+    {
+      "path": "core/particles.js",
+      "source": "third_party/pixelfx-5294518/src/core/particles.js",
+      "sha256": "2de981a69439e3543a9741dbb20c116a2be346872f6ed326fb2e09e648a6fa69"
+    },
+    {
+      "path": "core/poses.js",
+      "source": "third_party/pixelfx-5294518/src/core/poses.js",
+      "sha256": "a817b1c0d11e21f7dd759ec942f46a753b0429309a4a225f511931a282b4c269"
+    },
+    {
+      "path": "core/rig.js",
+      "source": "third_party/pixelfx-5294518/src/core/rig.js",
+      "sha256": "9ca03b6620ea4100ca19f5e12e2338c4f61f0b9e62ad37dacc3dabc58838b0d9"
+    },
+    {
+      "path": "core/scene.js",
+      "source": "third_party/pixelfx-5294518/src/core/scene.js",
+      "sha256": "33379b9efeb696824acc2e14a39301fb8db538808741da9640dc77b80a196866"
+    },
+    {
+      "path": "core/shapes.js",
+      "source": "third_party/pixelfx-5294518/src/core/shapes.js",
+      "sha256": "440e8244b752b626daeec565806a5031ac25049142e9292c4f25aa38dad50019"
+    },
+    {
+      "path": "core/sim.js",
+      "source": "third_party/pixelfx-5294518/src/core/sim.js",
+      "sha256": "1446a6462ec5fdad9818a5f620e2befdf38c4eebaaa1475fe96ee077ed5f285f"
+    },
+    {
+      "path": "fx/holy/_lib.js",
+      "source": "third_party/pixelfx-5294518/src/fx/holy/_lib.js",
+      "sha256": "05fb67fb1949a9bf893755f243640ee80c595f6bf06aca0bab324bd3ba024b95"
+    },
+    {
+      "path": "fx/holy/halo.js",
+      "source": "third_party/pixelfx-5294518/src/fx/holy/halo.js",
+      "sha256": "a7ecbf29c476adaa8d474304698ec2f2bbd67bfbb2eb6f2f35fce2c5c7008223"
+    },
+    {
+      "path": "fx/ice/_lib.js",
+      "source": "third_party/pixelfx-5294518/src/fx/ice/_lib.js",
+      "sha256": "b1a3acfe7061f14bee85365ef6415c0aa435e4d2957e78693b21543b5f6dbdc9"
+    },
+    {
+      "path": "fx/ice/frost-nova.js",
+      "source": "third_party/pixelfx-5294518/src/fx/ice/frost-nova.js",
+      "sha256": "6a3d7a4e08b7e2329b70332b22fc4b31c2e8a01cfe6dc437ca1086dd62730394"
+    },
+    {
+      "path": "fx/ice/snowflake-burst.js",
+      "source": "third_party/pixelfx-5294518/src/fx/ice/snowflake-burst.js",
+      "sha256": "df1ccfeebf21846460c6b805b94ca63e775ee0340866fd3fa5ab45354866fe7b"
+    },
+    {
+      "path": "fx/impacts/_lib.js",
+      "source": "third_party/pixelfx-5294518/src/fx/impacts/_lib.js",
+      "sha256": "43950b54c0c6de11254084366bef58940b673e7558359f7714207b6b6ec50872"
+    },
+    {
+      "path": "fx/impacts/crit-hit.js",
+      "source": "third_party/pixelfx-5294518/src/fx/impacts/crit-hit.js",
+      "sha256": "addc9a0d6491be809c9bc1206ce8f48916593a3d3b9144c1b05c4bf3f2da4dc7"
+    },
+    {
+      "path": "fx/impacts/hit-flash.js",
+      "source": "third_party/pixelfx-5294518/src/fx/impacts/hit-flash.js",
+      "sha256": "cdae895dd7e934a66feac571b2ee98f4633da235b6c8fe1107f093fdc32d8874"
+    },
+    {
+      "path": "fx/impacts/hit-spark.js",
+      "source": "third_party/pixelfx-5294518/src/fx/impacts/hit-spark.js",
+      "sha256": "b4abff89a55d5e73136c42649fdafb2852fe27228a1d0db0998e2ecd45a8e3df"
+    },
+    {
+      "path": "fx/pickups/_lib.js",
+      "source": "third_party/pixelfx-5294518/src/fx/pickups/_lib.js",
+      "sha256": "e3e8700dd4c82e78c41edbf78e6b91a3bd8058273a598226762985d63cc3b5cd"
+    },
+    {
+      "path": "fx/pickups/heart-pickup.js",
+      "source": "third_party/pixelfx-5294518/src/fx/pickups/heart-pickup.js",
+      "sha256": "a8be3c6de1607639c5eb7f8c9e983620e13e49cf49f1f03a32da2287489e40bc"
+    },
+    {
+      "path": "fx/pickups/loot-beam.js",
+      "source": "third_party/pixelfx-5294518/src/fx/pickups/loot-beam.js",
+      "sha256": "6dee1b51bc6090c06416c34c9d40609e3b8b055f17d794cd1577a89b97dd9ffd"
+    },
+    {
+      "path": "fx/transitions/_lib.js",
+      "source": "third_party/pixelfx-5294518/src/fx/transitions/_lib.js",
+      "sha256": "e1c5d7ae9b7b14672f92130c02ac4ace58f1343e87619e05789ff21a15615e1b"
+    },
+    {
+      "path": "fx/transitions/iris.js",
+      "source": "third_party/pixelfx-5294518/src/fx/transitions/iris.js",
+      "sha256": "08b3d93dcc6b3ce480e3d71943ee87a4824498d368f2e752387fdd79809d7c22"
+    },
+    {
+      "path": "fx/ui/_lib.js",
+      "source": "third_party/pixelfx-5294518/src/fx/ui/_lib.js",
+      "sha256": "d58fb4ece2f426daadc494e1647650fa72f9369e502dae13b66d66831660f06a"
+    },
+    {
+      "path": "fx/ui/exclamation.js",
+      "source": "third_party/pixelfx-5294518/src/fx/ui/exclamation.js",
+      "sha256": "1c562a5a0c9257b0f2de84186eff1d72e1206c2c5c395105316b99f6348b6c5b"
+    },
+    {
+      "path": "fx/ui/heart-lost.js",
+      "source": "third_party/pixelfx-5294518/src/fx/ui/heart-lost.js",
+      "sha256": "65a901dd1a47b946f968ae426deba62c08d54a4e8d9ec05548f6a6ca8e599118"
+    },
+    {
+      "path": "LICENSE",
+      "source": "third_party/pixelfx-5294518/LICENSE",
+      "sha256": "553c30b19cb6dc6f717885e3f1c96ce905085399f82645a2ab14a7671a3eb48f"
+    },
+    {
+      "path": "NOTICE.md",
+      "source": "third_party/pixelfx-5294518/NOTICE.md",
+      "sha256": "2f55a853d19896ca41af3d35a47324ec51c1a07a23d90266b0691f2564d89716"
+    }
+  ]
+}

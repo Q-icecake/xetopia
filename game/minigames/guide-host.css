@@ -8,3 +8,10 @@ dialog.xeto-guide-dialog::backdrop{background:#100b19db}
 .xeto-guide-bar>[hidden]{display:none}
 .xeto-guide-frame{display:block;box-sizing:border-box;width:100%;height:100%;min-height:0;border:0;background:#241c2b}
 body:has(dialog.xeto-guide-dialog[open]){overflow:hidden}
+
+.guide-hearts{display:flex;align-items:center;gap:7px;color:#ffedc3;font-size:13px;white-space:nowrap}
+.guide-hearts .heart-pips{color:#ffc2cd;font-size:16px}
+.guide-hearts b{animation:help-arrow .5s ease-in-out 3}
+@keyframes help-arrow{50%{opacity:.35}}
+@media(max-width:420px){.xeto-guide-bar{gap:4px;padding-inline:5px}.xeto-guide-bar>span,.guide-hearts{font-size:11px}.guide-hearts{gap:3px}.guide-hearts .heart-pips{font-size:13px}.xeto-guide-bar>button{font-size:12px;padding-inline:6px}}
+@media(prefers-reduced-motion:reduce){.guide-hearts b{animation:none}}

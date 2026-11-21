@@ -9,7 +9,7 @@ const hints=['전선 하나를 여러 시설이 함께 써도 비용은 한 번�
 const reactions={A:'이제 좀 밝네!',B:'응급실 조명 켜졌어!',C:'와이파이 잡혔다!',D:'물 펌프가 돌아간다!',E:'제어 화면 켜졌다!',F:'관측소 신호가 돌아왔어!'};
 const guideOrder=['PA','AC','CD','BD','DE'],removeOrder=['PB','AB','BC','CE'];
 export function gridGuidance(selection){const remove=removeOrder.find(id=>selection.includes(id));if(remove)return {id:remove,remove:true};const id=guideOrder.find(id=>!selection.includes(id));return id?{id,remove:false}:null;}
-export function mountGrid(container,{puzzle,snapshot,stageId,slotId,attemptId,phase='practice'},onComplete){
+export function mountGrid(container,{puzzle,snapshot,stageId,slotId,attemptId,phase='practice',audio=null},onComplete){
   const real=phase==='challenge',facilityCount=Math.max(1,(puzzle?.nodes?.length??1)-1);
   const realHints=['발전소에서 모든 시설까지 전선이 이어져야 해. 공유하는 전선의 비용은 한 번만 세어.','가운데 줄과 아래 관측소 주변의 길들을 함께 살펴봐.','돌아가는 길이 있어도 연결에는 한 경로면 충분해. 설치한 전선의 전체 비용을 비교해 봐.'];
   let focusNode=puzzle?.nodes?.some(n=>n.id===snapshot?.view?.focusNode)?snapshot.view.focusNode:'P';
@@ -40,13 +40,13 @@ export function mountGrid(container,{puzzle,snapshot,stageId,slotId,attemptId,ph
     if(session.submitted&&timer===null){clearReactions();timer=setTimeout(()=>session.close(),1200);}
   };
   const click=e=>{
-    const node=e.target.closest('[data-node]');if(node){focusNode=node.dataset.node;reaction='';render();return;}
-    const edge=e.target.closest('[data-edge]');if(edge){if(session.toggle(edge.dataset.edge))changed();return;}
+    const node=e.target.closest('[data-node]');if(node){if(!session.submitted)audio?.input();focusNode=node.dataset.node;reaction='';render();return;}
+    const edge=e.target.closest('[data-edge]');if(edge){if(!session.submitted)audio?.input();if(session.toggle(edge.dataset.edge))changed();return;}
     const act=e.target.closest('[data-action]')?.dataset.action;
-    if(act==='close'){session.close();return;}if(act==='help')help=!help;
-    if(act==='reset'){session.reset();clearReactions();message='전선만 지웠어. 도움 기록은 유지돼.';}
-    if(act==='hint'){session.hint();clearReactions();message='';}if(act==='guide'&&!real){session.guide();clearReactions();message='';}
-    if(act==='submit'){const r=session.submit();clearReactions();if(!r.solved&&r.ok){const missing=puzzle.nodes.filter(n=>!r.reachable.includes(n.id)).map(n=>n.label);message=(missing.length?'아직 미연결: '+missing.join(', ')+'. ':'')+(r.cost>puzzle.budget?`공사비도 ${r.cost-puzzle.budget}만큼 초과했어.`:'전선을 다시 확인해 줘.');}}
+    if(act==='close'){session.close();return;}if(act==='help'){help=!help;if(help)audio?.play('P02');}
+    if(act==='reset'){if(!session.submitted)audio?.input();session.reset();clearReactions();message='전선만 지웠어. 도움 기록은 유지돼.';}
+    if(act==='hint'){const before=session.hintStage;session.hint();if(session.hintStage>before)audio?.play('P02');clearReactions();message='';}if(act==='guide'&&!real){if(!session.guided)audio?.play('P02');session.guide();clearReactions();message='';}
+    if(act==='submit'){const fresh=!session.submitted;const r=session.submit();if(fresh&&(!r.solved||real))audio?.play(r.solved?'P04':'P03');clearReactions();if(!r.solved&&r.ok){const missing=puzzle.nodes.filter(n=>!r.reachable.includes(n.id)).map(n=>n.label);message=(missing.length?'아직 미연결: '+missing.join(', ')+'. ':'')+(r.cost>puzzle.budget?`공사비도 ${r.cost-puzzle.budget}만큼 초과했어.`:'전선을 다시 확인해 줘.');}}
     render();
   };
   dialog.addEventListener('click',click,{signal:abort.signal});dialog.addEventListener('cancel',e=>{e.preventDefault();session.close();},{signal:abort.signal});

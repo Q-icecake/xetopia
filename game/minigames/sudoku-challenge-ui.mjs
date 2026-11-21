@@ -1,8 +1,9 @@
+import {puzzleSound} from '../audio/link.mjs';
 import {BoardSession,validateBoardResult} from './board-session.mjs';
 import {sudokuChallengeAdapter} from './sudoku-challenge.mjs';
 import {CORNER_CELLS,RING_CELLS} from '../logic/rules.mjs';
 export const validateSudokuChallengeResult=(p,c,r)=>validateBoardResult(p,sudokuChallengeAdapter,c,r);
-export function mountSudokuChallenge(container,{puzzle,snapshot,stageId,slotId,attemptId},onComplete){
+export function mountSudokuChallenge(container,{puzzle,snapshot,stageId,slotId,attemptId,audio=puzzleSound(attemptId.replace(/:challenge:\d+$/,''))},onComplete){
  const session=new BoardSession(puzzle,sudokuChallengeAdapter,{stageId,slotId,attemptId},{snapshot,onEnd:onComplete});
  const dialog=document.createElement('dialog');dialog.className='sudoku su-challenge scene-puzzle';dialog.dataset.sceneTheme='stone';dialog.setAttribute('aria-labelledby','challenge-title');
  const abort=new AbortController();let disposed=false,timer=null,message='';
@@ -13,9 +14,9 @@ export function mountSudokuChallenge(container,{puzzle,snapshot,stageId,slotId,a
   if(focus)dialog.querySelector(`[data-focus="${focus}"]`)?.focus({preventScroll:true});
   if(session.submitted&&timer===null)timer=setTimeout(()=>session.close(),1200);
  }
- dialog.addEventListener('change',e=>{const input=e.target.closest('input[data-question]');if(!input||session.submitted)return;const next=session.selection.filter(s=>!s.startsWith(input.dataset.question+':'));next.push(input.dataset.question+':'+input.value);if(session.replace(next)){message='';render();}},{signal:abort.signal});
- dialog.addEventListener('click',e=>{const action=e.target.closest('[data-action]')?.dataset.action;if(action==='close')session.close();if(action==='hint'){session.hint();render();}if(action==='reset'){session.reset();message='입력만 지웠어.';render();}},{signal:abort.signal});
- dialog.addEventListener('submit',e=>{e.preventDefault();const r=session.submit();if(!r.solved)message=Object.keys(r.answers??{}).length<puzzle.questions.length?'0개도 포함해 세 질문 모두 골라봐.':'아직 맞지 않아. 전체와 가려진 칸을 구분해 봐.';render();},{signal:abort.signal});
+ dialog.addEventListener('change',e=>{const input=e.target.closest('input[data-question]');if(!input||session.submitted)return;audio?.input();const next=session.selection.filter(s=>!s.startsWith(input.dataset.question+':'));next.push(input.dataset.question+':'+input.value);if(session.replace(next)){message='';render();}},{signal:abort.signal});
+ dialog.addEventListener('click',e=>{const action=e.target.closest('[data-action]')?.dataset.action;if(action==='close')session.close();if(action==='hint'){const before=session.hintStage;session.hint();if(session.hintStage>before)audio?.play('P02');render();}if(action==='reset'){if(!session.submitted)audio?.input();session.reset();message='입력만 지웠어.';render();}},{signal:abort.signal});
+ dialog.addEventListener('submit',e=>{e.preventDefault();const fresh=!session.submitted;const r=session.submit();if(fresh)audio?.play(r.solved?'P04':'P03');if(!r.solved)message=Object.keys(r.answers??{}).length<puzzle.questions.length?'0개도 포함해 세 질문 모두 골라봐.':'아직 맞지 않아. 전체와 가려진 칸을 구분해 봐.';render();},{signal:abort.signal});
  dialog.addEventListener('cancel',e=>{e.preventDefault();session.close();},{signal:abort.signal});
  for(const event of ['keydown','keyup'])dialog.addEventListener(event,e=>e.stopPropagation(),{signal:abort.signal});
  const active=()=>session.setActive(!document.hidden&&document.hasFocus());window.addEventListener('focus',active,{signal:abort.signal});window.addEventListener('blur',()=>session.setActive(false),{signal:abort.signal});document.addEventListener('visibilitychange',active,{signal:abort.signal});

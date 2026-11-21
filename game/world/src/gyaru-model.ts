@@ -1,3 +1,4 @@
+import { HeartWorld, MAX_HEARTS, type Cause } from './hearts.ts';
 import { overlaps, MOTION, type Rect, type Mode } from './model.ts';
 export type StoryInput={left:boolean;right:boolean;jump:boolean;up:boolean;down:boolean;attack:boolean};
 export type QuizKind='riddle'|'math';
@@ -9,8 +10,8 @@ export const GYARU={
 } as const;
 const near=(a:number,b:number,d:number)=>Math.abs(a-b)<=d;
 /** Soye's supplemental map: right lava/key, left lift, right ladder, four enemies, upper push-stone. */
-export class GyaruModel{
- stageId='gyaru';mode:Mode='world';player={x:70,y:518,w:MOTION.width,h:MOTION.height,vy:0,grounded:true,facing:1,hp:8};
+export class GyaruModel extends HeartWorld{
+ stageId='gyaru';mode:Mode='world';player={x:70,y:518,w:MOTION.width,h:MOTION.height,vy:0,grounded:true,facing:1,hp:MAX_HEARTS};
  safe={x:70,y:518};keys={key1:false,key2:false};quiz={riddle:false,math:false};completed=false;solvedCount=0;elapsedMs=0;steps=0;invincibleMs=0;
  lift={y:408,state:'idle' as 'idle'|'lowering'|'waiting'|'rising'|'top',activated:false};
  stone={x:450,y:156,w:42,h:36,moved:false,used:false};
@@ -40,9 +41,10 @@ export class GyaruModel{
  if(near(c,GYARU.chest2.x,44)&&near(f,GYARU.chest2.y,16))return'math';
  if(near(c,GYARU.exit.x,32)&&near(f,GYARU.exit.y,16))return'exit';return null;}
  step(dt:number,input:StoryInput){
- if(this.mode!=='world'||!Number.isFinite(dt)||dt<=0)return;dt=Math.min(dt,.05);this.elapsedMs+=dt*1000;this.steps++;
+ if(this.mode!=='world'||this.player.hp===0||!Number.isFinite(dt)||dt<=0)return;dt=Math.min(dt,.05);this.elapsedMs+=dt*1000;this.steps++;
  for(const k of ['invincibleMs','attackMs','cooldownMs']as const)this[k]=Math.max(0,this[k]-dt*1000);
  const p=this.player,oldLift=this.lift.y,L=GYARU.lift;
+ const liftState=this.lift.state,stoneMoved=this.stone.moved,stoneUsed=this.stone.used;
  if(this.lift.state==='lowering'){this.lift.y=Math.min(L.bottom,this.lift.y+L.speed*dt);if(this.lift.y===L.bottom)this.lift.state='waiting';}
  else if(this.lift.state==='rising'){this.lift.y=Math.max(L.top,this.lift.y-L.speed*dt);if(this.lift.y===L.top)this.lift.state='top';}
  if(this.support==='lift'&&p.grounded)p.y+=this.lift.y-oldLift;
@@ -59,27 +61,37 @@ export class GyaruModel{
  if(p.grounded&&near(p.y+p.h,192,2)&&direction){this.stone.x=Math.max(440,Math.min(GYARU.ledge.x-this.stone.w,this.stone.x+(p.x-previousX)));this.stone.moved=this.stone.x>=640;}
  p.x=direction>=0?this.stone.x-p.w:this.stone.x+this.stone.w;}
  if(overlaps(p,GYARU.ledge))p.x=direction>=0?GYARU.ledge.x-p.w:GYARU.ledge.x+GYARU.ledge.w;
- if(input.jump&&p.grounded){p.vy=-MOTION.jump;p.grounded=false;this.support=null;}
+ if(input.jump&&p.grounded){p.vy=-MOTION.jump;this.sound('W01');p.grounded=false;this.support=null;}
+ const airborne=!p.grounded;
  const previousBottom=p.y+p.h;p.vy+=MOTION.gravity*dt;p.y+=p.vy*dt;p.grounded=false;this.support=null;
  for(const s of this.platforms)if(p.vy>=0&&previousBottom<=s.y+.2&&p.y+p.h>=s.y&&p.x+p.w>s.x&&p.x<s.x+s.w){p.y=s.y-p.h;p.vy=0;p.grounded=true;this.support=s.id;if(s.id==='stone'&&this.stone.moved)this.stone.used=true;if(s.id==='upper'&&this.keys.key2)this.safe={x:200,y:152};}
+ if(airborne&&p.grounded)this.sound('W02');
  }
  const onButton=p.grounded&&near(p.y+p.h,GYARU.button.y,1)&&near(p.x+p.w/2,GYARU.button.x,GYARU.button.w/2);
  if(onButton&&!this.buttonDown){this.lift.activated=true;this.lift.state='lowering';this.safe={x:260,y:438};}this.buttonDown=onButton;
  if(this.lift.state==='waiting'&&this.support==='lift')this.lift.state='rising';
- if(!this.keys.key1&&near(p.x+p.w/2,GYARU.key1.x,22)&&near(p.y+p.h,558,34)){this.keys.key1=true;this.safe={x:820,y:518};}
- if(this.allEnemiesDefeated&&!this.keys.key2&&near(p.x+p.w/2,GYARU.key2.x,22)&&near(p.y+p.h,300,25))this.keys.key2=true;
- if(input.attack&&this.cooldownMs===0){this.attackMs=240;this.cooldownMs=320;this.attackSerial++;this.struck.clear();}
+ if(liftState!==this.lift.state||(!stoneMoved&&this.stone.moved)||(!stoneUsed&&this.stone.used))this.sound('W11');
+ if(!this.keys.key1&&near(p.x+p.w/2,GYARU.key1.x,22)&&near(p.y+p.h,558,34)){this.keys.key1=true;this.sound('W08');this.safe={x:820,y:518};}
+ if(this.allEnemiesDefeated&&!this.keys.key2&&near(p.x+p.w/2,GYARU.key2.x,22)&&near(p.y+p.h,300,25)){this.keys.key2=true;this.sound('W08');}
+ if(input.attack&&this.cooldownMs===0){this.attackMs=240;this.cooldownMs=320;this.attackSerial++;this.sound('W03');this.struck.clear();}
  const reach={x:p.facing>0?p.x+p.w:p.x-74,y:p.y-7,w:74,h:54};
  for(const e of this.enemies){e.flash=Math.max(0,e.flash-dt*1000);if(!e.hp)continue;e.x+=e.dir*25*dt;if(e.x>e.home+24){e.x=e.home+24;e.dir=-1;}if(e.x<e.home-24){e.x=e.home-24;e.dir=1;}
- if(this.attackMs>0&&!this.struck.has(e.id)&&overlaps(reach,e)){e.hp--;e.flash=180;this.struck.add(e.id);}if(e.hp>0&&overlaps(p,e))this.damage(1,false);}
- if(overlaps(p,GYARU.lava)||p.y>620)this.damage(1,true);
+ if(this.attackMs>0&&!this.struck.has(e.id)&&overlaps(reach,e)){this.struck.add(e.id);this.feel.strike(e,p.facing,24,this.platforms);}if(e.hp>0&&overlaps(p,e))this.damage(1,false,'enemy',e.id,e);}
+ if(overlaps(p,GYARU.lava))this.damage(1,true,'lava','lava',GYARU.lava);else if(p.y>620)this.damage(1,true,'fall');
  }
  beginQuiz(kind:QuizKind){if(this.mode!=='world'||this.nearby()!==kind||this.quiz[kind]||!(kind==='riddle'?this.keys.key1:this.keys.key2))return false;this.activeQuiz=kind;this.mode='puzzle';this.player.vy=0;this.safe=kind==='riddle'?{x:370,y:368}:{x:778,y:64};return true;}
- finishQuiz(kind:QuizKind,solved:boolean){if(this.mode!=='puzzle'||this.activeQuiz!==kind)return false;if(solved&&!this.quiz[kind]){this.quiz[kind]=true;this.solvedCount++;}this.player.x=this.safe.x;this.player.y=this.safe.y;this.player.vy=0;this.player.grounded=true;this.activeQuiz=null;this.mode='world';return true;}
+ finishQuiz(kind:QuizKind,solved:boolean){if(this.mode!=='puzzle'||this.activeQuiz!==kind)return false;if(solved&&!this.quiz[kind]){this.quiz[kind]=true;this.solvedCount++;this.hearts.reward(this.player);const chest=kind==='riddle'?GYARU.chest1:GYARU.chest2;this.feel.cue('chest',chest.x,chest.y-36);}this.player.x=this.safe.x;this.player.y=this.safe.y;this.player.vy=0;this.player.grounded=true;this.activeQuiz=null;this.mode='world';return true;}
  beginPuzzle(){return this.beginQuiz('math');}finishPuzzle(solved:boolean){return this.finishQuiz('math',solved);}
  useExit(){if(this.mode!=='world'||this.nearby()!=='exit'||!this.quiz.riddle||!this.quiz.math||!this.keys.key1||!this.keys.key2||!this.allEnemiesDefeated||!this.stone.used)return false;this.completed=true;this.mode='finished';return true;}
- damage(amount:number,recover:boolean){if(this.mode!=='world'||this.invincibleMs>0)return;this.player.hp=Math.max(0,this.player.hp-amount);this.invincibleMs=1000;if(!this.player.hp){this.respawn();return;}if(recover){this.player.x=this.safe.x;this.player.y=this.safe.y;this.player.vy=0;this.support=null;}}
+ damage(_amount:number,recover:boolean,cause:Cause='enemy',id:string=cause,position:Rect=this.player){if(this.mode!=='world'||this.invincibleMs>0||this.player.hp===0)return;this.invincibleMs=1000;this.feel.playerHit(this.player,position,this.player.facing);this.loseHeart(cause,id,position);if(recover&&this.player.hp>0){this.player.x=this.safe.x;this.player.y=this.safe.y;this.player.vy=0;this.support=null;}}
  pause(){if(this.mode==='world')this.mode='paused';}resume(){if(this.mode==='paused')this.mode='world';}
- respawn(){this.player={...this.player,x:this.safe.x,y:this.safe.y,hp:8,vy:0,grounded:true};this.support=null;this.attackMs=0;this.invincibleMs=1000;this.climbing=false;this.mode='world';}
+ respawn(){this.player={...this.player,x:this.safe.x,y:this.safe.y,vy:0,grounded:true};this.support=null;this.attackMs=0;this.invincibleMs=1000;this.climbing=false;this.mode='world';}
+ restartMap(){
+   this.feel.reset();const start=new GyaruModel();
+   this.player=start.player;this.safe=start.safe;this.keys=start.keys;this.enemies=start.enemies;
+   this.lift=start.lift;this.stone=start.stone;this.support=start.support;this.climbing=false;
+   this.buttonDown=false;this.struck.clear();this.attackMs=0;this.cooldownMs=0;this.activeQuiz=null;
+   this.invincibleMs=1000;this.mode='world';this.hearts.restarted();
+ }
  snapshot(){return structuredClone({stageId:this.stageId,mode:this.mode,player:this.player,safe:this.safe,keys:this.keys,quiz:this.quiz,lift:this.lift,stone:this.stone,enemies:this.enemies,allEnemiesDefeated:this.allEnemiesDefeated,completed:this.completed,elapsedMs:this.elapsedMs,steps:this.steps,solvedCount:this.solvedCount,attackSerial:this.attackSerial,attackMs:this.attackMs,support:this.support,climbing:this.climbing,objective:this.objective,nearby:this.nearby(),platforms:this.platforms});}
 }

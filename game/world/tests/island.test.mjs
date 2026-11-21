@@ -14,7 +14,7 @@ test('three floors are reached with input only; log carries player, keys unlock 
 });
 test('all answer combinations, key requirements, safe respawn and single award',()=>{
  for(const a of [false,true])for(const b of [false,true]){const w=new IslandModel();w.quiz={first:a,second:b};w.keys={key1:true,key2:true};w.bridgeMs=600;w.player.x=878;w.player.y=172;assert.equal(w.useExit(),a&&b);}
- const w=new IslandModel();w.player.x=336;w.player.y=340;assert(!w.beginQuiz('first'));w.keys.key1=true;assert(w.beginQuiz('first'));assert(w.finishQuiz('first',true));assert(!w.finishQuiz('first',true));w.keys.key2=true;w.quiz.second=true;w.bridgeMs=600;w.player.hp=1;w.invincibleMs=0;w.damage(1,true);assert.equal(w.player.hp,8);assert(w.bridgeReady);assert(w.keys.key1&&w.keys.key2);
+ const w=new IslandModel();w.player.x=336;w.player.y=340;assert(!w.beginQuiz('first'));w.keys.key1=true;assert(w.beginQuiz('first'));assert(w.finishQuiz('first',true));assert(!w.finishQuiz('first',true));w.keys.key2=true;w.quiz.second=true;w.bridgeMs=600;w.player.hp=1;w.invincibleMs=0;w.damage(1,true);assert.equal(w.player.hp,4);assert(w.bridgeReady);assert.deepEqual(w.keys,{key1:false,key2:false});
 });
 test('two distinct swings defeat rocks; pause freezes hazards and physics',()=>{
  const w=new IslandModel();w.player.x=465;w.player.y=340;w.player.facing=1;frame(w,{attack:true});for(let i=0;i<20;i++)frame(w);assert.equal(w.enemies[0].hp,1);for(let i=0;i<30;i++)frame(w);frame(w,{attack:true});assert.equal(w.enemies[0].hp,0);

@@ -16,7 +16,7 @@ export function akariGuidance(puzzle,selection){
     return {id:extra,remove:true,reason};}
   const step=mainSteps.find(([id])=>!selection.includes(id));return step?{id:step[0],remove:false,reason:step[1]}:null;
 }
-export function mountAkari(container,{puzzle,snapshot,stageId,slotId,attemptId,phase='practice'},onComplete){
+export function mountAkari(container,{puzzle,snapshot,stageId,slotId,attemptId,phase='practice',audio=null},onComplete){
   const real=phase==='challenge';
   const realHints=['모든 흰 칸을 밝히고 숫자벽 옆 전구 수를 맞춰. 전구끼리 서로 비추면 안 돼.','위쪽 절반에서 벽이 빛을 어떻게 나누는지 살펴봐.','아래쪽 절반도 살펴봐. 숫자벽 주변과 긴 가로·세로의 조건을 함께 비교해.'];
   let focusCell=typeof snapshot?.view?.focusCell==='string'?snapshot.view.focusCell:'0,0',ruleMode=['ray','wall','conflict','hint'].includes(snapshot?.view?.ruleMode)?snapshot.view.ruleMode:'ray';
@@ -48,14 +48,14 @@ export function mountAkari(container,{puzzle,snapshot,stageId,slotId,attemptId,p
     if(!real)guidance.update(akariScene(dialog,puzzle,session,focusCell,ruleMode));
     if(session.submitted&&timer===null)timer=setTimeout(()=>session.close(),900);
   };
-  dialog.addEventListener('click',e=>{const cell=e.target.closest('[data-cell]');if(cell){focusCell=cell.dataset.cell;ruleMode=session.guided?'hint':'ray';session.toggle(focusCell);message='';render();return;}
-    const wall=e.target.closest('[data-wall]');if(wall){focusCell=wall.dataset.wall;ruleMode='wall';message='';render();return;}
+  dialog.addEventListener('click',e=>{const cell=e.target.closest('[data-cell]');if(cell){if(!session.submitted)audio?.input();focusCell=cell.dataset.cell;ruleMode=session.guided?'hint':'ray';session.toggle(focusCell);message='';render();return;}
+    const wall=e.target.closest('[data-wall]');if(wall){if(!session.submitted)audio?.input();focusCell=wall.dataset.wall;ruleMode='wall';message='';render();return;}
     const act=e.target.closest('[data-action]')?.dataset.action;
-    if(act==='close'){session.close();return;}if(act==='help')help=!help;if(act==='reset'){session.reset();message='전구만 거뒀어. 도움 기록은 유지돼.';}
-    if(act==='hint'){session.hint();ruleMode='hint';message='';}
+    if(act==='close'){session.close();return;}if(act==='help'){help=!help;if(help)audio?.play('P02');}if(act==='reset'){if(!session.submitted)audio?.input();session.reset();message='전구만 거뒀어. 도움 기록은 유지돼.';}
+    if(act==='hint'){const before=session.hintStage;session.hint();if(session.hintStage>before)audio?.play('P02');ruleMode='hint';message='';}
     if(['ray','wall','conflict'].includes(act)){if(!session.evaluate().ok)return;ruleMode=act;message='';if(act==='wall'){const wall=session.evaluate().walls?.find(w=>!w.ok)??session.evaluate().walls?.[0];if(wall)focusCell=wall.cell.join(',');}if(act==='ray'&&puzzle.board[Number(focusCell.split(',')[0])]?.[Number(focusCell.split(',')[1])]!=='.')focusCell=session.selection[0]??'0,0';}
-    if(act==='guide'&&!real){session.guide();ruleMode='hint';message='';}
-    if(act==='submit'){const r=session.submit();message=r.solved?'':[(r.unlit?.length?'아직 어두운 칸이 있어.':''),(r.walls?.some(w=>!w.ok)?'숫자 조건을 확인해 줘.':''),(r.conflicts?.length?'전구끼리 마주 보고 있어.':'')].filter(Boolean).join(' ');}
+    if(act==='guide'&&!real){if(!session.guided)audio?.play('P02');session.guide();ruleMode='hint';message='';}
+    if(act==='submit'){const fresh=!session.submitted;const r=session.submit();if(fresh&&(!r.solved||real))audio?.play(r.solved?'P04':'P03');message=r.solved?'':[(r.unlit?.length?'아직 어두운 칸이 있어.':''),(r.walls?.some(w=>!w.ok)?'숫자 조건을 확인해 줘.':''),(r.conflicts?.length?'전구끼리 마주 보고 있어.':'')].filter(Boolean).join(' ');}
     render();
   },{signal:abort.signal});
   dialog.addEventListener('cancel',e=>{e.preventDefault();session.close();},{signal:abort.signal});dialog.addEventListener('keydown',e=>e.stopPropagation(),{signal:abort.signal});dialog.addEventListener('keyup',e=>e.stopPropagation(),{signal:abort.signal});

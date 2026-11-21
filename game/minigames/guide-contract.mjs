@@ -73,13 +73,44 @@ export function validateGuideResult(kind,unused,context,result){
  return verifyGuideAnswer(kind,'practice',result.answerEvidence?.practice)&&verifyGuideAnswer(kind,'challenge',result.answerEvidence?.challenge);
 }
 
+function checked(kind,raw){
+ return kind==='sudoku'?raw?.bridgeChecked?.[2]:raw?.checked?.challenge;
+}
+function boardKey(kind,raw){
+ const value=extractGuideAnswers(kind,raw).challenge;
+ if(kind==='sudoku'){
+  if(!value || !value.work || typeof value.work!=='object')return null;
+  return JSON.stringify([value.answer,Object.entries(value.work).sort(([a],[b])=>a.localeCompare(b))]);
+ }
+ return Array.isArray(value)&&value.every(id=>typeof id==='string')?JSON.stringify([...value].sort()):null;
+}
+
+// The frozen guides clear their check flag on an edit, then persist a separate
+// false -> true transition on an explicit check. Help, restore and review also persist.
+export function checkedWrongBoard(kind,previous,next){
+ if(previous?.phase!=='challenge'||next?.phase!=='challenge'||checked(kind,previous)!==false||checked(kind,next)!==true)return null;
+ const key=boardKey(kind,next);
+ if(key===null||key!==boardKey(kind,previous)||verifyGuideAnswer(kind,'challenge',extractGuideAnswers(kind,next).challenge))return null;
+ return key;
+}
+
+export function guideReturnTimer(session, schedule=setTimeout, cancel=clearTimeout){
+ let timer=null;
+ const stop=()=>{if(timer!==null)cancel(timer);timer=null;};
+ return {refresh(){
+   if(!session.resultVisible||!session.solved){stop();return;}
+   if(timer===null)timer=schedule(()=>{timer=null;if(session.resultVisible&&session.solved)session.finish();},800);
+ },stop};
+}
+
 /** Owns evidence and one-shot delivery; the iframe owns presentation only. */
-export function createGuideSession(kind,context,saved,onComplete,clock=()=>performance.now()){
+export function createGuideSession(kind,context,saved,onComplete,clock=()=>performance.now(),onWrong=()=>{}){
  if(!GUIDES[kind]||!validContext(context))throw Error('Invalid guide context');
  const spec=GUIDES[kind],compatible=saved?.courseVersion===2&&saved.courseId===spec.id&&saved.stageId===context.stageId&&saved.slotId===context.slotId;
  let widget=compatible?clone(saved.widget):{privateContent:{[spec.key]:kind==='sudoku'?{v:3,phase:'goal'}:{v:1,phase:'intro'}}};
  let practice=compatible&&verifyGuideAnswer(kind,'practice',saved.practiceEvidence)?clone(saved.practiceEvidence):null;
  let disposed=false,ended=false,last=clock(),hints=compatible&&Number.isInteger(saved.hintsUsed)&&saved.hintsUsed>=0?saved.hintsUsed:0;
+ const charged=new Set(compatible&&Array.isArray(saved.chargedBoards)?saved.chargedBoards.filter(k=>typeof k==='string'):[]);
  const hintBaseline=hints;
  const totals={guideMs:0,practiceMs:0,challengeMs:0};
  if(compatible)for(const k of Object.keys(totals))if(Number.isFinite(saved.timing?.[k])&&saved.timing[k]>=0)totals[k]=saved.timing[k];
@@ -91,11 +122,12 @@ export function createGuideSession(kind,context,saved,onComplete,clock=()=>perfo
   if(verifyGuideAnswer(kind,'practice',answers.practice))practice=clone(answers.practice);
   return practice&&verifyGuideAnswer(kind,'challenge',answers.challenge)?{practice:clone(practice),challenge:clone(answers.challenge)}:null;
  };
- const snapshot=()=>{if(!disposed&&!ended)tick();return clone({courseVersion:2,courseId:spec.id,stageId:context.stageId,slotId:context.slotId,widget,practiceEvidence:practice,timing:totals,hintsUsed:hints});};
+ const snapshot=()=>{if(!disposed&&!ended)tick();return clone({courseVersion:2,courseId:spec.id,stageId:context.stageId,slotId:context.slotId,widget,chargedBoards:[...charged],practiceEvidence:practice,timing:totals,hintsUsed:hints});};
  return {
   get widget(){return clone(widget);},
-  update(next){if(disposed||ended)return false;tick();const prior=raw()?.help;widget=clone(next);for(const [key,value] of Object.entries(raw()?.help??{}))if(value?.open&&(!prior?.[key]?.open||value.level!==prior[key].level))hints++;proof();return true;},
+  update(next){if(disposed||ended)return false;tick();const previous=raw(),prior=previous?.help;widget=clone(next);const wrong=checkedWrongBoard(kind,previous,raw());if(wrong!==null&&!charged.has(wrong)){charged.add(wrong);onWrong();}for(const [key,value] of Object.entries(raw()?.help??{}))if(value?.open&&(!prior?.[key]?.open||value.level!==prior[key].level))hints++;proof();return true;},
   get solved(){return !!proof();},
+  get challengeVisible(){return raw()?.phase==='challenge';},
   get resultVisible(){return raw()?.phase===spec.resultPhase;},
   snapshot,
   finish(){

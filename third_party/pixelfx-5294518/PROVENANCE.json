@@ -1,0 +1,28 @@
+{
+ "name": "pixelfx",
+ "version": "0.3.1",
+ "source": "https://github.com/patch-gg/pixelfx",
+ "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+ "commitDate": "2026-11-12T00:42:34-08:00",
+ "license": "MIT (LICENSE). NOTICE.md: 일부는 Sprite Fusion(Hugo Duprez, MIT)·Hollow Crown(MIT)에서 가져옴",
+ "copied": [
+  "src/",
+  "tools/",
+  "docs/AUTHORING.md",
+  "LICENSE",
+  "NOTICE.md",
+  "package.json",
+  "README.md"
+ ],
+ "excluded": [
+  "gallery/(Patch Pixel 폰트는 MIT 아님)",
+  "skills/(Claude 스킬 지침)",
+  "node_modules 없음, esbuild devDependency 설치 안 함"
+ ],
+ "networkCheck": "src·tools에 fetch/XMLHttpRequest/WebSocket/sendBeacon 없음. URL은 출처 주석뿐",
+ "requestedBy": "사용자 2026-11-21 “이걸로도 게임 개선을 해줘. 스타일같은건 알아서 맞춰줘.”",
+ "use": "G-02c 손맛 VFX의 참조·벤더링 원본. 게임에는 필요한 core와 효과만 game/ 아래로 복사(명세에서 정함)",
+ "files": 299,
+ "treeSha256": "5f39bb3bb5329eeb32e5976a5b4e100e2012c7a26201fe18488d84efe4716f07",
+ "at": "2026-11-20T17:19:16.471Z"
+}

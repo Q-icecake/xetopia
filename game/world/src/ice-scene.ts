@@ -19,7 +19,7 @@ export class IceScene extends Phaser.Scene{
   }
   if(!w.gateOpen){g.fillStyle(0xb3eaff,.45).fillRect(782,108,12,104);g.lineStyle(2,0xe5faff,.8).strokeRect(782,108,12,104);}
   for(const h of w.icicles){g.lineStyle(2,0xa8d5f0,.55).lineBetween(h.x+13,237,h.x+13,h.y);a.image(h.id,'icicle',h.x,h.y,h.w,h.h,22,'ice-atlas');a.image(h.id+'-mount','step',h.x-13,231,52,17,23,'ice-atlas');}
-  for(const e of w.enemies){if(!e.hp)continue;a.image(e.id,'snowman',e.x-4,e.y-12,48,48,20,'ice-atlas').setFlipX(e.dir<0).setTint(e.flash?0xffdfdb:0xffffff);for(let i=0;i<2;i++)g.fillStyle(i<e.hp?0xffd67e:0x3c6088).fillRoundedRect(e.x+8+i*14,e.y-17,10,3,1);}
+  for(const e of w.enemies){if(!e.hp&&!w.feel.actor(e.id,false).flash)continue;a.enemy(w,e.id,a.image(e.id,'snowman',e.x-4,e.y-12,48,48,20,'ice-atlas').setFlipX(e.dir<0));if(!e.hp)continue;for(let i=0;i<2;i++)g.fillStyle(i<e.hp?0xffd67e:0x3c6088).fillRoundedRect(e.x+8+i*14,e.y-17,10,3,1);}
   a.player(w);if(w.attackMs>0)g.lineStyle(3,0xffe2ad,w.attackMs/240).beginPath().arc(p.x+14,p.y+22,66,p.facing>0?-1:Math.PI-1,p.facing>0?1:Math.PI+1).strokePath();a.end();
  }
 }

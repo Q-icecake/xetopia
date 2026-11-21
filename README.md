@@ -1,6 +1,10 @@
-# XETOPIA · CP16-r2
+# XETOPIA · CP20-r1
 
-**[전체 게임 실행](http://127.0.0.1:5173/checkpoints/cp16-r2/)** · [인수인계](XETOPIA_HANDOFF.md) · [CP16 검사](docs/CP16_VERIFICATION.md)
+**[전체 게임 실행](http://127.0.0.1:5173/checkpoints/cp20-r2/)** · [인수인계](XETOPIA_HANDOFF.md) · [CP20 검사](docs/CP20_VERIFICATION.md)
+
+월드·퍼즐·보스에서 사용자가 고른 음악과 효과음이 재생된다. 키보드 M 또는 일시정지 화면의 소리 버튼으로 켜고 끈다. 고정본을 옮길 때는 같은 서버의 `game/audio/`도 함께 둔다.
+
+첫 접속에는 74초 무음 오프닝 V00 감독판 r3가 재생된다. 끝나면 갸루에서 바로 움직일 수 있다. 다른 창을 사용 중이어도 탭이 보이면 재생하고, 첫 프레임에서 2초간 멈추면 ‘▶ 오프닝 보기’가 나타난다. 게임 화면에서는 목표 줄부터 보이며 동작 줄이기 설정에서는 HUD가 즉시 보인다. 끝까지 본 탭에서 새 게임을 열면 ‘건너뛰기’나 Esc로 시작할 수 있다.
 
 갸루 → 무인도 → 아이스 → 공포 → 보스 → 엔딩. 맵 장치에서 E를 누르면 확정된 스도쿠·전력망·아카리 가이드의 소개 → 규칙 → 연습 → 실전을 플레이한다. 게임 쪽 검증기로 확인한 실전 정답만 장치를 해제한다.
 
@@ -12,9 +16,9 @@
 node .\game\server.mjs
 ~~~
 
-[CP16 전체 한 판](http://127.0.0.1:5173/checkpoints/cp16-r2/)을 연다. 터미널 종료는 Ctrl+C. 고정본 실행은 Node만 필요하며 npm 설치·빌드는 필요 없다. file://로 열지 않는다. 포트가 사용 중이면 기존 서버를 종료하지 말고 PORT 환경 변수로 다른 포트를 사용한다.
+[CP20 전체 한 판](http://127.0.0.1:5173/checkpoints/cp20-r2/)을 연다. 터미널에 표시되는 주소로 접속할 때는 끝을 `cp20-r2/`로 바꾼다. 터미널 종료는 Ctrl+C. 고정본 실행은 Node만 필요하며 npm 설치·빌드는 필요 없다. file://로 열지 않는다. 포트가 사용 중이면 기존 서버를 종료하지 말고 PORT 환경 변수로 다른 포트를 사용한다.
 
-[스도쿠 점검](http://127.0.0.1:5173/checkpoints/cp16-r2/puzzles.html?puzzle=sudoku) · [전력망 점검](http://127.0.0.1:5173/checkpoints/cp16-r2/puzzles.html?puzzle=grid) · [아카리 점검](http://127.0.0.1:5173/checkpoints/cp16-r2/puzzles.html?puzzle=akari) · [이전 고정본/개발실](http://127.0.0.1:5173/dev/)
+[스도쿠 점검](http://127.0.0.1:5173/checkpoints/cp20-r2/puzzles.html?puzzle=sudoku) · [전력망 점검](http://127.0.0.1:5173/checkpoints/cp20-r2/puzzles.html?puzzle=grid) · [아카리 점검](http://127.0.0.1:5173/checkpoints/cp20-r2/puzzles.html?puzzle=akari) · [이전 고정본/개발실](http://127.0.0.1:5173/dev/)
 
 A/D·좌우 이동, Space 점프, E 상호작용, F 스윙, W/S·상하 사다리, Esc/P 일시정지. 보스는 Q 합친 빛도 사용한다. 가이드 안에서 Esc 또는 닫기를 누르면 입력을 보관한다. 같은 페이지에서 다시 열면 이어가고 새로고침/새 게임은 초기화한다.
 

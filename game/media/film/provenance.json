@@ -1,0 +1,105 @@
+{
+  "source": "video/out/film-v5/V00/DC/r3/V00-DC.mp4",
+  "sourceSHA256": "28b5f0f31de10308f5fc28eba17d5ced1ae3412ac7bb1118bf032512f80a4d2a",
+  "approval": "사용자 2026-11-12 “확정”, 감독판 r3",
+  "command": "ffmpeg -hide_banner -nostdin -y -loglevel warning -i video/out/film-v5/V00/DC/r3/V00-DC.mp4 -map 0:v:0 -an -c:v libx264 -preset slow -threads 6 -profile:v high -pix_fmt yuv420p -b:v 2700k -x264-params zones=2185,2219,q=12 -force_key_frames 72.833333 -movflags +faststart game/media/film/V00.mp4",
+  "ffmpeg": "ffmpeg version 2025-05-21-git-4099d53759-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+  "file": "game/media/film/V00.mp4",
+  "bytes": 29860228,
+  "sha256": "f1a4680b1d17c622487acce5f38bf8e49b8a2989b1ff6784877829e3c200e825",
+  "frames": 2220,
+  "seconds": 74,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audioStreams": 0,
+  "faststart": true,
+  "ssim": 0.994055,
+  "lastDecodedRGBMAE": 1.521263888888889,
+  "samples": [
+    [
+      "V00_C01",
+      97
+    ],
+    [
+      "V00_C02",
+      243
+    ],
+    [
+      "V00_C03",
+      393
+    ],
+    [
+      "V00_C04",
+      543
+    ],
+    [
+      "V00_C05",
+      693
+    ],
+    [
+      "V00_C06",
+      821
+    ],
+    [
+      "C07 detail",
+      875
+    ],
+    [
+      "V00_C07",
+      973
+    ],
+    [
+      "C07 detail",
+      975
+    ],
+    [
+      "C07 detail",
+      998
+    ],
+    [
+      "V00_C08",
+      1128
+    ],
+    [
+      "V00_C09",
+      1224
+    ],
+    [
+      "V00_C10",
+      1331
+    ],
+    [
+      "C10 grey",
+      1355
+    ],
+    [
+      "V00_C11",
+      1473
+    ],
+    [
+      "V00_C12",
+      1612
+    ],
+    [
+      "V00_C13",
+      1736
+    ],
+    [
+      "V00_C14",
+      1845
+    ],
+    [
+      "V00_C15",
+      1983
+    ],
+    [
+      "V00_C16",
+      2165
+    ],
+    [
+      "last",
+      2219
+    ]
+  ]
+}

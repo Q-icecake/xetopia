@@ -1,0 +1,126 @@
+{
+  "id": "cp18-r1",
+  "createdAt": "2026-11-20T18:19:51.333Z",
+  "files": [
+    {
+      "path": "assets/boss-background-v1-A1nXhYQo.png",
+      "bytes": 2310002,
+      "sha256": "65124fad419bc8485fd641a900f1c192dbf1063f12b830aa313c9d19058f7028"
+    },
+    {
+      "path": "assets/game-DqIEaiuR.css",
+      "bytes": 60071,
+      "sha256": "cc3b64dd3d0ff4b8a54ec1ad216569ef01ea7c0e054c81d6f8bcd042afa15550"
+    },
+    {
+      "path": "assets/game-I_pp0E09.js",
+      "bytes": 86570,
+      "sha256": "db7b21e510a6ef2b6c7fd1fcecda80b07518cabb9efd379ff412d7205c05df10"
+    },
+    {
+      "path": "assets/gyaru-atlas-v1-CC3N3-L0.png",
+      "bytes": 1502583,
+      "sha256": "06b3898c348e6bfc4ff7a87995ea4afd8c582a690577bf87f2545d420caf87f3"
+    },
+    {
+      "path": "assets/gyaru-backdrop-CQYmd7UE.webp",
+      "bytes": 155328,
+      "sha256": "e8b026b1a972f8f92dace5748b227a77608b834f86609c27f50af8f00149a290"
+    },
+    {
+      "path": "assets/gyaru-background-v1-DcU4sslS.png",
+      "bytes": 3077227,
+      "sha256": "9fd11b51e2ef7016a867d9f009b0207cf96ac80a62378932f33048bc90591a0a"
+    },
+    {
+      "path": "assets/horror-atlas-v1-CdhtbkYV.png",
+      "bytes": 1124389,
+      "sha256": "531468a79a4a15b9ca408e76193abd51df11d479f450c064e1aec40b29ba8019"
+    },
+    {
+      "path": "assets/horror-backdrop-DMm1sRdB.webp",
+      "bytes": 82560,
+      "sha256": "9e1e9f9469fd83a6b8528651fa1168b59b4afa2901aeaf96c94a6d3637e31318"
+    },
+    {
+      "path": "assets/horror-background-v2-Dhjgjl10.png",
+      "bytes": 2223341,
+      "sha256": "6d441715be165d192431b57ac0a2251cc288335d1bbb627df6d57b536aac7ccb"
+    },
+    {
+      "path": "assets/ice-atlas-v1-Bkdm2bLY.png",
+      "bytes": 1239894,
+      "sha256": "0fbe29acf7e363d54cc99e03d39594a02017f0cb6bb09208ed313d8390684e06"
+    },
+    {
+      "path": "assets/ice-backdrop-CEYXvYPt.webp",
+      "bytes": 100728,
+      "sha256": "435415543ed78968675a7234c9c90f208dc37a7920dc56b724dd23a6625c12d8"
+    },
+    {
+      "path": "assets/ice-background-v1-B5WErWL8.png",
+      "bytes": 2263020,
+      "sha256": "17b43e1c2a7a69b1a741fadfc2742d3829b43934dda0de0070d9d132e185296d"
+    },
+    {
+      "path": "assets/island-atlas-v1-D0HYV0Al.png",
+      "bytes": 1050415,
+      "sha256": "49b2cba68f97e4931c6b6c8de82606f41517adb6f981690776c7dc4e8737855a"
+    },
+    {
+      "path": "assets/island-backdrop-B5B85aZq.webp",
+      "bytes": 134142,
+      "sha256": "adbd3d89e8356da5db10cbb514a33a3258f5e28bb7c6c83c77b182fa411bc48d"
+    },
+    {
+      "path": "assets/island-background-v1-B0JVj2C-.png",
+      "bytes": 2883609,
+      "sha256": "c6103064d8c1082563517b40dc283687078ee6e587f182c55a8ed886dcadf404"
+    },
+    {
+      "path": "assets/phaser-BdPmfaKR.js",
+      "bytes": 1194425,
+      "sha256": "0dc211ae5e16422d911bfe5a001ea2cbfb22ae02d2474b2b775466ffe9c35735"
+    },
+    {
+      "path": "assets/puzzles-BBvT3yvK.css",
+      "bytes": 672,
+      "sha256": "80c240740a511405dce45250a3f097456e95311a179fb64699bcde109ff6f4c7"
+    },
+    {
+      "path": "assets/puzzles-Db_1cVPl.js",
+      "bytes": 1409,
+      "sha256": "624bdba2c8522921cf0f679ea52def6b95e784639ab485479fcec229b65ab782"
+    },
+    {
+      "path": "assets/puzzles-yUcOvBhk.css",
+      "bytes": 69125,
+      "sha256": "aee8366e2ae93fa260779d44899f33c0570e0060fda581cf5f795930a21d9c2d"
+    },
+    {
+      "path": "assets/puzzles.proposed-DfUslW2n.js",
+      "bytes": 3010881,
+      "sha256": "d05844e240c0837719807df7498ea0c8cf0eeac7182b84d34e96d7976432178e"
+    },
+    {
+      "path": "assets/rolldown-runtime-WkwZ5CU-.js",
+      "bytes": 599,
+      "sha256": "2629f2ad3cb75a57d98de697127f5af7d777ef572bbcdfa6e3ce8f438cd4527e"
+    },
+    {
+      "path": "assets/V00-Qo2ylc16.mp4",
+      "bytes": 29860228,
+      "sha256": "f1a4680b1d17c622487acce5f38bf8e49b8a2989b1ff6784877829e3c200e825"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4000,
+      "sha256": "5b0e55804c9f8fb0a2df72776054461533f92aab856eb54ac9fefcdd4551f3f1"
+    },
+    {
+      "path": "puzzles.html",
+      "bytes": 1202,
+      "sha256": "09a567ae8d846133e7ebb3525a0649fd9d32bf0dbb8f60ba524f79571f748e2c"
+    }
+  ]
+}

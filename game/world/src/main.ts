@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import * as audio from '../../audio/link.mjs';
 import './style.css';
 import '../../sudoku.css';
 import fixtures from '../../data/puzzles.proposed.json';
@@ -30,8 +31,8 @@ function interact() {
   } else if(world.nearby()==='exit') { clearInput(); world.useExit(); }
   updateUI();
 }
-function pause() { if(world.mode==='world') { clearInput(); world.pause(); updateUI(); $('#resume').focus(); } }
-function resume() { clearInput(); world.resume(); canvasFocus(); updateUI(); }
+function pause() { if(world.mode==='world') { clearInput(); world.pause(); audio.pauseGame(); updateUI(); $('#resume').focus(); } }
+function resume() { clearInput(); world.resume(); audio.resumeGame(); canvasFocus(); updateUI(); }
 function updateUI() {
   const near=world.nearby();
   const identity=[world.mode,world.gateOpen,near,world.player.hp,world.completed].join(':');
@@ -55,7 +56,12 @@ function tick(delta: number) {
   if(world.mode!=='world') {accumulator=0;updateUI();return;}
   accumulator+=Math.min(delta,50)/1000;
   while(accumulator>=1/120) {
+    const before=world.player,grounded=before.grounded,hp=before.hp;
     world.step(1/120,{left:held.has('KeyA')||held.has('ArrowLeft'),right:held.has('KeyD')||held.has('ArrowRight'),jump});
+    if(jump&&grounded&&!world.player.grounded)audio.play('W01');
+    if(!grounded&&world.player.grounded&&before===world.player)audio.play('W02');
+    if(world.player.hp<hp)audio.signal('heart:lost',undefined,'world');
+    if(before!==world.player&&hp===1)audio.signal('map:restart');
     jump=false;accumulator-=1/120;
   }
   updateUI();
@@ -75,10 +81,11 @@ window.addEventListener('keydown',e=>{
 window.addEventListener('keyup',e=>held.delete(e.code),{signal:abort.signal});
 window.addEventListener('blur',()=>{clearInput();pause();},{signal:abort.signal});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){clearInput();pause();}},{signal:abort.signal});
+audio.muteButton($('#pause-panel'));
 $('#pause').addEventListener('click',pause,{signal:abort.signal});
 $('#resume').addEventListener('click',resume,{signal:abort.signal});
 $('#interact').addEventListener('click',interact,{signal:abort.signal});
-$('#respawn').addEventListener('click',()=>{clearInput();world.respawn();canvasFocus();updateUI();},{signal:abort.signal});
+$('#respawn').addEventListener('click',()=>{clearInput();if(world.mode==='paused')audio.resumeGame();world.respawn();canvasFocus();updateUI();},{signal:abort.signal});
 $('#explore').addEventListener('click',()=>{world.mode='world';canvasFocus();updateUI();},{signal:abort.signal});
 
 try {
@@ -89,7 +96,7 @@ try {
     callbacks:{postBoot(g){g.canvas.tabIndex=0;g.canvas.setAttribute('aria-label','연결의 정원. A D 이동, Space 점프, E 장치 작동.');g.canvas.focus();}}});
 } catch {$('#boot-error').hidden=false;}
 
-function destroy() {if(disposed)return;disposed=true;clearInput();bridge.destroy();abort.abort();game?.destroy(true);}
+function destroy() {if(disposed)return;disposed=true;clearInput();bridge.destroy();audio.disposeAudio();abort.abort();game?.destroy(true);}
 window.addEventListener('pagehide',destroy,{signal:abort.signal});
 // Read-only QA surface. Completion and movement must use the actual controls.
 Object.defineProperty(window,'xetopiaInspect',{value:()=>structuredClone({world:world.snapshot(),puzzle:bridge.inspect(),held:[...held],disposed}),writable:false,configurable:false});

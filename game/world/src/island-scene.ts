@@ -15,7 +15,7 @@ export class IslandScene extends Phaser.Scene{
     a.image('pedestal','pedestal',604,160,47,52,18).setTint(w.powerRestored?0xffffff:0xc0d1b1);
     a.image('exit','exit',845,125,95,87,18).setAlpha(w.bridgeReady?1:.72);
     if(!w.bridgeReady){g.lineStyle(2,0xf7e9ba,.55).strokeRect(650,204,120,9);g.lineStyle(3,0xead497,.5).lineBetween(648,117,648,212);}
-    for(const e of w.enemies){if(!e.hp)continue;a.image(e.id,'rock',e.x-3,e.y-5,46,41,20).setFlipX(e.dir<0).setTint(e.flash?0xffdddd:0xffffff);for(let i=0;i<2;i++)g.fillStyle(i<e.hp?0xffd67e:0x4c6552).fillRoundedRect(e.x+8+i*14,e.y-10,10,3,1);}
+    for(const e of w.enemies){if(!e.hp&&!w.feel.actor(e.id,false).flash)continue;a.enemy(w,e.id,a.image(e.id,'rock',e.x-3,e.y-5,46,41,20).setFlipX(e.dir<0));if(!e.hp)continue;for(let i=0;i<2;i++)g.fillStyle(i<e.hp?0xffd67e:0x4c6552).fillRoundedRect(e.x+8+i*14,e.y-10,10,3,1);}
     a.player(w);if(w.attackMs>0)g.lineStyle(3,0xffe2ad,w.attackMs/240).beginPath().arc(p.x+14,p.y+22,66,p.facing>0?-1:Math.PI-1,p.facing>0?1:Math.PI+1).strokePath();a.end();
   }
 }

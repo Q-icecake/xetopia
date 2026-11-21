@@ -1,3 +1,39 @@
+import {HINT_AFTER, type HeartWorld} from './hearts.ts';
+type MovingHazard={id:string;x:number;y:number;w:number;h:number;hp?:number};
+type WarningMap=HeartWorld & {stageId:string; enemies:MovingHazard[]; spikes?:MovingHazard[]; icicles?:MovingHazard[]; pendulums?:MovingHazard[]};
+
+export class HazardWarning {
+ private element:HTMLElement;
+ private nearby=new Set<string>();
+ private until=0;
+ private stage='';
+ private onWarning?:()=>void;
+ constructor(element:HTMLElement,onWarning?:()=>void){this.element=element;this.onWarning=onWarning;}
+ update(map:WarningMap,hidden:boolean){
+   if(this.stage!==map.stageId){this.stage=map.stageId;this.nearby.clear();this.until=0;}
+   const now=performance.now();
+   this.element.hidden=hidden||now>=this.until;
+   if(hidden)return;
+   const sites=Object.values(map.hearts.failures);
+   for(const site of sites){
+     if(site.cause==='quiz'||site.cause==='guide')continue;
+     const group=site.cause==='spike'?map.spikes:site.cause==='icicle'?map.icicles:
+       site.cause==='pendulum'?map.pendulums:map.enemies;
+     const live=group?.find(h=>h.id===site.id);
+     const x=live?live.x+live.w/2:site.x,y=live?live.y+live.h/2:site.y;
+     const distance=Math.hypot(map.player.x+map.player.w/2-x,map.player.y+map.player.h/2-y);
+     if(distance>120||live?.hp===0){this.nearby.delete(site.id);continue;}
+     if(!this.nearby.has(site.id)&&site.count>=HINT_AFTER){
+       this.onWarning?.();this.until=now+600;this.element.hidden=false;this.element.dataset.site=site.id;
+     }
+     this.nearby.add(site.id);
+     if(!this.element.hidden&&this.element.dataset.site===site.id){
+       this.element.style.left=x/9.6+'%';this.element.style.top=Math.min(y/6,97)+'%';
+     }
+   }
+ }
+}
+
 export type GuideTarget={x:number;y:number;label:string;kind?:string};
 const at=(x:number,y:number,label:string,kind='move'):GuideTarget=>({x,y,label,kind});
 /** Current actionable target, never puzzle solutions. All positions use the live physics state. */

@@ -25,7 +25,7 @@ export class GyaruScene extends Phaser.Scene{
  g.lineStyle(2,0xffe0a1,.8).strokeRect(672,156,42,36);
  a.image('stone','stone',w.stone.x,w.stone.y,w.stone.w,w.stone.h,21,'gyaru-atlas');
  a.image('gate','gate',891,49,45,55,19,'gyaru-atlas').setTint(w.quiz.riddle&&w.quiz.math?0xfff1bd:0xbd94cc);
- for(const e of w.enemies){if(!e.hp)continue;a.image(e.id,'slime',e.x-4,e.y-6,38,36,20,'gyaru-atlas').setTint(e.flash?0xffeed0:0xffffff);for(let i=0;i<2;i++)g.fillStyle(i<e.hp?0xffefa8:0x684274).fillRect(e.x+4+i*13,e.y-11,9,4);}
+ for(const e of w.enemies){if(!e.hp&&!w.feel.actor(e.id,false).flash)continue;a.enemy(w,e.id,a.image(e.id,'slime',e.x-4,e.y-6,38,36,20,'gyaru-atlas'));if(!e.hp)continue;for(let i=0;i<2;i++)g.fillStyle(i<e.hp?0xffefa8:0x684274).fillRect(e.x+4+i*13,e.y-11,9,4);}
  a.player(w);if(w.attackMs>0)g.lineStyle(4,0xffe5af,w.attackMs/240).beginPath().arc(p.x+14,p.y+20,78,p.facing>0?-.7:Math.PI-.7,p.facing>0?.7:Math.PI+.7).strokePath();
  a.end();
  }

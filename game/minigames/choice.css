@@ -17,3 +17,15 @@
 .story-quiz footer { display:flex;justify-content:space-between;gap:10px;margin-top:14px; }
 .story-quiz button[type="submit"] { background:#755083;color:#fff; }
 @media(max-width:400px){.story-quiz { padding:16px; }.story-quiz h2 {font-size:14px}.choice-question{font-size:21px}.choice-options label{padding:12px;font-size:13px}}
+
+.heart-pips,.boss-hearts{display:inline-flex;gap:2px;align-items:center;white-space:nowrap}
+.heart-cell{display:inline-block;position:relative;font:normal bold 1em/1 Arial,sans-serif}
+.heart-cell.empty{opacity:.65}
+.heart-lost::after{content:'♥';position:absolute;inset:0;color:#e87481;pointer-events:none;animation:heart-break .25s ease-out both;clip-path:polygon(0 0,55% 0,40% 43%,60% 48%,42% 100%,0 100%)}
+.heart-gained{animation:heart-fill .25s ease-out}
+@keyframes heart-break{from{transform:none;opacity:1}to{transform:translate(-.22em,-.4em) rotate(-16deg);opacity:0}}
+@keyframes heart-fill{50%{color:#fff1aa;transform:scale(1.22)}}
+.choice-heading{min-width:0;display:grid;gap:3px}
+.choice-heading .heart-pips{color:#8f3e60;font-size:16px}
+dialog.story-quiz[data-stage] label.choice-wrong span{text-decoration:line-through;opacity:.66}
+@media(prefers-reduced-motion:reduce){.heart-lost::after{animation:none;opacity:0}.heart-gained{animation:none;color:#e3a52e}}

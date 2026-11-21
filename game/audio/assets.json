@@ -1,0 +1,1141 @@
+{
+  "schemaVersion": 1,
+  "task": "A11",
+  "inputs": [
+    {
+      "path": "docs/handoff/audio-20261112/XETOPIA_AUDIO_SELECTIONS.json",
+      "sha256": "6b5eb263f34541d9bf48178a477acf5e7dfa5ba2c697b2d4f0d37ba0d030d082"
+    },
+    {
+      "path": "docs/handoff/audio-20261112/AUDIO_LEVEL_PLAN_20261112.json",
+      "sha256": "f3de03988018bf021a847799f44e69d91cc6490cd6b3532c3c9975994dda328f"
+    },
+    {
+      "path": "video/public/audio/game-20261112/processed/PROCESSED_MANIFEST.json",
+      "sha256": "b79b1961a7a74a20fab7d4cc6e9b20411152232560a0a043de7aef39fdca1642"
+    }
+  ],
+  "note": "First choices only. Processed gain already applied; buses start at 0 dB. No audio copied.",
+  "assets": {
+    "S38": {
+      "id": "S38",
+      "variant": "loop",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S38_loop.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S38/original/ambience-forest-38.wav",
+          "sourceSha256": "56972cd1fcfb87475f87e17c7ae9a5aaebce4933b4fa555108305c40958aabcc",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S38_loop.ogg",
+          "processedSha256": "c8beaf6668147df6e944513417002740f7aab92e4b0d960ceed1812077eb3e20",
+          "durationSeconds": 10.75,
+          "bytes": 226797,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S38_loop.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S38/original/ambience-forest-38.wav",
+          "sourceSha256": "56972cd1fcfb87475f87e17c7ae9a5aaebce4933b4fa555108305c40958aabcc",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S38_loop.mp3",
+          "processedSha256": "b4ba8fbccebebef00b67202b0ca56fa9ae9add55a38a535b0d4c9e68bbcfce19",
+          "durationSeconds": 10.75,
+          "bytes": 243925,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S39": {
+      "id": "S39",
+      "variant": "loop",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S39_loop.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S39/original/ambience-wind-34.wav",
+          "sourceSha256": "20d7424bb4ba34c616954a4e36366338e9ed5fe6c9bbf47369bb2da28d17e422",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S39_loop.ogg",
+          "processedSha256": "5fc7cb52987ff4fc34bd5a66f71632614a5a203d7b4234a78b279ac41b3738bd",
+          "durationSeconds": 9,
+          "bytes": 125237,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S39_loop.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S39/original/ambience-wind-34.wav",
+          "sourceSha256": "20d7424bb4ba34c616954a4e36366338e9ed5fe6c9bbf47369bb2da28d17e422",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S39_loop.mp3",
+          "processedSha256": "29c5ecd24291774f065e2539df63c875349ed9946131d5a958e5901622e18e2f",
+          "durationSeconds": 9,
+          "bytes": 120667,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S61": {
+      "id": "S61",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S61.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S61/original/bell-toll-03.wav",
+          "sourceSha256": "166a3a7473fc5157e7884205a452ad93fa7073431b61714f58d90d219c16512b",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S61.ogg",
+          "processedSha256": "47f85a59e5f3ed03a2059ec251d9f1590da8d861a80a30de46e2a864d2520851",
+          "durationSeconds": 5.783923,
+          "bytes": 73969,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S61.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S61/original/bell-toll-03.wav",
+          "sourceSha256": "166a3a7473fc5157e7884205a452ad93fa7073431b61714f58d90d219c16512b",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S61.mp3",
+          "processedSha256": "56893c52b23b722d715add97cf9f0c9e9bf6458bb38843301ae9f1ebe97f7d95",
+          "durationSeconds": 5.783923,
+          "bytes": 57284,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S63": {
+      "id": "S63",
+      "variant": "loop",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S63_loop.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S63/original/city-night-ambience-08.wav",
+          "sourceSha256": "0b228aca94a01ab1e7e3cdd3e0cb5d049dadf06f94fdf5db11d2a9f299e26c81",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S63_loop.ogg",
+          "processedSha256": "a1dc3573c99e8178e1e1c1487e0ee0f5319d2bf1b657bcdbbcaa565f4f4b59b5",
+          "durationSeconds": 6.353787,
+          "bytes": 124635,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S63_loop.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S63/original/city-night-ambience-08.wav",
+          "sourceSha256": "0b228aca94a01ab1e7e3cdd3e0cb5d049dadf06f94fdf5db11d2a9f299e26c81",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S63_loop.mp3",
+          "processedSha256": "5e80007f08f7437b5769bcfa2facc72c6912bc7ad0ec95590b51b7b049afa326",
+          "durationSeconds": 6.353787,
+          "bytes": 139584,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "B09": {
+      "id": "B09",
+      "variant": "loop",
+      "formats": {
+        "ogg": {
+          "file": "ogg/B09_loop.ogg",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B09/original/sci-fi_puzzle_in-game_1_bpm138_0.ogg",
+          "sourceSha256": "992309b4bd48bfc797506d08cd3c60fe62adf6608b2c34c2e62ca20acf630df6",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/B09_loop.ogg",
+          "processedSha256": "c4c312e73aa58b9925c24423f91d2c79380a712cd66d11c626bd38001bc427ec",
+          "durationSeconds": 132.173923,
+          "bytes": 2395983,
+          "sourceCodec": "vorbis",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/B09_loop.mp3",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B09/original/sci-fi_puzzle_in-game_1_bpm138_0.ogg",
+          "sourceSha256": "992309b4bd48bfc797506d08cd3c60fe62adf6608b2c34c2e62ca20acf630df6",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/B09_loop.mp3",
+          "processedSha256": "2432215f8454411fb6b6bb3753f073f3de1e68eabd36720aa27c40a06c4a9833",
+          "durationSeconds": 132.173923,
+          "bytes": 3076567,
+          "sourceCodec": "vorbis",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "B06": {
+      "id": "B06",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/B06.ogg",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B06/original/junglesimplesyle1_0.ogg",
+          "sourceSha256": "8d47d402759a2b25877e3b38aa7fde73b2f67f873bc605f2c49b7826d474b521",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/B06.ogg",
+          "processedSha256": "3d5d7d13a2180f230dd0bbb318a20b3f744102b5361e33dc529bb5a8b91990c9",
+          "durationSeconds": 162.845147,
+          "bytes": 1684364,
+          "sourceCodec": "vorbis",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/B06.mp3",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B06/original/junglesimplesyle1_0.ogg",
+          "sourceSha256": "8d47d402759a2b25877e3b38aa7fde73b2f67f873bc605f2c49b7826d474b521",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/B06.mp3",
+          "processedSha256": "198cda604a457f10c737dbcc8641fdb29823e8ae5950738ba46cf85f281a5724",
+          "durationSeconds": 162.845147,
+          "bytes": 1901537,
+          "sourceCodec": "vorbis",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "B02": {
+      "id": "B02",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/B02.ogg",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B02/original/steller_dreams.flac",
+          "sourceSha256": "dc8a1f0e494b84b6b2124ed66201dfc353b4121c234473db43b6fa7df43f8d88",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/B02.ogg",
+          "processedSha256": "9bebd8f3f1d6a97e10db6b345f4e7b07e1b4432e910462f926f5481b99cc1d62",
+          "durationSeconds": 153.6,
+          "bytes": 3044071,
+          "sourceCodec": "flac",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/B02.mp3",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B02/original/steller_dreams.flac",
+          "sourceSha256": "dc8a1f0e494b84b6b2124ed66201dfc353b4121c234473db43b6fa7df43f8d88",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/B02.mp3",
+          "processedSha256": "45adf058535a74ef9afbbb09ad8f9303beb25effc76d96608580950fcdffdeff",
+          "durationSeconds": 153.6,
+          "bytes": 3026037,
+          "sourceCodec": "flac",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "B04": {
+      "id": "B04",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/B04.ogg",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B04/extracted/Forest Whisper Theme/Forest Whisper.wav",
+          "sourceSha256": "cd834fafd028bb882500c49e7e766d50f9de337d644951bfdc4e68b09b91fadf",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/B04.ogg",
+          "processedSha256": "909002ffc2959812dfa32799b82a36379b2f75c65008269c273e5f8c8fc6ba2f",
+          "durationSeconds": 82.285714,
+          "bytes": 1699933,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/B04.mp3",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B04/extracted/Forest Whisper Theme/Forest Whisper.wav",
+          "sourceSha256": "cd834fafd028bb882500c49e7e766d50f9de337d644951bfdc4e68b09b91fadf",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/B04.mp3",
+          "processedSha256": "257389b2b2fb4606d02346633b1b99df848434d3ac0a14efb8cf122f04eb5c80",
+          "durationSeconds": 82.285714,
+          "bytes": 1940580,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "B08": {
+      "id": "B08",
+      "variant": "loop",
+      "formats": {
+        "ogg": {
+          "file": "ogg/B08_loop.ogg",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B08/original/magic_puzzle_in-game_1_bpm110_0.ogg",
+          "sourceSha256": "f94f4a6f895f22669dd5ced4061f932e1b5335e40e36d1e94fe7cfc222a4c2b8",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/B08_loop.ogg",
+          "processedSha256": "dd4143315b474efbdac7538393e601d59bad9e8542a88db358d56a84f6942ad2",
+          "durationSeconds": 113.454535,
+          "bytes": 2083113,
+          "sourceCodec": "vorbis",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/B08_loop.mp3",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B08/original/magic_puzzle_in-game_1_bpm110_0.ogg",
+          "sourceSha256": "f94f4a6f895f22669dd5ced4061f932e1b5335e40e36d1e94fe7cfc222a4c2b8",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/B08_loop.mp3",
+          "processedSha256": "cde1c414d5f20b86b6861385cb2885a038f254c611d4760b833e7fff2326a9fe",
+          "durationSeconds": 113.454535,
+          "bytes": 2423923,
+          "sourceCodec": "vorbis",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "B15": {
+      "id": "B15",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/B15.ogg",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B15/original/fight_0.ogg",
+          "sourceSha256": "f7375c61eeb62fbf6d53d54ea1d1c33158d85e20de03c7432bfa066e8edfcd62",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/B15.ogg",
+          "processedSha256": "ddff8e54f13e10916f2ed3166e9f9bb9d6cface77d75f1764521ac2eb1c47ec0",
+          "durationSeconds": 31.286531,
+          "bytes": 550543,
+          "sourceCodec": "vorbis",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/B15.mp3",
+          "sourcePath": "video/public/audio/game-20261112/bgm/B15/original/fight_0.ogg",
+          "sourceSha256": "f7375c61eeb62fbf6d53d54ea1d1c33158d85e20de03c7432bfa066e8edfcd62",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/B15.mp3",
+          "processedSha256": "c2779ebdea0bffd13cdaf884c0e3b8f3262a69a4c47e178a0f130b9e5ab60348",
+          "durationSeconds": 31.286531,
+          "bytes": 666666,
+          "sourceCodec": "vorbis",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S03": {
+      "id": "S03",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S03.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S03/original/ui-menu-12.mp3",
+          "sourceSha256": "3dc1a42f175b9d8025df05cb2c9cbb0a2413957cc249645583659c8f1ce569d6",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S03.ogg",
+          "processedSha256": "901e9088c29602548baf1c6e4d487d3ebc5fc7f694b81f4a2c1a008b1fcc5847",
+          "durationSeconds": 0.174104,
+          "bytes": 7512,
+          "sourceCodec": "mp3",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S03.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S03/original/ui-menu-12.mp3",
+          "sourceSha256": "3dc1a42f175b9d8025df05cb2c9cbb0a2413957cc249645583659c8f1ce569d6",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S03.mp3",
+          "processedSha256": "5e0ffd32b341329d741fbeea0cbb41fe3040d471df3ba84662216d1d0b2e123a",
+          "durationSeconds": 0.174104,
+          "bytes": 3929,
+          "sourceCodec": "mp3",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S04": {
+      "id": "S04",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S04.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S04/original/ui-pop-57.mp3",
+          "sourceSha256": "9ac337b3f0c090abfdd2e13bb2153adc0375a0bc6a3b1354ddff46502b946f30",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S04.ogg",
+          "processedSha256": "8689be9a09aba2da4487df9e149b4df6a8d20d20e05ea38d8d42a96846100667",
+          "durationSeconds": 0.156803,
+          "bytes": 6803,
+          "sourceCodec": "mp3",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S04.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S04/original/ui-pop-57.mp3",
+          "sourceSha256": "9ac337b3f0c090abfdd2e13bb2153adc0375a0bc6a3b1354ddff46502b946f30",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S04.mp3",
+          "processedSha256": "b2457a060fea8d0f95f11ca9febba51bf9adeab9f2ae6fc87b978135c253ddd2",
+          "durationSeconds": 0.1578,
+          "bytes": 3485,
+          "sourceCodec": "mp3",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S80": {
+      "id": "S80",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S80.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S80/original/cartoon-bloop-03.mp3",
+          "sourceSha256": "c888161e006bad66ab712b9c8db5f798282c8d08821ec22a01de69d2e40491fd",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S80.ogg",
+          "processedSha256": "44ac0c9606e2c95db34349e073e9bb6869174112825aa9a779a097a56c16deb1",
+          "durationSeconds": 0.4,
+          "bytes": 9768,
+          "sourceCodec": "mp3",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S80.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S80/original/cartoon-bloop-03.mp3",
+          "sourceSha256": "c888161e006bad66ab712b9c8db5f798282c8d08821ec22a01de69d2e40491fd",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S80.mp3",
+          "processedSha256": "7957f45ed96e583c47771b72ee3edbc1abce9404b5e50cbaa1ddda46b15e7353",
+          "durationSeconds": 0.4,
+          "bytes": 6199,
+          "sourceCodec": "mp3",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S09": {
+      "id": "S09",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S09.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S09/original/feedback-success-68.mp3",
+          "sourceSha256": "58be7461d1d530181a3c64be3ecbc58e7708426d3c41801bc956b528846aebc3",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S09.ogg",
+          "processedSha256": "d86302b51d46986385ce43d236349a488687e6d0c75843f1b68391e69603f918",
+          "durationSeconds": 1.279864,
+          "bytes": 25737,
+          "sourceCodec": "mp3",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S09.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S09/original/feedback-success-68.mp3",
+          "sourceSha256": "58be7461d1d530181a3c64be3ecbc58e7708426d3c41801bc956b528846aebc3",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S09.mp3",
+          "processedSha256": "4d887ca7a94b61131a1c4fa07111bdcbb324bd5c03994f904e75c39e29db96e8",
+          "durationSeconds": 1.279864,
+          "bytes": 25091,
+          "sourceCodec": "mp3",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S33": {
+      "id": "S33",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S33.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S33/original/instrument-kalimba-71.wav",
+          "sourceSha256": "3c9e9cbe885a9ced75af9fea6dfeaad448b9b852e63881e10d070361c2ea7ffe",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S33.ogg",
+          "processedSha256": "91b6c4e01483c57d19d0f50cc41c8f3436a12c607ea0e94cb8131f9d7f62dc56",
+          "durationSeconds": 4.810703,
+          "bytes": 86495,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S33.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S33/original/instrument-kalimba-71.wav",
+          "sourceSha256": "3c9e9cbe885a9ced75af9fea6dfeaad448b9b852e63881e10d070361c2ea7ffe",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S33.mp3",
+          "processedSha256": "0aa5b4390c8a853738790185b87847a67569057a5efdd3572332ea76041fba69",
+          "durationSeconds": 4.810703,
+          "bytes": 91252,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S27": {
+      "id": "S27",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S27.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S27/original/magic-scifi-spell-17.wav",
+          "sourceSha256": "5214de873777c64f6576aca27cb759d1cd9fd0aefcab0a38f6efd54706ba74df",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S27.ogg",
+          "processedSha256": "0af837204005e5b18760737d7321b7b63daa547708920821d28e339a7f0eb58c",
+          "durationSeconds": 1.209456,
+          "bytes": 23269,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S27.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S27/original/magic-scifi-spell-17.wav",
+          "sourceSha256": "5214de873777c64f6576aca27cb759d1cd9fd0aefcab0a38f6efd54706ba74df",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S27.mp3",
+          "processedSha256": "9a52fdf5ce2dc939b887a4ba5153550d3154173852b2e8cfe12ad0edba270242",
+          "durationSeconds": 1.209456,
+          "bytes": 21893,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S43": {
+      "id": "S43",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S43.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S43/original/growth-2984449924d4e9e7ac74529f-part-1-v1.wav",
+          "sourceSha256": "f37fdcb3ba1b051a76696a3c9d2161d3a7f2a4bf8384b90b1f521c9c0e5caf4d",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S43.ogg",
+          "processedSha256": "ee0d0f10cfcdcb6493b9fb0f59361279026ce287b5fb470ca6ceb65496fc4953",
+          "durationSeconds": 0.412517,
+          "bytes": 11021,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S43.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S43/original/growth-2984449924d4e9e7ac74529f-part-1-v1.wav",
+          "sourceSha256": "f37fdcb3ba1b051a76696a3c9d2161d3a7f2a4bf8384b90b1f521c9c0e5caf4d",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S43.mp3",
+          "processedSha256": "6f33060b2771afd79a4df1a238e4e1034802d81943d245ee022e59244ae6e665",
+          "durationSeconds": 0.412517,
+          "bytes": 7448,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S44": {
+      "id": "S44",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S44.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S44/original/growth-7ed712b5b40d3ad7570637ce-part-1-v1.wav",
+          "sourceSha256": "af133e160fd2b55b77b9d656efdad7fb5de9e9d560865e897b0d3fca6d03657e",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S44.ogg",
+          "processedSha256": "8ff0f4bb18c6e8574564756559bf1b104950d2a0e5551ae2cda201db7e7b0c28",
+          "durationSeconds": 0.464082,
+          "bytes": 11838,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S44.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S44/original/growth-7ed712b5b40d3ad7570637ce-part-1-v1.wav",
+          "sourceSha256": "af133e160fd2b55b77b9d656efdad7fb5de9e9d560865e897b0d3fca6d03657e",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S44.mp3",
+          "processedSha256": "75636d40f782a9d3ac36053949e12de40f12effab7afd6d372eb00e8168c3e20",
+          "durationSeconds": 0.464082,
+          "bytes": 8777,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S47": {
+      "id": "S47",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S47.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S47/original/ui-swipe-46.wav",
+          "sourceSha256": "b565644103591f08864010b73d467611b601fb304479a8c50abe278ebc031752",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S47.ogg",
+          "processedSha256": "ab74c42ab8a4498fc500eabcb5d00e660b50d4970f103936ae789b556ee4af26",
+          "durationSeconds": 0.643741,
+          "bytes": 16243,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S47.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S47/original/ui-swipe-46.wav",
+          "sourceSha256": "b565644103591f08864010b73d467611b601fb304479a8c50abe278ebc031752",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S47.mp3",
+          "processedSha256": "d9cdbf02fa9da04c54092f9c8a26a28812b7dd1375eb6e4f275d2aa12c8ea227",
+          "durationSeconds": 0.643741,
+          "bytes": 14287,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S20": {
+      "id": "S20",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S20.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S20/original/impact-punch-67.wav",
+          "sourceSha256": "640c305896865386c9f29476c6cd4001a0883a090972abc921c3d2fb522cd3ce",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S20.ogg",
+          "processedSha256": "a67ee59f08e2a3ad5469ce66f5d73af4a2fe96b4245d3b431b7182e94dafcc12",
+          "durationSeconds": 0.176939,
+          "bytes": 7165,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S20.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S20/original/impact-punch-67.wav",
+          "sourceSha256": "640c305896865386c9f29476c6cd4001a0883a090972abc921c3d2fb522cd3ce",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S20.mp3",
+          "processedSha256": "21408141f1ed1039243c7cab22411a2ab8e7218cc99eb7be3128108ae497b6d7",
+          "durationSeconds": 0.176939,
+          "bytes": 3407,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S86": {
+      "id": "S86",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S86.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S86/original/cartoon-bloop-05.wav",
+          "sourceSha256": "4f562c6cf4bf62a469d9b78b230ea8f4e092158834b0201a0f8ae3b9ad60e2a2",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S86.ogg",
+          "processedSha256": "ae2caf93f50cf22972756bbe4fa8bd3cd8c4e09348790f0a4cf84368a9d45982",
+          "durationSeconds": 0.435102,
+          "bytes": 11570,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S86.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S86/original/cartoon-bloop-05.wav",
+          "sourceSha256": "4f562c6cf4bf62a469d9b78b230ea8f4e092158834b0201a0f8ae3b9ad60e2a2",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S86.mp3",
+          "processedSha256": "495fb801457bfaaa2dec4de4d2df7ec4ffec50afe924ae9a48110f5808123a31",
+          "durationSeconds": 0.435102,
+          "bytes": 8077,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S16": {
+      "id": "S16",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S16.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S16/original/retro-game-game-over-65.wav",
+          "sourceSha256": "2148c3731ae3aaaf783d307cabd516d956528160d915eb6fcd19b197fa601e79",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S16.ogg",
+          "processedSha256": "e3244245af4d9fea4ed7182811fe39e86bc9b94e1f0907f7e9b442c6d383d418",
+          "durationSeconds": 0.440771,
+          "bytes": 11348,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S16.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S16/original/retro-game-game-over-65.wav",
+          "sourceSha256": "2148c3731ae3aaaf783d307cabd516d956528160d915eb6fcd19b197fa601e79",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S16.mp3",
+          "processedSha256": "2bddfe58cc623d1eece0ab4026d7eee176f98b656946264ed93e47914f5ac44b",
+          "durationSeconds": 0.440771,
+          "bytes": 7890,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S101": {
+      "id": "S101",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S101.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S101/original/gem-collect-03.wav",
+          "sourceSha256": "d282739a455e6ccbe8f309179707bf673b2f4a9eee2fa23d0db0d996b89d8dd3",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S101.ogg",
+          "processedSha256": "8216000b62851e3961b19b3f9ec70151f2b47cbce91bbbb367d3db9f626a5e05",
+          "durationSeconds": 0.762358,
+          "bytes": 20935,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S101.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S101/original/gem-collect-03.wav",
+          "sourceSha256": "d282739a455e6ccbe8f309179707bf673b2f4a9eee2fa23d0db0d996b89d8dd3",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S101.mp3",
+          "processedSha256": "2f85cfe7ac144f616e4b783c8f2eb3eb7b5779d293e667a6ccb0a782105a335b",
+          "durationSeconds": 0.762358,
+          "bytes": 20082,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S14": {
+      "id": "S14",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S14.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S14/original/short-ui-error-05.wav",
+          "sourceSha256": "e79e599b72fbc5a1209d184cef1f2a8cc84343fc935a41f17e5d86c6fe16e0b1",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S14.ogg",
+          "processedSha256": "88d9d42f00af77d5cf009478eae79c1076b77a3d53da2ed0b26572753aca4aaa",
+          "durationSeconds": 0.199002,
+          "bytes": 7776,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S14.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S14/original/short-ui-error-05.wav",
+          "sourceSha256": "e79e599b72fbc5a1209d184cef1f2a8cc84343fc935a41f17e5d86c6fe16e0b1",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S14.mp3",
+          "processedSha256": "2b9a3a4edb82ae0a6d2311587a969e693b91878e16f59d93ea5b96a4b3be967e",
+          "durationSeconds": 0.199002,
+          "bytes": 4268,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S22": {
+      "id": "S22",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S22.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S22/original/door-open-50.wav",
+          "sourceSha256": "ed984891c7a442c0c6bd9dae26a08882cac0b3b27c0a9c9c24d61ef3240c7380",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S22.ogg",
+          "processedSha256": "adc64c6c5116dbae9ea7f8ca1eb250f782c894eb38980342cd538c0e9904411f",
+          "durationSeconds": 1.15805,
+          "bytes": 23697,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S22.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S22/original/door-open-50.wav",
+          "sourceSha256": "ed984891c7a442c0c6bd9dae26a08882cac0b3b27c0a9c9c24d61ef3240c7380",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S22.mp3",
+          "processedSha256": "0713a3d937a883d7d1455a1cef086d3c17f24060e2037157b514552fa06f6db3",
+          "durationSeconds": 1.15805,
+          "bytes": 21795,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S60": {
+      "id": "S60",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S60.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S60/original/wooden-crate-drag-06.wav",
+          "sourceSha256": "14ff0168fc9f4e232ddb1a6460ba2ee50939cb3773024b643d0470aa803f6ad7",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S60.ogg",
+          "processedSha256": "4c691279175e4328e79a2fb48a61a4d2e33df1dd18582ca9fd9c9ebb69ca3d48",
+          "durationSeconds": 2.051429,
+          "bytes": 37556,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S60.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S60/original/wooden-crate-drag-06.wav",
+          "sourceSha256": "14ff0168fc9f4e232ddb1a6460ba2ee50939cb3773024b643d0470aa803f6ad7",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S60.mp3",
+          "processedSha256": "6a2b8c3cf58552f92098066219ff79a973a4483625e5bea3ce63f95d89fecfc5",
+          "durationSeconds": 2.051429,
+          "bytes": 40422,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S32": {
+      "id": "S32",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S32.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S32/original/magic-scifi-portal-32.wav",
+          "sourceSha256": "dd5f30ff09e1b2b03a814b5a023c12aaa9ebf7cc72afd16b035fbcfe4d12ca13",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S32.ogg",
+          "processedSha256": "3d86a08b3d87402c68b378aa2b92c1327f5242df5ea5ee943af3fafc7cba4474",
+          "durationSeconds": 1.334399,
+          "bytes": 25672,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S32.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S32/original/magic-scifi-portal-32.wav",
+          "sourceSha256": "dd5f30ff09e1b2b03a814b5a023c12aaa9ebf7cc72afd16b035fbcfe4d12ca13",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S32.mp3",
+          "processedSha256": "166f4580555298b1926d0c61d2a00f20dd1f1fb9d2dc14985024acd9ea641461",
+          "durationSeconds": 1.334399,
+          "bytes": 23694,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S02": {
+      "id": "S02",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S02.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S02/original/ui-hover-15.mp3",
+          "sourceSha256": "01245f44b5e486ed9b97c009704c79dc3cb253734264870476cc941a40b93d63",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S02.ogg",
+          "processedSha256": "47c7b67e2752aeae9e91db6d16550956c1f48cfe9ceb82520e02331c5cdad2da",
+          "durationSeconds": 0.163515,
+          "bytes": 6928,
+          "sourceCodec": "mp3",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S02.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S02/original/ui-hover-15.mp3",
+          "sourceSha256": "01245f44b5e486ed9b97c009704c79dc3cb253734264870476cc941a40b93d63",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S02.mp3",
+          "processedSha256": "f85919219928800acf8057fd31d3fb07320574889c6ccfac6a69fef92900cda7",
+          "durationSeconds": 0.163515,
+          "bytes": 2989,
+          "sourceCodec": "mp3",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S36": {
+      "id": "S36",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S36.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S36/original/instrument-bell-63.wav",
+          "sourceSha256": "32dea3d1d750ca06b2e859d5d8228175765baf25ad62e834499b67b7e987f637",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S36.ogg",
+          "processedSha256": "12e26ed89ee625f40edfad2dbe0c8f4f520466474233436cf26c7fa087fd6f94",
+          "durationSeconds": 4.655601,
+          "bytes": 90676,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S36.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S36/original/instrument-bell-63.wav",
+          "sourceSha256": "32dea3d1d750ca06b2e859d5d8228175765baf25ad62e834499b67b7e987f637",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S36.mp3",
+          "processedSha256": "542c387806836641e44eb13f7a904c1c48764829e94137c40da808bdf4c53ea0",
+          "durationSeconds": 4.655601,
+          "bytes": 100398,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S30": {
+      "id": "S30",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S30.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S30/original/owner-2026-09-22-short-magic-sparkle.wav",
+          "sourceSha256": "b944e5dd976149c71f6c7d2e73a1397cf29680292a9608d4f05ddad1d9db7d03",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S30.ogg",
+          "processedSha256": "abe77defe1ab642362a09d40512b0169837e3ae8a6ee0ef45cd28ee5033d65ac",
+          "durationSeconds": 1.3,
+          "bytes": 24545,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S30.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S30/original/owner-2026-09-22-short-magic-sparkle.wav",
+          "sourceSha256": "b944e5dd976149c71f6c7d2e73a1397cf29680292a9608d4f05ddad1d9db7d03",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S30.mp3",
+          "processedSha256": "f0c5b042666e2909e5406871cba8a8d34a24a452e09587ac30f4dfa49f58e537",
+          "durationSeconds": 1.3,
+          "bytes": 21969,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S90": {
+      "id": "S90",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S90.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S90/original/hitmarker-10.wav",
+          "sourceSha256": "77e878a42b1715fa53e13be04493b5602e9a9ccdbe2c3942f7f213ba53eb4eeb",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S90.ogg",
+          "processedSha256": "ff8c9d70668fe1fb97040a966e401624e6069a97b03c10f877ce8c39e98df248",
+          "durationSeconds": 0.5,
+          "bytes": 14514,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S90.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S90/original/hitmarker-10.wav",
+          "sourceSha256": "77e878a42b1715fa53e13be04493b5602e9a9ccdbe2c3942f7f213ba53eb4eeb",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S90.mp3",
+          "processedSha256": "a8ca7cf98984ce25467caa03d0ab4a2c0128aeae1f8887e2a7915f9297670558",
+          "durationSeconds": 0.5,
+          "bytes": 11940,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S58": {
+      "id": "S58",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S58.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S58/original/shield-block-01.wav",
+          "sourceSha256": "666fb1e05fa77e92bb09acf85384ad03247238b0412f9197bc45563d5d1d2eba",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S58.ogg",
+          "processedSha256": "09c19d5d4698e19abaf7c30275f6967615a29a6cdfb98347d0f8164f0035f9fc",
+          "durationSeconds": 0.694286,
+          "bytes": 13619,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S58.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S58/original/shield-block-01.wav",
+          "sourceSha256": "666fb1e05fa77e92bb09acf85384ad03247238b0412f9197bc45563d5d1d2eba",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S58.mp3",
+          "processedSha256": "edd48b4793a46289e7f18d7a4dc3c751a4830b5a0eef603025698da837a2d8e6",
+          "durationSeconds": 0.694286,
+          "bytes": 9429,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S28": {
+      "id": "S28",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S28.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S28/original/magic-projectile-01.wav",
+          "sourceSha256": "e0fc6066da49ea20153cee9b36610a0fadde552b9846149f57e5e427e3fb15d0",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S28.ogg",
+          "processedSha256": "3b8d4d6651184fb2524ec62c69656b4cb108d881516f8e1f5309be94e5c809f5",
+          "durationSeconds": 1.400771,
+          "bytes": 30093,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S28.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S28/original/magic-projectile-01.wav",
+          "sourceSha256": "e0fc6066da49ea20153cee9b36610a0fadde552b9846149f57e5e427e3fb15d0",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S28.mp3",
+          "processedSha256": "927a07bff3ebecc1b8c6e0b2b394ad897255cc5df15c84e60e8992c84f510afd",
+          "durationSeconds": 1.400771,
+          "bytes": 31141,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S105": {
+      "id": "S105",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S105.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S105/original/instrument-gong-46.wav",
+          "sourceSha256": "3c13a9a1eda3264c310ecf72f54c9600dc806f83460bc97a4082845044051d73",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S105.ogg",
+          "processedSha256": "8159cfc1699f90c2a1b61cc85ae29aeab4b19c81448b877005e2acf3fdfc054e",
+          "durationSeconds": 1.223923,
+          "bytes": 25326,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S105.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S105/original/instrument-gong-46.wav",
+          "sourceSha256": "3c13a9a1eda3264c310ecf72f54c9600dc806f83460bc97a4082845044051d73",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S105.mp3",
+          "processedSha256": "8dedd7f1485a321958ef856c9baf47b1761342c89db2cc2a45fcef2b06a6c586",
+          "durationSeconds": 1.223923,
+          "bytes": 23781,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S35": {
+      "id": "S35",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S35.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S35/original/instrument-singing-bowl-68.wav",
+          "sourceSha256": "58c54f5374709a98003603062cce1c3a653c8ef04fe6bd92776a232cae323ba4",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S35.ogg",
+          "processedSha256": "35e73912bbf3d00d180f888c3e6ce49dffd1b9bc51e4baf6456a540b603d1d33",
+          "durationSeconds": 4.245442,
+          "bytes": 60956,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S35.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S35/original/instrument-singing-bowl-68.wav",
+          "sourceSha256": "58c54f5374709a98003603062cce1c3a653c8ef04fe6bd92776a232cae323ba4",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S35.mp3",
+          "processedSha256": "7ae30b2da64ad28a1a55bf51cada3d68b63794ac1236a2172d775ccde1a33869",
+          "durationSeconds": 4.245442,
+          "bytes": 57850,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S15": {
+      "id": "S15",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S15.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S15/original/feedback-error-62.wav",
+          "sourceSha256": "183059d339b961ef0c1e103dbf5f30df1ba1f20f71d62e8fccd7e926a1a36869",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S15.ogg",
+          "processedSha256": "d9869962156f11d4e4921c3ae299098432bc6ff2884f1f092776d0954a3d572c",
+          "durationSeconds": 1.386667,
+          "bytes": 26068,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S15.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S15/original/feedback-error-62.wav",
+          "sourceSha256": "183059d339b961ef0c1e103dbf5f30df1ba1f20f71d62e8fccd7e926a1a36869",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S15.mp3",
+          "processedSha256": "187d9b1adc1bd8f3907c0f83078072547defe22f9897212cb51d0b6f5b57cac8",
+          "durationSeconds": 1.386667,
+          "bytes": 24405,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S10": {
+      "id": "S10",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S10.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S10/original/feedback-level-up-71.wav",
+          "sourceSha256": "b3e46478f197ea56ace521416b7d763378557c577ba49a20098afbd925554339",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S10.ogg",
+          "processedSha256": "504db99d0ae45ca4a782abebbcf83206676b6aed3a8c4dff60ae6a7f6114ded4",
+          "durationSeconds": 0.968299,
+          "bytes": 24349,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S10.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S10/original/feedback-level-up-71.wav",
+          "sourceSha256": "b3e46478f197ea56ace521416b7d763378557c577ba49a20098afbd925554339",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S10.mp3",
+          "processedSha256": "179da25dee7ba9a2aeb906be4e170c1aab11ee4aae58ac1b3bb8b86aad752326",
+          "durationSeconds": 0.968299,
+          "bytes": 23788,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S99": {
+      "id": "S99",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S99.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S99/original/reverse-swell-08.wav",
+          "sourceSha256": "ccefb06f6b20db5d60586baa0e47fbd94d38fa66fc34e0e0e22b7ad490e2b41a",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S99.ogg",
+          "processedSha256": "a2007254d1cfde3c0f50620763c548286f100d64600002acd5d44fd2dc173725",
+          "durationSeconds": 1.86585,
+          "bytes": 39740,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S99.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S99/original/reverse-swell-08.wav",
+          "sourceSha256": "ccefb06f6b20db5d60586baa0e47fbd94d38fa66fc34e0e0e22b7ad490e2b41a",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S99.mp3",
+          "processedSha256": "90ff71d2e87ab8abb806ae0182d7d0485ff46f0baf94608b47c8bba33d09ace7",
+          "durationSeconds": 1.86585,
+          "bytes": 44189,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S54": {
+      "id": "S54",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S54.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S54/original/earth-spell-08.wav",
+          "sourceSha256": "c245ce2a7ef14713a5d3ca349fc46a0adee8e3619328bda4ce104a0bcdfdc31d",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S54.ogg",
+          "processedSha256": "d295f75e64aa907dd619719e847b6fe47f31033d35bf6b6890eeb65c7f118fef",
+          "durationSeconds": 1.643333,
+          "bytes": 25297,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S54.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S54/original/earth-spell-08.wav",
+          "sourceSha256": "c245ce2a7ef14713a5d3ca349fc46a0adee8e3619328bda4ce104a0bcdfdc31d",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S54.mp3",
+          "processedSha256": "d674573ea18d6f24c3a4e9165d3c341b87c0e5e4d508c07782aa55b746f26d09",
+          "durationSeconds": 1.643333,
+          "bytes": 19071,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    },
+    "S55": {
+      "id": "S55",
+      "variant": "normal",
+      "formats": {
+        "ogg": {
+          "file": "ogg/S55.ogg",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S55/original/earth-spell-07.wav",
+          "sourceSha256": "11a02d85ea21b215748f4efd22acf628a042525924e1c7fa8db2d48105c3a0d6",
+          "processedPath": "video/public/audio/game-20261112/processed/ogg/S55.ogg",
+          "processedSha256": "c8b0f0530fcf6346957011da97e388e705c410f42f3a6444e502e99f9d07e6c8",
+          "durationSeconds": 1.718163,
+          "bytes": 44242,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        },
+        "mp3": {
+          "file": "mp3/S55.mp3",
+          "sourcePath": "video/public/audio/game-20261112/sfx/S55/original/earth-spell-07.wav",
+          "sourceSha256": "11a02d85ea21b215748f4efd22acf628a042525924e1c7fa8db2d48105c3a0d6",
+          "processedPath": "video/public/audio/game-20261112/processed/mp3/S55.mp3",
+          "processedSha256": "f46381364011bf4aa7422ab6cb5d181ce38f47b3f898fc30927962e8f0a9a8b5",
+          "durationSeconds": 1.718163,
+          "bytes": 51554,
+          "sourceCodec": "pcm_s16le",
+          "sampleRate": 44100
+        }
+      }
+    }
+  }
+}

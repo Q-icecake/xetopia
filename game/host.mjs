@@ -1,3 +1,5 @@
+import {puzzleSound} from './audio/link.mjs';
+import {listenToCourse} from './audio/course-feedback.mjs';
 import { mountMinigame,validateHostResult } from './minigames/sudoku-course.mjs';
 import { validatePuzzle } from './logic/rules.mjs';
 
@@ -45,12 +47,14 @@ function enterPuzzle() {
   document.documentElement.classList.add('puzzle-open');
   open.disabled = true;
   open.hidden = true;
-  controller = mountMinigame($('#puzzle-container'), { ...context, puzzle, snapshot }, (result, saved) => {
+  const sound=puzzleSound(context.attemptId);
+  controller = mountMinigame($('#puzzle-container'), { ...context, puzzle, snapshot, audio:sound }, (result, saved) => {
     if (received.has(result.attemptId) || !validateHostResult(puzzle, context, result) || solved) return;
     received.add(result.attemptId);
     results.push(result);
     snapshot = saved;
     if (result.outcome === 'solved') { solved = true; applyCount++; }
+    sound.close(result.outcome);
     controller?.destroy(); controller = null;
     document.documentElement.classList.remove('puzzle-open');
     pressed.clear();
@@ -58,6 +62,7 @@ function enterPuzzle() {
     $('#host-status').textContent = result.outcome === 'solved' ? '고리를 풀었어요. 결과를 반환했어요.' : result.outcome === 'failed' ? '자료 오류로 종료했어요. 다시 불러와 주세요.' : '답과 안내 상태를 남겨 뒀어요.';
     repaint(); open.focus();
   });
+  sound.open(false);listenToCourse($('#puzzle-container'),sound,()=>controller?.getSnapshot());
 }
 open.addEventListener('click', enterPuzzle);
 // Tiny host input probe: modal events must never reach a world movement handler.

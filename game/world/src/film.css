@@ -1,0 +1,19 @@
+#viewport.showing-opening > :not(#canvas-host):not(#opening) { visibility: hidden; }
+#opening { position: absolute; z-index: 100; overflow: hidden; outline: none; }
+#opening video { display: block; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+#opening button {
+  position: absolute; padding: .55em 1em; border: 1px solid #f4e4c7; border-radius: .5em;
+  background: #30233eed; color: #fff3da; font-weight: 700;
+}
+#opening button:focus-visible { outline: 3px solid #fff1a9; outline-offset: 3px; }
+#opening [data-film-play] { left: 50%; top: 50%; transform: translate(-50%, -50%); }
+#opening [data-film-skip] { right: 12px; bottom: 12px; }
+
+@keyframes opening-hud-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  #viewport.revealing-opening > :where(:not(#canvas-host, #opening)) {
+    animation: opening-hud-in 200ms linear var(--opening-delay, 300ms) backwards;
+  }
+  #viewport.revealing-opening > .world-objective { --opening-delay: 0ms; }
+  #viewport.revealing-opening > .world-hud { --opening-delay: 150ms; }
+}

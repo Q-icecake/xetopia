@@ -1,9 +1,15 @@
 import xFrames from '../art/runtime/island-frames.json' with {type:'json'};
 // Adapted from the preserved seunghan-boss.html submission. See provenance.json.
+import {paintWorld,paintEffect,tintActor} from '../world/src/vfx.ts';
 import {CFG} from './model.mjs';
 import {XMotion} from '../art/x-motion.mjs';
 export function createBossRenderer(canvas,game){
 const ctx=canvas.getContext('2d');
+const coloredFrames=new Map();
+function coloredFrame(frame,key,color){
+ const id=key+color;if(coloredFrames.has(id))return coloredFrames.get(id);
+ const [x,y,w,h]=frame,c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');g.drawImage(xAtlas,x,y,w,h,0,0,w,h);if(color==='#ff626c')tintActor(g,w,h,color);else{g.globalCompositeOperation='source-in';g.fillStyle=color;g.fillRect(0,0,w,h);}coloredFrames.set(id,c);return c;
+}
 const motion=new XMotion(),motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');
 const arena=new Image();arena.src=new URL('../art/generated/boss-background-v1.png',import.meta.url).href;
 const xAtlas=new Image();xAtlas.src=new URL('../art/generated/island-atlas-v1.png',import.meta.url).href;
@@ -21,20 +27,27 @@ const g=ctx.createLinearGradient(0,0,0,560);g.addColorStop(0,win?'#51425e':'#151
  for(const x of [55,390,610,945]){rect(x,424,5,46,'#958079');ctx.fillStyle=win?'#ffe8a7':'#ccafff';ctx.beginPath();ctx.ellipse(x+2,418,4,9,0,0,Math.PI*2);ctx.fill();}
  for(let i=0;i<25;i++){const x=(i*151+Math.sin(t*.4+i)*20)%1000,y=145+(i*43+t*6)%300;ctx.fillStyle=win?'#f7d78c55':'#b596cc33';ctx.fillRect(x,y,2,2);}
 }
-function draw(){ctx.setTransform(canvas.width/1000,0,0,canvas.height/560,0,0);scene();const p=game.p,b=game.b;
+function draw(){ctx.setTransform(canvas.width/1000,0,0,canvas.height/560,0,0);ctx.save();const reduced=motionPreference.matches,shake=game.feel.shake(reduced);ctx.translate(shake.x,shake.y);scene();const p=game.p,b=game.b;
+ const bossHit=game.feel.actor('boss',reduced),playerHit=game.feel.actor('player',reduced,p.inv*1000);
  if(game.phase==='warn'&&game.state!=='won'){if(game.pattern==='wave'){rect(24,444,952,26,game.help?'#f4b16877':'#df9a4c44');for(let x=40;x<960;x+=50)text('↑',x,440,27,'#ffcb81');}else for(const x of game.zones){rect(x-36,115,72,355,game.help?'#ffbd7555':'#ed9f6330');for(let y=130;y<460;y+=25)line(x-36,y,x+36,y+25,'#f3ad6c77',2);text('▼',x,130,25,'#ffd597','center');rect(x-36,466,72,4,'#ffd597');}}
  for(const h of game.hazards){if(h.vx){ctx.strokeStyle='#f8c78b';ctx.lineWidth=5;ctx.beginPath();ctx.ellipse(h.x+h.w/2,463,22,22,0,Math.PI,0);ctx.stroke();rect(h.x,466,44,4,'#fff0d2');}else{ctx.fillStyle='#c5bbdd';ctx.beginPath();ctx.moveTo(h.x,h.y);ctx.lineTo(h.x+h.w,h.y);ctx.lineTo(h.x+h.w/2,h.y+h.h);ctx.closePath();ctx.fill();line(h.x+36,h.y,h.x+36,h.y+90,'#ffddc2',3);}}
- if(game.state!=='won'){let bob=game.phase==='recover'?0:Math.sin(game.time*3)*5;ctx.save();ctx.translate(b.x+43,b.y+bob);ctx.shadowColor='#ac6ce8';ctx.shadowBlur=game.phase==='recover'?25:12;ctx.fillStyle=game.phase==='recover'?'#ab79da':'#694391';ctx.beginPath();ctx.moveTo(0,-12);ctx.bezierCurveTo(-54,0,-40,56,-57,105);ctx.lineTo(-28,94);ctx.lineTo(-9,111);ctx.lineTo(10,96);ctx.lineTo(39,108);ctx.lineTo(58,100);ctx.bezierCurveTo(37,54,51,1,0,-12);ctx.fill();ctx.shadowBlur=0;ctx.fillStyle='#1d1731';ctx.beginPath();ctx.ellipse(0,32,24,29,0,0,Math.PI*2);ctx.fill();line(-14,27,-5,31,'#f2dfff',3);line(5,31,14,27,'#f2dfff',3);line(-18,64,0,91,'#c6a0e9',2);line(18,64,0,91,'#c6a0e9',2);ctx.restore();if(game.phase==='recover')text('F 반격 · Q 합친 빛',b.x+43,332,16,'#cbffc7','center');else{ctx.strokeStyle='#b89ce74d';ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(b.x+43,412,63,76,0,0,Math.PI*2);ctx.stroke();}}
- else{for(let i=0;i<45;i++){const a=i*2.399,r=game.ending*90+(i%6)*7;rect(b.x+43+Math.cos(a)*r,400+Math.sin(a)*r,4,4,i%2?'#c4a2fb':'#e6c8ff');}}
+ if(game.state!=='won'||bossHit.flash||bossHit.outline){let bob=game.phase==='recover'?0:Math.sin(game.time*3)*5;ctx.save();ctx.translate(b.x+43,b.y+bob);ctx.shadowColor='#ac6ce8';ctx.shadowBlur=game.phase==='recover'?25:12;ctx.fillStyle=bossHit.flash?'#fff8ee':game.phase==='recover'?'#ab79da':'#694391';ctx.beginPath();ctx.moveTo(0,-12);ctx.bezierCurveTo(-54,0,-40,56,-57,105);ctx.lineTo(-28,94);ctx.lineTo(-9,111);ctx.lineTo(10,96);ctx.lineTo(39,108);ctx.lineTo(58,100);ctx.bezierCurveTo(37,54,51,1,0,-12);ctx.fill();if(bossHit.outline){ctx.strokeStyle='#ffdda8';ctx.lineWidth=3;ctx.stroke();}ctx.shadowBlur=0;ctx.fillStyle='#1d1731';ctx.beginPath();ctx.ellipse(0,32,24,29,0,0,Math.PI*2);ctx.fill();line(-14,27,-5,31,'#f2dfff',3);line(5,31,14,27,'#f2dfff',3);line(-18,64,0,91,'#c6a0e9',2);line(18,64,0,91,'#c6a0e9',2);ctx.restore();if(game.phase==='recover')text('F 반격 · Q 합친 빛',b.x+43,332,16,'#cbffc7','center');else{ctx.strokeStyle='#b89ce74d';ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(b.x+43,412,63,76,0,0,Math.PI*2);ctx.stroke();}}
+ else{for(let i=0;i<(reduced?2:45);i++){const a=i*2.399,r=game.ending*90+(i%6)*7;rect(b.x+43+Math.cos(a)*r,400+Math.sin(a)*r,4,4,i%2?'#c4a2fb':'#e6c8ff');}}
  const pose=motion.sample({...p,facing:p.face,grounded:p.y>=CFG.floor-p.h-.01},game.time*1000,{attacking:p.swing>0,protected:p.inv>0,reduced:motionPreference.matches});
  ctx.save();ctx.fillStyle='#06080d77';ctx.beginPath();ctx.ellipse(p.x+15,474,24,5,0,0,Math.PI*2);ctx.fill();
- const [sx,sy,sw,sh]=xFrames.frames[pose.frame],dw=46*pose.scaleX,dh=48*pose.scaleY;ctx.translate(p.x+15,p.y+48);ctx.rotate(pose.angle);ctx.scale(p.face<0?-1:1,1);
- if(xAtlas.complete&&xAtlas.naturalWidth){if(pose.protected){ctx.shadowColor=pose.damage?'#ffafbb':'#fff0ba';ctx.shadowBlur=4;for(const [dx,dy]of [[-1,0],[1,0],[0,-1],[0,1]])ctx.drawImage(xAtlas,sx,sy,sw,sh,-dw/2+dx,-dh+dy,dw,dh);ctx.shadowBlur=0;}ctx.drawImage(xAtlas,sx,sy,sw,sh,-dw/2,-dh,dw,dh);}
+ const [sx,sy,sw,sh]=xFrames.frames[pose.frame],dw=46*pose.scaleX,dh=48*pose.scaleY;ctx.translate(p.x+15+playerHit.recoil,p.y+48);ctx.globalAlpha=playerHit.alpha;ctx.rotate(pose.angle);ctx.scale(p.face<0?-1:1,1);
+ if(xAtlas.complete&&xAtlas.naturalWidth){if(pose.protected){ctx.shadowColor=pose.damage?'#ffafbb':'#fff0ba';ctx.shadowBlur=4;for(const [dx,dy]of [[-1,0],[1,0],[0,-1],[0,1]])ctx.drawImage(coloredFrame(xFrames.frames[pose.frame],pose.frame,'#ffb5bd'),-dw/2+dx,-dh+dy,dw,dh);ctx.shadowBlur=0;}if(playerHit.flash)ctx.drawImage(coloredFrame(xFrames.frames[pose.frame],pose.frame,'#ff626c'),-dw/2,-dh,dw,dh);else ctx.drawImage(xAtlas,sx,sy,sw,sh,-dw/2,-dh,dw,dh);}
  ctx.restore();if(pose.damage)text(`−${pose.damage}`,p.x+15,p.y-8-pose.damageRise,16,'#ffc4c9','center');else text('X',p.x+15,p.y-12,13,'#e4e5f9','center');
  for(const shot of game.shots){ctx.save();ctx.shadowBlur=20;ctx.shadowColor='#ffe18b';rect(shot.x,shot.y,24,16,'#ffedac');text('2',shot.x+12,shot.y+13,14,'#443154','center');ctx.restore();}
  for(let i=0;i<2;i++){ctx.fillStyle=i<game.light?'#ffe18b':'#5e526d';ctx.beginPath();ctx.arc(p.x+7+i*16,p.y-25,5,0,Math.PI*2);ctx.fill();}
  if(p.swing>0){ctx.strokeStyle='#f3e9ff';ctx.lineWidth=5;ctx.beginPath();ctx.arc(p.x+15,p.y+25,75,p.face>0?-1.1:2.04,p.face>0?1.1:4.24);ctx.stroke();}
- rect(0,0,1000,86,'#0d0e18df');text('X / 탐험가',28,26,13,'#c6dfe5');for(let i=0;i<CFG.playerHP;i++)rect(28+i*23,38,17,11,i<p.hp?'#b4d9dc':'#32313e');text(`${p.hp} / ${CFG.playerHP}`,230,48,12,'#b6becb');text(game.enraged?'빛을 가둔 파수꾼 · 격앙':'빛을 가둔 파수꾼',972,26,13,'#d2b8ed','right');for(let i=0;i<CFG.bossHP;i++)rect(666+i*(306/CFG.bossHP),38,Math.max(2,306/CFG.bossHP-3),11,i<b.hp?'#bb90e7':'#32313e');text(`${b.hp} / ${CFG.bossHP}`,642,48,12,'#b6aec7','right');
+ paintWorld(ctx,game.feel,'boss',reduced);ctx.restore();
+ rect(0,0,1000,86,'#0d0e18df');text('X / 탐험가',28,26,13,'#c6dfe5');for(let i=0;i<CFG.playerHP;i++){
+   const breaking=i===p.hp&&game.lastHit&&game.time-game.lastHit.time<.25;
+   const rise=breaking&&!motionPreference.matches?(game.time-game.lastHit.time)*24:0;
+   text(i<p.hp?'♥':'♡',28+i*23,50-rise,20,breaking?'#ffc4c9':i<p.hp?'#f0b7c6':'#8a8094');
+ }const contact=game.feel.last('player');if(contact)paintEffect(ctx,'boss','lost',game.feel.now-contact.at,34+p.hp*23,46,1,reduced);
+ text(game.enraged?'빛을 가둔 파수꾼 · 격앙':'빛을 가둔 파수꾼',972,26,13,'#d2b8ed','right');for(let i=0;i<CFG.bossHP;i++)rect(666+i*(306/CFG.bossHP),38,Math.max(2,306/CFG.bossHP-3),11,i<b.hp?'#bb90e7':'#32313e');text(`${b.hp} / ${CFG.bossHP}`,642,48,12,'#b6aec7','right');
  text(game.light===2?'● + ● = 2  ·  Q 준비!':'○ + ○ = 2  ·  회피 / 반격으로 충전',500,30,13,game.light===2?'#ffe28a':'#c7bbd7','center');
  let label=phaseLabel();text(label,500,77,15,game.phase==='recover'?'#c3f4bd':'#f0d7b7','center');if(game.state==='playing'){rect(320,92,360,3,'#40354c');rect(320,92,360*Math.max(0,game.timer/game.duration),3,game.phase==='recover'?'#b7e7ae':'#cfabed');}if(game.noticeT>0)text(game.notice,500,525,16,'#fff0d4','center');else text('A / D  이동     SPACE  점프     F  스윙     Q  합친 빛',500,535,12,'#9e94ac','center');
 }
