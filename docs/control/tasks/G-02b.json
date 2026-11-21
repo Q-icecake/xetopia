@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "id": "G-02b",
+  "from": "G-02#5,12,13",
+  "title": "하트 규칙(5·12·13)과 통과 뒤 바로 복귀 (cp18-r1)",
+  "area": "game",
+  "owner": {
+    "role": "design",
+    "session": "미니게임 작업 인수인계",
+    "machine": "executor",
+    "sessionId": "local_719cad52-4d94-407e-8a14-de8374e4a4ae"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "baseline": {
+    "commit": "99139017070ab62bfb198d2440c0d43d185ee0d5",
+    "checkpoint": "cp17-r2",
+    "startHashes": {
+      "game/world/src/story-main.ts": "a9e00afcf5a09de7a01fd1d85b6f1e9c21a3e8b2f1623a83726263db84d04f92",
+      "game/world/index.html": "db10c89a2f4d95bd28df0562f9a6f40e52504d318b43f65e1f4fbfeb639b02cb",
+      "game/server.mjs": "618e603ec41765d363f5731e159ec795076292f1780db841c721471595c6f69e",
+      "game/world/src/film-player.ts": "548bd74e48b88e85704f30886e6c4f060a153499224a011eaa2211518dec3bcf",
+      "game/world/src/film.css": "16b17ef1f7231a4d91850eca8ac65bc523e31209d6da348cb5fac85cc676bcb8",
+      "game/checkpoints/cp17-r2/checkpoint.json": "49c6d465c3d21faba28bdab9fa14bbfd45f6fb9ee5e21aad81dd6afc7d3cbbc3"
+    }
+  },
+  "output": {
+    "checkpoint": "cp18-r1"
+  },
+  "spec": "docs/specs/G-02b_HEART_RULE.md",
+  "paths": {
+    "write": [
+      "game/world/src/hearts.ts",
+      "game/world/src/gyaru-model.ts",
+      "game/world/src/terrace-model.ts",
+      "game/world/src/horror-model.ts",
+      "game/world/src/campaign.ts",
+      "game/world/src/story-main.ts",
+      "game/world/src/bridge.ts",
+      "game/world/src/guidance.ts",
+      "game/world/index.html",
+      "game/world/src/story.css",
+      "game/world/src/style.css",
+      "game/world/src/guidance.css",
+      "game/minigames/choice.mjs",
+      "game/minigames/choice.css",
+      "game/minigames/quiz-theme.css",
+      "game/minigames/guide-host.mjs",
+      "game/minigames/guide-host.css",
+      "game/minigames/guide-contract.mjs",
+      "game/boss/model.mjs",
+      "game/boss/runtime.mjs",
+      "game/boss/renderer.mjs",
+      "game/boss/style.css",
+      "game/world/tests/gyaru-path.test.mjs",
+      "game/world/tests/island.test.mjs",
+      "game/world/tests/ice.test.mjs",
+      "game/world/tests/horror.test.mjs",
+      "game/world/tests/boss.test.mjs",
+      "game/world/tests/choice.test.mjs",
+      "game/world/tests/guide-bridge.test.mjs",
+      "game/world/tests/hearts-*.test.mjs",
+      "game/browser-tests/hearts-*.mjs",
+      "game/checkpoints/cp18-r1/**",
+      "game/checkpoints/index.json",
+      "game/dev/index.html",
+      "game/server.mjs",
+      "docs/evidence/cp18-r1/**",
+      "docs/CP18_VERIFICATION.md",
+      "docs/specs/G-02b_HEART_RULE.report.md"
+    ],
+    "read": [
+      "AGENTS.md",
+      "docs/roles/engineering.md",
+      "docs/specs/G-02b_HEART_RULE.md",
+      "docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md",
+      "docs/specs/T17_V00_GAME_LINK.md",
+      "docs/design/10_PLAYTEST_RUBRIC.md",
+      "game/**"
+    ],
+    "protect": [
+      "game/minigames/guides/**",
+      "game/minigames/data/**",
+      "game/data/**",
+      "game/logic/**",
+      "game/minigames/horror-questions.mjs",
+      "game/minigames/terrace-questions.mjs",
+      "game/world/src/film-player.ts",
+      "game/world/src/film.css",
+      "game/media/**",
+      "video/**",
+      "game-audio-staging/**",
+      "game/checkpoints/cp0*/**",
+      "game/checkpoints/cp1*/**",
+      "game/world/dist/**",
+      "story_handoff_cp15/**",
+      "docs/control/**",
+      "docs/roles/**",
+      "docs/design/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "game/media/film/**",
+      "game/checkpoints/cp17-r1/**",
+      "game/checkpoints/cp17-r2/**"
+    ],
+    "protectExceptions": [
+      "game/checkpoints/cp18-r1/**",
+      "game/checkpoints/index.json"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "max",
+    "tier": null,
+    "sandbox": "workspace-write"
+  },
+  "dispatch": {
+    "text": "작업 ID G-02b. docs/specs/G-02b_HEART_RULE.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+    "name": "G-02b-r1"
+  },
+  "runs": [
+    {
+      "name": "G-02b-r1",
+      "repo": "main",
+      "startedLocal": "2026-11-20T18:07:59.043Z",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20T18:48:18.565Z",
+      "evidence": ".codex-runs/G-02b-r1.md, docs/specs/G-02b_HEART_RULE.report.md, docs/CP18_VERIFICATION.md, docs/evidence/cp18-r1/compare/index.html"
+    }
+  ],
+  "blockers": [],
+  "approval": {
+    "required": true,
+    "kinds": [
+      "game-rule",
+      "game-code",
+      "checkpoint"
+    ],
+    "status": "verified",
+    "quote": "밤 동안 알아서 최대한 완성도를 높여줘. 그리고 정확한 디테일은 방안을 몇개 만들어서 그중에 비교하고, 그리고 테스트 할때 좋은 게임의 기준을 인터넷에서 찾고 비교하고 해서 3차 정도는 개선을 하고 넘어가는 식으로 해줘. 나의 의사결정이 엄청 필요한 것들만 남겨줘.",
+    "at": "2026-11-20T18:06:24.720Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "G-02b",
+      "repo": "main",
+      "baseline": {
+        "commit": "99139017070ab62bfb198d2440c0d43d185ee0d5",
+        "checkpoint": "cp17-r2",
+        "startHashes": {
+          "game/world/src/story-main.ts": "a9e00afcf5a09de7a01fd1d85b6f1e9c21a3e8b2f1623a83726263db84d04f92",
+          "game/world/index.html": "db10c89a2f4d95bd28df0562f9a6f40e52504d318b43f65e1f4fbfeb639b02cb",
+          "game/server.mjs": "618e603ec41765d363f5731e159ec795076292f1780db841c721471595c6f69e",
+          "game/world/src/film-player.ts": "548bd74e48b88e85704f30886e6c4f060a153499224a011eaa2211518dec3bcf",
+          "game/world/src/film.css": "16b17ef1f7231a4d91850eca8ac65bc523e31209d6da348cb5fac85cc676bcb8",
+          "game/checkpoints/cp17-r2/checkpoint.json": "49c6d465c3d21faba28bdab9fa14bbfd45f6fb9ee5e21aad81dd6afc7d3cbbc3"
+        }
+      },
+      "specPath": "docs/specs/G-02b_HEART_RULE.md",
+      "specSha256": "c272dbea8fa5a04220b07215a2cfb9fcd2af67cda5287a6ae62c9af607994181",
+      "dispatchText": "작업 ID G-02b. docs/specs/G-02b_HEART_RULE.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "e0c817cde49f158f11d35764213ab2095ac8d13a5690ac28ec79c6637715a532",
+      "write": [
+        "game/world/src/hearts.ts",
+        "game/world/src/gyaru-model.ts",
+        "game/world/src/terrace-model.ts",
+        "game/world/src/horror-model.ts",
+        "game/world/src/campaign.ts",
+        "game/world/src/story-main.ts",
+        "game/world/src/bridge.ts",
+        "game/world/src/guidance.ts",
+        "game/world/index.html",
+        "game/world/src/story.css",
+        "game/world/src/style.css",
+        "game/world/src/guidance.css",
+        "game/minigames/choice.mjs",
+        "game/minigames/choice.css",
+        "game/minigames/quiz-theme.css",
+        "game/minigames/guide-host.mjs",
+        "game/minigames/guide-host.css",
+        "game/minigames/guide-contract.mjs",
+        "game/boss/model.mjs",
+        "game/boss/runtime.mjs",
+        "game/boss/renderer.mjs",
+        "game/boss/style.css",
+        "game/world/tests/gyaru-path.test.mjs",
+        "game/world/tests/island.test.mjs",
+        "game/world/tests/ice.test.mjs",
+        "game/world/tests/horror.test.mjs",
+        "game/world/tests/boss.test.mjs",
+        "game/world/tests/choice.test.mjs",
+        "game/world/tests/guide-bridge.test.mjs",
+        "game/world/tests/hearts-*.test.mjs",
+        "game/browser-tests/hearts-*.mjs",
+        "game/checkpoints/cp18-r1/**",
+        "game/checkpoints/index.json",
+        "game/dev/index.html",
+        "game/server.mjs",
+        "docs/evidence/cp18-r1/**",
+        "docs/CP18_VERIFICATION.md",
+        "docs/specs/G-02b_HEART_RULE.report.md"
+      ],
+      "protect": [
+        "game/minigames/guides/**",
+        "game/minigames/data/**",
+        "game/data/**",
+        "game/logic/**",
+        "game/minigames/horror-questions.mjs",
+        "game/minigames/terrace-questions.mjs",
+        "game/world/src/film-player.ts",
+        "game/world/src/film.css",
+        "game/media/**",
+        "video/**",
+        "game-audio-staging/**",
+        "game/checkpoints/cp0*/**",
+        "game/checkpoints/cp1*/**",
+        "game/world/dist/**",
+        "story_handoff_cp15/**",
+        "docs/control/**",
+        "docs/roles/**",
+        "docs/design/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "game/media/film/**",
+        "game/checkpoints/cp17-r1/**",
+        "game/checkpoints/cp17-r2/**"
+      ],
+      "protectExceptions": [
+        "game/checkpoints/cp18-r1/**",
+        "game/checkpoints/index.json"
+      ],
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": [
+        "max-effort"
+      ]
+    },
+    "scopeSha256": "dd5c8a2434852c250ca4d01bc1debedfec8ab1e6752de662a2e85e43413c49ea",
+    "legacy": {
+      "quote": "사용자 결정 2026-11-14: 5·12·13을 하트 규칙 하나로 묶는다(수치는 명세에서 확인)",
+      "recordedIn": "docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md",
+      "note": "방향 결정. 수치는 D-04 autonomy(2026-11-21 야간 위임)에 따라 명세 3절 방안 비교로 정함. 실행 승인 기록은 Master가 autonomy 기준으로 채운다 강도 max는 사용자 야간 허용(Master 전달 원문 \"밤에 max강도 할게\"), 승인 scope costFlags에 max-effort를 기록할 것"
+    },
+    "note": "야간 자율 승인 + “밤에 max강도 할게.”"
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "next": "아침 보고: 사용자 확인 + T14 검사 기준 갱신 결정",
+  "sources": [
+    "docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md",
+    "docs/design/10_PLAYTEST_RUBRIC.md",
+    "docs/control/tasks/D-04.json autonomy",
+    "Master 요청 2026-11-21(G-02 후속 명세)"
+  ],
+  "unverified": [
+    "가이드 세 개의 실전 오답 신호의 실제 상태 전이(design은 상태 이름까지만 확인)",
+    "R10 초보 시나리오 시간은 봇 추정이며 사람 플레이 아님",
+    "R10(15~20분)·R12(완주 80%)는 봇 서툰 입력 추정이며 사람 플레이 아님"
+  ],
+  "design": {
+    "prefs": [
+      "M1",
+      "M2",
+      "M3",
+      "M6",
+      "M7",
+      "M8",
+      "P1",
+      "P2",
+      "W4"
+    ],
+    "keep": [
+      "V00 오프닝·영상 재생기·HUD 0.5초 차례 등장(I-01-r3 결과, cp17-r2) 그대로",
+      "확정 가이드 조각·페이지 바이트 불변, 가이드 예고·애니메이션 학습 흐름 그대로",
+      "실전 해답 독립 검증과 결과 계약(XETO-10M-2.0), 영상·건너뛰기를 결과로 쓰지 않음",
+      "퀴즈 정답 뒤 0.7초 설명 후 자동 닫힘",
+      "맵별 이야기·지형·적 배치·열쇠 위치·출구 조건",
+      "보스 HP 30·패턴·반격 구간·2패 도움",
+      "반복 실패에는 힌트·예고만, 하트·피해·정답 조건은 낮추지 않음(R5 사용자 결정)"
+    ]
+  },
+  "log": [
+    {
+      "at": "2026-11-21",
+      "to": "draft",
+      "by": "design",
+      "note": "Master 요청으로 생성(G-02 5·12·13 + 통과 뒤 복귀)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "명세 작성: 4하트·정답 +1·2번째 재시작부터 보너스, 재시작은 길과 열쇠만, 가이드 0.8초 자동 복귀. Master 실행 요청"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "design",
+      "note": "루브릭 개정 반영(15~20분, 3회 실패 뒤 힌트·난이도 유지, 이해됨 우선, R12·R13, 3차 뒤 남기고 다음). 보너스 하트·2번 오답 힌트 제거, 같은 곳 3회 실패 힌트·예고(3.7) 추가. exec effort high→max(Master 전달 사용자 허용)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "blocked",
+      "by": "Master",
+      "note": "직렬 순서 관리: ready끼리 쓰기 경로가 겹쳐 C06이 막으므로 차례가 올 때까지 blocked"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "기준 9913901 + cp17-r2, 시작 해시 6개(story-main·index.html·server·film-player·film.css·cp17-r2/checkpoint.json) 고정, 영상·cp17 보호 추가, dependency 블로커 해제"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "design",
+      "note": "명세에 \"관련 선호와 유지할 장점\" 절 추가(C13). design.keep과 같은 내용"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "Master",
+      "note": "cp.mjs 겹침 오탐 때문에 loader를 protect에서 뺌(명세 217행 금지는 유지). C03: I-01 선행을 야간 자율 승인 근거로 예외 처리, afterException에 기록"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "approved",
+      "by": "Master",
+      "note": "야간 자율 승인 범위로 기록"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "running",
+      "by": "Master",
+      "note": "DispatchDock 전달 G-02b-r1 (astra/max)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r1 검수 pass-notes. 남은 문제는 범위 밖이라 r2 없이 다음 작업"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "Master",
+      "note": "사용자: 결과 수락은 “직접 해 본 뒤에”"
+    }
+  ],
+  "rev": 9,
+  "updated": "2026-11-21",
+  "costFlags": [
+    "max-effort"
+  ],
+  "afterException": {
+    "removed": [
+      "I-01"
+    ],
+    "at": "2026-11-20T18:06:24.720Z",
+    "by": "Master",
+    "reason": "I-01은 r3 Master 검수 pass(reviewed)이고 사용자 최종 수락은 아침 보고 때 받는다. 사용자 야간 자율 승인 원문(D-04 autonomy.quote)이 Master 검수 뒤 다음 작업 진행을 허락했다. 기준은 cp17-r2 시작 해시 6개로 고정해 I-01 결과가 바뀌면 멈춘다",
+    "reviewInMorning": true
+  },
+  "review": {
+    "verdict": "pass-notes",
+    "at": "2026-11-20T18:48:18.565Z",
+    "by": "Master Claude",
+    "run": "G-02b-r1",
+    "artifact": {
+      "checkpoint": "game/checkpoints/cp18-r1"
+    },
+    "evidence": [
+      "exit 0, 39.3분",
+      "하트 4·오답 −1·정답 +1·하트 0 재시작(위치·열쇠·적만), 피해 이유 21.6ms 안 표시, 마지막 하트→이동 ≤2.37초, 통과 뒤 복귀 ≤1.10초",
+      "전체 캠페인·보스 2패 도움 확인, 콘솔 오류·외부 요청 0, 320px 문구 42개 한 줄",
+      "변경 파일이 쓰기 범위 안(README·HANDOFF는 I-01-r3 시각 변경)",
+      "Master 재실행 회귀: 130 중 128 통과, 실패 2는 T14 고정 검사(quiz-theme.test.mjs)"
+    ],
+    "notes": "남은 문제 1: quiz-theme.test.mjs의 T14 불변 검사 2건이 이번에 의도적으로 바뀐 choice.mjs·island/horror 테스트를 옛 기준으로 고정해 실패. 테스트를 고치거나 기준을 갱신하는 것은 사용자 결정(약화 금지 지시가 있었던 테스트). 남은 문제 2: 한 판 4~7분(목표 15~20분) — 콘텐츠 양 문제, 사용자 결정. ‘안전 지점으로’는 하트 유지(Codex 판단)."
+  }
+}

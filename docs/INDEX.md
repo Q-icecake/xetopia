@@ -20,6 +20,7 @@
 | 사용자 선호 | `docs/design/PREFERENCES.md` |
 | 반복 실패와 재발 방지 | `docs/control/LESSONS.md` |
 | 게임 실행·상태 계약·코드 위치 | `README.md`, `XETOPIA_HANDOFF.md`(CP16-r2), `docs/CP16_VERIFICATION.md` |
+| 플레이 평가 기준 | `docs/design/10_PLAYTEST_RUBRIC.md` (변경 명세의 평가·개선 라운드 기준) |
 | 게임 변경 결정 | `docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md`, 영상 연결 `docs/specs/T17_V00_GAME_LINK.md` |
 | 미니게임 가이드 | 가이드 저장소 `HANDOFF.txt`·`DECISIONS.txt`·`BACKLOG.json`, `docs/handoff/MINIGAME_SESSION_HANDOFF_2026-11-13.md` |
 | 영상 진행·결정 | `docs/design/00_START_HERE.md` §5(사용자 결정)·§7(교훈), `05_PRODUCTION_PLAN.md` |
@@ -28,6 +29,7 @@
 | 소리 | `docs/design/03_AUDIO_DESIGN.md`, `docs/handoff/audio-20261112/README.md`, `docs/specs/A11_GAME_AUDIO_STAGING.md` |
 | 게임 통합 설계 | `docs/design/04_GAME_INTEGRATION.md`(승인 전 설계) |
 | 이야기 보존 기준 | `story_handoff_cp15/` (CP15 승인본, 읽기 전용) |
+| 외부 효과 라이브러리 | `third_party/pixelfx-5294518/` (MIT, 고정 커밋, `PROVENANCE.json`) |
 | 스킬·도구 상태 | `docs/setup/SKILL_REGISTRY.md`, `INSTALL_MANIFEST.json`, `INSTALL_REPORT.md` |
 | 백업·복구 | `E:\XETOPIA_Backup\2026-11-20_initial\RESTORE.md`, 작업 `E-04` |
 

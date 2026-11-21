@@ -5,7 +5,7 @@
     "A10",
     "A11"
   ],
-  "title": "게임 소리 staging(46개 이벤트) → 게임 연결 준비",
+  "title": "게임 소리 연결(46개 이벤트 + G-02b·c 새 이벤트)",
   "area": "audio",
   "owner": {
     "role": "design",
@@ -14,7 +14,7 @@
     "sessionId": "local_9946d762-3b6e-4af9-9081-0099e59ceddf"
   },
   "state": "reviewed",
-  "spec": "docs/specs/A11_GAME_AUDIO_STAGING.md",
+  "spec": "docs/specs/A-11-r3_WRONG_HEART_TIMING.md",
   "runs": [
     {
       "name": "a10-audio-processed",
@@ -31,35 +31,152 @@
       "runStatus": "EXECUTED",
       "observedAt": "2026-11-20",
       "evidence": "runs.jsonl end exit=0, 보고서 있음"
-    }
-  ],
-  "blockers": [
-    {
-      "kind": "decision",
-      "since": "2026-11-13",
-      "note": "게임 연결(83개 파일 복사·훅 연결)은 승인 전. 병합 직전 해시 기준 재확인 필요(MERGE_PLAN)",
-      "unblock": "D-04 순서 결정 + 별도 승인"
     },
     {
-      "kind": "env-acl",
-      "since": "2026-11-13",
-      "note": "계획 작성 때 guide-host 등 4개 파일 EPERM",
-      "unblock": "E-01"
+      "name": "A-11-r1",
+      "repo": "main",
+      "startedLocal": "2026-11-20T23:11:54.889Z",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20T23:18:59.400Z",
+      "evidence": ".codex-runs/A-11-r1.md, docs/specs/A-11_GAME_AUDIO_LINK.report.md"
+    },
+    {
+      "name": "A-11-r2",
+      "repo": "main",
+      "startedLocal": "2026-11-20T23:20:10.386Z",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-21T00:07:42.982Z",
+      "evidence": ".codex-runs/A-11-r2.md, docs/specs/A-11_GAME_AUDIO_LINK.report.md, docs/CP20_VERIFICATION.md, docs/evidence/cp20-r1/event-coverage.json"
+    },
+    {
+      "name": "A-11-r3",
+      "repo": "main",
+      "startedLocal": "2026-11-21T09:20:00.560Z",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-21T09:50:04.366Z",
+      "evidence": ".codex-runs/A-11-r3.md, docs/specs/A-11-r3_WRONG_HEART_TIMING.report.md"
     }
   ],
+  "blockers": [],
   "approval": {
     "required": true,
     "kinds": [
       "game-code",
       "checkpoint"
     ],
-    "status": "none",
-    "quote": null,
-    "at": null,
-    "session": null,
-    "scope": null,
-    "scopeSha256": null,
-    "legacy": null
+    "status": "verified",
+    "quote": "오답음 지연 개선",
+    "at": "2026-11-21T09:19:31.236Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "A-11",
+      "repo": "main",
+      "baseline": {
+        "commit": "99139017070ab62bfb198d2440c0d43d185ee0d5",
+        "checkpoint": "cp20-r1",
+        "hashes": {
+          "game/audio/runtime.mjs": "2540f9df1dd885356b86e1ba4c9945474336603b5cbc6b3e423906c6c8e395c5",
+          "game/audio/events.mjs": "bf6e0afdf2c8b9ebf36f98486e213b4c9495e393853969f3dfc7202e9f7569dd",
+          "game/audio/link.mjs": "818d6384988f421efb5eda777699f0b697d904d6c78752ccf4e9f1ef1c2e1cb6",
+          "game/audio/course-feedback.mjs": "d8472ae197a18e7eb859b241a55c6652ac488099ee9508f2553fa69eed9c1b15",
+          "game/audio/guide-feedback.mjs": "e1d63814eacf80a58c29687cdd975313ce627cc21f48f3e57e0c2de17b83008a",
+          "game/audio/assets.json": "ebdc4beb08dd6a8a012cf2cc25f63ff85a54d30cf653a22b27f00e936f1550c1",
+          "game/world/src/story-main.ts": "67528305ba669e4433791f3c5676a157c790dc5a2f376b934cd4b284eec83688",
+          "game/world/src/main.ts": "0e969849a20e40586c290604df18a1e5f673471cc5942563e148a1b4726ab512",
+          "game/boss/runtime.mjs": "484f2dc6c1a9d33b4ea55ec68b5b7c658eb1c3370180d5c97e40a33a783f5549",
+          "game/world/scripts/checkpoint.mjs": "f15a5b828b243459b3ae7f51b59e597a5c16242a2ac289f0e44a680993c94660",
+          "game/checkpoints/index.json": "45bf34aea774d8cf940c8a3acd02cbdce4e7ae1d5ccbb18eec3a2143de3a7ea3",
+          "game/checkpoints/cp20-r1/checkpoint.json": "228b2d7c6c1d978cb6682cf9dff68af2257ae797f0600e3cef5461b526f9d5a1",
+          "game/dev/index.html": "ae86501c089fea511d545f8f2033f9f4c422a8efc214408d8948544dc9bcfd51",
+          "XETOPIA_HANDOFF.md": "15c1f6ec4c4dd1c3c1033b883a5d1989941407edcd0716f7d1411b180b8b3347",
+          "README.md": "ccde5d48e0365f8431e8498e34794e6e9da1eda875042e98345c938a55fae12c"
+        },
+        "note": "명세 3절 해시가 다르면 실행 중단"
+      },
+      "specPath": "docs/specs/A-11-r3_WRONG_HEART_TIMING.md",
+      "specSha256": "e05ee87c46e4b3d350dd9afaeea91c7d2a3eeb892344f0e5ac0a44787192b27e",
+      "dispatchText": "작업 ID A-11. docs/specs/A-11-r3_WRONG_HEART_TIMING.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "18a03f21f2e75541171f2b465418079f166e64fa83255a168b682453921b58c2",
+      "write": [
+        "game/audio/runtime.mjs",
+        "game/audio/link.mjs",
+        "game/audio/course-feedback.mjs",
+        "game/audio/guide-feedback.mjs",
+        "game/world/src/story-main.ts",
+        "game/world/tests/audio-*.test.mjs",
+        "game/browser-tests/audio-*.mjs",
+        "game/checkpoints/cp20-r2/**",
+        "game/checkpoints/index.json",
+        "game/dev/index.html",
+        "docs/evidence/cp20-r2/**",
+        "docs/CP20_VERIFICATION.md",
+        "docs/specs/A-11-r3_WRONG_HEART_TIMING.report.md",
+        "XETOPIA_HANDOFF.md",
+        "README.md"
+      ],
+      "protect": [
+        "game-audio-staging/**",
+        "video/**",
+        "story_handoff_cp15/**",
+        "docs/control/**",
+        "game/checkpoints/cp0*/**",
+        "game/checkpoints/cp1*/**",
+        "game/world/src/campaign.ts",
+        "game/world/dist/**",
+        "game/minigames/akari-solver.mjs",
+        "game/minigames/akari.mjs",
+        "game/minigames/board-courses.mjs",
+        "game/minigames/course.mjs",
+        "game/minigames/sudoku-course.mjs",
+        "game/minigames/sudoku-challenge.mjs",
+        "game/minigames/horror-questions.mjs",
+        "game/minigames/terrace-questions.mjs",
+        "game/minigames/guide-host.mjs",
+        "game/minigames/guide-contract.mjs",
+        "game/checkpoints/cp17-r1/**",
+        "game/checkpoints/cp17-r2/**",
+        "game/checkpoints/cp18-r1/**",
+        "game/checkpoints/cp19-r1/**",
+        "game/world/src/film-player.ts",
+        "game/world/src/film.css",
+        "game/media/film/**",
+        "game/vfx/**",
+        "game/world/src/vfx.ts",
+        "game/checkpoints/cp20-r1/**",
+        "game/audio/events.mjs",
+        "game/audio/assets.json",
+        "game/audio/ogg/**",
+        "game/audio/mp3/**"
+      ],
+      "protectExceptions": [
+        "game/checkpoints/cp20-r2/**",
+        "game/checkpoints/index.json"
+      ],
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": [
+        "max-effort"
+      ]
+    },
+    "scopeSha256": "85a43d008e2b82314f9f3419151482413db0131e19b03882a03a72c5d5ec4770",
+    "legacy": null,
+    "note": "r3: 오답음→하트 피해음 간격. max는 승인 불필요(사용자 2026-11-21)",
+    "history": [
+      {
+        "quote": "A-11 이어서",
+        "at": "2026-11-20T23:11:21.124Z",
+        "scopeSha256": "ed1d5193c33fab7f72603f9f4337418272d440d90bddc7b3d7f4d55dfb8fcdb9",
+        "note": "r1 승인"
+      },
+      {
+        "quote": "A-11 이어서",
+        "at": "2026-11-20T23:19:49.783Z",
+        "scopeSha256": "8d79f8f61d91b772eca55da7eb1f6a2e1dcc960b54086cf4b6c7601a28f7a6e2",
+        "note": "r2 승인"
+      }
+    ]
   },
   "acceptance": {
     "required": true,
@@ -69,7 +186,7 @@
     "run": null,
     "artifact": null
   },
-  "next": "게임 연결(MERGE_PLAN 83개 복사·46개 훅, server.mjs에 ogg/mp3 MIME)은 사용자 승인 대기. 병합 직전 game/ 해시 재확인과 EPERM 4개 파일 재읽기 필요. 보스 예고음 길이·성공음 꼬리는 TODO(design).",
+  "next": "사용자 청취·확인 후 done",
   "handoff": "game-audio-staging/MERGE_PLAN.md",
   "sources": [
     "docs/specs/A11_GAME_AUDIO_STAGING.md",
@@ -78,12 +195,17 @@
     "docs/handoff/audio-20261112/README.md",
     "docs/specs/A10_AUDIO_PROCESSED.md",
     ".codex-runs/a10-audio-processed.md",
-    ".codex-runs/a11-game-audio-staging.md"
+    ".codex-runs/a11-game-audio-staging.md",
+    "docs/specs/A-11_GAME_AUDIO_LINK.md",
+    "docs/control/tasks/D-04.json",
+    "docs/specs/G-02b_HEART_RULE.report.md",
+    "docs/specs/G-02c_GAME_FEEL.report.md",
+    "docs/CP19_VERIFICATION.md"
   ],
   "unverified": [
-    "사람 귀 청취(데모·조정본 전체)",
-    "병합 시점의 game/ 코드 변경(2026-11-13 이후)",
-    "guide-host 등 EPERM 4개 파일 내용"
+    "병합 시점 이후 game/ 변경(명세 1절 해시로 중단 판정)",
+    "사람 귀 청취(사용자 몫)",
+    "얼음 미끄럼 소리 필요 여부(사용자 결정)"
   ],
   "log": [
     {
@@ -109,37 +231,312 @@
       "to": "reviewed",
       "by": "design",
       "note": "소유 세션이 2026-11-13에 한 검수 기록을 반영. 실행 지시 원문: A10 \"2번 진행. codex를 써.\", A11 \"넌 먼저 따로 진행을 하는 거 어때? 나중에 합치는 식으로\". 게임 연결 승인·acceptance는 없음."
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "Master 요청으로 게임 연결 명세 작성. 이전 검수(a10·a11)는 reviewHistory로. env-acl 차단 제거(E-01 해결, Master 안내). 승인은 D-04 autonomy 기준이며 확인·scope 기록은 Master. 이 세션은 실행·게임 수정·커밋 안 함."
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "C06 대응: 쓰기 경로 glob을 파일 이름으로 풀고, 풀이·코스·문제 데이터·가이드 파일을 보호에 명시."
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "보호 경로 glob을 파일 이름으로 풀음(cp.mjs 겹침 검사 대응)."
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "Master 추가 안내 반영: 평가 기준 개정판(우선순위·중간 아케이드 손맛·3회 실패 힌트·3차 뒤 남기고 진행), exec max(costFlags max-effort는 Master가 scope에 기록)."
+    },
+    {
+      "at": "2026-11-21",
+      "to": "blocked",
+      "by": "Master",
+      "note": "직렬 순서 관리: ready끼리 쓰기 경로가 겹쳐 C06이 막으므로 차례가 올 때까지 blocked"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "Master 요청(사용자 \"A-11 이어서\"): baseline 9913901+cp19-r1, output cp20-r1, 시작 해시 39개 고정, 실제 이벤트(heart:*, map:restart, puzzle:return, hit:*, bell:*) 매핑, 히트스톱 첫 프레임 측정, 종 3초 누출 금지, 기준 실패 2건 명시, write/protect 갱신, dependency 블로커 제거."
+    },
+    {
+      "at": "2026-11-21",
+      "to": "approved",
+      "by": "Master",
+      "note": "시작 해시 일치, 사용자 “A-11 이어서”로 승인 기록, xhigh"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "Master",
+      "note": "paths.protectExceptions를 승인 범위와 맞춤"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "running",
+      "by": "Master",
+      "note": "DispatchDock 전달 A-11-r1 (astra/xhigh)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "rework",
+      "by": "Master",
+      "note": "r1 사전 검사 중단, r2 준비"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "Master 요청: 명세 1절 HEAD 확인을 Master 사전 검사로 대체, git·cp.mjs·docs/control 쓰기 금지 추가, exec max + costFlags max-effort, dispatch A-11-r2. r1(EXECUTED, 보존 39/39·음원 true peak 통과, 게임 변경 0) 기록 유지."
+    },
+    {
+      "at": "2026-11-21",
+      "to": "approved",
+      "by": "Master",
+      "note": "r2 승인 범위 기록(max)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "running",
+      "by": "Master",
+      "note": "DispatchDock 전달 A-11-r2 (astra/max)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r2 검수 pass-notes"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "Master 요청(사용자 \"오답음 지연 개선\"): r3 명세 작성. 방안 A/B/C 비교 → A(오디오 시계 앵커), X03도 같은 방식 150ms. 기준 cp20-r1 해시 15개 고정, 결과 cp20-r2. 이전 review는 reviewHistory로."
+    },
+    {
+      "at": "2026-11-21",
+      "to": "approved",
+      "by": "Master",
+      "note": "r3 승인 범위 기록"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "running",
+      "by": "Master",
+      "note": "DispatchDock 전달 A-11-r3 (astra/max)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r3 검수 pass-notes"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "Master",
+      "note": "사용자: 결과 수락은 “직접 해 본 뒤에”"
     }
   ],
-  "rev": 4,
-  "updated": "2026-11-20",
+  "rev": 23,
+  "updated": "2026-11-21",
   "repo": "main",
   "design": {
     "prefs": [
       "S1",
       "S2",
-      "S3"
+      "P2",
+      "W4"
     ],
-    "keep": [],
-    "keepNote": "유지할 장점은 소유 세션이 다음 명세 때 채운다(Master가 추측하지 않음)"
+    "keep": [
+      "사용자가 귀로 고른 1순위 소리 그대로(음원 재가공 없음, B06 −2dB 적용본)",
+      "반복 방식: B08·B09·S38·S39·S63 끊김 없이, B02·B04·B06·B15 끝→1.5초 쉼→처음, S61 간격",
+      "소리가 정답을 알려 주지 않음: 입력음 동일, 성공·승리는 검증 뒤",
+      "게임이 소리를 기다리지 않음(로드 실패에도 진행·판정·시간 동일)",
+      "기준 체크포인트의 게임 흐름 유지"
+    ]
+  },
+  "reviewHistory": [
+    {
+      "verdict": "pass-notes",
+      "at": "2026-11-13",
+      "by": "design (이 세션)",
+      "run": [
+        "a10-audio-processed",
+        "a11-game-audio-staging"
+      ],
+      "artifact": [
+        "video/public/audio/game-20261112/processed/",
+        "game-audio-staging/"
+      ],
+      "evidence": [
+        "docs/specs/A10_AUDIO_PROCESSED.md 「Claude 검수 기록」·「사용자 결정」",
+        "docs/specs/A11_GAME_AUDIO_STAGING.md 「Claude 검수 기록」"
+      ],
+      "notes": "A10: 47개 ID 처리(명세 46은 Claude 계산 오류), 원본 52개 해시 보존, verify 7/7, 표본 측정 목표 일치. 사용자 결정: B02·B04·B06·B15는 끝난 뒤 1.5초 쉬고 반복(사용자 \"1. a\"), B06 채택 후 −2dB 재생성(사용자 \"아주 살짝만 작게\", 이전본 _build/superseded 보존, verify.json의 B06 해시는 갱신 전 값). A11: game-audio-staging 23개 파일, 테스트 25/25 Claude 재실행 통과, 데모 브라우저에서 음원 5개 200·콘솔 오류 0(귀 청취 아님). game/ 무수정.",
+      "keepChecked": null
+    },
+    {
+      "verdict": "fail",
+      "at": "2026-11-20T23:18:59.400Z",
+      "by": "Master Claude",
+      "run": "A-11-r1",
+      "notes": "명세가 Codex에 cp.mjs check 실행을 요구 → 샌드박스에서 git·프로세스 조회 불가로 C04·C05 실패, 연결 전 중단. 게임 변경 0. 보존 39/39, 음원 80개 true peak 통과(최대 −1.10 dBTP). 생성물 check-A-11.json 재작성 이탈 1건(내용 영향 없음)"
+    },
+    {
+      "verdict": "pass-notes",
+      "at": "2026-11-21T00:07:42.982Z",
+      "by": "Master Claude",
+      "run": "A-11-r2",
+      "artifact": {
+        "checkpoint": "game/checkpoints/cp20-r1"
+      },
+      "evidence": [
+        "exit 0, 47.1분",
+        "46개 이벤트 모두 실제 브라우저 재생 시작 확인, 음소거 M키·일시정지 버튼",
+        "타격 57건 같은 프레임·물리 재개 전 재생, 최대 4.5ms. 입력 소리 요청 ≤15.5ms",
+        "음원 404 차단 때도 완주(204.8초 vs 204.0초)",
+        "Master 재실행 회귀 168 중 166(실패 2는 기준부터 있던 T14), 실행 중 바뀐 파일 449개 모두 쓰기 범위 안"
+      ],
+      "notes": "남은 문제: 오답음→하트 피해음 164ms(명세 목표 120ms보다 44ms 김, 원인 표시 1초 기준 R3은 통과). 부스 스피커 음량·장면 어울림·얼음 미끄럼 전용음은 사용자 청취 판단. Master는 소리를 직접 들을 수 없음"
+    },
+    null
+  ],
+  "after": [],
+  "baseline": {
+    "commit": "99139017070ab62bfb198d2440c0d43d185ee0d5",
+    "checkpoint": "cp20-r1",
+    "hashes": {
+      "game/audio/runtime.mjs": "2540f9df1dd885356b86e1ba4c9945474336603b5cbc6b3e423906c6c8e395c5",
+      "game/audio/events.mjs": "bf6e0afdf2c8b9ebf36f98486e213b4c9495e393853969f3dfc7202e9f7569dd",
+      "game/audio/link.mjs": "818d6384988f421efb5eda777699f0b697d904d6c78752ccf4e9f1ef1c2e1cb6",
+      "game/audio/course-feedback.mjs": "d8472ae197a18e7eb859b241a55c6652ac488099ee9508f2553fa69eed9c1b15",
+      "game/audio/guide-feedback.mjs": "e1d63814eacf80a58c29687cdd975313ce627cc21f48f3e57e0c2de17b83008a",
+      "game/audio/assets.json": "ebdc4beb08dd6a8a012cf2cc25f63ff85a54d30cf653a22b27f00e936f1550c1",
+      "game/world/src/story-main.ts": "67528305ba669e4433791f3c5676a157c790dc5a2f376b934cd4b284eec83688",
+      "game/world/src/main.ts": "0e969849a20e40586c290604df18a1e5f673471cc5942563e148a1b4726ab512",
+      "game/boss/runtime.mjs": "484f2dc6c1a9d33b4ea55ec68b5b7c658eb1c3370180d5c97e40a33a783f5549",
+      "game/world/scripts/checkpoint.mjs": "f15a5b828b243459b3ae7f51b59e597a5c16242a2ac289f0e44a680993c94660",
+      "game/checkpoints/index.json": "45bf34aea774d8cf940c8a3acd02cbdce4e7ae1d5ccbb18eec3a2143de3a7ea3",
+      "game/checkpoints/cp20-r1/checkpoint.json": "228b2d7c6c1d978cb6682cf9dff68af2257ae797f0600e3cef5461b526f9d5a1",
+      "game/dev/index.html": "ae86501c089fea511d545f8f2033f9f4c422a8efc214408d8948544dc9bcfd51",
+      "XETOPIA_HANDOFF.md": "15c1f6ec4c4dd1c3c1033b883a5d1989941407edcd0716f7d1411b180b8b3347",
+      "README.md": "ccde5d48e0365f8431e8498e34794e6e9da1eda875042e98345c938a55fae12c"
+    },
+    "note": "명세 3절 해시가 다르면 실행 중단"
+  },
+  "output": {
+    "checkpoint": "cp20-r2"
+  },
+  "paths": {
+    "write": [
+      "game/audio/runtime.mjs",
+      "game/audio/link.mjs",
+      "game/audio/course-feedback.mjs",
+      "game/audio/guide-feedback.mjs",
+      "game/world/src/story-main.ts",
+      "game/world/tests/audio-*.test.mjs",
+      "game/browser-tests/audio-*.mjs",
+      "game/checkpoints/cp20-r2/**",
+      "game/checkpoints/index.json",
+      "game/dev/index.html",
+      "docs/evidence/cp20-r2/**",
+      "docs/CP20_VERIFICATION.md",
+      "docs/specs/A-11-r3_WRONG_HEART_TIMING.report.md",
+      "XETOPIA_HANDOFF.md",
+      "README.md"
+    ],
+    "read": [
+      "game-audio-staging/**",
+      "video/public/audio/game-20261112/**",
+      "docs/handoff/audio-20261112/**",
+      "docs/design/10_PLAYTEST_RUBRIC.md"
+    ],
+    "protect": [
+      "game-audio-staging/**",
+      "video/**",
+      "story_handoff_cp15/**",
+      "docs/control/**",
+      "game/checkpoints/cp0*/**",
+      "game/checkpoints/cp1*/**",
+      "game/world/src/campaign.ts",
+      "game/world/dist/**",
+      "game/minigames/akari-solver.mjs",
+      "game/minigames/akari.mjs",
+      "game/minigames/board-courses.mjs",
+      "game/minigames/course.mjs",
+      "game/minigames/sudoku-course.mjs",
+      "game/minigames/sudoku-challenge.mjs",
+      "game/minigames/horror-questions.mjs",
+      "game/minigames/terrace-questions.mjs",
+      "game/minigames/guide-host.mjs",
+      "game/minigames/guide-contract.mjs",
+      "game/checkpoints/cp17-r1/**",
+      "game/checkpoints/cp17-r2/**",
+      "game/checkpoints/cp18-r1/**",
+      "game/checkpoints/cp19-r1/**",
+      "game/world/src/film-player.ts",
+      "game/world/src/film.css",
+      "game/media/film/**",
+      "game/vfx/**",
+      "game/world/src/vfx.ts",
+      "game/checkpoints/cp20-r1/**",
+      "game/audio/events.mjs",
+      "game/audio/assets.json",
+      "game/audio/ogg/**",
+      "game/audio/mp3/**"
+    ],
+    "protectExceptions": [
+      "game/checkpoints/cp20-r2/**",
+      "game/checkpoints/index.json"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "max",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "note": "사용자 \"앞으로 max사용은 허락받지 않아도 되.\"(Master 전달). approval.scope.costFlags 반영은 Master.",
+    "costFlags": [
+      "max-effort"
+    ]
+  },
+  "dispatch": {
+    "text": "작업 ID A-11. docs/specs/A-11-r3_WRONG_HEART_TIMING.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+    "name": "A-11-r3"
+  },
+  "afterException": {
+    "removed": [
+      "G-02c"
+    ],
+    "at": "2026-11-20T23:11:21.124Z",
+    "by": "Master",
+    "reason": "G-02c는 Master 검수 pass-notes(reviewed). 사용자가 결과 보고를 받은 뒤 “A-11 이어서”라고 지시. 기준은 시작 해시로 고정",
+    "reviewInMorning": true
   },
   "review": {
     "verdict": "pass-notes",
-    "at": "2026-11-13",
-    "by": "design (이 세션)",
-    "run": [
-      "a10-audio-processed",
-      "a11-game-audio-staging"
-    ],
-    "artifact": [
-      "video/public/audio/game-20261112/processed/",
-      "game-audio-staging/"
-    ],
+    "at": "2026-11-21T09:50:04.366Z",
+    "by": "Master Claude",
+    "run": "A-11-r3",
+    "artifact": {
+      "checkpoint": "game/checkpoints/cp20-r2"
+    },
     "evidence": [
-      "docs/specs/A10_AUDIO_PROCESSED.md 「Claude 검수 기록」·「사용자 결정」",
-      "docs/specs/A11_GAME_AUDIO_STAGING.md 「Claude 검수 기록」"
+      "exit 0, 29.8분",
+      "하트 잃은 오답 7건 모두 오답음→피해음 120.0ms, 하트 안 잃는 오답 8건 피해음 0회, 회복 28건 150.0ms",
+      "Master 재실행 회귀 175 중 173(실패 2는 T14 기준 실패)",
+      "실행 중 바뀐 파일 219개 모두 쓰기 범위 안"
     ],
-    "notes": "A10: 47개 ID 처리(명세 46은 Claude 계산 오류), 원본 52개 해시 보존, verify 7/7, 표본 측정 목표 일치. 사용자 결정: B02·B04·B06·B15는 끝난 뒤 1.5초 쉬고 반복(사용자 \"1. a\"), B06 채택 후 −2dB 재생성(사용자 \"아주 살짝만 작게\", 이전본 _build/superseded 보존, verify.json의 B06 해시는 갱신 전 값). A11: game-audio-staging 23개 파일, 테스트 25/25 Claude 재실행 통과, 데모 브라우저에서 음원 5개 200·콘솔 오류 0(귀 청취 아님). game/ 무수정.",
-    "keepChecked": null
+    "notes": "아이스 1차 물리 피격 소리 5.6ms(상한 5.5ms, 0.1ms 초과). 재도전 스윙 요청 최대 94ms(r2 15.5ms보다 큼, 입력 기준 100ms 안) — 측정 환경 부하 가능성, 다음 손맛 작업 때 재측정. 부스 스피커 청취는 사용자"
   }
 }

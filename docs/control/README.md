@@ -39,7 +39,7 @@
 - `scope`: taskId, repo, baseline{commit, checkpoint}, specPath·specSha256, dispatchText·dispatchTextSha256, write·protect·protectExceptions, model·effort·tier·sandbox, costFlags. 실행 직전 하나라도 다르면 FAIL이고 다시 승인받는다. `scopeSha256`은 키 정렬 JSON의 SHA-256.
 - 명세 해시는 `<!-- cp:approval-end -->` 앞부분만 계산한다(UTF-8, BOM 제거, CRLF→LF). 실행·검수 기록은 그 뒤에 덧붙인다. 표시 줄이 없으면 파일 전체.
 - 경고 무시로 넘길 수 없는 FAIL: 비밀값 발견, 보호 경로 침범(승인된 예외 제외), 확인되지 않은 실행, 승인 범위 불일치, 깨진 작업 파일·순환 의존.
-- 옛 명세의 과거 승인은 `legacy`로 옮기고 `reconfirm-needed`로 둔다. 삭제·권한 변경·설치·커밋·외부 전송·유료 작업·`max`는 각각 별도 승인이며, 이전 승인을 넓히지 않는다.
+- 옛 명세의 과거 승인은 `legacy`로 옮기고 `reconfirm-needed`로 둔다. 삭제·권한 변경·설치·커밋·외부 전송·유료 작업·`ultra`·Fast는 각각 별도 승인이며, 이전 승인을 넓히지 않는다.
 
 ## 6. 검수와 최종 승인
 
@@ -78,7 +78,8 @@ git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의
 | 일반 구현·테스트 | `gpt-6.2-sol` / `high` (실행 확인) |
 | 게임 핵심 개발 | `gpt-6.2-astra` / `high` (미실행: 첫 사용 때 확인) |
 | 미니게임 UX·영상·복잡한 구현, 종합 진단·아키텍처·통합 | `gpt-6.2-astra` / `xhigh` (실행 확인) |
-| `max`·`ultra`·Fast | 작업별 승인, `costFlags`에 기록. Ultrafast는 목록에 없음 |
+| `max` | 승인 없이 사용(사용자 2026-11-21). 어려운 작업에 쓰고 `costFlags`에 `max-effort` 기록 |
+| `ultra`·Fast | 작업별 승인, `costFlags`에 기록. Ultrafast는 목록에 없음 |
 | 대체 | `gpt-6.1-sol`, `gpt-6-astra` (CLI 0.170.0에서는 미실행) |
 | Claude 총괄·검수 / 핵심 판단 | Opus 5.5 `high` / `xhigh`(앱에서 사용자가 선택) |
 

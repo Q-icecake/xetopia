@@ -1,0 +1,461 @@
+{
+  "schema": 1,
+  "id": "G-02c",
+  "from": "G-02#6,8,10",
+  "title": "손맛: 타격감(10)·얼음 감속(6)·공포 3초 장치(8)·VFX(pixelfx) (cp19-r1)",
+  "area": "game",
+  "owner": {
+    "role": "design",
+    "session": "미니게임 작업 인수인계",
+    "machine": "executor",
+    "sessionId": "local_719cad52-4d94-407e-8a14-de8374e4a4ae"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "baseline": {
+    "commit": "99139017070ab62bfb198d2440c0d43d185ee0d5",
+    "checkpoint": "cp18-r1",
+    "startHashes": {
+      "game/world/src/hearts.ts": "44e40a451c2ffc30cc3723223ec0edd1ec3c9ddcb3060e41b1d4c819ed9ba404",
+      "game/world/src/story-main.ts": "76bf732fe608017340d76307de7b36b830a7c7a6fa0af94f4b3fb4618555782b",
+      "game/world/src/campaign.ts": "e484796e743c3ea3a14f3673e58f54c81ddf1f2de3f4f35cba68519947788a89",
+      "game/world/src/bridge.ts": "fb10227428370693c9249376a29caf2c5544f0e0b90ee0bc93d7b7427864bedd",
+      "game/world/src/guidance.ts": "01407d51cf8822e3bdc9143e768b66ca672a8af03df7fe5feb794288f5fb08a8",
+      "game/world/src/gyaru-model.ts": "ecffa294512c13978155d72a6d522e634eea9390df35053cefb5e52d2379117d",
+      "game/world/src/terrace-model.ts": "8ef215afb6bd8705e9a286f5f75db913b4a56a4fcfdca4d3572293415bb35cb1",
+      "game/world/src/horror-model.ts": "877b7d9d637051e028c72588ddc38dd56fd7d6851497b455d9f9067a25d612f7",
+      "game/world/src/art.ts": "1467f137c974d67f0a892aab8d0048533eebabe13dde50358bba64465eef5de7",
+      "game/world/src/gyaru-scene.ts": "18d809d75ea3cfbb3c791efd091d597a93d86fa23e934a443c2786e7017f4ddb",
+      "game/world/src/island-scene.ts": "6e6a4bdd3e2e4e92fc3b663e2254de6c32ebafd4880133c236a9eee6a7e759e0",
+      "game/world/src/ice-scene.ts": "099eea2bad0845b1d0ab2fdda32297a9d9e813f9cc7f2e20412a0a079be78fbd",
+      "game/world/src/horror-scene.ts": "ffdeb73dec7cfed35fe734e1870640049a469c0d94397f154926f80b2aceea75",
+      "game/world/src/story.css": "1ff5878f239eccfd951d362b53752071f061cd0dbf8a2a253a63c8a6368ccd24",
+      "game/world/src/style.css": "81e268b7161bbf33adce7c298aca7bdf60aa1d564709e4e9401a6f291d709117",
+      "game/world/index.html": "2ecc6342b21e74056fcb4ad134fdeae6998775bcdee6e3c50dcdab15fb5a5f65",
+      "game/server.mjs": "51657f27fc19fab9a57726c39d698a8f952560dfbfcab5108a83bfb92f78e100",
+      "game/world/src/film-player.ts": "548bd74e48b88e85704f30886e6c4f060a153499224a011eaa2211518dec3bcf",
+      "game/world/src/film.css": "16b17ef1f7231a4d91850eca8ac65bc523e31209d6da348cb5fac85cc676bcb8",
+      "game/boss/model.mjs": "905e7e08ce5ea7c443abfbcbbf862fa729df8d7000187de84cb27bab9a3db9f0",
+      "game/boss/runtime.mjs": "d408c4aa981a632f80e27a5419f6eba2566b96d5cb36156025db2653f97a7369",
+      "game/boss/renderer.mjs": "09616ccee8a03506dc22c55fc22379e4109139ada5dc0345c95bd6057cc695db",
+      "game/boss/style.css": "87eb789b0bdd52e701bb7c43bbc9c4c79f1e3b35542911d86b1a11da19ee8b7c",
+      "game/minigames/choice.mjs": "7723749f9137be5063fd7fe74dadddbe9afd64aae76370d5a113db2968bd8139",
+      "game/minigames/guide-host.mjs": "30b3ba9db56ea896cf63a3d4eedb3cb695b530340d97cc3ab3932a7fb56e0db0",
+      "game/minigames/guide-host.css": "48145afcc3b36a8c0267d6235e261c4c9ac9d846ee40b3e5f332c060f068c6e4",
+      "game/minigames/guide-contract.mjs": "34333c226489d35d529aa391b580496e11769298dc272f72ef2fc5e35fee3acb",
+      "game/world/tests/gyaru-path.test.mjs": "7893797011d7c09e0522582440933d9ecad08cae1aabfbf77688b0a13623843e",
+      "game/world/tests/island.test.mjs": "27ac40574084bd3ba94223516e0a2e47b74b0e178ce06a75b61ca78c7ab9c2d6",
+      "game/world/tests/ice.test.mjs": "589f5b7e2f57ee76152e11b7ae5efb9fbff6cace7325d8ae90a02651378e975b",
+      "game/world/tests/horror.test.mjs": "cbfb23826f4223095d5c88056ee815eb0bad767fe8755485dd967ea9e7324a3b",
+      "game/world/tests/boss.test.mjs": "e8e9702563b5df729c7e8a004f543f17d65fd47afcb2ebb907586b4bc8692766",
+      "game/world/tests/hearts-world.test.mjs": "bd6dde47d17d859f538c044848add3025b9e9978aec7fc2096529bb4c1b9895c",
+      "game/world/tests/hearts-guides.test.mjs": "de787e6e2e7392e34565554665c2e7a3682fd0ed9507508d0f94387ab7aa4ce9",
+      "game/checkpoints/index.json": "2ed9fa8edb8ece78d934ac5e7ee119c920a1a770e9bbd9d0ee384e8799822c47",
+      "game/dev/index.html": "002366f654b0ca4386cb55314efb4a03933314c8ad45ad7b4d67e743dfa2b44d",
+      "game/checkpoints/cp18-r1/checkpoint.json": "174f08984d50eac6fc90b3d46df65f7bdb9887cb01eb57340542211b78dfdec0"
+    },
+    "knownFailures": [
+      "game/world/tests/quiz-theme.test.mjs:11",
+      "game/world/tests/quiz-theme.test.mjs:21"
+    ]
+  },
+  "output": {
+    "checkpoint": "cp19-r1"
+  },
+  "spec": "docs/specs/G-02c_GAME_FEEL.md",
+  "paths": {
+    "write": [
+      "game/world/src/feel.ts",
+      "game/world/src/vfx.ts",
+      "game/vfx/**",
+      "game/world/index.html",
+      "game/world/src/gyaru-model.ts",
+      "game/world/src/terrace-model.ts",
+      "game/world/src/horror-model.ts",
+      "game/world/src/story-main.ts",
+      "game/world/src/art.ts",
+      "game/world/src/gyaru-scene.ts",
+      "game/world/src/island-scene.ts",
+      "game/world/src/ice-scene.ts",
+      "game/world/src/horror-scene.ts",
+      "game/world/src/hearts.ts",
+      "game/world/src/story.css",
+      "game/world/src/style.css",
+      "game/boss/model.mjs",
+      "game/boss/runtime.mjs",
+      "game/boss/renderer.mjs",
+      "game/boss/style.css",
+      "game/world/tests/gyaru-path.test.mjs",
+      "game/world/tests/island.test.mjs",
+      "game/world/tests/ice.test.mjs",
+      "game/world/tests/horror.test.mjs",
+      "game/world/tests/boss.test.mjs",
+      "game/world/tests/hearts-*.test.mjs",
+      "game/world/tests/feel-*.test.mjs",
+      "game/browser-tests/feel-*.mjs",
+      "game/checkpoints/cp19-r1/**",
+      "game/checkpoints/index.json",
+      "game/dev/index.html",
+      "game/server.mjs",
+      "docs/evidence/cp19-r1/**",
+      "docs/CP19_VERIFICATION.md",
+      "docs/specs/G-02c_GAME_FEEL.report.md"
+    ],
+    "read": [
+      "AGENTS.md",
+      "docs/roles/engineering.md",
+      "docs/specs/G-02c_GAME_FEEL.md",
+      "docs/specs/G-02b_HEART_RULE.md",
+      "docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md",
+      "docs/specs/T17_V00_GAME_LINK.md",
+      "docs/design/10_PLAYTEST_RUBRIC.md",
+      "game/**",
+      "third_party/pixelfx-5294518/**"
+    ],
+    "protect": [
+      "game/art/**",
+      "game/minigames/**",
+      "game/data/**",
+      "game/logic/**",
+      "game/world/src/film-player.ts",
+      "game/world/src/film.css",
+      "game/media/**",
+      "video/**",
+      "game-audio-staging/**",
+      "game/checkpoints/cp0*/**",
+      "game/checkpoints/cp1*/**",
+      "game/world/dist/**",
+      "story_handoff_cp15/**",
+      "docs/control/**",
+      "docs/roles/**",
+      "docs/design/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "third_party/**",
+      "game/package.json",
+      "game/package-lock.json",
+      "game/checkpoints/cp17-r*/**",
+      "game/checkpoints/cp18-r1/**",
+      "game/media/film/**"
+    ],
+    "protectExceptions": [
+      "game/checkpoints/cp19-r1/**",
+      "game/checkpoints/index.json"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "max",
+    "tier": null,
+    "sandbox": "workspace-write"
+  },
+  "dispatch": {
+    "text": "작업 ID G-02c. docs/specs/G-02c_GAME_FEEL.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+    "name": "G-02c-r1"
+  },
+  "runs": [
+    {
+      "name": "G-02c-r1",
+      "repo": "main",
+      "startedLocal": "2026-11-20T18:54:04.633Z",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-11-20T19:43:09.366Z",
+      "evidence": ".codex-runs/G-02c-r1.md, docs/specs/G-02c_GAME_FEEL.report.md, docs/evidence/cp19-r1/compare/index.html"
+    }
+  ],
+  "blockers": [],
+  "approval": {
+    "required": true,
+    "kinds": [
+      "game-rule",
+      "game-code",
+      "checkpoint"
+    ],
+    "status": "verified",
+    "quote": "밤 동안 알아서 최대한 완성도를 높여줘. 그리고 정확한 디테일은 방안을 몇개 만들어서 그중에 비교하고, 그리고 테스트 할때 좋은 게임의 기준을 인터넷에서 찾고 비교하고 해서 3차 정도는 개선을 하고 넘어가는 식으로 해줘. 나의 의사결정이 엄청 필요한 것들만 남겨줘.",
+    "at": "2026-11-20T18:52:28.521Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "G-02c",
+      "repo": "main",
+      "baseline": {
+        "commit": "99139017070ab62bfb198d2440c0d43d185ee0d5",
+        "checkpoint": "cp18-r1",
+        "startHashes": {
+          "game/world/src/hearts.ts": "44e40a451c2ffc30cc3723223ec0edd1ec3c9ddcb3060e41b1d4c819ed9ba404",
+          "game/world/src/story-main.ts": "76bf732fe608017340d76307de7b36b830a7c7a6fa0af94f4b3fb4618555782b",
+          "game/world/src/campaign.ts": "e484796e743c3ea3a14f3673e58f54c81ddf1f2de3f4f35cba68519947788a89",
+          "game/world/src/bridge.ts": "fb10227428370693c9249376a29caf2c5544f0e0b90ee0bc93d7b7427864bedd",
+          "game/world/src/guidance.ts": "01407d51cf8822e3bdc9143e768b66ca672a8af03df7fe5feb794288f5fb08a8",
+          "game/world/src/gyaru-model.ts": "ecffa294512c13978155d72a6d522e634eea9390df35053cefb5e52d2379117d",
+          "game/world/src/terrace-model.ts": "8ef215afb6bd8705e9a286f5f75db913b4a56a4fcfdca4d3572293415bb35cb1",
+          "game/world/src/horror-model.ts": "877b7d9d637051e028c72588ddc38dd56fd7d6851497b455d9f9067a25d612f7",
+          "game/world/src/art.ts": "1467f137c974d67f0a892aab8d0048533eebabe13dde50358bba64465eef5de7",
+          "game/world/src/gyaru-scene.ts": "18d809d75ea3cfbb3c791efd091d597a93d86fa23e934a443c2786e7017f4ddb",
+          "game/world/src/island-scene.ts": "6e6a4bdd3e2e4e92fc3b663e2254de6c32ebafd4880133c236a9eee6a7e759e0",
+          "game/world/src/ice-scene.ts": "099eea2bad0845b1d0ab2fdda32297a9d9e813f9cc7f2e20412a0a079be78fbd",
+          "game/world/src/horror-scene.ts": "ffdeb73dec7cfed35fe734e1870640049a469c0d94397f154926f80b2aceea75",
+          "game/world/src/story.css": "1ff5878f239eccfd951d362b53752071f061cd0dbf8a2a253a63c8a6368ccd24",
+          "game/world/src/style.css": "81e268b7161bbf33adce7c298aca7bdf60aa1d564709e4e9401a6f291d709117",
+          "game/world/index.html": "2ecc6342b21e74056fcb4ad134fdeae6998775bcdee6e3c50dcdab15fb5a5f65",
+          "game/server.mjs": "51657f27fc19fab9a57726c39d698a8f952560dfbfcab5108a83bfb92f78e100",
+          "game/world/src/film-player.ts": "548bd74e48b88e85704f30886e6c4f060a153499224a011eaa2211518dec3bcf",
+          "game/world/src/film.css": "16b17ef1f7231a4d91850eca8ac65bc523e31209d6da348cb5fac85cc676bcb8",
+          "game/boss/model.mjs": "905e7e08ce5ea7c443abfbcbbf862fa729df8d7000187de84cb27bab9a3db9f0",
+          "game/boss/runtime.mjs": "d408c4aa981a632f80e27a5419f6eba2566b96d5cb36156025db2653f97a7369",
+          "game/boss/renderer.mjs": "09616ccee8a03506dc22c55fc22379e4109139ada5dc0345c95bd6057cc695db",
+          "game/boss/style.css": "87eb789b0bdd52e701bb7c43bbc9c4c79f1e3b35542911d86b1a11da19ee8b7c",
+          "game/minigames/choice.mjs": "7723749f9137be5063fd7fe74dadddbe9afd64aae76370d5a113db2968bd8139",
+          "game/minigames/guide-host.mjs": "30b3ba9db56ea896cf63a3d4eedb3cb695b530340d97cc3ab3932a7fb56e0db0",
+          "game/minigames/guide-host.css": "48145afcc3b36a8c0267d6235e261c4c9ac9d846ee40b3e5f332c060f068c6e4",
+          "game/minigames/guide-contract.mjs": "34333c226489d35d529aa391b580496e11769298dc272f72ef2fc5e35fee3acb",
+          "game/world/tests/gyaru-path.test.mjs": "7893797011d7c09e0522582440933d9ecad08cae1aabfbf77688b0a13623843e",
+          "game/world/tests/island.test.mjs": "27ac40574084bd3ba94223516e0a2e47b74b0e178ce06a75b61ca78c7ab9c2d6",
+          "game/world/tests/ice.test.mjs": "589f5b7e2f57ee76152e11b7ae5efb9fbff6cace7325d8ae90a02651378e975b",
+          "game/world/tests/horror.test.mjs": "cbfb23826f4223095d5c88056ee815eb0bad767fe8755485dd967ea9e7324a3b",
+          "game/world/tests/boss.test.mjs": "e8e9702563b5df729c7e8a004f543f17d65fd47afcb2ebb907586b4bc8692766",
+          "game/world/tests/hearts-world.test.mjs": "bd6dde47d17d859f538c044848add3025b9e9978aec7fc2096529bb4c1b9895c",
+          "game/world/tests/hearts-guides.test.mjs": "de787e6e2e7392e34565554665c2e7a3682fd0ed9507508d0f94387ab7aa4ce9",
+          "game/checkpoints/index.json": "2ed9fa8edb8ece78d934ac5e7ee119c920a1a770e9bbd9d0ee384e8799822c47",
+          "game/dev/index.html": "002366f654b0ca4386cb55314efb4a03933314c8ad45ad7b4d67e743dfa2b44d",
+          "game/checkpoints/cp18-r1/checkpoint.json": "174f08984d50eac6fc90b3d46df65f7bdb9887cb01eb57340542211b78dfdec0"
+        },
+        "knownFailures": [
+          "game/world/tests/quiz-theme.test.mjs:11",
+          "game/world/tests/quiz-theme.test.mjs:21"
+        ]
+      },
+      "specPath": "docs/specs/G-02c_GAME_FEEL.md",
+      "specSha256": "4c44e556c3a7ba05e75336074b319d38cb2295e77b5a93eeea7b609626a5cd71",
+      "dispatchText": "작업 ID G-02c. docs/specs/G-02c_GAME_FEEL.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "f6bd24655c443b237681d166eb00f3bfbfad816dc97907c46af1a7726b848b47",
+      "write": [
+        "game/world/src/feel.ts",
+        "game/world/src/vfx.ts",
+        "game/vfx/**",
+        "game/world/index.html",
+        "game/world/src/gyaru-model.ts",
+        "game/world/src/terrace-model.ts",
+        "game/world/src/horror-model.ts",
+        "game/world/src/story-main.ts",
+        "game/world/src/art.ts",
+        "game/world/src/gyaru-scene.ts",
+        "game/world/src/island-scene.ts",
+        "game/world/src/ice-scene.ts",
+        "game/world/src/horror-scene.ts",
+        "game/world/src/hearts.ts",
+        "game/world/src/story.css",
+        "game/world/src/style.css",
+        "game/boss/model.mjs",
+        "game/boss/runtime.mjs",
+        "game/boss/renderer.mjs",
+        "game/boss/style.css",
+        "game/world/tests/gyaru-path.test.mjs",
+        "game/world/tests/island.test.mjs",
+        "game/world/tests/ice.test.mjs",
+        "game/world/tests/horror.test.mjs",
+        "game/world/tests/boss.test.mjs",
+        "game/world/tests/hearts-*.test.mjs",
+        "game/world/tests/feel-*.test.mjs",
+        "game/browser-tests/feel-*.mjs",
+        "game/checkpoints/cp19-r1/**",
+        "game/checkpoints/index.json",
+        "game/dev/index.html",
+        "game/server.mjs",
+        "docs/evidence/cp19-r1/**",
+        "docs/CP19_VERIFICATION.md",
+        "docs/specs/G-02c_GAME_FEEL.report.md"
+      ],
+      "protect": [
+        "game/art/**",
+        "game/minigames/**",
+        "game/data/**",
+        "game/logic/**",
+        "game/world/src/film-player.ts",
+        "game/world/src/film.css",
+        "game/media/**",
+        "video/**",
+        "game-audio-staging/**",
+        "game/checkpoints/cp0*/**",
+        "game/checkpoints/cp1*/**",
+        "game/world/dist/**",
+        "story_handoff_cp15/**",
+        "docs/control/**",
+        "docs/roles/**",
+        "docs/design/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "third_party/**",
+        "game/package.json",
+        "game/package-lock.json",
+        "game/checkpoints/cp17-r*/**",
+        "game/checkpoints/cp18-r1/**",
+        "game/media/film/**"
+      ],
+      "protectExceptions": [
+        "game/checkpoints/cp19-r1/**",
+        "game/checkpoints/index.json"
+      ],
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": [
+        "max-effort"
+      ]
+    },
+    "scopeSha256": "e0012fdde197c50b5193507f0a4491095dd8fb04d0deb59f5a68c90fe40f6236",
+    "legacy": {
+      "note": "사용자 피드백 6·8·10(2026-11-14) 직접 요청. 수치는 D-04 autonomy(2026-11-21 야간 위임)에 따라 명세 3절 방안 비교로 정함. 실행 승인 기록은 Master가 autonomy 기준으로 채운다 강도 max는 사용자 야간 허용(Master 전달 원문 \"밤에 max강도 할게\"), 승인 scope costFlags에 max-effort를 기록할 것"
+    },
+    "note": "야간 자율 승인 + “밤에 max강도 할게.” + pixelfx 사용 “이걸로도 게임 개선을 해줘. 스타일같은건 알아서 맞춰줘.”"
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "next": "아침 보고: 사용자 확인, 스타일 B 확인",
+  "sources": [
+    "docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md",
+    "docs/design/10_PLAYTEST_RUBRIC.md",
+    "docs/control/tasks/D-04.json autonomy",
+    "Master 요청 2026-11-21(G-02 후속 명세)",
+    "third_party/pixelfx-5294518/PROVENANCE.json",
+    "사용자 2026-11-21 VFX 지시(Master 전달)"
+  ],
+  "unverified": [
+    "느려진 얼음 속도에서 위험 구간 통과 가능 여부(봇 측정 전)",
+    "R10(15~20분)·R12(완주 80%)는 봇 서툰 입력 추정이며 사람 플레이 아님",
+    "pixelfx 스타일 A·B·C 중 어느 것이 맞을지(비교 렌더 전), font.js 사용 효과의 라이선스, 효과 여럿이 겹칠 때 성능"
+  ],
+  "design": {
+    "prefs": [
+      "M1",
+      "M2",
+      "M3",
+      "M6",
+      "M7",
+      "M8",
+      "P1",
+      "P2",
+      "W4"
+    ],
+    "keep": [
+      "G-02b 하트 규칙(수·회복·피해·맵 처음부터) 그대로",
+      "맞아도 플레이어 실제 위치는 그대로(x-motion 원칙), 그림만 밀림",
+      "얼음의 관성 수치(가속 600·반대 제동 900·무입력 감속 240)",
+      "공포 버튼에서 내려오면 0으로, 다리 열림 뒤 바람·퀴즈 순서",
+      "V00 오프닝, 확정 가이드, 퀴즈·실전 판정 그대로",
+      "동작 줄이기 설정 존중",
+      "공포 장치 성공 범위 ±0.3초 고정, 3번째 실패 뒤 시범만(R5 사용자 결정)",
+      "효과 스타일은 한 게임 안에서 하나, 손그림 카툰과 어울리게(R14), 복사한 pixelfx 원본 불변"
+    ]
+  },
+  "log": [
+    {
+      "at": "2026-11-21",
+      "to": "draft",
+      "by": "design",
+      "note": "Master 요청으로 생성(G-02 6·8·10)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "명세 초안: 세 채널 타격감(히트스톱 60~110ms, 플레이어는 그림만 밀림), 얼음 120px/s, 종 리듬 + E 3.0±0.3초. G-02b 뒤 Master 실행 요청"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "design",
+      "note": "루브릭 개정 반영(15~20분, 3회 실패 뒤 힌트·난이도 유지, 이해됨 우선, R12·R13, 3차 뒤 남기고 다음). 공포 장치 범위 확대·안개 옅게 제거, 3번째 실패 시범 추가. exec effort high→max(Master 전달 사용자 허용)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "design",
+      "note": "VFX 반영(사용자 \"이걸로도 게임 개선을 해줘. 스타일같은건 알아서 맞춰줘.\", Master 전달): 명세 3.5 추가, 쓰기 game/vfx/**·vfx.ts·index.html, 읽기 third_party/pixelfx, 보호 third_party·package/lock"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "blocked",
+      "by": "Master",
+      "note": "직렬 순서 관리: ready끼리 쓰기 경로가 겹쳐 C06이 막으므로 차례가 올 때까지 blocked"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "design",
+      "note": "명세에 \"관련 선호와 유지할 장점\" 절 추가(C13). design.keep과 같은 내용"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "ready",
+      "by": "design",
+      "note": "기준 9913901 + cp18-r1, 시작 해시 37개(G-02b 보고서와 일치), quiz-theme 기준 실패 2건 명시, protect에 cp17-r*·cp18-r1·영상 추가, guide-checkpoint-source는 protect에서 빼고 명세 금지에만, dependency 블로커 해제"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "design",
+      "note": "quiz-theme.test.mjs도 cp.mjs 겹침 오탐(hearts-*/feel-*와 충돌 판정)이라 protect에서 빼고 명세 금지 목록에만 둠"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "approved",
+      "by": "Master",
+      "note": "시작 해시 37개 일치 확인, 선행 예외 기록, 야간 자율 승인 범위로 기록"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "running",
+      "by": "Master",
+      "note": "DispatchDock 전달 G-02c-r1 (astra/max)"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r1 검수 pass-notes. 사용 한도로 야간 진행 중단, A-11 미실행"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "Master",
+      "note": "사용자: 결과 수락은 “직접 해 본 뒤에”"
+    }
+  ],
+  "rev": 11,
+  "updated": "2026-11-21",
+  "costFlags": [
+    "max-effort"
+  ],
+  "afterException": {
+    "removed": [
+      "G-02b"
+    ],
+    "at": "2026-11-20T18:52:28.521Z",
+    "by": "Master",
+    "reason": "G-02b는 Master 검수 pass-notes(reviewed), 사용자 최종 수락은 아침. 야간 자율 승인 원문에 따라 진행. 기준은 시작 해시 37개로 고정",
+    "reviewInMorning": true
+  },
+  "review": {
+    "verdict": "pass-notes",
+    "at": "2026-11-20T19:43:09.366Z",
+    "by": "Master Claude",
+    "run": "G-02c-r1",
+    "artifact": {
+      "checkpoint": "game/checkpoints/cp19-r1"
+    },
+    "evidence": [
+      "exit 0, 48.8분",
+      "회귀 140/142(실패 2는 기준부터 있던 T14 검사), 새 검사 12/12, 입력 반응 ≤34.6ms, 동작 줄이기에서 번쩍임·흔들림 0, 콘솔 오류 0"
+    ],
+    "notes": "Codex가 cp.mjs check를 재실행해 docs/control/out/check-G-02c.json(생성물)을 갱신한 명세 이탈 1건(내용 영향 없음). 보스 Q+하트 손실 첫 재생 6프레임 누락. 효과 스타일 B 선택은 사용자 화면 확인 필요. 플레이 시간 중앙값 6분 40초(목표 미달)"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "D-05",
+  "from": "G-02#7,9,11",
+  "title": "사용자 선택: 보스 변화(11)·공포 퀴즈 화면(9)·열쇠 연출(7)",
+  "area": "decision",
+  "owner": {
+    "role": "design",
+    "session": "미니게임 작업 인수인계",
+    "machine": "executor",
+    "sessionId": "local_719cad52-4d94-407e-8a14-de8374e4a4ae"
+  },
+  "state": "done",
+  "spec": "docs/specs/D-05_PROPOSALS_BOSS_HORROR_KEYS.md",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "user-decision"
+    ],
+    "status": "none",
+    "quote": null,
+    "at": null,
+    "session": null,
+    "scope": null,
+    "scopeSha256": null,
+    "legacy": null
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "proposal": {
+    "boss": {
+      "options": [
+        "A 부하 소환",
+        "B 3단계 보스",
+        "C 수학 반격"
+      ],
+      "recommend": "A(+B의 단계별 배경 색)"
+    },
+    "horrorQuiz": {
+      "options": [
+        "A 공포 월드에 맞춤",
+        "B 문제마다 장면",
+        "C 지금 그림 살리고 읽기 좋게"
+      ],
+      "recommend": "네 맵 퀴즈 화면 나란히 캡처 먼저, 그다음 A"
+    },
+    "keys": {
+      "options": [
+        "A 잠긴 표시",
+        "B 열쇠 쓰기 연출",
+        "C A+B"
+      ],
+      "recommend": "C"
+    }
+  },
+  "next": "미니게임 세션이 명세화",
+  "sources": [
+    "docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md",
+    ".codex-runs/g02a-feedback-survey.md",
+    "Master 요청 2026-11-21(조사형 3개는 제안서만)"
+  ],
+  "unverified": [
+    "공포 퀴즈 화면의 실제 캡처(이번 밤 미확인). '이상하다'의 원인은 추정"
+  ],
+  "log": [
+    {
+      "at": "2026-11-21",
+      "to": "awaiting_approval",
+      "by": "design",
+      "note": "제안서 작성, 사용자 선택 대기"
+    },
+    {
+      "at": "2026-11-21",
+      "to": "done",
+      "by": "Master",
+      "note": "사용자 선택 기록"
+    }
+  ],
+  "rev": 2,
+  "updated": "2026-11-21",
+  "decision": {
+    "at": "2026-11-21T11:40:00.121Z",
+    "session": "게임 개발 환경 종합 진단",
+    "answers": {
+      "boss": "a+b",
+      "horrorQuiz": "캐프처 보고 A (Recommended)",
+      "keys": "C 잠김 표시+쓰기 연출 (Recommended)"
+    },
+    "meaning": {
+      "boss": "A 부하 소환 + B 3단계 보스를 함께",
+      "horrorQuiz": "네 맵 퀴즈 화면 캡처를 먼저 보여 준 뒤 A(공포 월드에 맞춤)",
+      "keys": "C(잠김 표시 + 쓰기 연출)"
+    }
+  }
+}
