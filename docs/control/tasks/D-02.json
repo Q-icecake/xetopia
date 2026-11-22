@@ -106,9 +106,15 @@
       "to": null,
       "by": "Master",
       "note": "C5·C6 승인"
+    },
+    {
+      "at": "2026-11-21",
+      "to": null,
+      "by": "Master",
+      "note": "C5·C6 커밋 597eed9,f09b43f"
     }
   ],
-  "rev": 8,
+  "rev": 9,
   "updated": "2026-11-21",
   "proposal": {
     "at": "2026-11-20T16:23:05.020Z",
@@ -1007,5 +1013,22 @@
       ],
       "push": false
     }
+  },
+  "commit2": {
+    "at": "2026-11-21T11:55:07.345Z",
+    "base": "9913901",
+    "commits": [
+      {
+        "id": "C5",
+        "sha": "597eed9e31abc6b5294a2aba5c95db8e5e5e6839",
+        "files": 664
+      },
+      {
+        "id": "C6",
+        "sha": "f09b43f4b791fc5eb81538d3fcc9b94ce731adee",
+        "files": 26
+      }
+    ],
+    "push": false
   }
 }

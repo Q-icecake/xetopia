@@ -1,6 +1,45 @@
-# XETOPIA · CP20-r1
+# XETOPIA · CP20-r2
 
 **[전체 게임 실행](http://127.0.0.1:5173/checkpoints/cp20-r2/)** · [인수인계](XETOPIA_HANDOFF.md) · [CP20 검사](docs/CP20_VERIFICATION.md)
+
+## 이 저장소
+
+축제용 수학 퍼즐 게임 XETOPIA입니다. 플레이어는 갸루 → 무인도 → 아이스 → 공포 → 보스 → 엔딩 순서로 진행하며 스도쿠·전력망·아카리 퍼즐을 풉니다. 월드는 Phaser 3.90.0·TypeScript·Vite, 퍼즐은 JavaScript, 영상은 Remotion으로 만들었습니다.
+
+| 위치 | 내용 |
+|---|---|
+| `game/checkpoints/<id>/` | 바로 실행할 수 있는 고정본. 최신은 `cp20-r2` (오프닝 V00·하트 규칙·타격감·효과·게임 소리) |
+| `game/world/`, `game/minigames/`, `game/boss/` | 월드·퍼즐·보스 소스 |
+| `game/verification/`, `game/world/tests/` | 자동 검사 |
+| `video/` | 영상 V00 Remotion 프로젝트 |
+| `deliverables/XETOPIA_Game_Review_Studio.html` | 사용자 검수 도구 (cp16-r2 → cp20-r2 변경 이력, 장면별 체험, 평가 기록) |
+| `docs/` | 규칙·작업 기록·명세·증거. 안내는 [docs/INDEX.md](docs/INDEX.md) |
+
+### 실행
+
+Node만 있으면 됩니다(npm 설치·빌드 불필요). 저장소 루트에서:
+
+~~~powershell
+node game/server.mjs
+~~~
+
+브라우저에서 `http://127.0.0.1:5173/checkpoints/cp20-r2/`를 엽니다. 포트를 바꾸려면 `PORT` 환경 변수를 씁니다.
+
+### 테스트
+
+결과 파일을 덮어쓰지 않는 회귀 검사:
+
+~~~powershell
+node --test game/verification/session.test.mjs game/verification/guide.test.mjs game/verification/learning.test.mjs game/verification/video-proof.test.mjs game/verification/sudoku-challenge.test.mjs game/world/tests/*.test.mjs
+~~~
+
+`npm --prefix game test`는 규칙 검사(`test_rules.mjs`)까지 돌리지만 `js-report.json`을 덮어씁니다. `*.playwright.js`는 브라우저 검사입니다.
+
+### 사용자 검수 도구
+
+`deliverables/XETOPIA_Game_Review_Studio.html`을 Edge 등에서 엽니다(위 서버를 켜 두면 “직접 해 보기” 링크가 동작). 단계 10개와 최종 통합 플레이마다 변경 전·후 실제 화면, 변경 이유, 체험 방법, 평가 양식이 있습니다. 평가는 브라우저에 자동 저장되고 “검수 결과 저장”으로 JSON을 받을 수 있으며 외부로 전송하지 않습니다. 다시 만들기: `python docs/evidence/E-13/build_studio.py`, 검증: `node docs/evidence/E-13/verify-studio.mjs`.
+
+원칙: 사용자가 직접 확인하고 평가하기 전에는 AI의 구현 완료를 사용자 승인으로 보지 않습니다. cp17-r1~cp20-r2의 변경(I-01·G-02b·G-02c·A-11)은 아직 사용자 검수 전입니다.
 
 월드·퍼즐·보스에서 사용자가 고른 음악과 효과음이 재생된다. 키보드 M 또는 일시정지 화면의 소리 버튼으로 켜고 끈다. 고정본을 옮길 때는 같은 서버의 `game/audio/`도 함께 둔다.
 

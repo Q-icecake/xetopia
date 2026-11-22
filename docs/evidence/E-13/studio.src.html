@@ -1,0 +1,1242 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XETOPIA Game Review Studio</title>
+<meta name="description" content="XETOPIA cp16-r2 이후 게임 변경 사항을 이해하고 직접 체험해 평가하는 검수 도구">
+<style>
+:root{
+  --bg:#f4f2ee;--surface:#fff;--surface-2:#faf8f4;--sunk:#efece6;--line:#e3ded5;--line-2:#d4cec3;
+  --ink:#1c1925;--ink-2:#45404f;--muted:#787282;--faint:#a39dab;
+  --accent:#5a3dd4;--accent-ink:#fff;--accent-soft:#eee9fd;--accent-line:#cfc4f7;
+  --pink:#c93f86;--pink-soft:#fbe9f2;
+  --orig:#5d6b7e;--orig-soft:#e9edf2;--prev:#a8650f;--prev-soft:#fbf0df;--cur:#5a3dd4;--cur-soft:#eee9fd;
+  --ok:#17803d;--ok-soft:#e5f5ea;--warn:#b9530d;--warn-soft:#fdeee2;--bad:#b42323;--bad-soft:#fce8e8;--unk:#6b6f7a;--unk-soft:#eef0f3;
+  --radius:14px;--radius-s:9px;
+  --shadow:0 1px 2px rgba(24,18,40,.05),0 6px 20px rgba(24,18,40,.06);
+  --font:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  --mono:"Cascadia Mono","Consolas","D2Coding",ui-monospace,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#131118;--surface:#1c1a23;--surface-2:#211e29;--sunk:#17151d;--line:#2f2b38;--line-2:#3b3646;
+  --ink:#eeebf3;--ink-2:#c8c3d2;--muted:#9690a3;--faint:#6d6779;
+  --accent:#9b86ff;--accent-ink:#120e22;--accent-soft:#2a2342;--accent-line:#4a3f78;
+  --pink:#f07ab4;--pink-soft:#3a2130;
+  --orig:#9fb0c6;--orig-soft:#232a35;--prev:#e3a54a;--prev-soft:#33281a;--cur:#9b86ff;--cur-soft:#2a2342;
+  --ok:#5fcf86;--ok-soft:#1b2e22;--warn:#f39a55;--warn-soft:#352419;--bad:#f07272;--bad-soft:#3a1d1f;--unk:#a4a9b4;--unk-soft:#262a31;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#131118;--surface:#1c1a23;--surface-2:#211e29;--sunk:#17151d;--line:#2f2b38;--line-2:#3b3646;
+  --ink:#eeebf3;--ink-2:#c8c3d2;--muted:#9690a3;--faint:#6d6779;
+  --accent:#9b86ff;--accent-ink:#120e22;--accent-soft:#2a2342;--accent-line:#4a3f78;
+  --pink:#f07ab4;--pink-soft:#3a2130;
+  --orig:#9fb0c6;--orig-soft:#232a35;--prev:#e3a54a;--prev-soft:#33281a;--cur:#9b86ff;--cur-soft:#2a2342;
+  --ok:#5fcf86;--ok-soft:#1b2e22;--warn:#f39a55;--warn-soft:#352419;--bad:#f07272;--bad-soft:#3a1d1f;--unk:#a4a9b4;--unk-soft:#262a31;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);color-scheme:dark;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--font);letter-spacing:-.005em}
+a{color:var(--accent)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;padding:10px 20px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;flex:none;text-decoration:none;color:inherit}
+.brand-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--pink));display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;flex:none}
+.brand b{font-size:15px;white-space:nowrap}
+.brand-sub{font-size:12px;color:var(--muted);white-space:nowrap}
+.top-mid{flex:1;display:flex;align-items:center;gap:12px;min-width:0;justify-content:flex-end}
+.progress{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);white-space:nowrap}
+.bar{width:120px;height:6px;border-radius:9px;background:var(--sunk);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:9px;transition:width .3s}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;font-size:12.5px;border:1px solid var(--line);background:var(--surface);white-space:nowrap;cursor:pointer}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--faint);flex:none}
+.pill.on .dot{background:var(--ok)}.pill.off .dot{background:var(--bad)}
+.save-state{font-size:12px;color:var(--muted);white-space:nowrap}
+/* layout */
+.shell{display:grid;grid-template-columns:262px minmax(0,1fr);max-width:1440px;margin:0 auto}
+nav.side{position:sticky;top:53px;align-self:start;height:calc(100vh - 53px);overflow:auto;padding:18px 12px 40px 16px;border-right:1px solid var(--line)}
+.nav-group{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--faint);margin:16px 10px 6px}
+.nav-item{display:flex;align-items:center;gap:9px;width:100%;padding:7px 10px;border:0;border-radius:9px;background:none;text-align:left;cursor:pointer;color:var(--ink-2);font-size:14px;text-decoration:none}
+.nav-item:hover{background:var(--surface)}
+.nav-item.active{background:var(--surface);color:var(--ink);font-weight:650;box-shadow:var(--shadow)}
+.nav-item .num{font:600 11.5px var(--mono);color:var(--faint);width:18px;flex:none}
+.nav-item .lbl{flex:1;min-width:0}
+.vdot{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--line-2);flex:none}
+.vdot.partial{border-color:var(--accent);background:linear-gradient(90deg,var(--accent) 50%,transparent 50%)}
+.vdot.keep{background:var(--ok);border-color:var(--ok)}.vdot.fix{background:var(--warn);border-color:var(--warn)}
+.vdot.rethink{background:var(--bad);border-color:var(--bad)}.vdot.unsure{background:var(--unk);border-color:var(--unk)}
+main{min-width:0;padding:28px 36px 80px}
+.wrap{max-width:1060px;margin:0 auto}
+/* type */
+h1{font-size:30px;line-height:1.25;margin:6px 0 10px;letter-spacing:-.02em}
+h2{font-size:21px;line-height:1.35;margin:0 0 12px;letter-spacing:-.01em}
+h3{font-size:16px;margin:0 0 8px}
+.eyebrow{font-size:12.5px;font-weight:700;color:var(--accent);letter-spacing:.02em}
+.lede{font-size:16.5px;color:var(--ink-2);max-width:760px;margin:0 0 18px}
+.muted{color:var(--muted)}.small{font-size:13px}
+p{margin:0 0 10px}
+ul,ol{margin:0 0 10px;padding-left:20px}li{margin:3px 0}
+code,.mono{font-family:var(--mono);font-size:.9em}
+/* cards */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);margin:0 0 16px}
+.card.flat{box-shadow:none}
+.card.soft{background:var(--surface-2)}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:99px;font-size:12.5px;background:var(--sunk);color:var(--ink-2);border:1px solid transparent;white-space:nowrap}
+.chip.accent{background:var(--accent-soft);color:var(--accent);border-color:var(--accent-line)}
+.chip.ok{background:var(--ok-soft);color:var(--ok)}.chip.warn{background:var(--warn-soft);color:var(--warn)}
+.chip.bad{background:var(--bad-soft);color:var(--bad)}.chip.unk{background:var(--unk-soft);color:var(--unk)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:6px;margin-right:6px;vertical-align:1px;white-space:nowrap}
+.tag.user{background:var(--ok-soft);color:var(--ok)}.tag.spec{background:var(--accent-soft);color:var(--accent)}.tag.interp{background:var(--prev-soft);color:var(--prev)}
+.tag.fact{background:var(--sunk);color:var(--ink-2)}.tag.gap{background:var(--bad-soft);color:var(--bad)}
+.ver{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.ver.orig{background:var(--orig-soft);color:var(--orig)}.ver.prev{background:var(--prev-soft);color:var(--prev)}.ver.cur{background:var(--cur-soft);color:var(--cur)}.ver.ref{background:var(--sunk);color:var(--ink-2)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:8px 14px;border-radius:10px;border:1px solid var(--line-2);background:var(--surface);cursor:pointer;font-size:14px;font-weight:600;text-decoration:none;color:var(--ink);white-space:nowrap}
+.btn:hover{border-color:var(--accent-line);background:var(--surface-2)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent;border-color:transparent}.btn.ghost:hover{background:var(--sunk)}
+.btn.small{padding:5px 10px;font-size:13px;border-radius:8px}
+.btn.danger{color:var(--bad)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* overview */
+.hero{padding:30px 32px;border-radius:20px;background:radial-gradient(120% 140% at 100% 0%,var(--pink-soft),transparent 55%),radial-gradient(120% 120% at 0% 100%,var(--accent-soft),transparent 60%),var(--surface);border:1px solid var(--line);margin-bottom:18px}
+.stat{padding:16px 18px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
+.stat b{display:block;font-size:26px;line-height:1.1;letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--muted)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps>li{counter-increment:s;position:relative;padding:2px 0 12px 40px;margin:0}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:700;font-size:13.5px}
+.station-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.scard{display:flex;flex-direction:column;gap:6px;padding:16px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
+.scard:hover{transform:translateY(-2px);border-color:var(--accent-line)}
+.scard .t{font-weight:700;font-size:15px}
+.scard .d{font-size:13px;color:var(--muted);flex:1}
+.scard .m{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted)}
+/* command box */
+.cmd{display:flex;align-items:center;gap:8px;background:var(--sunk);border:1px solid var(--line);border-radius:10px;padding:8px 8px 8px 12px;font-family:var(--mono);font-size:13px;overflow-x:auto}
+.cmd code{flex:1;min-width:0;white-space:pre}
+/* timeline */
+.tl{position:relative;margin:10px 0 0;padding-left:26px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;margin:0 0 14px}
+.tl-item::before{content:"";position:absolute;left:-23px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--accent)}
+.tl-item.base::before{border-color:var(--orig)}.tl-item.side::before{border-color:var(--prev)}.tl-item.plan::before{border-color:var(--faint);border-style:dashed}
+.tl-when{font:600 12px var(--mono);color:var(--muted)}
+/* station */
+.glance{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch}
+.glance .arrow{display:grid;place-items:center;color:var(--faint);font-size:22px}
+.glance .side{padding:14px 16px;border-radius:12px;border:1px solid var(--line)}
+.glance .side.b{background:var(--orig-soft)}.glance .side.a{background:var(--cur-soft)}
+.glance .side h4{margin:0 0 4px;font-size:12px;letter-spacing:.03em}
+.glance .side.b h4{color:var(--orig)}.glance .side.a h4{color:var(--cur)}
+.glance .side p{margin:0;font-size:14.5px}
+.why-line{margin:12px 0 0;padding:10px 14px;border-left:3px solid var(--pink);background:var(--pink-soft);border-radius:0 10px 10px 0;font-size:14.5px}
+details.sec{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin:0 0 10px;overflow:hidden}
+details.sec>summary{list-style:none;cursor:pointer;padding:15px 18px;display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:start}
+details.sec>summary::-webkit-details-marker{display:none}
+.sec-k{width:26px;height:26px;border-radius:8px;background:var(--sunk);display:grid;place-items:center;font:700 13px var(--mono);color:var(--ink-2)}
+.sec-t{font-weight:700;font-size:15px}
+.sec-lead{display:block;font-weight:400;color:var(--ink-2);font-size:14px;margin-top:2px}
+.sec-tog{font-size:12.5px;color:var(--muted);white-space:nowrap;padding-top:3px}
+details.sec[open] .sec-tog::after{content:"접기"}details.sec:not([open]) .sec-tog::after{content:"자세히"}
+.sec-body{padding:0 18px 16px 58px;font-size:14.5px;color:var(--ink-2)}
+.sec-body ul{padding-left:18px}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:14px}
+.kv dt{color:var(--muted)}.kv dd{margin:0}
+table.t{width:100%;border-collapse:collapse;font-size:13.5px}
+table.t th,table.t td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t th{color:var(--muted);font-weight:600;font-size:12.5px}
+.tbl-wrap{overflow-x:auto}
+/* compare */
+.cmp{margin:0 0 18px}
+.cmp-head{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:8px;flex-wrap:wrap}
+.cmp-head h3{margin:0}
+.cmp-note{font-size:13.5px;color:var(--muted);margin:2px 0 0}
+.seg{display:inline-flex;border:1px solid var(--line-2);border-radius:9px;overflow:hidden;background:var(--surface)}
+.seg button{border:0;background:none;padding:5px 11px;font-size:12.5px;cursor:pointer;color:var(--ink-2)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.figs{display:grid;gap:10px}
+.figs.n2{grid-template-columns:repeat(2,minmax(0,1fr))}.figs.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.figs.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+figure{margin:0}
+.shot{position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0b12;cursor:zoom-in}
+.shot img{display:block;width:100%;height:auto}
+.shot.tall{max-height:520px;overflow-y:auto;cursor:default}
+.shot.tall img{cursor:zoom-in}
+.shot.narrow{max-width:320px;margin:0 auto}
+figcaption{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.45}
+figcaption .ver{margin-right:6px}
+.src{display:block;font-size:11.5px;color:var(--faint);margin-top:2px;word-break:break-all}
+.wipe{position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0b12;user-select:none;touch-action:pan-y}
+.wipe img{display:block;width:100%;height:auto;pointer-events:none}
+.wipe .top{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos,50%)) 0 0)}
+.wipe .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.35);transform:translateX(-1px);pointer-events:none}
+.wipe .handle::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#fff;color:#222;display:grid;place-items:center;font-size:15px;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.wipe .lab{position:absolute;top:8px;padding:2px 8px;border-radius:6px;font-size:12px;font-weight:700;background:rgba(10,8,16,.72);color:#fff;pointer-events:none}
+.wipe .lab.l{left:8px}.wipe .lab.r{right:8px}
+.wipe input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:10px;overflow-x:auto;padding-bottom:6px}
+/* test */
+.launch{display:grid;gap:10px}
+.launch-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line)}
+.launch-row .what{flex:1;min-width:200px}
+.launch-row .what b{display:block;font-size:14.5px}
+.launch-row .what span{font-size:12.5px;color:var(--muted);word-break:break-all}
+ol.howto{padding-left:22px;font-size:14.5px}
+ol.howto li{margin:6px 0}
+.kbd{display:inline-block;min-width:22px;padding:0 6px;border:1px solid var(--line-2);border-bottom-width:2px;border-radius:6px;background:var(--surface);font:600 12px var(--mono);text-align:center;line-height:20px}
+.checks{display:grid;gap:6px}
+.check{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.check.ok{border-color:color-mix(in srgb,var(--ok) 45%,var(--line));background:var(--ok-soft)}
+.check.issue{border-color:color-mix(in srgb,var(--warn) 45%,var(--line));background:var(--warn-soft)}
+.check .txt{font-size:14px}
+.tri{display:inline-flex;gap:4px}
+.tri button{border:1px solid var(--line-2);background:var(--surface);border-radius:8px;padding:3px 9px;font-size:12.5px;cursor:pointer;white-space:nowrap}
+.tri button[aria-pressed="true"].y{background:var(--ok);border-color:var(--ok);color:#fff}
+.tri button[aria-pressed="true"].n{background:var(--warn);border-color:var(--warn);color:#fff}
+.done-line{margin-top:10px;font-size:13.5px;padding:9px 12px;border-radius:10px;background:var(--accent-soft);color:var(--ink-2)}
+/* evaluation */
+.eval{border:2px solid var(--accent-line);background:var(--surface)}
+.field{margin:0 0 16px}
+.field>label,.field>.lbl{display:block;font-weight:650;font-size:14px;margin-bottom:6px}
+.field .hint{font-weight:400;color:var(--muted);font-size:12.5px;margin-left:6px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.opt span{display:inline-block;padding:6px 12px;border-radius:9px;border:1px solid var(--line-2);background:var(--surface);font-size:13.5px;cursor:pointer}
+.opt input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:650}
+.opt input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+.opt.v-keep input:checked+span{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.v-fix input:checked+span{background:var(--warn);border-color:var(--warn);color:#fff}
+.opt.v-rethink input:checked+span{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt.v-unsure input:checked+span{background:var(--unk);border-color:var(--unk);color:#fff}
+.ratings{display:grid;gap:8px}
+.rating{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center}
+.rating .rl{font-size:14px}
+.rating .rl small{display:block;color:var(--muted);font-size:12px}
+.scale{display:flex;gap:4px;flex-wrap:wrap}
+.scale .opt span{min-width:38px;text-align:center;padding:5px 8px}
+textarea,input[type=text],input[type=number]{width:100%;border:1px solid var(--line-2);border-radius:10px;background:var(--surface-2);padding:9px 11px;font-size:14px;resize:vertical}
+textarea{min-height:68px}
+textarea:focus,input[type=text]:focus,input[type=number]:focus{outline:2px solid var(--accent-line);border-color:var(--accent)}
+.tx-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.drop{border:1.5px dashed var(--line-2);border-radius:12px;padding:14px;text-align:center;color:var(--muted);font-size:13.5px;background:var(--surface-2)}
+.drop.over{border-color:var(--accent);background:var(--accent-soft)}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:10px}
+.photo{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.photo img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;cursor:zoom-in;background:#0d0b12}
+.photo .pc{padding:6px}
+.photo input{font-size:12.5px;padding:5px 7px}
+.photo .pr{display:flex;justify-content:space-between;align-items:center;margin-top:4px;font-size:11.5px;color:var(--muted)}
+.foot-nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.foot-nav .btn{white-space:normal;max-width:100%}
+.notice{padding:12px 14px;border-radius:12px;font-size:14px;border:1px solid var(--line);background:var(--surface-2)}
+.notice.warn{background:var(--warn-soft);border-color:color-mix(in srgb,var(--warn) 30%,var(--line))}
+.notice.ok{background:var(--ok-soft);border-color:color-mix(in srgb,var(--ok) 30%,var(--line))}
+.notice.info{background:var(--accent-soft);border-color:var(--accent-line)}
+.audio-row{display:flex;flex-wrap:wrap;gap:8px}
+.timer{font:700 44px/1 var(--mono);letter-spacing:-.02em}
+.marks{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
+.mark{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-size:13.5px;cursor:pointer;text-align:left}
+.mark b{font-family:var(--mono);font-size:13px}
+.mark.set{border-color:var(--accent-line);background:var(--accent-soft)}
+.req{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-bottom:8px}
+.req .h{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted);margin-bottom:4px}
+.req .b{white-space:pre-wrap;font-size:14.5px}
+.empty{padding:24px;text-align:center;color:var(--muted);border:1.5px dashed var(--line-2);border-radius:var(--radius)}
+/* lightbox / toast / modal */
+#lightbox{position:fixed;inset:0;z-index:80;background:rgba(8,6,12,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+#lightbox[hidden]{display:none}
+#lightbox img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:8px;background:#000}
+#lightbox .cap{color:#e8e4f0;font-size:13.5px;margin-top:10px;text-align:center;max-width:900px}
+#lightbox .lb-close{position:absolute;top:12px;right:14px}
+#lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%)}
+#lightbox .lb-prev{left:12px}#lightbox .lb-next{right:12px}
+#lightbox .btn{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:#fff}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:90;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw}
+#toast.show{opacity:1}
+dialog{border:1px solid var(--line);border-radius:16px;padding:22px;max-width:520px;width:calc(100% - 32px);background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+dialog::backdrop{background:rgba(8,6,12,.5)}
+.menu{position:relative}
+.menu-pop{position:absolute;right:0;top:calc(100% + 6px);min-width:240px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:6px;z-index:40}
+.menu-pop[hidden]{display:none}
+.menu-pop button{display:block;width:100%;text-align:left;border:0;background:none;padding:8px 10px;border-radius:8px;cursor:pointer;font-size:14px}
+.menu-pop button:hover{background:var(--sunk)}
+.menu-pop hr{border:0;border-top:1px solid var(--line);margin:6px 2px}
+/* responsive */
+@media (max-width:980px){
+  .shell{grid-template-columns:1fr}
+  nav.side{position:sticky;top:53px;z-index:20;height:auto;overflow-x:auto;overflow-y:hidden;display:flex;gap:4px;padding:8px 12px;border-right:0;border-bottom:1px solid var(--line);background:var(--bg)}
+  .nav-group{display:none}
+  .nav-item{width:auto;white-space:nowrap;flex:none}
+  .nav-item .num{width:auto}
+  main{padding:20px 16px 70px}
+  .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .brand-sub,.save-state{display:none}
+}
+@media (max-width:640px){
+  h1{font-size:24px}
+  .topbar{padding:8px 12px;gap:8px}
+  .progress .bar{width:60px}
+  .g2,.g3,.g4,.tx-grid,.figs.n2,.figs.n3,.figs.n4{grid-template-columns:minmax(0,1fr)}
+  .foot-nav{flex-direction:column}.foot-nav .btn{white-space:normal;text-align:center}
+  .glance{grid-template-columns:1fr}.glance .arrow{transform:rotate(90deg)}
+  .rating{grid-template-columns:1fr}
+  .sec-body{padding-left:18px}
+  .kv{grid-template-columns:1fr}
+  .card{padding:16px}
+  .hero{padding:22px 18px}
+  .brand b{font-size:14px}
+  .brand-text,.progress{display:none}
+  .top-mid{gap:6px}
+  #server-text{display:inline-block;max-width:92px;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.topbar,nav.side,.foot-nav,.no-print{display:none!important}.shell{display:block}main{padding:0}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#overview"><span class="brand-mark">X</span><span class="brand-text"><b>XETOPIA Game Review Studio</b><br><span class="brand-sub">cp16-r2 → cp20-r2 변경 검수</span></span></a>
+  <div class="top-mid">
+    <div class="progress" title="평가를 마친 단계 수"><span id="prog-text">0/0</span><span class="bar"><i id="prog-bar" style="width:0%"></i></span></div>
+    <button class="pill" id="server-pill" type="button" title="게임 서버 연결 상태 (누르면 다시 확인)"><span class="dot"></span><span id="server-text">서버 확인 중</span></button>
+    <span class="save-state" id="save-state">불러오는 중</span>
+    <button class="btn primary small" id="btn-save" type="button">검수 결과 저장</button>
+    <div class="menu">
+      <button class="btn small" id="btn-menu" type="button" aria-haspopup="true" aria-expanded="false">더 보기 ▾</button>
+      <div class="menu-pop" id="menu-pop" hidden>
+        <button type="button" data-act="export-json">검수 결과 파일 저장 (.json)</button>
+        <button type="button" data-act="export-html">읽기용 보고서 저장 (.html)</button>
+        <button type="button" data-act="export-md">전달용 글 저장 (.md)</button>
+        <button type="button" data-act="copy-md">전달용 글 복사</button>
+        <hr>
+        <button type="button" data-act="import">저장한 결과 불러오기…</button>
+        <button type="button" data-act="theme">밝게·어둡게 바꾸기</button>
+        <hr>
+        <button type="button" data-act="reset" class="danger">이 브라우저의 기록 지우기…</button>
+      </div>
+    </div>
+    <input type="file" id="file-import" accept=".json,application/json" class="sr" tabindex="-1">
+  </div>
+</header>
+<div class="shell">
+  <nav class="side" id="nav" aria-label="검수 단계"></nav>
+  <main id="main" tabindex="-1"><div class="wrap"><p class="muted">불러오는 중…</p></div></main>
+</div>
+<div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="확대 보기">
+  <button class="btn lb-close" type="button" data-lb="close">닫기 ✕</button>
+  <button class="btn lb-nav lb-prev" type="button" data-lb="prev" aria-label="이전 그림">‹</button>
+  <img alt="">
+  <button class="btn lb-nav lb-next" type="button" data-lb="next" aria-label="다음 그림">›</button>
+  <div class="cap"></div>
+</div>
+<dialog id="dlg"><h2 id="dlg-t"></h2><div id="dlg-b"></div><div class="row" style="justify-content:flex-end;margin-top:16px" id="dlg-a"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<!--ASSETS-->
+<script>
+'use strict';
+/* =========================================================
+   1. 고정 정보 (조사 근거: docs/control/tasks, docs/specs, docs/CP16~CP20_VERIFICATION.md)
+   ========================================================= */
+const STUDIO={version:'1.0',built:'2026-11-21',current:'cp20-r2',original:'cp16-r2',repo:'C:\\Users\\q_ice\\OneDrive\\Main\\Codex\\수과탐게임'};
+const A=window.ASSETS||{};
+const DIMS={
+  understand:['이해하기 쉬움','처음 하는 학생도 알아볼까'],
+  visual:['시각적 완성도','그림·효과·글자판의 마감'],
+  tempo:['템포·반응','기다림·끊김·반응 속도'],
+  fun:['재미·손맛','해 보고 싶은 느낌, 타격감'],
+  sound:['소리 어울림','음량·타이밍·분위기'],
+  keep:['기존 장점 보존','좋았던 것이 남았나']
+};
+const VERDICTS=[['keep','유지 (승인)'],['fix','수정 필요'],['rethink','재검토 (방향부터)'],['unsure','아직 판단 불가']];
+const VLABEL=Object.fromEntries(VERDICTS);
+const TESTED=[['yes','직접 했음'],['partly','일부만'],['no','아직 안 함']];
+const WORKS=[['ok','정상'],['some','일부 문제'],['broken','동작 안 함'],['unknown','확인 못 함']];
+const VER={orig:'Original',prev:'Previous',cur:'Current',ref:'참고'};
+const SRC={
+  e13:'E-13 새 캡처 · 같은 키 입력 · Edge 157 · 1280×800 · 2026-11-21',
+  g02b:'G-02b 검증 실행 증거 (Codex) · Edge',
+  g02c:'G-02c 검증 실행 증거 (Codex) · Edge',
+  i01:'I-01 검증 실행 증거 (Codex) · Edge'
+};
+const L=p=>'../'+p; // deliverables/ 기준 상대 경로
+const LINKS={
+  rubric:['평가 기준 R1~R14',L('docs/design/10_PLAYTEST_RUBRIC.md')],
+  prefs:['사용자 선호',L('docs/design/PREFERENCES.md')],
+  g02:['사용자 피드백 13개 (G-02)',L('docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md')],
+  t17:['I-01 명세',L('docs/specs/T17_V00_GAME_LINK.md')],t17r:['I-01 보고',L('docs/specs/T17_V00_GAME_LINK.report.md')],
+  i01r3:['I-01-r3 명세',L('docs/specs/I-01-r3_V00_FOCUS_HUD.md')],i01r3r:['I-01-r3 보고',L('docs/specs/I-01-r3_V00_FOCUS_HUD.report.md')],
+  cp17:['CP17 검증',L('docs/CP17_VERIFICATION.md')],
+  g02b:['G-02b 명세',L('docs/specs/G-02b_HEART_RULE.md')],g02br:['G-02b 보고',L('docs/specs/G-02b_HEART_RULE.report.md')],
+  cp18:['CP18 검증',L('docs/CP18_VERIFICATION.md')],cmp18:['하트 규칙 비교 페이지',L('docs/evidence/cp18-r1/compare/index.html')],
+  g02c:['G-02c 명세',L('docs/specs/G-02c_GAME_FEEL.md')],g02cr:['G-02c 보고',L('docs/specs/G-02c_GAME_FEEL.report.md')],
+  cp19:['CP19 검증',L('docs/CP19_VERIFICATION.md')],cmp19:['손맛 비교 페이지',L('docs/evidence/cp19-r1/compare/index.html')],
+  vfx:['효과 스타일 A·B·C 결정 기록',L('docs/evidence/cp19-r1/vfx-style/choice.md')],
+  a11:['A-11 명세',L('docs/specs/A-11_GAME_AUDIO_LINK.md')],a11r:['A-11 보고',L('docs/specs/A-11_GAME_AUDIO_LINK.report.md')],
+  a11r3:['A-11-r3 명세',L('docs/specs/A-11-r3_WRONG_HEART_TIMING.md')],a11r3r:['A-11-r3 보고',L('docs/specs/A-11-r3_WRONG_HEART_TIMING.report.md')],
+  cp20:['CP20 검증',L('docs/CP20_VERIFICATION.md')],
+  listen:['이벤트별 소리 듣기 페이지',L('docs/handoff/audio-20261112/AUDIO_LISTENING_BY_EVENT.html')],
+  d05:['보스·공포 퀴즈·열쇠 제안 (D-05)',L('docs/specs/D-05_PROPOSALS_BOSS_HORROR_KEYS.md')],
+  g03cmp:['스도쿠 가이드 round-14 비교 페이지',L('../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/builds/compare-round-14/index.html')],
+  g03run:['스도쿠 가이드 round-14 실행',L('../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/builds/round-14/index.html')],
+  e13:['이 도구의 캡처 기록 (E-13)',L('docs/evidence/E-13/shots/capture-report.json')]
+};
+const CPS=[
+  {id:'cp16-r2',when:'2026-11-13',kind:'base',title:'기준판 (Original)',what:'세 가이드 연결, 맵별 퀴즈 테마. 이번 검수의 “원래 게임”이다.',tasks:'CP16 (T13·T14·T15)',auto:'회귀 124/124, 실제 캠페인 완주',user:'2026-11-14 전체를 직접 플레이하고 피드백 13개를 남김'},
+  {id:'G-02',when:'2026-11-14',kind:'side',title:'사용자 전체 플레이 피드백 13개',what:'가이드 4개, 실패·체력·퀴즈, 얼음, 열쇠, 공포 3초 장치, 공포 퀴즈 화면, 타격감, 보스. 같은 날 “하트 하나로 묶고 0이면 맵 처음부터”로 결정.',tasks:'G-02',auto:'—',user:'사용자 원문 기록'},
+  {id:'G-03',when:'2026-11-14 ~ 11-16',kind:'side',title:'스도쿠 가이드 round-10 ~ 14 시안 (게임 밖)',what:'피드백 1~4(겹치는 소개, 빈틈, 막 누르기, 연습/실전 경계)를 가이드 저장소에서 다듬은 시안. 게임에는 아직 들어가지 않았다.',tasks:'G-03',auto:'가이드 저장소 자체 검사',user:'round-14 직접 판정 대기'},
+  {id:'cp17-r1',when:'2026-11-21 01:12',kind:'main',title:'오프닝 영상 V00 연결',what:'게임을 열면 확정 감독판 V00(74초, 무음)이 재생되고 마지막 프레임에서 바로 게임으로 넘어간다.',tasks:'I-01 (I-01-r2)',auto:'V00 자연 재생부터 엔딩·새 게임까지 통과. 운영 기록 8개 변경으로 보존 검사 1건 실패 기록',user:'승인 전'},
+  {id:'cp17-r2',when:'2026-11-21 01:42',kind:'main',title:'창 포커스 없이도 재생 · 글자판 차례 등장',what:'다른 창을 누른 채 열어도 재생되고, 2초 안에 안 움직이면 ▶ 버튼. 영상 뒤 글자판이 목표 줄 → 상태 줄 → 나머지 순서로 나타난다.',tasks:'I-01-r3',auto:'회귀 115/115, CP16 묶음 124/124',user:'승인 전'},
+  {id:'cp18-r1',when:'2026-11-21 02:19',kind:'main',title:'하트 4개 규칙 · 통과 뒤 바로 복귀',what:'체력 8칸 → 하트 4개. 오답·위험 −1, 통과 +1, 0이면 맵 처음부터(열쇠·위치만). 가이드 결과는 0.8초 뒤 자동 복귀.',tasks:'G-02b',auto:'기본 128/130 (T14 고정 검사 2건 실패), 봇 완주 20/20, 플레이 시간 목표 미달',user:'승인 전'},
+  {id:'cp19-r1',when:'2026-11-21 03:17',kind:'main',title:'타격감 · 얼음 감속 · 성당의 종 · 효과',what:'히트스톱·번쩍임·밀림, pixelfx 효과(스타일 B), 빙판 120px/s, 3초 종 리듬 장치.',tasks:'G-02c',auto:'142개 중 140 통과(T14 2건), 첫 동시 효과에서 6프레임 누락 기록',user:'승인 전 · VFX “B 유지” 결정은 설명을 보고 내림'},
+  {id:'cp20-r1',when:'2026-11-21 07:37',kind:'main',title:'게임 소리 연결',what:'사용자가 귀로 고른 음악·효과음 46개 이벤트를 월드·퍼즐·보스에 연결. M 키·일시정지 버튼으로 음소거.',tasks:'A-11 (A-11-r2)',auto:'오디오 28/28, 회귀 166/168(T14 2건), 46개 이벤트 실제 재생 확인',user:'승인 전 · 청취 검수 대기'},
+  {id:'cp20-r2',when:'2026-11-21 17:26',kind:'main',title:'오답음 → 하트 피해음 120ms (Current)',what:'오답음 시작 기준 120ms 뒤 피해음, 성공음 기준 150ms 뒤 회복음. 지금 검수하는 “현재 게임”이다.',tasks:'A-11-r3',auto:'오디오 35/35, 회귀 173/175(T14 2건)',user:'승인 전'},
+  {id:'next',when:'결정됨 · 아직 안 만듦',kind:'plan',title:'다음 작업 (게임에 없음)',what:'보스 부하 소환+3단계, 공포 퀴즈 화면, 열쇠 잠김 표시·쓰기 연출(D-05), 영상 V01~V24, T14 검사 기준 갱신.',tasks:'D-05 · D-04 · V01~V24',auto:'—',user:'사용자 결정 완료 · 구현 전'}
+];
+/* 그림 도우미 */
+const fig=(id,ver,cp,cap,src)=>({id,ver,cp,cap,src});
+/* =========================================================
+   2. 검수 단계 (체험 단위)
+   ========================================================= */
+const STATIONS=[
+{id:'s1',no:1,group:'영상과 첫인상',title:'오프닝 영상 V00',short:'게임을 열면 74초 영상이 먼저 나온다',tasks:['I-01','I-01-r3'],builds:'cp17-r1 → cp17-r2',minutes:4,dims:['understand','visual','tempo','keep'],
+ glance:{before:'페이지를 열면 바로 갸루 맵. 이야기 없이 시작했다.',after:'확정 감독판 V00(74초, 무음)이 게임 화면 자리에서 먼저 재생된다.'},
+ why:'사용자가 V00 감독판 r3을 “확정”했고, 게임 연결을 우선순위 1번으로 정했다(D-04 “확정, I-01 준비”).',
+ sec:{
+  what:['게임의 첫 74초. 수학자의 이야기로 세계와 X를 소개하는 무음 영상이다.',`<p>게임 페이지를 열 때마다(새 한 판) 재생된다. 개발용 구간 주소(<code>?inspectStage=</code>)에서는 재생하지 않는다.</p>`],
+  before:['cp16-r2는 열자마자 갸루 맵과 글자판이 보였다. 바로 놀 수 있었지만 왜 상자를 여는지 맥락이 없었다.',`<ul><li><b>장점</b>: 시작이 빠르다. 기다림이 없다.</li><li><b>아쉬운 점</b>: 이야기 없이 바로 퍼즐 맵이 나온다. V00은 영상 폴더에만 있었다.</li><li><b>Previous (cp17-r1)</b>: 영상은 연결됐지만, 다른 창이 포커스를 가진 채 열리면 첫 프레임에서 멈추고 버튼도 보이지 않았다(Master 재현).</li></ul>`],
+  why:['V00 확정(사용자, PREFERENCES V8)과 우선순위 결정, 그리고 축제 부스에서 운영자가 다른 창을 누른 채 게임을 여는 상황 때문이다.',`<ul><li><span class="tag user">사용자 확정</span>V00 = 감독판 r3 “확정”. 성우·TTS 없음, 사람 모습 없음, 퍼즐 정답을 영상에 넣지 않음(V7).</li><li><span class="tag user">사용자 확정</span>I-01이 게임 작업 우선순위 1번(D-04, 2026-11-20).</li><li><span class="tag spec">명세 의도</span>r3: 포커스 문제를 “축제 부스에서 흔한 상황”으로 보고 재생 규칙을 바꿈.</li></ul>`],
+  philosophy:['영상은 결과를 만들지 않는 “첫 장면”이어야 하고, 어떤 경우에도 2초 안에 움직이거나 할 일이 보여야 한다.',`<ul><li><span class="tag user">사용자 확정</span>영상 완료·건너뛰기를 solved·victory 증거로 쓰지 않는다(AGENTS 규칙).</li><li><span class="tag user">사용자 확정</span>첫 시청은 끝까지(V5 대본의 <code>firstViewRequired</code>). 같은 탭에서 다시 할 때만 건너뛴다.</li><li><span class="tag spec">명세 의도</span>“영상의 마지막 프레임이 게임 시작 화면과 같아서, 같은 그림이 움직이기 시작한다고 느끼게.”</li><li><span class="tag spec">명세 의도</span>F-C 방안: “어떤 경우에도 2초 안에 움직이거나 버튼이 보인다.”</li></ul>`],
+  how:['게임 캔버스와 같은 위치·크기로 영상을 덮고, 끝나면 페이드 없이 걷어 낸다.',`<ul><li>새 재생기 <code>game/world/src/film-player.ts</code>, 영상 <code>game/media/film/V00.mp4</code>(원본에서 새로 인코딩: 960×600, 30fps, 2,220프레임, 무음, 약 29.9MB, 원본 대비 SSIM 0.994).</li><li>끝까지 본 경우에만 같은 탭의 sessionStorage에 “본 적 있음”을 남긴다. 같은 탭에서 새로 고치면 오른쪽 아래 <b>건너뛰기</b>(또는 <span class="kbd">Esc</span>).</li><li>탭이 숨겨지면 멈추고 돌아오면 이어서 재생. 자동 재생이 막히면 “▶ 오프닝 보기”.</li><li>파일 없음·디코드 오류·8초 동안 첫 프레임 없음·10초 넘게 멈춤이면 조용히 게임을 시작한다.</li><li>r3: 창 포커스와 관계없이 보이는 탭이면 재생. 첫 프레임 뒤 2초 안에 시간이 안 늘면 ▶ 버튼.</li></ul>`],
+  after:['새 탭에서 게임을 열면 영상이 바로 움직이고, 74초 뒤 같은 그림의 게임이 이어진다.',`<ul><li>다른 창이 활성인 상태에서 열어도 0.35~0.39초 안에 재생 시작(자동 측정).</li><li>재생이 막혀도 약 2초 뒤 ▶ 버튼이 나타나 클릭으로 재생.</li><li>404·디코드 실패에서도 0.3~0.4초 만에 게임이 열린다.</li></ul>`],
+  experience:['의도: 영상이 게임 밖 광고가 아니라 게임의 첫 장면처럼 느껴진다.',`<ul><li><span class="tag fact">입증</span>재생·정지·복귀·실패 경로, 결과 무관(영상이 하트·열쇠·solved를 바꾸지 않음)은 자동 검사로 확인.</li><li><span class="tag gap">미입증</span>사람이 느끼는 몰입, 74초의 체감 길이, 화질(자막 가장자리·분필 글씨·C07 파란 꽃) 체감, 휴대폰·다른 브라우저.</li><li><span class="tag interp">해석</span>새 탭마다 74초를 끝까지 봐야 하므로 부스 회전 속도와 부딪칠 수 있다. 운영 방식은 사용자 판단이 필요하다.</li></ul>`],
+  keep:['확정 V00을 그대로(74초·컷·속도·색·구도), 무음, 결과와 무관.','']
+ },
+ compare:[
+  {title:'페이지를 연 3초 뒤',note:'같은 주소 형식, 같은 창 크기, 아무 키도 누르지 않음.',mode:'wipe',items:[fig('o_open','orig','cp16-r2','바로 갸루 맵',SRC.e13),fig('c_open','cur','cp20-r2','V00 재생 중',SRC.e13)]},
+  {title:'영상 화질 보존 — 원본 감독판과 게임용 영상, 같은 시점 21쌍',note:'왼쪽 원본, 오른쪽 게임용 파일. 세로로 길어서 아래로 넘겨 보세요.',mode:'tall',items:[fig('x_cutpairs','ref','cp17-r1','V00 원본 vs 게임용 인코딩',SRC.i01)]}
+ ],
+ test:{
+  links:[{cp:'cp20-r2',path:'',label:'현재 게임 — 새 탭에서 처음부터',ver:'cur'},{cp:'cp16-r2',path:'',label:'원래 게임 — 영상 없이 시작',ver:'orig'}],
+  steps:['<b>현재 게임</b> 버튼으로 새 탭을 연다. 영상이 바로 움직이는지 본다.','영상 도중 <span class="kbd">Esc</span>·<span class="kbd">Space</span>·<span class="kbd">E</span>를 눌러 본다. 첫 시청이라 넘어가지 않아야 한다.','74초 끝까지 본다. 자막 글씨와 칠판 분필 글씨, 파란 꽃이 뭉개지지 않는지 본다.','같은 탭에서 <span class="kbd">F5</span>로 새로 고친다. 오른쪽 아래 <b>건너뛰기</b>가 보이는지 확인하고 눌러 본다.','(선택) 링크를 연 직후 다른 창을 클릭해 둔다. 그래도 영상이 움직이는지 본다.'],
+  scenes:['새 탭에서 열자마자 영상이 움직인다','첫 시청 때는 키를 눌러도 넘어가지 않는다','74초 동안 지루하지 않다','화질이 원본처럼 깨끗하다','같은 탭 새로 고침 뒤 건너뛰기가 보이고 동작한다'],
+  done:'영상을 끝까지 한 번 보고, 같은 탭에서 건너뛰기를 한 번 써 보면 끝입니다.'
+ },
+ evidence:{tests:['V00 자연 재생 → 세 가이드 → 다섯 퀴즈 → 보스 2패·재도전·승리 → 엔딩 → 새 게임 통과(콘솔 오류·외부 요청 0)','포커스 없는 창: 1280×800 394.9ms, 960×600 347.4ms에 재생 시작. 재생 약속이 안 끝나면 2,010.5ms에 버튼','종료·건너뛰기·실패 직후 캠페인·월드·보스·퍼즐 결과가 첫 상태와 일치'],
+  issues:['cp17-r1 실행에서 보호 목록의 운영 기록 8개가 바뀌어 보존 검사 1건이 실패로 기록됨(게임 파일은 일치)','사람 체감·미술 승인, 실제 휴대폰·다른 브라우저는 미검증'],
+  links:['t17','t17r','i01r3','i01r3r','cp17']}
+},
+{id:'s2',no:2,group:'영상과 첫인상',title:'영상에서 게임으로 넘어가는 순간',short:'마지막 프레임 → 조작 가능한 첫 화면',tasks:['I-01','I-01-r3'],builds:'cp17-r1 → cp17-r2',minutes:3,dims:['understand','visual','tempo','keep'],
+ glance:{before:'(cp17-r1) 하드컷 한 프레임에 글자판 10여 개가 한꺼번에 쏟아졌다.',after:'그림은 하드컷 그대로, 글자판은 목표 줄 → 위쪽 상태 줄 → 나머지 순서로 0.5초 안에 나타난다.'},
+ why:'조용한 영화 그림 위에 글자가 한 번에 쏟아져 “같은 그림이 움직이기 시작한다”는 느낌이 깨졌다(I-01-r2 검수에서 남긴 디자인 과제).',
+ sec:{
+  what:['영상의 마지막 프레임에서 실제로 조작할 수 있는 게임 화면으로 바뀌는 0~1초.',''],
+  before:['cp16-r2에는 이 순간 자체가 없었다. cp17-r1은 컷과 동시에 모든 글자판(맵 이름, 목표, X 말풍선, 열쇠·상자, 체력, 일시정지, 길 안내, 조작 힌트, 안내 토스트, 점검 목록)이 한 프레임에 나타났다.',`<ul><li><b>장점</b>: 조작이 바로 된다. 정보가 다 보인다.</li><li><b>아쉬운 점</b>: 눈이 어디로 가야 할지 모른다. 영화 같은 연결이 끊긴다.</li></ul>`],
+  why:['우선순위 1번인 “처음 해도 이해됨”(사용자 결정 2026-11-21)에 맞춰 학생 눈이 먼저 “지금 할 일”에 닿게 하려고.',''],
+  philosophy:['그림은 끊김 없이, 글자는 중요한 순서대로.',`<ul><li><span class="tag user">사용자 확정</span>평가 우선순위: “처음 해도 이해됨”(R1·R3·R11·R13) → 손맛·재미 → 길이·운영.</li><li><span class="tag spec">명세 의도</span>H1(지금)·H2(한꺼번에 250ms)·H3(차례 등장)을 비교해 H3 선택: “학생 눈이 처음 닿는 글자가 ‘지금 할 일’ 한 줄이 된다. 조작은 컷 순간부터 되므로 죽은 시간이 없다.”</li></ul>`],
+  how:['목표 줄 0ms → 위쪽 상태 줄 150ms → 나머지 300ms, 각각 200ms 동안 서서히 나타난다. 조작은 컷 순간부터 받는다.',`<ul><li>캔버스 그림은 페이드 없이 하드컷(마지막 프레임 = 게임 시작 화면).</li><li>동작 줄이기 설정이면 글자판이 즉시 나타난다.</li><li>건너뛰기·실패로 끝나도 같은 순서를 쓴다.</li></ul>`],
+  after:['측정: 목표 줄이 거의 다 보이는 데 약 0.21초, 전부 약 0.53초. 끝난 직후 누른 D는 5ms 만에 움직였다.',`<ul><li>마지막 영상 프레임과 첫 캔버스의 평균 색 차이: 960×600에서 6.32, 1280×800에서 7.38(0~255 기준). 같은 그림으로 이어진다는 숫자이며, 체감은 사람이 봐야 한다.</li><li>네 창 크기에서 영상과 캔버스 사각형 위치 차이 0px.</li></ul>`],
+  experience:['의도: “그림이 그대로 살아 움직이고, 지금 할 일이 먼저 눈에 들어온다.”',`<ul><li><span class="tag fact">입증</span>순서·시간·입력 반응은 자동 측정.</li><li><span class="tag gap">미입증</span>사람이 느끼는 자연스러움, 글자판이 늦게 느껴지는지.</li></ul>`],
+  keep:['하드컷 연결, 컷 순간부터 조작 가능.','']
+ },
+ compare:[
+  {title:'현재 게임: 영상 마지막 프레임부터 글자판까지',note:'cp20-r2에서 V00을 끝까지 재생하며 찍었다. 캡처 자체에 약 0.3초가 걸려 시각은 대략값이다.',mode:'strip',items:[fig('c_v00last','cur','cp20-r2','① 영상 마지막 프레임',SRC.e13),fig('c_cut0','cur','cp20-r2','② 컷 직후 — 그림만',SRC.e13),fig('c_cut150','cur','cp20-r2','③ 약 0.5초 — 글자판 등장',SRC.e13),fig('c_cut650','cur','cp20-r2','④ 약 1초 — 모두 보임',SRC.e13)]},
+  {title:'H1(Previous) · H2 · H3(Current) — 같은 시점 여섯 장면',note:'왼쪽 열 H1이 cp17-r1, 오른쪽 열 H3가 지금 방식. 0·100·200·350·500·800ms.',mode:'tall',items:[fig('x_reveal','ref','cp17-r2','글자판 등장 방안 비교 시트',SRC.i01)]}
+ ],
+ test:{
+  links:[{cp:'cp20-r2',path:'',label:'현재 게임 — 새 탭에서 처음부터',ver:'cur'}],
+  steps:['영상의 마지막 5초를 집중해서 본다(1단계를 이어서 해도 된다).','컷 순간 그림이 튀거나 검게 변하지 않는지 본다.','글자판이 어떤 순서로 나타나는지, 눈이 어디에 먼저 가는지 본다.','끝나자마자 <span class="kbd">D</span>를 눌러 X가 바로 움직이는지 본다.','같은 탭 새로 고침 → 건너뛰기를 눌렀을 때도 같은 방식인지 본다.'],
+  scenes:['컷 순간 그림이 이어진다(검은 화면·페이드 없음)','목표 줄이 먼저 눈에 들어온다','글자판이 너무 늦거나 어지럽지 않다','끝나자마자 조작된다'],
+  done:'영상 끝 → 첫 이동까지 한 번 보면 끝입니다.'
+ },
+ evidence:{tests:['종료·건너뛰기·실패 세 경로 모두 목표 줄 0.9 도달 208.8~209.1ms, 전부 0.99 도달 529.3~530.0ms','종료 후 3.0ms에 누른 D → 5.1ms에 이동'],issues:['사람의 전환 체감은 미검증'],links:['i01r3','i01r3r','cp17']}
+},
+{id:'s3',no:3,group:'규칙과 진행',title:'하트 · 실패 · 재도전',short:'체력 8칸 → 하트 4개, 0이면 맵 처음부터',tasks:['G-02b'],builds:'cp18-r1',minutes:7,dims:['understand','tempo','fun','keep'],
+ glance:{before:'모든 맵 체력 8칸. 0이 돼도 진행을 그대로 두고 부활. 퀴즈 오답에는 벌이 없었다.',after:'하트 4개. 위험·퀴즈 새 오답·실전 오답 판은 −1, 통과는 +1. 0이면 약 1.6초 연출 뒤 맵 처음부터.'},
+ why:'사용자 피드백: “실전에서 제한 안에 통과 못 하면 조치가 있어야”(#5), “모험 게임치고 체력이 많다”(#12), “퀴즈도 틀리면 맵 리셋?”(#13).',
+ sec:{
+  what:['월드 피해, 퀴즈 오답, 미니게임 실전 오답이 모두 같은 하트를 쓴다. 실수의 대가와 되찾는 보상을 하나의 규칙으로 묶었다.',''],
+  before:['cp16-r2: 체력 8칸, 피해 대부분 1(공포 박쥐·유령 2, 보스 공격 4). 0이면 진행을 유지한 채 안전 위치에서 8칸으로 부활. 퀴즈·실전 오답은 벌 없이 무제한.',`<ul><li><b>장점</b>: 초보도 막히지 않는다. 부담이 없다.</li><li><b>아쉬운 점</b>: 실수에 무게가 없어 “막 누르기”가 통한다. 체력이 많아 긴장이 없다.</li></ul>`],
+  why:['사용자 결정(2026-11-14): “5·12·13을 하트 규칙 하나로 묶는다. 체력을 적은 수의 하트로 줄이고, 실전 실패와 퀴즈 오답이 하트를 하나씩 깎으며, 하트가 0이면 맵 처음부터 다시 한다.”',`<p>수치(하트 수, 회복, 되돌리는 범위)는 사용자의 야간 위임(D-04)에 따라 명세가 방안 비교로 정했다. 사용자가 직접 정한 수치가 아니다.</p>`],
+  philosophy:['실수는 바로 보이고 무게가 있지만, 생각해서 맞히면 되찾는다. 반복 실패에는 난이도를 낮추지 않고 힌트만 준다.',`<ul><li><span class="tag user">사용자 확정</span>하트 하나로 묶기, 0이면 맵 처음부터(P1).</li><li><span class="tag user">사용자 확정</span>같은 곳 3번 실패 → 짧은 힌트·예고. 난이도 자체는 낮추지 않음(R5).</li><li><span class="tag spec">명세 의도</span>3하트·4하트+회복·5하트 중 4하트+회복: “하트 4개는 한눈에 세어지고, 맞히면 되찾는 고리가 ‘생각해서 맞히기’라는 목적과 맞는다.”</li><li><span class="tag spec">명세 의도</span>“답을 이미 아는 문제를 다시 푸는 것은 배움이 없다” → 길과 열쇠만 되돌린다.</li></ul>`],
+  how:['하트 4개로 맵 시작. 무엇이 깎고 무엇이 돌려주는지 아래 표대로.',`<div class="tbl-wrap"><table class="t"><tr><th>상황</th><th>cp16-r2</th><th>cp20-r2</th></tr>
+<tr><td>적·가시·고드름·진자·용암·낙하</td><td>−1 (8칸 중)</td><td>−1 (4개 중)</td></tr>
+<tr><td>공포 박쥐·유령</td><td>−2</td><td>−1</td></tr>
+<tr><td>퀴즈: 새 오답</td><td>0</td><td>−1, 틀린 보기에 ✕</td></tr>
+<tr><td>퀴즈: 같은 오답 다시 / 아무것도 안 고르고 확인</td><td>0</td><td>0 (“이미 틀린 답이야.”)</td></tr>
+<tr><td>미니게임 실전: 새로 확인한 틀린 판</td><td>0</td><td>−1 (연습·규칙 단계는 0)</td></tr>
+<tr><td>보스 공격</td><td>−4 (8칸 중, 두 번이면 패배)</td><td>−1 (4개 중, 네 번까지 버팀)</td></tr>
+<tr><td>퀴즈·장치 통과</td><td>—</td><td>+1 (최대 4)</td></tr>
+<tr><td>0이 되면</td><td>안전 위치에서 8칸 부활, 진행 유지</td><td>하트 깨짐 0.3초 → 어두워지며 이유 한 줄 0.9초 → 맵 시작점 0.4초. 위치·두 열쇠·적·안전 위치를 되돌리고, 푼 상자·장치·가이드 진행·실전 입력은 남긴다</td></tr>
+<tr><td>같은 곳 3번째 실패</td><td>—</td><td>퀴즈 힌트 자동 열림, 가이드 도움 버튼 화살표, 위험 테두리 예고, 맵 시작점에 “지난번엔 ○○에서…” 한 줄</td></tr></table></div><p class="small muted">보스에서 0이면 예전처럼 보스 패배(공포 최상층으로 돌아오고 하트를 채움, 2패부터 도움). 공포 맵 전체를 다시 하지는 않는다.</p>`],
+  after:['같은 용암에 네 번 빠지면: cp16-r2는 체력 4/8로 같은 자리, cp20-r2는 “용암으로 하트를 모두 잃었어 — 맵 처음부터!” 뒤 시작점.',`<ul><li>피해 원인 표시 13/13종, 가장 늦은 첫 표시 21.6ms.</li><li>퀴즈 재선택 89ms, 하트 0 뒤 다시 움직이기까지 1.67~2.37초(목표 3초 이하).</li><li>서툰 입력 봇 20/20 완주. 가장 많이 다시 시작한 곳은 무인도 첫 퀴즈(16회).</li></ul>`],
+  experience:['의도: 틀리면 바로 알고, 맞히면 되찾는다. 처음으로 돌아가도 왜 그런지 한 줄로 안다.',`<ul><li><span class="tag fact">입증</span>규칙·시간·문구 한 줄(320px)은 자동 측정. 봇 완주율.</li><li><span class="tag gap">미입증</span>실제 학생이 느끼는 공정함·좌절감, 사람의 완주율, 15~20분 목표(봇 4~7분, 미달).</li></ul>`],
+  keep:['V00·가이드 흐름, 실전 독립 검증, 퀴즈 정답 뒤 0.7초 자동 닫힘, 맵 이야기·지형·열쇠·출구 조건, 보스 HP 30·패턴.','']
+ },
+ compare:[
+  {title:'같은 퀴즈에서 같은 오답(‘왕관’)을 냈을 때',note:'갸루 첫 상자. 같은 키보드 경로로 가서 같은 보기를 골랐다. 손잡이를 좌우로 움직여 비교하세요.',mode:'wipe',items:[fig('o_quizwrong','orig','cp16-r2','벌 없음, 다시 고르기',SRC.e13),fig('c_quizwrong','cur','cp20-r2','하트 −1, 보기에 ✕',SRC.e13)]},
+  {title:'이어서 정답(‘킹콩’)을 냈을 때',mode:'wipe',items:[fig('o_quizright','orig','cp16-r2','정답 설명',SRC.e13),fig('c_quizright','cur','cp20-r2','정답 설명, 하트 회복',SRC.e13)]},
+  {title:'같은 용암에 네 번째로 빠진 직후 (약 0.9초)',note:'시작점에서 D만 누르고 있었다.',mode:'wipe',items:[fig('o_lava4b','orig','cp16-r2','체력 4/8, 같은 자리',SRC.e13),fig('c_lava4b','cur','cp20-r2','이유 한 줄 → 맵 처음부터',SRC.e13)]},
+  {title:'현재 게임: 마지막 하트를 잃는 약 2초',note:'네 번째로 용암에 빠진 뒤 약 0.25초 · 0.9초 · 2.2초.',mode:'strip',items:[fig('c_lava4a','cur','cp20-r2','① 마지막 하트가 깨짐',SRC.e13),fig('c_lava4b','cur','cp20-r2','② 어두워지며 이유 한 줄',SRC.e13),fig('c_lava4c','cur','cp20-r2','③ 시작점, 하트 4개로 다시',SRC.e13)]},
+  {title:'첫 번째로 빠진 직후 (약 0.15초)',mode:'wipe',items:[fig('o_lava1','orig','cp16-r2','8칸 중 1칸 감소',SRC.e13),fig('c_lava1','cur','cp20-r2','하트 깨짐 + 이유 줄',SRC.e13)]},
+  {title:'위쪽 체력 표시 확대',note:'무인도 시작 화면의 오른쪽 위를 2배로 확대.',mode:'side',items:[fig('o_hud','orig','cp16-r2','체력 8칸',SRC.e13),fig('c_hud','cur','cp20-r2','하트 4개',SRC.e13)]},
+  {title:'공포 두 번째 퀴즈에서 네 번 틀렸을 때 (320px 화면)',note:'Previous는 cp17-r2(게임 규칙은 cp16-r2와 같다).',mode:'side',items:[fig('p_restartmid','prev','cp17-r2','퀴즈에 머묾',SRC.g02b),fig('n_restartmid','cur','cp18-r1','이유를 보여 줌',SRC.g02b),fig('p_restartafter','prev','cp17-r2','닫기 → 4층',SRC.g02b),fig('n_restartafter','cur','cp18-r1','두 열쇠 비우고 1층부터',SRC.g02b)]},
+  {title:'보스의 첫 피격',mode:'side',items:[fig('p_bosshit','prev','cp17-r2','8칸 중 4칸 감소',SRC.g02b),fig('n_bosshit','cur','cp18-r1','4개 중 1개 감소',SRC.g02b)]}
+ ],
+ test:{
+  links:[{cp:'cp20-r2',path:'',label:'현재 게임 (갸루 맵)',ver:'cur',note:'처음 연 탭이면 영상 74초 뒤 시작. 같은 탭이면 F5 → 건너뛰기'},{cp:'cp16-r2',path:'',label:'원래 게임 (갸루 맵)',ver:'orig'}],
+  steps:['게임이 시작되면 <span class="kbd">D</span>를 누른 채 오른쪽 보라색 용암에 일부러 빠진다. 하트가 깨지며 이유 한 줄이 보이는지 본다.','같은 용암에 세 번 더 빠진다. 네 번째에 화면이 어두워지며 “맵 처음부터!”가 나오고 시작점으로 돌아오는지, 다시 움직일 때까지 기다림이 괜찮은지 본다.','이번엔 첫 상자까지 간다: 용암을 <span class="kbd">Space</span>로 넘어 오른쪽 끝 열쇠 → 다시 넘어 왼쪽 → 계단에서 점프해 2층 → 하트 버튼 밟기 → 왼쪽 끝 발판을 타고 3층 → 상자 앞에서 <span class="kbd">E</span>. (화면의 길 안내 표시가 같은 길을 알려 준다.)','퀴즈에서 ‘왕관’을 골라 확인 → 하트 −1과 ✕. 다시 ‘왕관’ → 하트가 그대로인지. ‘킹콩’ → 정답과 하트 +1.','원래 게임에서 1~4를 똑같이 해 보고 차이를 느껴 본다.'],
+  scenes:['하트를 잃은 이유가 바로 보인다','맵 처음부터로 돌아가는 이유를 이해했다','처음으로 돌아가는 연출이 답답하지 않다','같은 오답은 다시 깎이지 않는다','정답으로 하트를 되찾는 느낌이 있다','하트 4개가 적절하다(너무 적거나 많지 않다)'],
+  done:'용암 4번과 퀴즈 오답·정답을 한 번씩 해 보면 끝입니다.'
+ },
+ evidence:{tests:['R3 피해 원인 13/13종 1초 안 표시','R4 퀴즈 재선택 89ms, 하트 0 뒤 이동 최대 2.37초','R5 상자·다리·실전 입력 보존, 3회 실패 도움 확인','R12 서툰 입력 봇 20/20 완주','E-13 같은 입력 캡처: 오답 시 cp16-r2 HP 8→8, cp20-r2 4→3, 정답 뒤 4'],
+  issues:['R10 플레이 시간 15~20분 목표 미달(무오답 4분 16초, 서툰 봇 6분 14초~6분 52초). 사용자 결정: 영상 V01~V24로 보완 예정','기본 회귀 중 T14 고정 검사 2건이 하트 규칙 변경과 충돌해 실패(사용자 결정: 검사 기준을 지금 상태로 갱신, 아직 안 함)','사람의 플레이 시간·완주율은 미측정'],
+  links:['g02','g02b','g02br','cp18','cmp18']}
+},
+{id:'s4',no:4,group:'규칙과 진행',title:'퍼즐을 풀고 월드로 돌아오기',short:'결과 화면 버튼 없이 0.8초 뒤 자동 복귀',tasks:['G-02b'],builds:'cp18-r1',minutes:6,dims:['understand','tempo','fun','keep'],
+ glance:{before:'가이드를 다 풀면 결과 화면에서 “장치로 돌아가기”를 눌러야 월드로 돌아왔다.',after:'해답이 검증되면 결과를 0.8초 보여 주고 저절로 돌아온다. 장치가 켜지고 하트 +1.'},
+ why:'사용자 피드백 #5 뒷부분: “통과 뒤에는 중간 화면 없이 게임으로 자연스럽게 이어져야 한다.”',
+ sec:{
+  what:['상자 퀴즈 다섯 개와 장치 미니게임 세 개(스도쿠·전력망·아카리 가이드)를 풀고 월드로 돌아오는 흐름.',''],
+  before:['퀴즈는 정답 설명 0.7초 뒤 자동으로 닫혔다(좋던 점, 그대로 유지). 가이드는 결과 단계가 뜬 뒤 위 막대의 버튼을 눌러야 돌아갔다. 실전과 연습의 구분은 가이드 안 표시뿐이었다.',''],
+  why:['통과의 기쁨과 다음 행동 사이에 “버튼 하나”라는 빈틈이 있었다.',`<ul><li><span class="tag user">사용자 확정</span>#5 “중간 화면 없이 게임으로 자연스럽게”.</li><li><span class="tag user">사용자 확정</span>#4 “연습과 실전의 경계가 불명확하다” — 가이드 안쪽 개선은 G-03 시안(게임 밖)에서 진행 중.</li></ul>`],
+  philosophy:['맞혔다는 확인은 남기고, 돌아가는 수고는 없앤다.',`<ul><li><span class="tag spec">명세 의도</span>결과 단계를 아예 건너뛰면 “맞혔다는 확인이 사라진다” → 0.8초 보여 주고 자동 복귀(B안).</li><li><span class="tag spec">명세 의도</span>확정된 가이드 조각은 바꾸지 않는다. 바깥 막대와 호스트만 고친다.</li></ul>`],
+  how:['가이드가 결과 단계에 들어가고 게임이 해답을 따로 검증하면, 0.8초 뒤 호스트가 스스로 닫는다.',`<ul><li>“장치로 돌아가기” 버튼은 남겨 두어 누르면 즉시 돌아간다.</li><li>월드로 돌아오면 장치 해제 연출(약 0.6초)과 하트 +1 연출이 이어진다.</li><li>가이드 위 막대에는 <b>실전 단계에서만</b> 작은 하트 줄과 “실전: 틀리면 하트 −1”.</li><li>같은 실전에서 세 번째로 틀리면 막대 문구가 “막히면 도움 버튼을 눌러 봐”로 바뀌고 도움 버튼 쪽 화살표가 1.5초 깜박인다(도움을 자동으로 열지는 않음).</li></ul>`],
+  after:['퀴즈는 최대 0.85초, 가이드는 최대 1.10초 만에 월드로 돌아온다(목표 1.5초 이하).',''],
+  experience:['의도: 풀자마자 세계가 반응하고, 다음 길로 이어진다.',`<ul><li><span class="tag fact">입증</span>복귀 시간, 실전 단계에서만 하트 표시.</li><li><span class="tag gap">미입증</span>0.8초가 짧거나 길게 느껴지는지, 실전 표시가 충분히 눈에 띄는지.</li></ul>`],
+  keep:['확정 가이드 조각·페이지 바이트 불변, 가이드 예고·애니메이션 학습 흐름, 실전 해답 독립 검증.','']
+ },
+ compare:[
+  {title:'같은 스도쿠 상자에서 월드로 돌아온 직후',note:'Previous는 복귀 버튼을 눌렀고, Current는 저절로 돌아왔다.',mode:'side',items:[fig('p_return','prev','cp17-r2','버튼을 눌러 복귀',SRC.g02b),fig('n_return','cur','cp18-r1','자동 복귀',SRC.g02b)]},
+  {title:'스도쿠 실전에서 틀린 판을 확인했을 때',mode:'side',items:[fig('p_sudokuwrong','prev','cp17-r2','벌 없음',SRC.g02b),fig('n_sudokuwrong','cur','cp18-r1','막대에 하트, −1',SRC.g02b)]},
+  {title:'같은 실전에서 세 번째로 틀렸을 때 (320px)',mode:'side',items:[fig('n_guidehint','cur','cp18-r1','도움 버튼 쪽 화살표',SRC.g02b)]},
+  {title:'퀴즈 정답 뒤 월드 (자동 닫힘 후)',mode:'wipe',items:[fig('o_quizafter','orig','cp16-r2','첫 상자 열림',SRC.e13),fig('c_quizafter','cur','cp20-r2','첫 상자 열림 + 하트',SRC.e13)]}
+ ],
+ test:{
+  links:[{cp:'cp20-r2',path:'?inspectStage=island',label:'현재 게임 — 무인도부터 (영상 없음)',ver:'cur'},{cp:'cp16-r2',path:'?inspectStage=island',label:'원래 게임 — 무인도부터',ver:'orig'}],
+  steps:['무인도에서 통나무를 타고 오른쪽 열쇠를 얻는다. 목표 줄이 “오른쪽 계단을 올라 첫 상자의 문제를 풀어봐”로 바뀐다.','첫 상자 퀴즈를 풀고, 정답 뒤 창이 저절로 닫히는지 본다.','목표 줄을 따라 전력망 장치로 가서 <span class="kbd">E</span>. 연습까지는 위 막대에 하트가 없는지 본다.','실전 시작 카드가 나온 뒤 막대에 하트와 “실전: 틀리면 하트 −1”이 보이는지 본다. 일부러 한 번 틀려 본다.','정답을 내고 결과 화면이 약 0.8초 뒤 저절로 닫히는지, 장치가 켜지고 하트가 돌아오는지 본다.'],
+  scenes:['퀴즈 정답 뒤 저절로 닫힌다','연습과 실전이 구분된다','실전 오답에서 하트가 줄어든다','결과 화면이 저절로 닫히고 월드로 돌아온다','돌아온 뒤 장치가 켜지고 하트가 회복된다'],
+  done:'무인도 첫 상자와 전력망 장치를 한 번씩 통과하면 끝입니다.'
+ },
+ evidence:{tests:['R8 통과 후 월드 이동: 퀴즈 최대 0.85초, 가이드 최대 1.10초, 바로가기 148ms','확정 가이드 조각·페이지 바이트 불변'],issues:['가이드 안쪽(소개 겹침·빈틈·막 누르기·연습/실전 경계) 피드백 1~4는 게임에 아직 반영되지 않음 → 10단계 참고'],links:['g02b','g02br','cmp18']}
+},
+{id:'s5',no:5,group:'손맛과 효과',title:'타격감과 화면 효과',short:'히트스톱·번쩍임·밀림 + pixelfx 효과',tasks:['G-02c'],builds:'cp19-r1',minutes:6,dims:['fun','visual','tempo','understand','keep'],
+ glance:{before:'적은 0.16~0.18초 색만 바뀌고, X는 분홍 테두리·숫자만. 밀림·멈춤·입자 없음. 보스 일반 적중은 번쩍임 없음.',after:'때리는 순간 60~110ms 멈추고, 흰 번쩍임·밀림·별 조각이 겹친다. 큰 피해 때만 짧게 흔들린다.'},
+ why:'사용자 피드백 #10: “주인공이든 적이든 맞았을 때 타격감이 부족하다. 피드백이 없다.” 그리고 효과 자료와 함께 “이걸로도 게임 개선을 해줘. 스타일같은건 알아서 맞춰줘.”',
+ sec:{
+  what:['X가 적을 때릴 때, 적을 쓰러뜨릴 때, X가 맞을 때, 보스를 F·Q로 반격할 때의 반응. 네 맵과 보스 전체.',''],
+  before:['깔끔하고 화면을 가리지 않았지만, 맞았는지 모를 만큼 약했다.',`<ul><li>X 피격: 분홍 테두리, 피해 숫자 0.5초, 약 0.23초 작은 기울기, 1초 무적(테두리만).</li><li>적 피격: 갸루 180ms, 무인도·아이스 160ms 색 변화. 공포 적은 변화 없음.</li><li>보스: 회복 구간에서만 HP 감소, 일반 적중 번쩍임 없음.</li></ul>`],
+  why:['#10 피드백과 사용자가 직접 준 효과 자료(Sprite Fusion 글 두 개, pixelfx).',`<ul><li><span class="tag user">사용자 확정</span>손맛 강도는 “중간·아케이드풍”, 화면 흔들림은 큰 피해에만 짧게(R6).</li><li><span class="tag user">사용자 확정</span>효과 스타일은 “알아서 맞춰줘”(위임) → 이후 결정 목록에서 “B 유지” 선택(설명을 보고 내린 결정, 직접 플레이 전).</li></ul>`],
+  philosophy:['입력보다 조금 큰 반응이 행동을 의미 있게 만든다. 단, 공정함과 화면 읽기는 해치지 않는다.',`<ul><li><span class="tag spec">명세 의도</span>“입력보다 큰 피드백이 행동을 의미 있게 느끼게 한다”(평가 기준 출처: arXiv 2011.09201).</li><li><span class="tag spec">명세 의도</span>X의 실제 위치는 밀지 않고 그림만 밀린다: 하트 4개에서 밀려 구덩이에 떨어지면 한 번에 두 개를 잃는 불공정을 막으려고.</li><li><span class="tag spec">명세 의도</span>히트스톱은 고드름·보스 패턴·종 시간까지 함께 멈춘다(공정).</li><li><span class="tag spec">명세 의도</span>효과는 그림 위 장식일 뿐, 판정·충돌·타이머에 쓰지 않는다.</li></ul>`],
+  how:['세 채널(멈춤·번쩍임·밀림)을 겹치고, 효과는 pixelfx를 게임 그림에 맞춘 스타일 B로 그린다.',`<div class="tbl-wrap"><table class="t"><tr><th>순간</th><th>멈춤</th><th>번쩍임</th><th>밀림</th><th>입자</th><th>흔들림</th></tr>
+<tr><td>적을 때림</td><td>70ms</td><td>흰색 100ms</td><td>적 18px(순찰선 안)</td><td>별 5개</td><td>없음</td></tr>
+<tr><td>적을 쓰러뜨림</td><td>110ms</td><td>흰색 120ms</td><td>—</td><td>별 8개+연기</td><td>없음</td></tr>
+<tr><td>X가 맞음</td><td>90ms</td><td>빨강 120ms</td><td>그림만 8px</td><td>—</td><td>남은 하트 1 이하일 때만 4px</td></tr>
+<tr><td>보스 F</td><td>60ms</td><td>흰색 80ms</td><td>—</td><td>별 5개</td><td>없음</td></tr>
+<tr><td>보스 Q</td><td>100ms</td><td>흰색 120ms</td><td>—</td><td>빛 조각 10개</td><td>6px 180ms</td></tr></table></div>
+<ul><li>무적 1초 동안 X가 초당 10번 흐려졌다 돌아온다.</li><li>효과: pixelfx(MIT, 커밋 5294518)를 <code>game/vfx/pixelfx/</code>로 복사, 원본은 바꾸지 않음. 굵은 픽셀(A)·고운 픽셀+맵 색 외곽선(B)·원래 윤곽(C)을 실제 화면 위에서 비교해 B(10점/10)를 선택.</li><li>동작 줄이기 설정: 흔들림 0, 번쩍임 대신 테두리, 입자 2개.</li></ul>`],
+  after:['같은 순찰로에서 F가 닿는 순간 적이 70ms 멈추고 밀리며 별이 튄다. 처치하면 110ms 멈추고 연기가 남는다.',`<ul><li>입력 반응: F 10.8ms, 빙판 D 13.5ms.</li><li>가림 검사: 기본 캠페인 628프레임에서 대상 절반 이상을 가린 효과 0, 글자판·목표 줄과 겹침 0.</li></ul>`],
+  experience:['의도: 때린 순간 “탁” 하고 멈췄다 튕기는 손맛, 맞으면 아팠다는 것이 1초 안에 보인다.',`<ul><li><span class="tag fact">입증</span>멈춤 시간, 가림 0, 동작 줄이기 적용.</li><li><span class="tag gap">미입증</span>사람이 느끼는 손맛(과함/부족), 효과 스타일이 그림과 어울리는지, 긴 플레이에서 피로감.</li></ul>`],
+  keep:['하트 규칙, 맞아도 실제 위치 그대로, 얼음 관성 수치, 동작 줄이기 존중, 한 게임 한 스타일.','']
+ },
+ compare:[
+  {title:'적을 때릴 때 (F가 닿은 순간)',note:'갸루 순찰로. 각 그림은 확대 크롭이며 칸 아래 숫자는 F가 닿은 뒤 흐른 시간(ms). Previous cp18-r1, Current cp19-r1(cp20-r2는 이 장면에 소리를 더함).',mode:'side',items:[fig('f18_enemy','prev','cp18-r1','색만 바뀜',SRC.g02c),fig('f19_enemy','cur','cp19-r1','멈춤·밀림·별',SRC.g02c)]},
+  {title:'적을 쓰러뜨릴 때',mode:'side',items:[fig('f18_kill','prev','cp18-r1','사라짐',SRC.g02c),fig('f19_kill','cur','cp19-r1','110ms 멈춤, 별과 연기',SRC.g02c)]},
+  {title:'X가 맞을 때',mode:'side',items:[fig('f18_player','prev','cp18-r1','테두리',SRC.g02c),fig('f19_player','cur','cp19-r1','그림만 밀림, 깜박임',SRC.g02c)]},
+  {title:'공포 맵 적',mode:'side',items:[fig('f18_horror','prev','cp18-r1','변화 없음',SRC.g02c),fig('f19_horror','cur','cp19-r1','번쩍임·효과',SRC.g02c)]},
+  {title:'효과 스타일 A · B · C 비교 (실제 화면 위 렌더)',note:'각 묶음의 가운데 열이 채택한 B(논리 1px + 맵 색 외곽선). 15개 지점.',mode:'tall',items:[fig('vfx_overview','ref','cp18-r1 위 시안','A 굵은 픽셀 · B 고운 픽셀+외곽선 · C 원래 윤곽',SRC.g02c)]}
+ ],
+ test:{
+  links:[{cp:'cp20-r2',path:'',label:'현재 게임 (갸루 맵)',ver:'cur'},{cp:'cp16-r2',path:'',label:'원래 게임 (갸루 맵)',ver:'orig'}],
+  steps:['갸루 3층(첫 상자 층)까지 간 뒤 오른쪽 사다리를 <span class="kbd">W</span>로 올라 4층으로 간다.','빨간 동그라미 적에게 다가가 <span class="kbd">F</span>로 두 번 때린다. 한 번 때릴 때와 쓰러뜨릴 때 느낌을 본다.','일부러 적에 부딪혀 맞아 본다. 아팠다는 것이 바로 보이는지, 무적 중 깜박임이 보이는지 본다.','원래 게임에서 같은 적을 때려 보고 비교한다.','보스 F·Q 반격의 손맛은 9단계(보스전)에서 본다.'],
+  scenes:['때리는 순간 손맛이 있다','쓰러뜨릴 때 시원하다','맞았을 때 바로 알 수 있다','효과가 그림과 어울린다(스타일 B)','효과가 화면을 가리거나 과하지 않다','멈춤 때문에 조작이 끊긴다고 느껴지지 않는다'],
+  done:'적 하나를 때려 쓰러뜨리고 한 번 맞아 보면 끝입니다.'
+ },
+ evidence:{tests:['R6 적중 70 · 처치 110 · 피격 90 · 보스 F 60 · Q 100ms, 프레임 기록에서 정지·재개 확인','R7 628프레임 가림 0','R14 15개 지점 A/B/C 시트·영상, 점수 A 5 · B 10 · C 7'],
+  issues:['1280×800에서 보스 Q와 하트 손실을 겹친 첫 재생 때 6프레임 누락(같은 효과 재생 4번은 누락 0)','실행 초기에 보호 경로의 자체 검사 출력 1개가 갱신되어 전체 보존 조건은 미충족으로 기록'],
+  links:['g02c','g02cr','cp19','cmp19','vfx']}
+},
+{id:'s6',no:6,group:'손맛과 효과',title:'이동과 얼음 위 감속',short:'빙판 위 최고 속도 180 → 120px/s',tasks:['G-02c'],builds:'cp19-r1',minutes:3,dims:['fun','tempo','visual','keep'],
+ glance:{before:'아이스 1층 빙판에서도 최고 속도는 땅과 같았다. 미끄러짐(관성)만 있었다.',after:'빙판에서는 최고 속도가 3분의 1 줄고, 발밑에 서리가 퍼진다. 미끄러짐은 그대로.'},
+ why:'사용자 피드백 #6: “얼음 위에서는 느려지는 효과를 추가한다.”',
+ sec:{
+  what:['기본 이동(A·D, Space, W·S 사다리)과 아이스 1층 빙판 구간(가로 240px).',''],
+  before:['빙판에서도 180px/s. 가속 600, 반대 제동 900, 무입력 감속 240의 관성만으로 얼음을 표현했다.',`<ul><li><b>장점</b>: 미끄러지는 재미가 있었다.</li><li><b>아쉬운 점</b>: “발이 무거워졌다”는 얼음다움이 없었다.</li></ul>`],
+  why:['#6 피드백 그대로.',''],
+  philosophy:['바로 느껴질 만큼, 그러나 다시 지날 때 답답하지 않을 만큼.',`<ul><li><span class="tag spec">명세 의도</span>150·120·90px/s 비교: 150은 차이가 작고, 90은 “맵 처음부터”로 다시 지날 때 답답하다 → 120.</li><li><span class="tag spec">명세 의도</span>관성은 그대로 두어 “미끄러짐 + 느림”이 함께 얼음다움을 만든다.</li></ul>`],
+  how:['빙판 위 최고 속도 120px/s. 올라서는 순간 서리 한 번, 움직이는 동안 0.12초마다 작은 서리, 멈출 때 미끄러진 자국.',`<ul><li>점프 높이 그대로, 공중 가로 속도는 빙판에서 가진 속도를 이어받는다.</li><li>동작 줄이기면 서리 한 번만.</li><li>얼음 미끄럼 전용 소리는 없다(사용자 결정 “미끄럼 소리 없음”).</li></ul>`],
+  after:['같은 D 입력으로 빙판 240px을 지나는 시간: cp16-r2 약 1.3~1.6초 → cp20-r2 약 2.0초(게임 안 시간, E-13 측정 두 번).',`<ul><li>Codex 측정: 정지 상태에서 1초 동안 D → 땅 181.5px, 빙판 110.5px.</li><li>고드름 세 곳 무피격으로 통과 가능.</li></ul>`],
+  experience:['의도: 빙판에 올라서면 바로 “느려졌다”가 느껴지고 지루하지 않다.',`<ul><li><span class="tag gap">미입증</span>사람의 체감, 반복해서 지날 때 답답함.</li></ul>`],
+  keep:['얼음 관성 수치, 점프, 맵 구조. 다른 맵 이동은 바뀌지 않음.','']
+ },
+ compare:[
+  {title:'빙판 한가운데 (같은 D 입력, 같은 지점)',mode:'wipe',items:[fig('o_icemid','orig','cp16-r2','서리 없음',SRC.e13),fig('c_icemid','cur','cp20-r2','발밑 서리',SRC.e13)]},
+  {title:'빙판에 올라서는 순간 (확대)',mode:'side',items:[fig('f18_ice','prev','cp18-r1','변화 없음',SRC.g02c),fig('f19_ice','cur','cp19-r1','서리가 퍼짐',SRC.g02c)]},
+  {title:'맵 시작 화면 — 지형은 그대로, 체력 표시만 다름',note:'무인도·아이스·공포 시작점(개발용 구간 주소). 회귀 확인용. 왼쪽 원래, 오른쪽 현재.',mode:'side',cols:'n2',items:[fig('o_island','orig','cp16-r2','무인도',SRC.e13),fig('c_island','cur','cp20-r2','무인도',SRC.e13),fig('o_ice','orig','cp16-r2','아이스',SRC.e13),fig('c_ice','cur','cp20-r2','아이스',SRC.e13),fig('o_horror','orig','cp16-r2','공포',SRC.e13),fig('c_horror','cur','cp20-r2','공포',SRC.e13)]}
+ ],
+ test:{
+  links:[{cp:'cp20-r2',path:'?inspectStage=ice',label:'현재 게임 — 아이스 맵부터',ver:'cur'},{cp:'cp16-r2',path:'?inspectStage=ice',label:'원래 게임 — 아이스 맵부터',ver:'orig'}],
+  steps:['두 버튼으로 두 탭을 연다(영상 없이 아이스 맵에서 시작).','각 탭에서 <span class="kbd">D</span>를 누른 채 파란 빙판을 끝까지 지나 본다.','빙판 위에서 방향을 바꾸거나 멈춰서 미끄러짐을 느껴 본다.','빙판 위에서 점프해 본다.','(회귀) 무인도·공포 맵도 평소처럼 걷고 뛰어 본다.'],
+  scenes:['빙판에서 느려진 것이 바로 느껴진다','느려져도 답답하지 않다','미끄러지는 재미는 남아 있다','서리 효과가 어울린다','다른 곳의 이동은 예전과 같다'],
+  done:'두 판에서 빙판을 한 번씩 지나 보면 끝입니다.'
+ },
+ evidence:{tests:['R9 같은 D 입력: 땅 181.5px / 빙판 110.5px, 고드름 3곳 무피격','E-13: 빙판 통과 cp16-r2 1,333~1,550ms, cp20-r2 2,000ms(게임 시간)'],issues:['얼음 맵 피격 소리 한 건이 상한 5.5ms를 0.1ms 넘음(8단계 참고)'],links:['g02c','g02cr','cp19','cmp19']}
+},
+{id:'s7',no:7,group:'손맛과 효과',title:'공포 맵 성당의 종',short:'3초 서 있기 → 종 리듬을 세어 E로 멈추기',tasks:['G-02c'],builds:'cp19-r1',minutes:5,dims:['fun','understand','tempo','visual'],
+ glance:{before:'2층 받침대 위에 3초 서 있으면 다리가 저절로 열렸다. “0.0 / 3초” 막대가 계속 보였다.',after:'앞 1초만 종이 0.5초마다 흔들리고 이후 안개로 가려진다. 3초라고 생각할 때 E. 2.7~3.3초면 성공.'},
+ why:'사용자 아이디어(#8): “3초 타이머를 재미있게: 앞 1초만 세는 것을 보여 주고 나머지는 숨긴 뒤, 3초 근처에서 맞춰야 성공하는 장치.”',
+ sec:{
+  what:['공포 맵 2층 종 받침대. 다리를 열어 위층으로 가는 관문이다.',''],
+  before:['서 있기만 하면 되는 기다림 장치. 내려오면 0으로 돌아갔다.',`<ul><li><b>장점</b>: 간단하다. 실패가 없다.</li><li><b>아쉬운 점</b>: 놀이가 없다. 3초 동안 할 일이 없다.</li></ul>`],
+  why:['사용자가 직접 낸 장치 아이디어.',''],
+  philosophy:['숫자가 아니라 리듬으로 세게 해서, 처음 하는 사람도 감을 잡는다. 벌이 아니라 놀이다.',`<ul><li><span class="tag user">사용자 확정</span>앞 1초만 보이고 나머지는 숨김, 3초 근처에서 맞추면 성공(아이디어).</li><li><span class="tag spec">명세 의도</span>A(숫자만)·B(내려오기)·C(종 리듬+E) 중 C: “숫자 대신 리듬으로 셀 수 있게 해 초보도 감을 잡는다. 공포맵 첫 퀴즈(성당 시계)와 소재가 이어진다.”</li><li><span class="tag spec">명세 의도</span>하트를 깎지 않는다. 세 번째 실패 뒤 실제 속도 시범 한 번(R5: 힌트만, 난이도 그대로).</li></ul>`],
+  how:['올라서면 세기 시작 → 0.0·0.5·1.0초에 종이 흔들림 → 안개 → E(또는 화면의 “멈추기” 버튼)로 멈춤.',`<ul><li>성공 범위 3.0±0.3초. 멈추면 안개가 걷히며 실제 시간이 0.8초 보인다: “3.1초 — 딱 맞았어!”, “2.4초 — 조금 일찍!”, “3.6초 — 조금 늦게!”.</li><li>실패 0.8초 뒤 버튼 위에 그대로 있으면 바로 다시 센다. 내려오면 0.</li><li>3번째·6번째 실패 뒤: 안개 없이 0~3초 여섯 번 흔들리는 시범(실제 속도) + “이 리듬으로 여섯 번째에 E!”.</li><li>동작 줄이기면 안개가 바로 가려지고 종 대신 점이 켜진다.</li></ul>`],
+  after:['2.70~3.30초 경계 포함 성공, 이르거나 늦으면 실패 원인 한 줄. 네 화면 크기에서 결과·시범 한 줄.',`<ul><li>멈추기 입력 반응 최대 34.6ms.</li><li>A-11 이후 종 소리: 앞 1초 세 번 박자, 이후 자동 박자 없음(실제 시도 4회 확인).</li></ul>`],
+  experience:['의도: “속으로 하나, 둘…” 세다가 딱 맞히는 작은 성취.',`<ul><li><span class="tag gap">미입증</span>사람이 리듬을 이해하는지, 난이도(±0.3초)가 적당한지, 반복 실패의 좌절감.</li></ul>`],
+  keep:['내려오면 0, 다리 열림 뒤 바람·퀴즈 순서, 성공 범위 고정.','']
+ },
+ compare:[
+  {title:'받침대에 올라선 직후 (앞 1초)',mode:'side',items:[fig('b18_count','prev','cp18-r1','0.0 / 3초 막대',SRC.g02c),fig('b19_count','cur','cp19-r1','종 박자',SRC.g02c)]},
+  {title:'1초가 지난 뒤',mode:'side',items:[fig('b18_hidden','prev','cp18-r1','시간이 계속 보임',SRC.g02c),fig('b19_hidden','cur','cp19-r1','안개가 가림',SRC.g02c)]},
+  {title:'3초에 멈춘 결과',mode:'side',items:[fig('b18_success','prev','cp18-r1','저절로 열림',SRC.g02c),fig('b19_success','cur','cp19-r1','딱 맞았어!',SRC.g02c)]},
+  {title:'조금 이르게 · 조금 늦게',mode:'side',items:[fig('b18_early','prev','cp18-r1','(약 2.2초)',SRC.g02c),fig('b19_early','cur','cp19-r1','조금 일찍!',SRC.g02c),fig('b18_late','prev','cp18-r1','(3.5초) 이미 열림',SRC.g02c),fig('b19_late','cur','cp19-r1','조금 늦게!',SRC.g02c)]},
+  {title:'세 번 실패한 뒤 시범 (390px)',mode:'side',narrow:true,items:[fig('b19_demo','cur','cp19-r1','이 리듬으로 여섯 번째에 E!',SRC.g02c)]}
+ ],
+ test:{
+  links:[{cp:'cp20-r2',path:'?inspectStage=horror',label:'현재 게임 — 공포 맵부터',ver:'cur'},{cp:'cp16-r2',path:'?inspectStage=horror',label:'원래 게임 — 공포 맵부터',ver:'orig'}],
+  steps:['움직이는 발판을 타고 초록 용암을 건너 오른쪽 땅으로 간다.','오른쪽 계단 두 칸을 <span class="kbd">Space</span>로 올라 2층으로 간 뒤, 왼쪽 종 받침대 위에 선다.','앞 1초의 종 박자를 보고, 속으로 세다가 3초라고 생각할 때 <span class="kbd">E</span>.','일부러 일찍·늦게 눌러 결과 문구를 본다. 세 번 실패하면 시범이 나오는지 본다.','원래 게임의 같은 받침대(3초 서 있기)와 비교한다.'],
+  scenes:['무엇을 해야 하는지 바로 안다','종 리듬으로 세는 것이 이해된다','맞혔을 때 기분이 좋다','실패 이유(일찍/늦게)가 바로 보인다','세 번 실패 뒤 시범이 도움이 된다','난이도가 적당하다'],
+  done:'성공 한 번, 실패 세 번(시범까지) 해 보면 끝입니다.'
+ },
+ evidence:{tests:['2.70~3.30초 경계 포함 성공, 조기·지연 실패','세 번째·여섯 번째 실패 시범','네 화면 크기에서 결과·시범 한 줄','종 멈추기 입력 최대 34.6ms'],issues:['사람의 이해도·성공률은 미측정'],links:['g02c','g02cr','cp19','cmp19']}
+},
+{id:'s8',no:8,group:'소리',title:'게임 소리',short:'무음 월드 → 사용자가 고른 음악·효과음',tasks:['A-11','A-11-r2','A-11-r3'],builds:'cp20-r1 → cp20-r2',minutes:8,dims:['sound','tempo','fun','keep'],
+ glance:{before:'cp19-r1까지 월드·보스는 무음이었다. 가이드 안에만 자체 소리가 있었다.',after:'맵별 음악·바탕 소리·효과음 46개 이벤트. 오답음 120ms 뒤 하트 피해음. M 키로 음소거.'},
+ why:'사용자가 직접 귀로 고른 소리(1순위)를 게임에 붙이는 작업(D-04 우선순위 4번). r3는 사용자 요청 “오답음 지연 개선”.',
+ sec:{
+  what:['배경음악(갸루·무인도·아이스·공포·퍼즐 창·보스·엔딩), 맵 바탕 소리, 점프·스윙·명중·상자·장치·하트·종 효과음.',''],
+  before:['게임 엔진의 소리를 끈 상태(무음)였다.',`<ul><li><b>장점</b>: 조용한 환경에서도 문제없다.</li><li><b>아쉬운 점</b>: 손맛·보상·경고가 소리 없이 약하다.</li><li><b>Previous (cp20-r1)</b>: 오답음 뒤 하트 피해음이 약 160~171ms 뒤에 들렸다(오디오 시계 기준).</li></ul>`],
+  why:['사용자가 이벤트별로 직접 고른 소리, 그리고 오답음과 피해음 사이가 늦다는 사용자 지적.',`<ul><li><span class="tag user">사용자 확정</span>BGM 분위기: 따뜻한 신스·작은 타악기 중심의 신비로운 모험(S1). TTS·성우·가사 없음(S2).</li><li><span class="tag user">사용자 확정</span>이벤트마다 고른 1순위 소리 그대로. 반복 방식 “a”(끝까지 → 약 1.5초 쉼 → 처음부터). B06은 요청대로 −2dB.</li><li><span class="tag user">사용자 확정</span>“오답음 지연 개선”(2026-11-21).</li></ul>`],
+  philosophy:['소리는 정답을 알려 주지 않고, 게임은 소리를 기다리지 않는다.',`<ul><li><span class="tag spec">명세 의도</span>퍼즐 입력 소리는 정답 여부와 무관하게 같다. 성공·승리 소리는 게임이 실제로 검증한 뒤에만.</li><li><span class="tag spec">명세 의도</span>소리 로드 실패·자동 재생 잠금이 있어도 진행·판정·시간·체력은 그대로.</li><li><span class="tag spec">명세 의도</span>보스 예고음은 공격 시작에 120ms로 끊어 공격 소리를 가리지 않는다. 성공음 꼬리 동안 음악을 −6dB 비켜 준다.</li></ul>`],
+  how:['Web Audio 장치 하나(<code>game/audio/runtime.mjs</code>)가 월드·퍼즐·보스 소리를 맡는다.',`<ul><li>음원 83개(OGG·MP3 각 40개 + 기타)를 원본 바이트 그대로 복사. 최대 true peak −1.10dBTP.</li><li><span class="kbd">M</span> 또는 일시정지 화면의 소리 버튼으로 전체 음소거(같은 탭에서 유지).</li><li>r3: 하트 감소가 공개된 뒤, 같은 퍼즐 시도의 오답음 시작 + 120ms에 피해음을 예약. 통과 뒤 회복음은 장치 복구음 시작 + 150ms.</li><li>얼음 미끄럼 전용 소리는 없음(사용자 결정).</li></ul>`],
+  after:['46개 이벤트 모두 실제 재생 확인. 오답 → 피해음 7/7에서 120.0ms, 회복 28/28에서 150.0ms. 음원이 모두 404여도 완주.',''],
+  experience:['의도: 행동마다 귀로도 확인되고, “틀렸다 → 아팠다” 순서가 또렷하다.',`<ul><li><span class="tag fact">입증</span>재생 시각·순서·음소거·실패 경로.</li><li><span class="tag gap">미입증</span>실제 부스 스피커 음량, 장면과의 어울림, 성공음 꼬리 체감, 긴 플레이에서 피로감. (사용자 청취 대상)</li></ul>`],
+  keep:['고른 소리 그대로, 반복 방식, 소리가 정답을 알려 주지 않음, 게임이 소리를 기다리지 않음.','']
+ },
+ audio:true,
+ compare:[
+  {title:'일시정지 화면',note:'현재 판에는 소리 켜기·끄기 버튼이 있다.',mode:'wipe',items:[fig('o_pause','orig','cp16-r2','일시정지',SRC.e13),fig('c_pause','cur','cp20-r2','일시정지 + 소리 버튼',SRC.e13)]}
+ ],
+ test:{
+  links:[{cp:'cp20-r2',path:'',label:'현재 게임 (소리 있음)',ver:'cur'},{cp:'cp19-r1',path:'?inspectStage=island',label:'이전 판 cp19-r1 — 무음 월드',ver:'prev'},{file:'listen',label:'이벤트별 소리 듣기 페이지 (파일)',ver:'ref'}],
+  steps:['스피커나 헤드폰을 켜고, 실제 부스에서 쓸 음량에 맞춘다.','현재 게임에서 첫 키를 누르면 소리가 켜진다. 맵 음악과 바탕 소리를 들어 본다.','점프·F 스윙·적 명중·상자 열기를 해 본다.','퀴즈에서 일부러 틀려 “오답음 → 하트 피해음” 간격을 들어 본다. 정답 뒤 회복음도 듣는다.','<span class="kbd">M</span> 키와 일시정지 화면의 소리 버튼으로 음소거를 켜고 꺼 본다.','아래 “소리 견본”에서 간격 120ms와 이전 약 170ms를 비교해 들어 본다.'],
+  scenes:['맵 음악이 분위기와 어울린다','음악이 퍼즐·대화를 방해하지 않는다','효과음 크기가 적당하다','오답 → 피해음 간격이 자연스럽다','성공·회복 소리가 보상처럼 들린다','M 키 음소거가 바로 동작한다'],
+  done:'한 맵을 소리와 함께 2~3분 해 보고 음소거를 한 번 써 보면 끝입니다.'
+ },
+ evidence:{tests:['46개 이벤트 실제 Web Audio 재생 시작 확인','오답→피해음 7/7 120.0ms, 하트 차감 없는 오답 8건은 피해음 0','회복 28/28 150.0ms','전체 음원 404에서도 퍼즐 8개·보스·엔딩 완주','오디오 검사 35/35'],
+  issues:['1차 비교에서 아이스 맵 물리 피격 한 건이 상한 5.5ms를 0.1ms 초과(5.6ms)','아이스 맵 F 스윙 요청 최대 94.0ms(입력 반응 기준 100ms 안이지만 다른 경로보다 큼)','실제 부스 스피커·모바일·다른 브라우저의 출력은 미측정'],
+  links:['a11','a11r','a11r3','a11r3r','cp20','listen']}
+},
+{id:'s9',no:9,group:'보스와 가이드',title:'보스전',short:'규칙은 그대로, 하트·손맛·소리가 바뀜',tasks:['G-02b','G-02c','A-11'],builds:'cp18-r1 · cp19-r1 · cp20-r1',minutes:8,dims:['fun','tempo','visual','sound','keep'],
+ glance:{before:'X 체력 8, 보스 공격 한 번에 4(두 번 맞으면 패배). 무음, 적중 번쩍임 없음.',after:'하트 4개, 보스 공격 한 번에 1(네 번까지). F 60ms·Q 100ms 멈춤과 효과, 보스 음악과 공격 예고음.'},
+ why:'보스 규칙(HP 30, 패턴, 반격 구간, 2패 도움)은 바꾸지 않았다. 하트·손맛·소리 변경이 보스에도 적용됐는지 확인하는 단계다. “보스전이 지루하다”(#11)는 아직 해결 전이다.',
+ sec:{
+  what:['공포 맵을 마치면 들어가는 최종 보스. 충격파와 낙하 가시를 피하고, 초록 반격 구간에서 F·Q로 반격한다.',''],
+  before:['보스 공격은 8칸 중 4칸. 두 번 맞으면 패배. 소리 없음.',''],
+  why:['#10 타격감, #12 체력. #11 지루함은 D-05에서 “부하 소환 + 3단계”로 결정됐지만 아직 만들지 않았다.',''],
+  philosophy:['초보가 보스에서 막히지 않게(맞을 수 있는 횟수 2 → 4), 반격의 손맛은 크게.',`<ul><li><span class="tag spec">명세 의도</span>“보스가 지루하다는 문제는 D-05에서 다루고, 이번에는 초보가 보스에서 막히지 않는 쪽을 고른다.”</li></ul>`],
+  how:['하트 4개, 공격 −1, 2패부터 도움(그대로). F·Q 멈춤·번쩍임·빛 조각, Q는 6px 흔들림. 보스 음악 B15, 공격 예고음(S36)을 공격 시작에 끊음.',''],
+  after:['공격 예고음이 7/7 공격보다 먼저 울림(약 1.2초 앞). 보스 패배·재도전·승리·엔딩 경로 통과.',''],
+  experience:['의도: 덜 막히고, 반격이 시원하다.',`<ul><li><span class="tag gap">미입증</span>보스전이 여전히 지루한지(규칙 변경 전), 너무 쉬워졌는지.</li></ul>`],
+  keep:['보스 HP 30, 패턴, 반격 2초 구간, 2패 도움.','']
+ },
+ compare:[
+  {title:'보스의 첫 피격',mode:'side',items:[fig('p_bosshit','prev','cp17-r2','8칸 중 4칸',SRC.g02b),fig('n_bosshit','cur','cp18-r1','4개 중 1개',SRC.g02b)]},
+  {title:'보스 F 반격 · Q 반격 (확대)',mode:'side',items:[fig('f18_bossF','prev','cp18-r1','F',SRC.g02c),fig('f19_bossF','cur','cp19-r1','F 60ms',SRC.g02c),fig('f18_bossQ','prev','cp18-r1','Q',SRC.g02c),fig('f19_bossQ','cur','cp19-r1','Q 100ms + 흔들림',SRC.g02c)]},
+  {title:'동작 줄이기 설정에서 같은 Q',mode:'side',items:[fig('f19_bossQ','cur','cp19-r1','기본',SRC.g02c),fig('fr_bossQ','cur','cp19-r1','동작 줄이기',SRC.g02c)]}
+ ],
+ test:{
+  links:[{cp:'cp20-r2',path:'?inspectStage=horror',label:'현재 게임 — 공포 맵부터 (끝나면 보스)',ver:'cur'},{cp:'cp16-r2',path:'?inspectStage=horror',label:'원래 게임 — 공포 맵부터',ver:'orig'}],
+  steps:['공포 맵의 두 퀴즈·종 장치·열쇠를 마치고 꼭대기 보스 문으로 들어간다(최종 통합 플레이에서 해도 된다).','보스 공격을 일부러 한 번 맞아 본다(하트 1개 감소).','초록 반격 구간에서 F와 Q를 써 본다. 손맛과 소리를 본다.','공격 예고음이 피할 시간을 주는지 본다.','이기거나 두 번 져서 도움이 나오는지 본다.'],
+  scenes:['보스 공격이 미리 예고된다(화면·소리)','맞아도 바로 끝나지 않아 다시 해 볼 마음이 든다','F·Q 반격이 시원하다','보스전 길이·변화가 지루하지 않다'],
+  done:'보스를 한 번 이기거나 두 번 져 보면 끝입니다.'
+ },
+ evidence:{tests:['보스 공격 예고 7/7 선행(1,191.9~1,230.1ms 앞)','보스 2패·도움·재도전·승리·엔딩·새 게임 경로 통과'],issues:['#11 “보스전이 지루하다”는 미해결. D-05 결정(부하 소환 + 3단계)은 아직 구현 전','첫 동시 효과 재생 6프레임 누락은 보스 Q + 하트 손실 겹침에서 관측'],links:['g02b','g02c','a11','d05']}
+},
+{id:'s10',no:10,group:'보스와 가이드',title:'미니게임 가이드 (회귀) · 게임 밖 시안',short:'가이드 본체는 그대로, 바깥만 바뀜',tasks:['G-02b','A-11','G-03'],builds:'cp18-r1 · cp20-r1 / 시안 round-14',minutes:10,dims:['understand','tempo','fun','keep'],
+ glance:{before:'스도쿠·전력망·아카리 가이드: 소개 → 규칙 → 연습 → 실전. cp16-r2 확정 빌드.',after:'가이드 본체는 바이트까지 그대로. 바깥 막대의 실전 하트, 자동 복귀, 3회 실패 화살표, 검증 뒤 소리만 더해졌다.'},
+ why:'가이드 자체에 대한 피드백(#1~#4)은 가이드 저장소에서 round-10~14 시안으로 다듬는 중이고, 아직 게임에 넣지 않았다. 이 단계는 게임 속 가이드가 깨지지 않았는지 확인하고, 원하면 시안도 본다.',
+ sec:{
+  what:['갸루 스도쿠, 무인도 전력망, 아이스 아카리의 학습 가이드와 실전.',''],
+  before:['cp16-r2에서 확정된 가이드 세 개(스도쿠 round-10, 아카리 r5, 전력망 r4).',''],
+  why:['가이드 피드백 원문: “앞부분 애니메이션과 뒤의 클릭 학습이 겹친다”(#1), “클릭→애니메이션 뒤 빈틈이 길다”(#2), “생각 없이 막 누르는 것을 막아야”(#3), “연습과 실전의 경계가 불명확”(#4).',`<p>이 피드백은 G-03에서 스도쿠 시안 round-14까지 진행됐다. 사용자가 round-14를 직접 해 보고 판정한 뒤, 아카리·전력망에 같은 기준을 적용하고 게임에 넣는 별도 작업이 남아 있다.</p>`],
+  philosophy:['게임 안 가이드는 확정본을 그대로 둔다.',`<ul><li><span class="tag user">사용자 확정</span>글은 짧게(지시 한 줄), 정보는 클릭과 애니메이션으로, 다음 동작이 예고되게(M1). 초보에게 먼저 질문하고 클릭을 준다(M2). 좋아하던 요소를 없애지 않는다(M6).</li><li><span class="tag user">사용자 확정</span>스도쿠 기준을 아카리·전력망에도 적용(M7).</li></ul>`],
+  how:['게임 쪽 변경은 바깥뿐: 실전 단계 하트 막대, 0.8초 자동 복귀, 3회 실패 화살표, 연습·도전 검증 뒤 한 번씩 소리.',''],
+  after:['확정 가이드 조각·페이지 바이트 불변(자동 검사).',''],
+  experience:['의도: 가이드 경험은 cp16-r2와 같고, 실전의 무게만 더해졌다.',`<ul><li><span class="tag gap">미입증</span>실전 하트가 학습을 불안하게 만들지 않는지.</li></ul>`],
+  keep:['가이드 예고·애니메이션 학습 흐름, 실전 해답 독립 검증.','']
+ },
+ compare:[
+  {title:'스도쿠 실전 오답 (게임 안)',mode:'side',items:[fig('p_sudokuwrong','prev','cp17-r2','이전',SRC.g02b),fig('n_sudokuwrong','cur','cp18-r1','실전 하트 막대',SRC.g02b)]}
+ ],
+ test:{
+  links:[{cp:'cp20-r2',path:'puzzles.html?puzzle=sudoku',label:'퍼즐 연습 페이지 — 스도쿠',ver:'cur'},{cp:'cp20-r2',path:'puzzles.html?puzzle=grid',label:'퍼즐 연습 페이지 — 전력망',ver:'cur'},{cp:'cp20-r2',path:'puzzles.html?puzzle=akari',label:'퍼즐 연습 페이지 — 아카리',ver:'cur'},{file:'g03cmp',label:'(선택) 스도쿠 시안 round-14 비교 페이지 — 게임 밖',ver:'ref'},{file:'g03run',label:'(선택) 스도쿠 시안 round-14 직접 해 보기 — 게임 밖',ver:'ref'}],
+  steps:['퍼즐 연습 페이지에서 가이드 세 개를 하나씩 열어 소개 → 규칙 → 연습 → 실전을 따라간다.','예전과 다르게 깨지거나 멈추는 곳이 없는지 본다.','실제 월드 안에서의 하트·자동 복귀는 4단계에서 확인한다.','(선택) round-14 시안을 해 보고, 게임에 넣을 만한지 아래 “새 제안”에 적는다. 이 시안의 판정은 G-03 작업으로 따로 전달된다.'],
+  scenes:['스도쿠 가이드가 예전처럼 동작한다','전력망 가이드가 예전처럼 동작한다','아카리 가이드가 예전처럼 동작한다','(선택) round-14 시안이 게임에 넣을 만하다'],
+  done:'가이드 세 개를 실전까지 한 번씩 보면 끝입니다. 시안은 선택입니다.'
+ },
+ evidence:{tests:['확정 가이드 조각·페이지 바이트 불변','전력망·아카리 연습 및 도전: 기존 검증 뒤 한 번씩 소리 재생'],issues:['피드백 #1~#4는 게임에 미반영(G-03 시안 판정 대기)','#9 공포 맵 미니게임 화면 스타일: 사용자 결정 “네 맵 퀴즈 캡처를 먼저 보고 A”, 아직 구현 전'],links:['g02','g03cmp','g03run']}
+}
+];
+const FINAL_DIMS=[
+  ['impress','첫인상과 몰입'],['story','전체 이야기 흐름'],['clarity','진행 이해도'],['tutorial','튜토리얼과 실제 플레이 연결'],
+  ['puzzle','미니게임 난이도와 재미'],['retry','실패·재도전이 납득됨'],['boss','보스 이벤트 완성도'],['audio','음악과 효과음 조화'],
+  ['vfx','화면 효과 일관성'],['transition','맵 간 전환'],['length','전체 플레이 시간'],['overall','게임 전체 완성도']
+];
+const MILESTONES=[['opening','오프닝 끝'],['gyaru','갸루 통과'],['island','무인도 통과'],['ice','아이스 통과'],['horror','공포 통과'],['boss','보스 승리'],['ending','엔딩 도착']];
+const SOUNDS=[
+  {label:'오답 → 하트 피해 (현재 120ms)',seq:[['a_wrong',0],['a_hurt',120]],note:'cp20-r2'},
+  {label:'오답 → 하트 피해 (이전 약 170ms)',seq:[['a_wrong',0],['a_hurt',170]],note:'cp20-r1 오디오 시계 160~171ms'},
+  {label:'장치 복구 → 하트 회복 (150ms)',seq:[['a_device',0],['a_gain',150]],note:'cp20-r2'},
+  {label:'정답 확인',seq:[['a_ok',0]]},
+  {label:'적 명중',seq:[['a_hit',0]]},
+  {label:'적 처치',seq:[['a_kill',0]]},
+  {label:'맵 처음부터',seq:[['a_restart',0]]}
+];
+const PENDING=[
+  {t:'보스 변화: 부하 소환 + 3단계 보스',s:'사용자 결정 “a+b” (D-05, 2026-11-21) · 명세 작성 전',k:'decided'},
+  {t:'공포 맵 퀴즈 화면 스타일',s:'사용자 결정 “네 맵 퀴즈 캡처를 먼저 보고 A” (D-05) · 캡처 준비 전',k:'decided'},
+  {t:'열쇠 연출: 잠김 표시 + 쓰기 연출',s:'사용자 결정 “C” (D-05) · 구현 전',k:'decided'},
+  {t:'영상 V01~V24 (플레이 시간 15~20분 보완)',s:'사용자 결정 “영상 V01~V24 넣기”, 축제 2주 이내라 핵심 장면 위주 · 범위 정하기 전',k:'decided'},
+  {t:'T14 회귀 검사 기준 갱신',s:'사용자 결정 “기준을 지금 상태로 갱신” · 실행 전. 그동안 회귀는 175개 중 173 통과(T14 2건 실패)',k:'decided'},
+  {t:'가이드 피드백 #1~#4 게임 반영',s:'스도쿠 시안 round-14 사용자 판정 대기 → 아카리·전력망 → 게임 반영',k:'waiting'},
+  {t:'사람 플레이 시간·완주율',s:'봇 4~7분(목표 15~20분). 학생 실측 없음',k:'gap'},
+  {t:'실제 부스 스피커·음량, 휴대폰·다른 브라우저, 화면 읽기 도구',s:'모두 미검증',k:'gap'},
+  {t:'알려진 측정 예외',s:'보스 Q+하트 손실 첫 동시 재생 6프레임 누락 · 얼음 피격 소리 5.6ms(상한 5.5) · 아이스 F 스윙 요청 94ms',k:'gap'}
+];
+/* =========================================================
+   3. 상태와 저장
+   ========================================================= */
+const DB='xetopia-review-studio',STORE='kv',KEY='state-v1',LSKEY='xetopia-review-studio:state-v1';
+const blankEval=()=>({tested:'',works:'',ratings:{},checks:{},good:'',bad:'',revert:'',idea:'',memo:'',detail:'',verdict:'',photos:[],updated:''});
+function blankState(){
+  const s={schema:'xetopia-game-review/1',meta:{created:new Date().toISOString(),updated:'',port:5173,reviewer:'',theme:''},stations:{},final:blankEval()};
+  for(const st of STATIONS)s.stations[st.id]=blankEval();
+  s.final.timer={startedAt:null,endedAt:null,marks:{}};
+  return s;
+}
+function normalize(s){
+  const b=blankState();
+  if(!s||typeof s!=='object')return b;
+  b.meta={...b.meta,...(s.meta||{})};
+  for(const st of STATIONS)b.stations[st.id]={...blankEval(),...((s.stations||{})[st.id]||{})};
+  b.final={...blankEval(),...(s.final||{})};
+  b.final.timer={startedAt:null,endedAt:null,marks:{},...((s.final||{}).timer||{})};
+  for(const e of [...Object.values(b.stations),b.final]){e.ratings={...(e.ratings||{})};e.checks={...(e.checks||{})};e.photos=Array.isArray(e.photos)?e.photos:[];}
+  return b;
+}
+let S=blankState();
+let storageMode='none';
+function idb(){return new Promise((res,rej)=>{let r;try{r=indexedDB.open(DB,1);}catch(e){rej(e);return;}r.onupgradeneeded=()=>r.result.createObjectStore(STORE);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});}
+async function idbGet(){const db=await idb();return new Promise((res,rej)=>{const q=db.transaction(STORE,'readonly').objectStore(STORE).get(KEY);q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error);});}
+async function idbPut(v){const db=await idb();return new Promise((res,rej)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).put(v,KEY);tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error);});}
+function lsTextCopy(){const c=JSON.parse(JSON.stringify(S));for(const e of [...Object.values(c.stations),c.final])e.photos=e.photos.map(p=>({...p,dataUrl:'',omitted:true}));return JSON.stringify(c);}
+async function load(){
+  let got=null;
+  try{got=await idbGet();if(got)storageMode='idb';}catch(e){}
+  if(!got){try{const t=localStorage.getItem(LSKEY);if(t){got=JSON.parse(t);storageMode='ls';}}catch(e){}}
+  S=normalize(got);
+  if(S.meta.theme)document.documentElement.dataset.theme=S.meta.theme;
+}
+let saveTimer=0;
+function touch(){S.meta.updated=new Date().toISOString();clearTimeout(saveTimer);setSave('저장 중…');saveTimer=setTimeout(persist,350);}
+async function persist(){
+  let ok=false;
+  try{await idbPut(JSON.parse(JSON.stringify(S)));ok=true;storageMode='idb';}catch(e){}
+  try{localStorage.setItem(LSKEY,lsTextCopy());if(!ok)storageMode='ls';ok=true;}catch(e){}
+  setSave(ok?'자동 저장됨 · '+hhmm(new Date()):'⚠ 브라우저 저장 실패 — 파일로 저장하세요');
+  updateChrome();
+}
+function setSave(t){const el=document.getElementById('save-state');if(el)el.textContent=t;}
+const hhmm=d=>String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
+/* =========================================================
+   4. 도우미
+   ========================================================= */
+function h(tag,attrs,...kids){
+  const el=document.createElement(tag);
+  if(attrs)for(const [k,v] of Object.entries(attrs)){
+    if(v==null||v===false)continue;
+    if(k==='class')el.className=v;else if(k==='html')el.innerHTML=v;else if(k==='text')el.textContent=v;
+    else if(k.startsWith('on'))el.addEventListener(k.slice(2),v);else if(k==='style')el.setAttribute('style',v);
+    else if(k==='dataset')Object.assign(el.dataset,v);else el.setAttribute(k,v===true?'':v);
+  }
+  for(const c of kids.flat()){if(c==null||c===false)continue;el.append(c.nodeType?c:document.createTextNode(String(c)));}
+  return el;
+}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(t){const el=document.getElementById('toast');el.textContent=t;el.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>el.classList.remove('show'),2600);}
+const gameUrl=(cp,path='')=>`http://127.0.0.1:${S.meta.port||5173}/checkpoints/${cp}/${path}`;
+function stamp(){const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}`;}
+function download(name,text,type){const blob=new Blob([text],{type});const a=h('a',{href:URL.createObjectURL(blob),download:name});document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1500);}
+function evalStatus(e){
+  if(!e)return'';
+  if(e.verdict&&e.tested&&e.tested!=='no')return e.verdict;
+  const any=e.tested||e.works||e.verdict||Object.keys(e.ratings).length||Object.keys(e.checks).length||e.good||e.bad||e.revert||e.idea||e.memo||e.detail||e.photos.length;
+  return any?'partial':'';
+}
+const isDone=e=>!!(e&&e.verdict&&e.tested&&e.tested!=='no');
+function dialog(title,bodyNode,actions){
+  const d=document.getElementById('dlg');document.getElementById('dlg-t').textContent=title;
+  const b=document.getElementById('dlg-b');b.replaceChildren(bodyNode);
+  const a=document.getElementById('dlg-a');a.replaceChildren(...actions.map(([label,fn,cls])=>h('button',{class:'btn '+(cls||''),type:'button',onclick:()=>{d.close();fn&&fn();}},label)));
+  d.showModal();
+}
+/* =========================================================
+   5. 화면 틀: 메뉴, 진행률, 서버 상태
+   ========================================================= */
+const VIEWS=[['overview','처음 안내','개요'],['timeline','변경 이력','개요'],...STATIONS.map(s=>[s.id,s.title,s.group]),['final','최종 통합 플레이','마무리'],['requests','개선 요청 모아 보기','마무리'],['summary','검수 결과 요약 · 저장','마무리'],['pending','아직 준비되지 않은 것','마무리']];
+function renderNav(){
+  const nav=document.getElementById('nav');nav.replaceChildren();
+  let g='';const cur=route();
+  for(const [id,label,group] of VIEWS){
+    if(group!==g){nav.append(h('div',{class:'nav-group'},group));g=group;}
+    const st=STATIONS.find(s=>s.id===id);
+    const e=st?S.stations[id]:id==='final'?S.final:null;
+    const status=e?evalStatus(e):'';
+    nav.append(h('a',{class:'nav-item'+(cur===id?' active':''),href:'#'+id,'aria-current':cur===id?'page':null},
+      h('span',{class:'num'},st?st.no:id==='final'?'F':''),h('span',{class:'lbl'},label),
+      e?h('span',{class:'vdot '+status,title:status?(VLABEL[status]||'진행 중'):'아직 안 함'}):null));
+  }
+}
+function updateChrome(){
+  const all=[...STATIONS.map(s=>S.stations[s.id]),S.final];
+  const done=all.filter(isDone).length;
+  document.getElementById('prog-text').textContent=`평가 ${done}/${all.length}`;
+  document.getElementById('prog-bar').style.width=(done/all.length*100)+'%';
+  renderNav();
+}
+let serverOk=null;
+async function checkServer(){
+  const pill=document.getElementById('server-pill'),t=document.getElementById('server-text');
+  const port=S.meta.port||5173;
+  let ok=false;
+  try{const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),2500);await fetch(`http://127.0.0.1:${port}/checkpoints/${STUDIO.current}/index.html`,{mode:'no-cors',cache:'no-store',signal:ctl.signal});clearTimeout(tm);ok=true;}catch(e){ok=false;}
+  if(!ok)ok=await new Promise(res=>{const im=new Image();const tm=setTimeout(()=>res(false),2500);im.onload=()=>{clearTimeout(tm);res(true);};im.onerror=()=>{clearTimeout(tm);res(false);};im.src=`http://127.0.0.1:${port}/checkpoints/${STUDIO.current}/assets/${'gyaru-backdrop-CQYmd7UE.webp'}?probe=${Date.now()}`;});
+  serverOk=ok;
+  pill.classList.toggle('on',ok);pill.classList.toggle('off',!ok);
+  t.textContent=ok?`게임 서버 연결됨 · ${port}`:`게임 서버 꺼짐 · ${port}`;
+  document.querySelectorAll('[data-server-note]').forEach(el=>{el.hidden=ok;});
+  return ok;
+}
+/* =========================================================
+   6. 공통 조각: 그림, 비교, 실행 버튼
+   ========================================================= */
+let LB={list:[],i:0};
+const BLOBS={};
+function assetUrl(id){ // data: URL → Blob URL once, so each picture is held in memory only once
+  if(BLOBS[id])return BLOBS[id];const a=A[id];if(!a)return'';
+  try{const [head,b64]=a.src.split(',');const bin=atob(b64);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
+    BLOBS[id]=URL.createObjectURL(new Blob([u],{type:head.slice(5,head.indexOf(';'))}));}catch(e){BLOBS[id]=a.src;}
+  return BLOBS[id];
+}
+function assetImg(id,alt){const a=A[id];if(!a)return h('div',{class:'empty small'},'그림 없음: '+id);const im=h('img',{src:assetUrl(id),alt:alt||'',decoding:'async'});if(a.ew){im.width=a.ew;im.height=a.eh;}return im;}
+function capNode(f){const a=A[f.id]||{};return h('figcaption',null,h('span',{class:'ver '+f.ver},VER[f.ver]),h('b',null,f.cp),' · ',f.cap,h('span',{class:'src'},`${f.src} · 원본 ${a.w||'?'}×${a.h||'?'} · ${a.from||''}`));}
+function openLB(list,i){LB={list,i};const lb=document.getElementById('lightbox');lb.hidden=false;showLB();lb.querySelector('[data-lb=close]').focus();}
+function showLB(){const f=LB.list[LB.i];const lb=document.getElementById('lightbox');lb.querySelector('img').src=(A[f.id]?assetUrl(f.id):'')||f.dataUrl||'';lb.querySelector('img').alt=f.cap||'';lb.querySelector('.cap').textContent=(f.ver?VER[f.ver]+' · ':'')+(f.cp?f.cp+' · ':'')+(f.cap||'')+(f.src?' — '+f.src:'')+`  (${LB.i+1}/${LB.list.length})`;lb.querySelectorAll('.lb-nav').forEach(b=>b.hidden=LB.list.length<2);}
+function closeLB(){document.getElementById('lightbox').hidden=true;}
+function figure(f,list,i,extra){return h('figure',null,h('div',{class:'shot'+(extra||''),onclick:()=>openLB(list,i),role:'button',tabindex:'0','aria-label':'크게 보기: '+f.cap,onkeydown:e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLB(list,i);}}},assetImg(f.id,f.cap)),capNode(f));}
+function wipe(items){
+  const [l,r]=items;const box=h('div',{class:'wipe',style:'--pos:50%'});
+  const range=h('input',{type:'range',min:'0',max:'100',value:'50','aria-label':`비교 손잡이: 왼쪽 ${VER[l.ver]} ${l.cp}, 오른쪽 ${VER[r.ver]} ${r.cp}`});
+  range.addEventListener('input',()=>box.style.setProperty('--pos',range.value+'%'));
+  box.append(assetImg(r.id,r.cap),h('div',{class:'top'},assetImg(l.id,l.cap)),h('div',{class:'handle'}),h('span',{class:'lab l'},`${VER[l.ver]} · ${l.cp}`),h('span',{class:'lab r'},`${VER[r.ver]} · ${r.cp}`),range);
+  return box;
+}
+function compareBlock(c,idx){
+  const wrap=h('section',{class:'cmp'});
+  const modes=c.mode==='wipe'?[['wipe','겹쳐 보기'],['side','나란히']]:[];
+  let mode=c.mode;
+  const body=h('div');
+  const draw=()=>{
+    body.replaceChildren();
+    if(mode==='wipe'){
+      body.append(wipe(c.items));
+      body.append(h('div',{class:'figs n2',style:'margin-top:8px'},c.items.map(f=>capNode(f))));
+    }else if(mode==='tall'){
+      const f=c.items[0];body.append(h('figure',null,h('div',{class:'shot tall'},(()=>{const im=assetImg(f.id,f.cap);im.addEventListener('click',()=>openLB(c.items,0));return im;})()),capNode(f)));
+    }else if(mode==='strip'){
+      body.append(h('div',{class:'strip'},c.items.map((f,i)=>figure(f,c.items,i))));
+    }else{
+      const n=c.items.length;const cols=c.cols||(n>=4?'n4':n===3?'n3':n===2?'n2':'');
+      body.append(h('div',{class:'figs '+cols},c.items.map((f,i)=>figure(f,c.items,i,c.narrow?' narrow':''))));
+    }
+  };
+  const seg=modes.length?h('div',{class:'seg',role:'group','aria-label':'보기 방식'},modes.map(([m,l])=>h('button',{type:'button','aria-pressed':String(m===mode),onclick:e=>{mode=m;seg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===e.currentTarget)));draw();}},l))):null;
+  wrap.append(h('div',{class:'cmp-head'},h('div',null,h('h3',null,c.title),c.note?h('p',{class:'cmp-note'},c.note):null),seg));
+  draw();wrap.append(body);return wrap;
+}
+function launchRow(l){
+  if(l.file){const [label,href]=LINKS[l.file];return h('div',{class:'launch-row'},h('span',{class:'ver '+(l.ver||'ref')},VER[l.ver||'ref']),h('div',{class:'what'},h('b',null,l.label),h('span',null,href.replace(/^\.\.\//,''))),h('a',{class:'btn small',href,target:'_blank',rel:'noopener'},'파일 열기'));}
+  const url=gameUrl(l.cp,l.path);
+  return h('div',{class:'launch-row'},h('span',{class:'ver '+l.ver},VER[l.ver]),
+    h('div',{class:'what'},h('b',null,l.label),h('span',null,url),l.note?h('span',{style:'display:block'},l.note):null),
+    h('button',{class:'btn small ghost',type:'button',onclick:()=>copyText(url,'주소를 복사했습니다')},'주소 복사'),
+    h('a',{class:'btn small '+(l.ver==='cur'?'primary':''),href:url,target:'_blank',rel:'noopener'},'새 탭에서 열기 ↗'));
+}
+async function copyText(t,msg){try{await navigator.clipboard.writeText(t);toast(msg||'복사했습니다');}catch(e){const ta=h('textarea',{style:'position:fixed;opacity:0'});ta.value=t;document.body.append(ta);ta.select();let ok=false;try{ok=document.execCommand('copy');}catch(_){}ta.remove();toast(ok?(msg||'복사했습니다'):'복사하지 못했습니다. 직접 선택해 복사하세요.');}}
+function serverHelp(){
+  const cmd=`Set-Location '${STUDIO.repo}'\nnode game/server.mjs`;
+  return h('div',{class:'notice warn','data-server-note':'',hidden:serverOk===true},
+    h('b',null,'게임 서버가 꺼져 있으면 링크가 열리지 않습니다. '),'PowerShell에서 아래 두 줄을 실행한 뒤 창을 열어 둔 채로 쓰세요. 5173 포트를 다른 프로그램이 쓰고 있으면 “개요”에서 포트를 바꿀 수 있습니다.',
+    h('div',{class:'cmd',style:'margin-top:8px'},h('code',null,cmd),h('button',{class:'btn small',type:'button',onclick:()=>copyText(cmd,'명령을 복사했습니다')},'복사')));
+}
+/* =========================================================
+   7. 평가 양식
+   ========================================================= */
+function radioGroup(name,opts,value,onChange,cls){
+  return h('div',{class:'opts',role:'radiogroup'},opts.map(([v,l])=>h('label',{class:'opt '+(cls?cls(v):'')},h('input',{type:'radio',name,value:v,checked:value===v,onchange:()=>onChange(v)}),h('span',null,l))));
+}
+function evalForm(e,ctx){
+  const sid=ctx.id;const f=h('section',{class:'card eval',id:'eval-'+sid});
+  const save=()=>{e.updated=new Date().toISOString();touch();};
+  f.append(h('div',{class:'eyebrow'},'I. 사용자 평가'),h('h2',null,ctx.evalTitle||'직접 해 본 뒤 남겨 주세요'),
+    h('p',{class:'muted small'},'여기 남긴 판정만 승인 근거로 씁니다. 자동 검사 통과는 승인이 아닙니다. 입력은 이 브라우저에 자동 저장되고, 위의 “검수 결과 저장”으로 파일을 만들 수 있습니다.'));
+  f.append(h('div',{class:'grid g2'},
+    h('div',{class:'field'},h('span',{class:'lbl'},'직접 테스트했나요?'),radioGroup(sid+'-tested',TESTED,e.tested,v=>{e.tested=v;save();})),
+    h('div',{class:'field'},h('span',{class:'lbl'},'기능이 정상 동작했나요?'),radioGroup(sid+'-works',WORKS,e.works,v=>{e.works=v;save();}))));
+  const dims=ctx.dims;
+  if(dims&&dims.length){
+    const rs=h('div',{class:'ratings'});
+    for(const d of dims){
+      const [label,hint]=Array.isArray(d)?[d[1],'']:DIMS[d];const key=Array.isArray(d)?d[0]:d;
+      rs.append(h('div',{class:'rating'},h('div',{class:'rl'},label,hint?h('small',null,hint):null),
+        radioGroup(sid+'-r-'+key,[['1','1'],['2','2'],['3','3'],['4','4'],['5','5'],['na','해당 없음']],e.ratings[key]==null?'':String(e.ratings[key]),v=>{e.ratings[key]=v==='na'?'na':Number(v);save();})));
+    }
+    f.append(h('div',{class:'field'},h('span',{class:'lbl'},'점수',h('span',{class:'hint'},'1 매우 아쉬움 · 3 보통 · 5 매우 좋음')),rs));
+  }
+  const ta=(key,label,hint,rows)=>{const t=h('textarea',{rows:rows||3,id:`${sid}-${key}`,placeholder:hint||''});t.value=e[key]||'';t.addEventListener('input',()=>{e[key]=t.value;save();});return h('div',{class:'field'},h('label',{for:`${sid}-${key}`},label),t);};
+  const memo=h('input',{type:'text',id:sid+'-memo',placeholder:'예: 손맛 좋음, 하트 연출은 조금 길다'});memo.value=e.memo||'';memo.addEventListener('input',()=>{e.memo=memo.value;save();});
+  f.append(h('div',{class:'field'},h('label',{for:sid+'-memo'},'한 줄 메모'),memo));
+  f.append(h('div',{class:'tx-grid'},ta('good','만족한 부분'),ta('bad','불편했던 부분'),ta('revert','원래대로 되돌리고 싶은 부분'),ta('idea','새롭게 제안하고 싶은 부분')));
+  f.append(ta('detail','상세 의견','길게 적어도 됩니다. 수정 요청은 “무엇을 → 어떻게”로 적으면 다음 작업에 바로 쓰입니다.',5));
+  // photos
+  const pw=h('div',{class:'field'});const grid=h('div',{class:'photos'});
+  const drawPhotos=()=>{grid.replaceChildren(...e.photos.map((p,i)=>{
+    const cap=h('input',{type:'text',placeholder:'설명',value:p.caption||'','aria-label':'사진 설명'});cap.addEventListener('input',()=>{p.caption=cap.value;save();});
+    const img=h('img',{src:p.dataUrl||'',alt:p.caption||p.name,onclick:()=>openLB(e.photos.map(q=>({dataUrl:q.dataUrl,cap:q.caption||q.name})),i)});
+    return h('div',{class:'photo'},p.dataUrl?img:h('div',{class:'empty small'},'사진 없음(텍스트 백업)'),h('div',{class:'pc'},cap,h('div',{class:'pr'},h('span',null,p.name),h('button',{class:'btn small ghost danger',type:'button',onclick:()=>{e.photos.splice(i,1);save();drawPhotos();}},'삭제'))));
+  }));};
+  const fileIn=h('input',{type:'file',accept:'image/*',multiple:true,class:'sr',id:sid+'-photo'});
+  const add=async files=>{let n=0;for(const file of files){if(!file.type.startsWith('image/'))continue;try{const d=await shrink(file);e.photos.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random()),name:file.name||'붙여넣은 그림.png',caption:'',dataUrl:d,at:new Date().toISOString()});n++;}catch(err){toast('사진을 읽지 못했습니다: '+(file.name||''));}}if(n){save();drawPhotos();toast(`사진 ${n}장을 붙였습니다`);}};
+  fileIn.addEventListener('change',()=>{add([...fileIn.files]);fileIn.value='';});
+  const drop=h('div',{class:'drop',tabindex:'0'},'화면 캡처를 여기로 끌어 놓거나, ',h('label',{for:sid+'-photo',style:'color:var(--accent);cursor:pointer;text-decoration:underline'},'파일을 고르거나'),', 이 칸을 누른 뒤 Ctrl+V로 붙여 넣으세요.');
+  drop.addEventListener('dragover',ev=>{ev.preventDefault();drop.classList.add('over');});
+  drop.addEventListener('dragleave',()=>drop.classList.remove('over'));
+  drop.addEventListener('drop',ev=>{ev.preventDefault();drop.classList.remove('over');add([...ev.dataTransfer.files]);});
+  drop.addEventListener('paste',ev=>{const fs=[...(ev.clipboardData?.items||[])].filter(i=>i.type.startsWith('image/')).map(i=>i.getAsFile()).filter(Boolean);if(fs.length){ev.preventDefault();add(fs);}});
+  pw.append(h('span',{class:'lbl'},'사진 첨부',h('span',{class:'hint'},'긴 쪽 1600px로 줄여 저장합니다')),drop,fileIn,grid);drawPhotos();f.append(pw);
+  const vf=h('div',{class:'field',style:'margin-top:6px'},h('span',{class:'lbl'},ctx.verdictLabel||'이 부분의 판정'),radioGroup(sid+'-verdict',VERDICTS,e.verdict,v=>{e.verdict=v;save();},v=>'v-'+v),
+    h('p',{class:'small muted',style:'margin-top:8px'},'“유지”는 이 변경을 승인한다는 뜻입니다. “수정 필요”는 방향은 맞지만 고칠 점이 있다는 뜻, “재검토”는 방향부터 다시 보자는 뜻입니다.'));
+  f.append(vf);
+  return f;
+}
+function shrink(file){return new Promise((res,rej)=>{const fr=new FileReader();fr.onerror=()=>rej(fr.error);fr.onload=()=>{const im=new Image();im.onerror=()=>rej(new Error('decode'));im.onload=()=>{const max=1600;let {width:w,height:hh}=im;const k=Math.min(1,max/Math.max(w,hh));w=Math.round(w*k);hh=Math.round(hh*k);const c=document.createElement('canvas');c.width=w;c.height=hh;c.getContext('2d').drawImage(im,0,0,w,hh);res(c.toDataURL('image/jpeg',.84));};im.src=fr.result;};fr.readAsDataURL(file);});}
+/* =========================================================
+   8. 화면들
+   ========================================================= */
+function route(){const r=(location.hash||'#overview').slice(1);return VIEWS.some(v=>v[0]===r)?r:'overview';}
+function render(){
+  const r=route();const main=document.getElementById('main');const w=h('div',{class:'wrap'});
+  if(r==='overview')viewOverview(w);else if(r==='timeline')viewTimeline(w);else if(r==='final')viewFinal(w);
+  else if(r==='requests')viewRequests(w);else if(r==='summary')viewSummary(w);else if(r==='pending')viewPending(w);
+  else viewStation(w,STATIONS.find(s=>s.id===r));
+  main.replaceChildren(w);renderNav();
+  window.scrollTo(0,0);
+}
+function viewOverview(w){
+  const done=[...STATIONS.map(s=>S.stations[s.id]),S.final].filter(isDone).length;
+  w.append(h('section',{class:'hero'},
+    h('div',{class:'eyebrow'},'XETOPIA · 사용자 검수'),
+    h('h1',null,'바뀐 게임을 직접 해 보고, 남길지 고칠지 정하는 곳'),
+    h('p',{class:'lede'},'2026-11-13의 cp16-r2 이후 게임에 들어간 변경은 네 묶음입니다. 모두 자동 검사는 통과했지만 아직 아무것도 사용자 승인을 받지 않았습니다. 각 단계에서 원래 모습 → 바꾼 이유 → 바뀐 모습을 보고, 직접 해 본 뒤 판정을 남겨 주세요.'),
+    h('div',{class:'row'},h('a',{class:'btn primary',href:'#s1'},'1단계부터 순서대로 ›'),h('a',{class:'btn',href:'#timeline'},'변경 이력 먼저 보기'),h('a',{class:'btn ghost',href:'#final'},'바로 처음부터 끝까지 플레이'))));
+  w.append(h('div',{class:'grid g4',style:'margin-bottom:18px'},
+    h('div',{class:'stat'},h('b',null,'4묶음'),h('span',null,'게임에 들어간 변경 (I-01 · G-02b · G-02c · A-11)')),
+    h('div',{class:'stat'},h('b',null,'6개'),h('span',null,'새 체크포인트 cp17-r1 → cp20-r2')),
+    h('div',{class:'stat'},h('b',null,'0건'),h('span',null,'사용자 최종 승인 (모두 승인 전)')),
+    h('div',{class:'stat'},h('b',null,`${done}/${STATIONS.length+1}`),h('span',null,'평가를 마친 단계 (최종 통합 플레이 포함)'))));
+  // how
+  const port=h('input',{type:'number',min:'1',max:'65535',value:S.meta.port||5173,style:'width:110px','aria-label':'게임 서버 포트'});
+  port.addEventListener('change',()=>{const v=Number(port.value);if(v>0&&v<65536){S.meta.port=v;touch();checkServer();toast('포트를 '+v+'(으)로 바꿨습니다');}});
+  w.append(h('div',{class:'grid g2'},
+    h('section',{class:'card'},h('h2',null,'쓰는 법'),h('ol',{class:'steps'},
+      h('li',null,h('b',null,'게임 서버 켜기. '),'오른쪽 위 표시가 “연결됨”이면 이미 켜져 있습니다.'),
+      h('li',null,h('b',null,'단계 하나 고르기. '),'순서대로 해도 되고 궁금한 것만 골라도 됩니다. 단계마다 2~10분.'),
+      h('li',null,h('b',null,'보고 → 해 보고 → 평가. '),'“직접 해 보기”의 버튼이 정확한 장면을 새 탭으로 엽니다.'),
+      h('li',null,h('b',null,'마지막에 처음부터 끝까지 한 판. '),'플레이 시간을 재는 타이머가 있습니다.'),
+      h('li',null,h('b',null,'“검수 결과 저장”. '),'만들어진 파일(.json)을 Master Claude나 ChatGPT에 주면 기능별 평가와 요청이 빠짐없이 전달됩니다.'))),
+    h('section',{class:'card'},h('h2',null,'게임 서버'),
+      h('p',null,'이 페이지의 게임 링크는 내 컴퓨터의 로컬 서버(',h('code',null,'http://127.0.0.1:'+(S.meta.port||5173)),')로 열립니다. 서버는 파일을 읽기만 하고 게임 파일을 바꾸지 않습니다.'),
+      h('div',{class:'cmd'},h('code',null,`Set-Location '${STUDIO.repo}'\nnode game/server.mjs`),h('button',{class:'btn small',type:'button',onclick:()=>copyText(`Set-Location '${STUDIO.repo}'\nnode game/server.mjs`,'명령을 복사했습니다')},'복사')),
+      h('p',{class:'small muted',style:'margin-top:8px'},'서버 창을 닫으면 링크가 멈춥니다. 다음 날에도 같은 명령으로 다시 켜면 됩니다. 5173이 이미 쓰이면 ',h('code',null,"$env:PORT=5174; node game/server.mjs"),'로 켜고 아래 포트를 바꾸세요.'),
+      h('div',{class:'row'},h('label',{class:'small'},'포트 '),port,h('button',{class:'btn small',type:'button',onclick:async()=>toast(await checkServer()?'게임 서버에 연결됐습니다':'게임 서버에 연결하지 못했습니다')},'다시 확인')))));
+  // legend
+  w.append(h('section',{class:'card soft flat'},h('h2',null,'표시 읽는 법'),
+    h('div',{class:'grid g2'},
+      h('div',null,h('p',null,h('span',{class:'ver orig'},'Original'),' cp16-r2 — 2026-11-14에 직접 플레이하고 피드백한 원래 게임'),
+        h('p',null,h('span',{class:'ver prev'},'Previous'),' 바로 앞 판 — 그 변경 직전의 체크포인트'),
+        h('p',null,h('span',{class:'ver cur'},'Current'),' cp20-r2 — 지금 검수하는 게임(또는 그 변경이 처음 들어간 판)')),
+      h('div',null,h('p',null,h('span',{class:'tag user'},'사용자 확정'),'사용자가 직접 말했거나 결정한 것'),
+        h('p',null,h('span',{class:'tag spec'},'명세 의도'),'AI가 명세에 적은 설계 이유. 사용자가 확인한 것은 아님'),
+        h('p',null,h('span',{class:'tag interp'},'해석'),'이 도구를 만들며 덧붙인 판단'),
+        h('p',null,h('span',{class:'tag fact'},'입증'),' 자동 측정으로 확인됨 · ',h('span',{class:'tag gap'},'미입증'),' 아직 사람이 확인해야 함'))),
+    h('p',{class:'small muted'},'그림은 모두 실제 게임을 실행해 찍은 화면입니다. 그림 아래에 버전과 출처(이 도구의 새 캡처 E-13 또는 이전 검증 실행)를 적었습니다. 비교할 수 없는 장면에는 그림을 넣지 않았습니다.')));
+  // stations grid
+  w.append(h('h2',{style:'margin-top:8px'},'검수 단계'));
+  w.append(h('div',{class:'station-cards'},STATIONS.map(s=>{const e=S.stations[s.id];const st=evalStatus(e);return h('a',{class:'scard',href:'#'+s.id},
+    h('div',{class:'m'},h('span',null,`${s.no}단계 · ${s.group}`),h('span',null,`약 ${s.minutes}분`)),h('div',{class:'t'},s.title),h('div',{class:'d'},s.short),
+    h('div',{class:'m'},h('span',null,s.tasks.join(' · ')),h('span',{class:'chip '+({keep:'ok',fix:'warn',rethink:'bad',unsure:'unk'}[st]||'')},st?(VLABEL[st]||'진행 중'):'아직 안 함')));}),
+    h('a',{class:'scard',href:'#final'},h('div',{class:'m'},h('span',null,'마무리'),h('span',null,'약 20~25분')),h('div',{class:'t'},'최종 통합 플레이'),h('div',{class:'d'},'오프닝부터 엔딩까지 한 판. 플레이 시간 측정.'),h('div',{class:'m'},h('span',null,'전체'),h('span',{class:'chip'},isDone(S.final)?VLABEL[S.final.verdict]:'아직 안 함')))));
+}
+function viewTimeline(w){
+  w.append(h('div',{class:'eyebrow'},'변경 이력'),h('h1',null,'cp16-r2부터 cp20-r2까지'),
+    h('p',{class:'lede'},'체크포인트 폴더, 작업 기록(docs/control/tasks), 검증 문서(CP16~CP20), 커밋을 대조해 복원했습니다. 각 판은 고정본이라 지금도 그대로 열 수 있습니다.'));
+  const tl=h('div',{class:'tl'});
+  for(const c of CPS){
+    const open=/^cp/.test(c.id);
+    tl.append(h('div',{class:'tl-item '+c.kind},h('div',{class:'card',style:'margin:0'},
+      h('div',{class:'row',style:'justify-content:space-between'},h('span',{class:'tl-when'},c.when),h('span',{class:'chip '+(c.kind==='plan'?'unk':c.id===STUDIO.current?'accent':'')},c.tasks)),
+      h('h3',{style:'margin-top:4px'},(open?c.id+' · ':'')+c.title),h('p',null,c.what),
+      h('dl',{class:'kv'},h('dt',null,'자동 검사'),h('dd',null,c.auto),h('dt',null,'사용자'),h('dd',null,c.user)),
+      open?h('div',{class:'row',style:'margin-top:10px'},h('a',{class:'btn small',href:gameUrl(c.id,c.id==='cp16-r2'||c.id==='cp20-r2'?'':'?inspectStage=island'),target:'_blank',rel:'noopener'},c.id+' 열기 ↗'),h('span',{class:'small muted'},c.id==='cp16-r2'||c.id==='cp20-r2'?'처음부터':'무인도부터(영상 없이)')):null)));
+  }
+  w.append(tl);
+  w.append(h('section',{class:'card soft flat'},h('h3',null,'커밋'),h('p',{class:'small'},'cp17-r1~cp20-r2 게임 변경은 커밋 597eed9, 명세·검수 기록은 f09b43f(2026-11-21)에 들어 있습니다. 커밋은 보관일 뿐 사용자 승인이 아닙니다.')));
+}
+function secCard(k,title,content,openDefault){
+  const [lead,more]=content||['',''];
+  const d=h('details',{class:'sec',open:openDefault||null},h('summary',null,h('span',{class:'sec-k'},k),h('span',null,h('span',{class:'sec-t'},title),h('span',{class:'sec-lead'},lead)),more?h('span',{class:'sec-tog'}):h('span')));
+  if(more)d.append(h('div',{class:'sec-body',html:more}));
+  return d;
+}
+function viewStation(w,s){
+  const e=S.stations[s.id];
+  w.append(h('div',{class:'eyebrow'},`${s.no}단계 · ${s.group}`),h('h1',null,s.title),
+    h('div',{class:'chips'},s.tasks.map(t=>h('span',{class:'chip accent'},t)),h('span',{class:'chip'},'반영: '+s.builds),h('span',{class:'chip'},'예상 '+s.minutes+'분'),h('span',{class:'chip warn'},'자동 검사 통과 · 사용자 승인 전')));
+  w.append(h('section',{class:'card'},h('div',{class:'glance'},
+    h('div',{class:'side b'},h('h4',null,'BEFORE · 원래'),h('p',null,s.glance.before)),h('div',{class:'arrow'},'→'),
+    h('div',{class:'side a'},h('h4',null,'AFTER · 지금'),h('p',null,s.glance.after))),
+    h('p',{class:'why-line'},h('b',null,'왜? '),s.why)));
+  // compare
+  if(s.compare&&s.compare.length){const cs=h('section',{class:'card'},h('div',{class:'eyebrow'},'Before / After'),h('h2',null,'같은 장면 비교'));s.compare.forEach((c,i)=>cs.append(compareBlock(c,i)));w.append(cs);}
+  if(s.audio)w.append(audioCard());
+  // sections
+  const x=s.sec;
+  w.append(h('h2',{style:'margin:22px 0 10px'},'설명'),
+    secCard('A','어떤 부분인가',x.what,false),secCard('B','변경 전 — 원래 모습',x.before,false),secCard('C','왜 바꾸었나',x.why,false),
+    secCard('D','디자인 철학',x.philosophy,false),secCard('E','무엇을 어떻게 바꿨나',x.how,false),secCard('F','변경 후',x.after,false),
+    secCard('G','느껴야 하는 차이 — 의도와 입증',x.experience,false),secCard('✓','유지한 기존 장점',x.keep,false));
+  // test
+  const t=s.test;const ts=h('section',{class:'card',id:'test-'+s.id},h('div',{class:'eyebrow'},'H. 직접 해 보기'),h('h2',null,'정확한 장면으로 바로 가기'),serverHelp(),
+    h('div',{class:'launch',style:'margin:12px 0 16px'},t.links.map(launchRow)),
+    h('h3',null,'순서'),h('ol',{class:'howto'},t.steps.map(x=>h('li',{html:x}))),
+    h('p',{class:'small muted'},'조작: ',h('span',{class:'kbd'},'A'),h('span',{class:'kbd'},'D'),' 이동 · ',h('span',{class:'kbd'},'Space'),' 점프 · ',h('span',{class:'kbd'},'W'),h('span',{class:'kbd'},'S'),' 사다리 · ',h('span',{class:'kbd'},'F'),' 스윙 · ',h('span',{class:'kbd'},'Q'),' 빛 반격(보스) · ',h('span',{class:'kbd'},'E'),' 상자·장치 · ',h('span',{class:'kbd'},'Esc'),' 일시정지 · ',h('span',{class:'kbd'},'M'),' 소리'),
+    h('h3',{style:'margin-top:14px'},'확인할 장면'),checkList(e,t.scenes),h('div',{class:'done-line'},h('b',null,'완료 기준 '),t.done));
+  w.append(ts);
+  // evidence
+  const ev=s.evidence;
+  w.append(h('details',{class:'sec'},h('summary',null,h('span',{class:'sec-k'},'⚙'),h('span',null,h('span',{class:'sec-t'},'자동 검사 결과 · 알려진 문제 · 근거 파일'),h('span',{class:'sec-lead'},'자동 검사 통과는 사용자 만족과 별개입니다.')),h('span',{class:'sec-tog'})),
+    h('div',{class:'sec-body'},h('h3',null,'자동 검사로 확인된 것'),h('ul',null,ev.tests.map(x=>h('li',null,x))),
+      h('h3',null,'현재 확인된 문제·미검증'),h('ul',null,ev.issues.map(x=>h('li',null,x))),
+      h('h3',null,'근거 파일'),h('div',{class:'row'},ev.links.map(k=>{const [l,href]=LINKS[k];return h('a',{class:'btn small',href,target:'_blank',rel:'noopener'},l);})),
+      h('p',{class:'small muted',style:'margin-top:8px'},'파일 링크는 저장소 안의 상대 경로입니다(이 HTML이 deliverables 폴더에 있을 때 동작).'))));
+  w.append(evalForm(e,{id:s.id,dims:s.dims}));
+  const i=STATIONS.indexOf(s);
+  w.append(h('div',{class:'foot-nav'},i>0?h('a',{class:'btn',href:'#'+STATIONS[i-1].id},'‹ '+STATIONS[i-1].title):h('a',{class:'btn',href:'#timeline'},'‹ 변경 이력'),
+    i<STATIONS.length-1?h('a',{class:'btn primary',href:'#'+STATIONS[i+1].id},STATIONS[i+1].title+' ›'):h('a',{class:'btn primary',href:'#final'},'최종 통합 플레이 ›')));
+}
+function checkList(e,scenes){
+  return h('div',{class:'checks'},scenes.map((txt,i)=>{
+    const k='c'+i;const row=h('div',{class:'check '+(e.checks[k]||'')});
+    const set=v=>{e.checks[k]=e.checks[k]===v?'':v;if(!e.checks[k])delete e.checks[k];row.className='check '+(e.checks[k]||'');row.querySelectorAll('.tri button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===e.checks[k])));e.updated=new Date().toISOString();touch();};
+    row.append(h('span',{class:'txt'},txt),h('span',{class:'tri'},h('button',{type:'button',class:'y','data-v':'ok','aria-pressed':String(e.checks[k]==='ok'),onclick:()=>set('ok')},'✓ 그렇다'),h('button',{type:'button',class:'n','data-v':'issue','aria-pressed':String(e.checks[k]==='issue'),onclick:()=>set('issue')},'! 아니다')));
+    return row;}));
+}
+let actx=null;const abuf={};
+async function playSeq(seq){
+  try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')await actx.resume();
+    const t0=actx.currentTime+.06;
+    for(const [id,ms] of seq){if(!abuf[id]){const a=A[id];if(!a)continue;const bin=atob(a.src.split(',')[1]);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);abuf[id]=await actx.decodeAudioData(u.buffer);}
+      const src=actx.createBufferSource();src.buffer=abuf[id];const g=actx.createGain();g.gain.value=.9;src.connect(g).connect(actx.destination);src.start(t0+ms/1000);}
+  }catch(err){toast('소리를 재생하지 못했습니다');}
+}
+function audioCard(){
+  return h('section',{class:'card'},h('div',{class:'eyebrow'},'소리 견본'),h('h2',null,'게임에 쓰인 실제 음원으로 간격 들어 보기'),
+    h('p',{class:'small muted'},'game/audio/mp3의 원본 파일을 이 페이지에 넣어 Web Audio로 같은 간격에 예약해 재생합니다. 게임 안에서는 실제 사건에 맞춰 울립니다. 배경음악은 파일이 커서 게임 안에서 들어 주세요.'),
+    h('div',{class:'audio-row'},SOUNDS.map(snd=>h('button',{class:'btn',type:'button',onclick:()=>playSeq(snd.seq),title:snd.note||''},'▶ '+snd.label))),
+    h('p',{class:'small muted',style:'margin-top:8px'},'음원: S80 오답 · S86 X가 다침 · S27 장치 복구 · S30 회복 · S09 정답 · S20 명중 · S04 처치 · S16 다시 시작 (모두 사용자 선택 1순위, CC0 기록은 A-11 명세 참조)'));
+}
+function viewFinal(w){
+  const e=S.final;const tm=e.timer;
+  w.append(h('div',{class:'eyebrow'},'마무리 · 부분 검수와 따로 기록'),h('h1',null,'최종 통합 플레이테스트'),
+    h('p',{class:'lede'},'새 탭에서 오프닝부터 엔딩까지 한 판을 끝까지 합니다. 부분 단계가 모두 “유지”여도, 이 판정이 만족스럽지 않으면 게임을 완료로 보지 않습니다.'),
+    h('div',{class:'chips'},h('span',{class:'chip'},'목표 플레이 시간 15~20분 (사용자 결정)'),h('span',{class:'chip'},'봇 측정 4~7분'),h('span',{class:'chip'},'도움 없이 완주 80% 목표'),h('span',{class:'chip warn'},'사람 측정 없음')));
+  w.append(h('section',{class:'card'},h('div',{class:'eyebrow'},'시작'),h('h2',null,'새 탭에서 처음부터'),serverHelp(),
+    h('div',{class:'launch',style:'margin:12px 0'},launchRow({cp:'cp20-r2',path:'',label:'현재 게임 — 새 탭에서 처음부터',ver:'cur',note:'새 탭이어야 영상 첫 시청 규칙까지 그대로 봅니다'})),
+    h('ol',{class:'howto'},h('li',null,'아래 타이머의 “시작”을 누르고 게임 탭으로 넘어갑니다.'),h('li',null,'맵을 통과할 때마다 이 탭으로 돌아와 해당 버튼을 누르면 구간 시간이 기록됩니다(안 눌러도 됩니다).'),h('li',null,'엔딩에 도착하면 “엔딩 도착”을 누르고 평가를 남깁니다.'))));
+  // timer
+  const tv=h('div',{class:'timer','aria-live':'off'},'00:00');
+  const status=h('span',{class:'small muted'});
+  const marks=h('div',{class:'marks'});
+  const fmt=ms=>{const s=Math.max(0,Math.floor(ms/1000));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};
+  const now=()=>tm.endedAt||Date.now();
+  const startBtn=h('button',{class:'btn primary',type:'button',onclick:()=>{if(tm.startedAt&&!confirm('타이머를 다시 시작할까요? 기록한 구간이 지워집니다.'))return;tm.startedAt=Date.now();tm.endedAt=null;tm.marks={};touch();drawMarks();tick();}});
+  const tick=()=>{tv.textContent=tm.startedAt?fmt(now()-tm.startedAt):'00:00';startBtn.textContent=tm.startedAt?'다시 시작':'시작';status.textContent=tm.startedAt?(tm.endedAt?'끝남 · 15~20분 목표와 비교해 보세요':'진행 중 (이 탭을 닫아도 시작 시각은 저장됩니다)'):'시작 전';};
+  const drawMarks=()=>{marks.replaceChildren(...MILESTONES.map(([k,l])=>{const at=tm.marks[k];return h('button',{class:'mark'+(at?' set':''),type:'button',onclick:()=>{if(!tm.startedAt){toast('먼저 시작을 누르세요');return;}tm.marks[k]=tm.marks[k]?null:Date.now();if(!tm.marks[k])delete tm.marks[k];if(k==='ending'){tm.endedAt=tm.marks[k]||null;}touch();drawMarks();tick();}},h('span',null,l),h('b',null,at?fmt(at-tm.startedAt):'—'));}));};
+  clearInterval(viewFinal._i);viewFinal._i=setInterval(()=>{if(route()==='final')tick();else clearInterval(viewFinal._i);},500);
+  drawMarks();tick();
+  w.append(h('section',{class:'card'},h('div',{class:'eyebrow'},'플레이 시간'),h('div',{class:'row',style:'justify-content:space-between'},h('div',null,tv,status),
+    h('div',{class:'row'},startBtn,
+      h('button',{class:'btn',type:'button',onclick:()=>{if(!tm.startedAt)return;tm.endedAt=tm.endedAt?null:Date.now();if(tm.endedAt)tm.marks.ending=tm.endedAt;else delete tm.marks.ending;touch();drawMarks();tick();}},'엔딩 도착 / 취소'))),
+    h('p',{class:'small muted',style:'margin:10px 0 6px'},'구간 기록 (누르면 기록, 다시 누르면 지움)'),marks));
+  w.append(evalForm(e,{id:'final',dims:FINAL_DIMS,evalTitle:'한 판을 마친 뒤의 전체 평가',verdictLabel:'게임 전체 판정 (최종 통합 검수)'}));
+}
+function collectRequests(){
+  const out=[];
+  const push=(src,id,e)=>{for(const [k,l] of [['bad','불편'],['revert','되돌리기'],['idea','새 제안'],['detail','상세 의견']]){if((e[k]||'').trim())out.push({src,id,kind:l,text:e[k].trim(),verdict:e.verdict});}
+    for(const [ck,v] of Object.entries(e.checks||{}))if(v==='issue'){const st=STATIONS.find(s=>s.id===id);const txt=st?st.test.scenes[Number(ck.slice(1))]:ck;out.push({src,id,kind:'장면 확인 “아니다”',text:txt,verdict:e.verdict});}};
+  for(const s of STATIONS)push(`${s.no}. ${s.title}`,s.id,S.stations[s.id]);
+  push('F. 최종 통합 플레이','final',S.final);
+  return out;
+}
+function viewRequests(w){
+  w.append(h('div',{class:'eyebrow'},'마무리'),h('h1',null,'개선 요청 모아 보기'),h('p',{class:'lede'},'모든 단계에서 남긴 불편·되돌리기·제안·상세 의견과 “아니다”로 표시한 장면을 한곳에 모았습니다. 고치려면 각 단계로 가서 수정하세요.'));
+  const flagged=STATIONS.filter(s=>['fix','rethink'].includes(S.stations[s.id].verdict));
+  if(flagged.length)w.append(h('section',{class:'card'},h('h2',null,'수정·재검토 판정'),h('div',{class:'row'},flagged.map(s=>h('a',{class:'btn small',href:'#'+s.id},`${s.no}. ${s.title} — ${VLABEL[S.stations[s.id].verdict]}`)))));
+  const reqs=collectRequests();
+  if(!reqs.length){w.append(h('div',{class:'empty'},'아직 남긴 요청이 없습니다.'));return;}
+  const filter=h('div',{class:'seg',role:'group','aria-label':'종류 거르기'});let cur='전체';
+  const list=h('div');
+  const draw=()=>{list.replaceChildren(...reqs.filter(r=>cur==='전체'||r.kind===cur).map(r=>h('div',{class:'req'},h('div',{class:'h'},h('a',{href:'#'+r.id},r.src),h('span',null,r.kind+(r.verdict?' · '+VLABEL[r.verdict]:''))),h('div',{class:'b'},r.text))));};
+  for(const k of ['전체','불편','되돌리기','새 제안','상세 의견','장면 확인 “아니다”'])filter.append(h('button',{type:'button','aria-pressed':String(k===cur),onclick:ev=>{cur=k;filter.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===ev.currentTarget)));draw();}},k));
+  w.append(h('div',{class:'row',style:'justify-content:space-between;margin-bottom:10px'},filter,h('span',{class:'small muted'},`${reqs.length}건`)),list);draw();
+}
+function avgRating(e){const v=Object.values(e.ratings||{}).filter(x=>typeof x==='number');return v.length?(v.reduce((a,b)=>a+b,0)/v.length).toFixed(1):'—';}
+function viewSummary(w){
+  const all=[...STATIONS.map(s=>({s,e:S.stations[s.id],name:`${s.no}. ${s.title}`,id:s.id})),{s:null,e:S.final,name:'F. 최종 통합 플레이',id:'final'}];
+  const done=all.filter(x=>isDone(x.e)).length;
+  w.append(h('div',{class:'eyebrow'},'마무리'),h('h1',null,'검수 결과 요약 · 저장'),h('p',{class:'lede'},`평가를 마친 단계 ${done}/${all.length}. 부분 검수(1~10단계)와 최종 통합 검수(F)를 따로 셉니다.`));
+  const row=x=>h('tr',null,h('td',null,h('a',{href:'#'+x.id},x.name)),h('td',null,(TESTED.find(t=>t[0]===x.e.tested)||['','—'])[1]),h('td',null,(WORKS.find(t=>t[0]===x.e.works)||['','—'])[1]),h('td',null,avgRating(x.e)),
+    h('td',null,x.e.verdict?h('span',{class:'chip '+({keep:'ok',fix:'warn',rethink:'bad',unsure:'unk'}[x.e.verdict])},VLABEL[x.e.verdict]):'—'),h('td',null,x.e.memo||''),h('td',null,String(x.e.photos.length)));
+  w.append(h('section',{class:'card'},h('div',{class:'tbl-wrap'},h('table',{class:'t'},h('tr',null,['단계','직접 테스트','동작','평균 점수','판정','한 줄 메모','사진'].map(x=>h('th',null,x))),all.map(row)))));
+  const keep=STATIONS.filter(s=>S.stations[s.id].verdict==='keep').length;
+  w.append(h('section',{class:'card'},h('h2',null,'판정 상태'),
+    h('p',null,`부분 검수: 유지 ${keep} · 수정 필요 ${STATIONS.filter(s=>S.stations[s.id].verdict==='fix').length} · 재검토 ${STATIONS.filter(s=>S.stations[s.id].verdict==='rethink').length} · 판단 불가 ${STATIONS.filter(s=>S.stations[s.id].verdict==='unsure').length} · 미평가 ${STATIONS.filter(s=>!S.stations[s.id].verdict).length}`),
+    h('p',null,'최종 통합 검수: ',S.final.verdict?VLABEL[S.final.verdict]:'아직 안 함',S.final.timer.startedAt&&S.final.timer.endedAt?` · 플레이 시간 ${Math.round((S.final.timer.endedAt-S.final.timer.startedAt)/60000)}분`:''),
+    h('p',{class:'small muted'},'이 페이지는 판정을 기록만 합니다. 작업 상태(accepted·done)는 저장한 파일을 Master Claude가 받아 사용자 원문과 함께 작업 기록에 옮길 때 바뀝니다. 그 전에는 게임 전체를 확정 상태로 바꾸지 않습니다.')));
+  w.append(h('section',{class:'card'},h('h2',null,'저장과 전달'),
+    h('div',{class:'grid g2'},
+      h('div',null,h('h3',null,'다시 불러올 수 있는 파일'),h('p',{class:'small'},'모든 평가·사진·타이머가 들어 있습니다. 다른 컴퓨터나 새 브라우저에서 “불러오기”로 이어서 할 수 있습니다.'),h('button',{class:'btn primary',type:'button',onclick:exportJSON},'검수 결과 저장 (.json)')),
+      h('div',null,h('h3',null,'사람이 읽는 보고서'),h('p',{class:'small'},'단계별 판정·점수·요청·사진을 한 장의 HTML로 만듭니다.'),h('button',{class:'btn',type:'button',onclick:exportHTML},'보고서 저장 (.html)')),
+      h('div',null,h('h3',null,'채팅에 붙일 글'),h('p',{class:'small'},'Master Claude·ChatGPT에 붙여 넣을 마크다운입니다. 사진은 개수만 적히니 사진이 중요하면 .json이나 .html도 함께 주세요.'),h('div',{class:'row'},h('button',{class:'btn',type:'button',onclick:()=>copyText(toMarkdown(),'전달용 글을 복사했습니다')},'복사'),h('button',{class:'btn',type:'button',onclick:()=>download(`XETOPIA_검수결과_${stamp()}.md`,toMarkdown(),'text/markdown;charset=utf-8')},'.md 저장'))),
+      h('div',null,h('h3',null,'불러오기'),h('p',{class:'small'},'예전에 저장한 .json을 불러오면 이 브라우저의 기록을 그 파일로 바꿉니다. 바꾸기 직전 기록은 한 번 되돌릴 수 있습니다.'),h('button',{class:'btn',type:'button',onclick:()=>document.getElementById('file-import').click()},'불러오기…'))),
+    h('p',{class:'small muted',style:'margin-top:12px'},'저장 위치는 브라우저의 다운로드 폴더입니다. 평가 내용은 어떤 서버로도 전송되지 않습니다. 브라우저 자동 저장('+(storageMode==='idb'?'IndexedDB':storageMode==='ls'?'localStorage':'아직 없음')+')은 같은 브라우저·같은 파일 위치에서만 유지되니 끝날 때 파일로도 저장하세요.')));
+}
+function viewPending(w){
+  w.append(h('div',{class:'eyebrow'},'마무리'),h('h1',null,'아직 준비되지 않은 것'),h('p',{class:'lede'},'결정은 했지만 게임에 아직 없는 것, 그리고 아직 아무도 확인하지 못한 것입니다. 완료된 변경으로 소개하지 않습니다.'));
+  const grp=(k,t)=>{const items=PENDING.filter(p=>p.k===k);return h('section',{class:'card'},h('h2',null,t),items.map(p=>h('div',{class:'req'},h('div',{class:'b'},h('b',null,p.t)),h('div',{class:'small muted'},p.s))));};
+  w.append(grp('decided','결정됨 · 아직 만들지 않음'),grp('waiting','사용자 판정 대기'),grp('gap','미검증 · 알려진 예외'));
+}
+/* =========================================================
+   9. 내보내기와 불러오기
+   ========================================================= */
+function labeled(e,dims){
+  const rl={};for(const d of dims||[]){const key=Array.isArray(d)?d[0]:d;const label=Array.isArray(d)?d[1]:DIMS[d][0];if(e.ratings[key]!=null)rl[label]=e.ratings[key]==='na'?'해당 없음':e.ratings[key];}
+  return rl;
+}
+function buildExport(){
+  const stations=STATIONS.map(s=>{const e=S.stations[s.id];return{id:s.id,step:s.no,title:s.title,tasks:s.tasks,builds:s.builds,
+    tested:(TESTED.find(t=>t[0]===e.tested)||[,''])[1],works:(WORKS.find(t=>t[0]===e.works)||[,''])[1],verdict:e.verdict,verdictLabel:VLABEL[e.verdict]||'',
+    ratings:labeled(e,s.dims),scenes:s.test.scenes.map((t,i)=>({scene:t,result:e.checks['c'+i]==='ok'?'그렇다':e.checks['c'+i]==='issue'?'아니다':''})),
+    memo:e.memo,good:e.good,bad:e.bad,revert:e.revert,idea:e.idea,detail:e.detail,photos:e.photos,updated:e.updated,raw:e};});
+  const f=S.final;const tm=f.timer;
+  return{schema:'xetopia-game-review/1',studio:{...STUDIO},exportedAt:new Date().toISOString(),
+    summary:{evaluated:[...STATIONS.map(s=>S.stations[s.id]),S.final].filter(isDone).length,total:STATIONS.length+1,partialVerdicts:Object.fromEntries(VERDICTS.map(([k,l])=>[l,STATIONS.filter(s=>S.stations[s.id].verdict===k).length])),finalVerdict:VLABEL[f.verdict]||''},
+    stations,final:{tested:(TESTED.find(t=>t[0]===f.tested)||[,''])[1],works:(WORKS.find(t=>t[0]===f.works)||[,''])[1],verdict:f.verdict,verdictLabel:VLABEL[f.verdict]||'',ratings:labeled(f,FINAL_DIMS),
+      playMinutes:tm.startedAt&&tm.endedAt?+((tm.endedAt-tm.startedAt)/60000).toFixed(1):null,splits:Object.fromEntries(MILESTONES.filter(([k])=>tm.marks[k]).map(([k,l])=>[l,+((tm.marks[k]-tm.startedAt)/60000).toFixed(1)])),
+      memo:f.memo,good:f.good,bad:f.bad,revert:f.revert,idea:f.idea,detail:f.detail,photos:f.photos,raw:f},
+    state:S};
+}
+function exportJSON(){const data=buildExport();download(`XETOPIA_검수결과_${stamp()}.json`,JSON.stringify(data,null,1),'application/json');S.meta.lastExport=new Date().toISOString();touch();toast('검수 결과 파일을 저장했습니다 (다운로드 폴더)');}
+function toMarkdown(){
+  const d=buildExport();const L=[];
+  L.push(`# XETOPIA 게임 검수 결과 (${new Date().toLocaleString('ko-KR')})`,'',`- 검수 도구: Game Review Studio ${STUDIO.version} · 현재 판 ${STUDIO.current} · 비교 기준 ${STUDIO.original}`,`- 평가 완료: ${d.summary.evaluated}/${d.summary.total} · 부분 판정: ${Object.entries(d.summary.partialVerdicts).map(([k,v])=>k+' '+v).join(', ')} · 최종: ${d.summary.finalVerdict||'미평가'}`,'- 자동 검사 통과는 승인이 아님. 아래 판정이 사용자 평가임.','');
+  const block=(title,x,extra)=>{L.push(`## ${title} — 판정: ${x.verdictLabel||'미평가'}`);if(extra)L.push(extra);L.push(`- 직접 테스트: ${x.tested||'—'} · 동작: ${x.works||'—'}`);
+    const r=Object.entries(x.ratings||{});if(r.length)L.push(`- 점수(1~5): ${r.map(([k,v])=>k+' '+v).join(' · ')}`);
+    if(x.scenes){const sc=x.scenes.filter(s=>s.result);if(sc.length)L.push('- 확인할 장면:',...sc.map(s=>`  - ${s.result==='그렇다'?'✔':'✖'} ${s.scene}`));}
+    for(const [k,l] of [['memo','한 줄 메모'],['good','만족'],['bad','불편'],['revert','되돌리고 싶은 것'],['idea','새 제안'],['detail','상세 의견']])if((x[k]||'').trim())L.push(`- ${l}: ${x[k].trim().replace(/\n/g,'\n  ')}`);
+    if(x.photos&&x.photos.length)L.push(`- 사진 ${x.photos.length}장: ${x.photos.map(p=>p.caption||p.name).join(', ')} (.json/.html 파일에 포함)`);L.push('');};
+  for(const s of d.stations)block(`${s.step}. ${s.title} (${s.tasks.join(', ')} · ${s.builds})`,s);
+  const f=d.final;block('F. 최종 통합 플레이',f,`- 플레이 시간: ${f.playMinutes!=null?f.playMinutes+'분':'기록 없음'}${Object.keys(f.splits).length?' · 구간(분): '+Object.entries(f.splits).map(([k,v])=>k+' '+v).join(', '):''}`);
+  const reqs=collectRequests();if(reqs.length){L.push('## 개선 요청 모음');for(const r of reqs)L.push(`- [${r.src} · ${r.kind}] ${r.text.replace(/\n/g,' / ')}`);}
+  return L.join('\n');
+}
+function exportHTML(){
+  const d=buildExport();
+  const css=`body{font:15px/1.6 "Malgun Gothic",system-ui,sans-serif;max-width:900px;margin:30px auto;padding:0 18px;color:#1c1925}h1{font-size:24px}h2{font-size:18px;margin-top:28px;border-top:1px solid #ddd;padding-top:16px}.v{display:inline-block;padding:2px 8px;border-radius:6px;background:#eee;font-size:13px}.k{color:#777}img{max-width:100%;border:1px solid #ddd;border-radius:8px;margin:6px 0}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #e5e5e5;padding:6px;text-align:left;vertical-align:top}pre{white-space:pre-wrap;font:inherit;margin:0}`;
+  const sec=(title,x,extra)=>`<h2>${esc(title)} <span class="v">${esc(x.verdictLabel||'미평가')}</span></h2>${extra||''}<p><span class="k">직접 테스트</span> ${esc(x.tested||'—')} · <span class="k">동작</span> ${esc(x.works||'—')}</p>`+
+    (Object.keys(x.ratings||{}).length?`<p><span class="k">점수</span> ${Object.entries(x.ratings).map(([k,v])=>esc(k)+' '+esc(v)).join(' · ')}</p>`:'')+
+    (x.scenes&&x.scenes.some(s=>s.result)?`<ul>${x.scenes.filter(s=>s.result).map(s=>`<li>${s.result==='그렇다'?'✔':'✖'} ${esc(s.scene)}</li>`).join('')}</ul>`:'')+
+    `<table>${[['memo','한 줄 메모'],['good','만족'],['bad','불편'],['revert','되돌리고 싶은 것'],['idea','새 제안'],['detail','상세 의견']].filter(([k])=>(x[k]||'').trim()).map(([k,l])=>`<tr><th style="width:150px">${l}</th><td><pre>${esc(x[k])}</pre></td></tr>`).join('')}</table>`+
+    (x.photos||[]).map(p=>p.dataUrl?`<figure style="margin:8px 0"><img src="${p.dataUrl}" alt=""><figcaption class="k">${esc(p.caption||p.name)}</figcaption></figure>`:'').join('');
+  let body=`<h1>XETOPIA 게임 검수 결과</h1><p class="k">${esc(new Date().toLocaleString('ko-KR'))} · Game Review Studio ${STUDIO.version} · 현재 판 ${STUDIO.current} · 비교 기준 ${STUDIO.original}</p><p>평가 완료 ${d.summary.evaluated}/${d.summary.total} · ${Object.entries(d.summary.partialVerdicts).map(([k,v])=>esc(k)+' '+v).join(', ')} · 최종 ${esc(d.summary.finalVerdict||'미평가')}</p><p class="k">자동 검사 통과는 사용자 승인이 아니다. 아래 판정이 사용자 평가다.</p>`;
+  for(const s of d.stations)body+=sec(`${s.step}. ${s.title} (${s.tasks.join(', ')} · ${s.builds})`,s);
+  const f=d.final;body+=sec('F. 최종 통합 플레이',f,`<p><span class="k">플레이 시간</span> ${f.playMinutes!=null?f.playMinutes+'분':'기록 없음'} ${Object.keys(f.splits).length?'· 구간(분) '+Object.entries(f.splits).map(([k,v])=>esc(k)+' '+v).join(', '):''}</p>`);
+  const html=`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>XETOPIA 검수 보고서</title><style>${css}</style></head><body>${body}</body></html>`;
+  download(`XETOPIA_검수보고서_${stamp()}.html`,html,'text/html;charset=utf-8');toast('보고서를 저장했습니다 (다운로드 폴더)');
+}
+let undoState=null;
+async function importFile(file){
+  let data;try{data=JSON.parse(await file.text());}catch(e){toast('JSON 파일을 읽지 못했습니다');return;}
+  const st=data&&data.schema==='xetopia-game-review/1'?(data.state||data):null;
+  if(!st||!st.stations){toast('이 도구에서 저장한 검수 결과 파일이 아닙니다');return;}
+  const n=Object.values(st.stations).filter(isDone).length;
+  dialog('저장한 결과 불러오기',h('div',null,h('p',null,`파일: ${file.name}`),h('p',null,`저장 시각: ${data.exportedAt?new Date(data.exportedAt).toLocaleString('ko-KR'):'알 수 없음'} · 평가를 마친 단계 ${n}개`),h('p',{class:'small muted'},'이 브라우저의 지금 기록을 이 파일 내용으로 바꿉니다. 바꾼 직후에는 한 번 되돌릴 수 있습니다.')),
+    [['취소',null,'ghost'],['불러오기',()=>{undoState=JSON.parse(JSON.stringify(S));S=normalize(st);touch();render();toast('불러왔습니다');showUndo();},'primary']]);
+}
+function showUndo(){const el=document.getElementById('toast');el.replaceChildren('불러왔습니다. ',h('button',{class:'btn small',type:'button',style:'margin-left:8px',onclick:()=>{if(undoState){S=normalize(undoState);undoState=null;touch();render();toast('불러오기 전 기록으로 되돌렸습니다');}}},'되돌리기'));el.style.pointerEvents='auto';el.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>{el.classList.remove('show');el.style.pointerEvents='none';},8000);}
+/* =========================================================
+   10. 시작
+   ========================================================= */
+function bind(){
+  window.addEventListener('hashchange',render);
+  document.getElementById('btn-save').addEventListener('click',exportJSON);
+  document.getElementById('server-pill').addEventListener('click',async()=>toast(await checkServer()?'게임 서버에 연결됐습니다':'게임 서버가 꺼져 있습니다. 개요의 명령으로 켜 주세요'));
+  const menuBtn=document.getElementById('btn-menu'),pop=document.getElementById('menu-pop');
+  menuBtn.addEventListener('click',e=>{e.stopPropagation();pop.hidden=!pop.hidden;menuBtn.setAttribute('aria-expanded',String(!pop.hidden));});
+  document.addEventListener('click',e=>{if(!pop.hidden&&!pop.contains(e.target)){pop.hidden=true;menuBtn.setAttribute('aria-expanded','false');}});
+  pop.addEventListener('click',e=>{const act=e.target.closest('[data-act]')?.dataset.act;if(!act)return;pop.hidden=true;
+    if(act==='export-json')exportJSON();else if(act==='export-html')exportHTML();else if(act==='export-md')download(`XETOPIA_검수결과_${stamp()}.md`,toMarkdown(),'text/markdown;charset=utf-8');
+    else if(act==='copy-md')copyText(toMarkdown(),'전달용 글을 복사했습니다');else if(act==='import')document.getElementById('file-import').click();
+    else if(act==='theme'){const cur=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const nx=cur==='dark'?'light':'dark';document.documentElement.dataset.theme=nx;S.meta.theme=nx;touch();}
+    else if(act==='reset')dialog('이 브라우저의 기록 지우기',h('p',null,'이 브라우저에 자동 저장된 평가와 사진을 모두 지웁니다. 파일로 저장한 결과는 지워지지 않습니다. 먼저 “검수 결과 저장”을 권합니다.'),[['취소',null,'ghost'],['먼저 저장',exportJSON],['지우기',()=>{undoState=JSON.parse(JSON.stringify(S));S=blankState();touch();render();showUndo();},'danger']]);});
+  document.getElementById('file-import').addEventListener('change',e=>{const f=e.target.files[0];if(f)importFile(f);e.target.value='';});
+  const lb=document.getElementById('lightbox');
+  lb.addEventListener('click',e=>{const a=e.target.closest('[data-lb]')?.dataset.lb;if(a==='close'||e.target===lb)closeLB();else if(a==='prev'){LB.i=(LB.i-1+LB.list.length)%LB.list.length;showLB();}else if(a==='next'){LB.i=(LB.i+1)%LB.list.length;showLB();}});
+  document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')closeLB();else if(e.key==='ArrowLeft'){LB.i=(LB.i-1+LB.list.length)%LB.list.length;showLB();}else if(e.key==='ArrowRight'){LB.i=(LB.i+1)%LB.list.length;showLB();}});
+  window.addEventListener('focus',checkServer);
+  setInterval(checkServer,20000);
+  window.addEventListener('beforeunload',()=>{if(saveTimer){clearTimeout(saveTimer);try{localStorage.setItem(LSKEY,lsTextCopy());}catch(e){}}});
+}
+(async()=>{bind();await load();render();updateChrome();setSave(storageMode==='none'?'새 검수 시작':'이전 기록을 불러옴');checkServer();})();
+</script>
+</body>
+</html>

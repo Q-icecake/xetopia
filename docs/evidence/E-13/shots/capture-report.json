@@ -1,0 +1,58 @@
+{
+ "startedAt": "2026-11-21T14:15:04.403Z",
+ "port": "5241",
+ "viewport": "1280x800",
+ "browser": "msedge 157.0.4341.60",
+ "runs": [
+  {
+   "cp": "cp16-r2",
+   "query": "",
+   "seen": false,
+   "shots": [
+    "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/docs/evidence/E-13/shots/cp16-r2--open-3s.png"
+   ],
+   "notes": [
+    {
+     "film": "none",
+     "stage": "gyaru",
+     "hp": 8,
+     "objective": "오른쪽 열쇠로 첫 상자를 열자."
+    }
+   ],
+   "errors": []
+  },
+  {
+   "cp": "cp20-r2",
+   "query": "",
+   "seen": false,
+   "shots": [
+    "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/docs/evidence/E-13/shots/cp20-r2--open-3s.png",
+    "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/docs/evidence/E-13/shots/cp20-r2--v00-last.png",
+    "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/docs/evidence/E-13/shots/cp20-r2--cut-0ms.png",
+    "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/docs/evidence/E-13/shots/cp20-r2--cut-150ms.png",
+    "C:/Users/q_ice/OneDrive/Main/Codex/수과탐게임/docs/evidence/E-13/shots/cp20-r2--cut-650ms.png"
+   ],
+   "notes": [
+    {
+     "film": "playing",
+     "stage": "gyaru",
+     "hp": 4,
+     "objective": "오른쪽 열쇠로 첫 상자를 열자."
+    },
+    {
+     "cutShotDelayMs": 298
+    },
+    {
+     "afterEnd": {
+      "state": "ended",
+      "seenBefore": false,
+      "skipAllowed": false,
+      "reason": "ended"
+     }
+    }
+   ],
+   "errors": []
+  }
+ ],
+ "finishedAt": "2026-11-21T14:16:21.144Z"
+}

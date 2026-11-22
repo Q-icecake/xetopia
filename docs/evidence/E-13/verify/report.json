@@ -1,0 +1,397 @@
+{
+ "at": "2026-11-21T15:03:03.023Z",
+ "html": "deliverables\\XETOPIA_Game_Review_Studio.html",
+ "browser": "msedge headless (Playwright 1.66.0-alpha, existing install)",
+ "checks": [
+  {
+   "name": "server pill detects running 5173 server",
+   "pass": true,
+   "detail": "게임 서버 연결됨 · 5173"
+  },
+  {
+   "name": "navigation lists 16 views",
+   "pass": true,
+   "detail": [
+    "#overview",
+    "#timeline",
+    "#s1",
+    "#s2",
+    "#s3",
+    "#s4",
+    "#s5",
+    "#s6",
+    "#s7",
+    "#s8",
+    "#s9",
+    "#s10",
+    "#final",
+    "#requests",
+    "#summary",
+    "#pending"
+   ]
+  },
+  {
+   "name": "view #overview renders (바뀐 게임을 직접 해 보고, 남길지 고칠지 정하는 곳)",
+   "pass": true,
+   "detail": {
+    "h1": "바뀐 게임을 직접 해 보고, 남길지 고칠지 정하는 곳",
+    "imgs": 0,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#overview"
+   }
+  },
+  {
+   "name": "view #timeline renders (cp16-r2부터 cp20-r2까지)",
+   "pass": true,
+   "detail": {
+    "h1": "cp16-r2부터 cp20-r2까지",
+    "imgs": 0,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#timeline"
+   }
+  },
+  {
+   "name": "view #s1 renders (오프닝 영상 V00)",
+   "pass": true,
+   "detail": {
+    "h1": "오프닝 영상 V00",
+    "imgs": 3,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#s1"
+   }
+  },
+  {
+   "name": "view #s2 renders (영상에서 게임으로 넘어가는 순간)",
+   "pass": true,
+   "detail": {
+    "h1": "영상에서 게임으로 넘어가는 순간",
+    "imgs": 5,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#s2"
+   }
+  },
+  {
+   "name": "view #s3 renders (하트 · 실패 · 재도전)",
+   "pass": true,
+   "detail": {
+    "h1": "하트 · 실패 · 재도전",
+    "imgs": 19,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#s3"
+   }
+  },
+  {
+   "name": "view #s4 renders (퍼즐을 풀고 월드로 돌아오기)",
+   "pass": true,
+   "detail": {
+    "h1": "퍼즐을 풀고 월드로 돌아오기",
+    "imgs": 7,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#s4"
+   }
+  },
+  {
+   "name": "view #s5 renders (타격감과 화면 효과)",
+   "pass": true,
+   "detail": {
+    "h1": "타격감과 화면 효과",
+    "imgs": 9,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#s5"
+   }
+  },
+  {
+   "name": "view #s6 renders (이동과 얼음 위 감속)",
+   "pass": true,
+   "detail": {
+    "h1": "이동과 얼음 위 감속",
+    "imgs": 10,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#s6"
+   }
+  },
+  {
+   "name": "view #s7 renders (공포 맵 성당의 종)",
+   "pass": true,
+   "detail": {
+    "h1": "공포 맵 성당의 종",
+    "imgs": 11,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#s7"
+   }
+  },
+  {
+   "name": "view #s8 renders (게임 소리)",
+   "pass": true,
+   "detail": {
+    "h1": "게임 소리",
+    "imgs": 2,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#s8"
+   }
+  },
+  {
+   "name": "view #s9 renders (보스전)",
+   "pass": true,
+   "detail": {
+    "h1": "보스전",
+    "imgs": 8,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#s9"
+   }
+  },
+  {
+   "name": "view #s10 renders (미니게임 가이드 (회귀) · 게임 밖 시안)",
+   "pass": true,
+   "detail": {
+    "h1": "미니게임 가이드 (회귀) · 게임 밖 시안",
+    "imgs": 2,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#s10"
+   }
+  },
+  {
+   "name": "view #final renders (최종 통합 플레이테스트)",
+   "pass": true,
+   "detail": {
+    "h1": "최종 통합 플레이테스트",
+    "imgs": 0,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#final"
+   }
+  },
+  {
+   "name": "view #requests renders (개선 요청 모아 보기)",
+   "pass": true,
+   "detail": {
+    "h1": "개선 요청 모아 보기",
+    "imgs": 0,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#requests"
+   }
+  },
+  {
+   "name": "view #summary renders (검수 결과 요약 · 저장)",
+   "pass": true,
+   "detail": {
+    "h1": "검수 결과 요약 · 저장",
+    "imgs": 0,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#summary"
+   }
+  },
+  {
+   "name": "view #pending renders (아직 준비되지 않은 것)",
+   "pass": true,
+   "detail": {
+    "h1": "아직 준비되지 않은 것",
+    "imgs": 0,
+    "broken": 0,
+    "overflow": 0,
+    "active": "#pending"
+   }
+  },
+  {
+   "name": "wipe slider moves divider",
+   "pass": true
+  },
+  {
+   "name": "compare switches to side-by-side",
+   "pass": true
+  },
+  {
+   "name": "lightbox opens with caption",
+   "pass": true,
+   "detail": "Original · cp16-r2 · 벌 없음, 다시 고르기 — E-13 새 캡처 · 같은 키 입력 · Edge 157 · 1280×800 · 2026-11-21  (1/2)"
+  },
+  {
+   "name": "lightbox arrow key goes to next image",
+   "pass": true,
+   "detail": "Current · cp20-r2 · 하트 −1, 보기에 ✕ — E-13 새 캡처 · 같은 키 입력 · Edge 157 · 1280×800 · 2026-11-21  (2/2)"
+  },
+  {
+   "name": "lightbox closes with Esc",
+   "pass": true
+  },
+  {
+   "name": "all 16 game links return 200 on 5173",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "all 24 evidence file links exist",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "game link boots /checkpoints/cp20-r2/?inspectStage=ice",
+   "pass": true,
+   "detail": {
+    "stage": "ice",
+    "hp": 4,
+    "film": "idle"
+   }
+  },
+  {
+   "name": "game link boots /checkpoints/cp16-r2/?inspectStage=horror",
+   "pass": true,
+   "detail": {
+    "stage": "horror",
+    "hp": 8,
+    "film": "none"
+   }
+  },
+  {
+   "name": "game link boots /checkpoints/cp20-r2/",
+   "pass": true,
+   "detail": {
+    "stage": "gyaru",
+    "hp": 4,
+    "film": "playing"
+   }
+  },
+  {
+   "name": "puzzle practice link opens grid guide",
+   "pass": true,
+   "detail": "XETOPIA · 미니게임 점검"
+  },
+  {
+   "name": "station evaluations stay separate",
+   "pass": true,
+   "detail": {
+    "s1": "keep",
+    "s3": "fix"
+   }
+  },
+  {
+   "name": "scene checks stored per station",
+   "pass": true,
+   "detail": {
+    "c0": "ok",
+    "c2": "issue"
+   }
+  },
+  {
+   "name": "progress counts finished stations",
+   "pass": true,
+   "detail": "평가 2/11"
+  },
+  {
+   "name": "final timer records start, split and end",
+   "pass": true,
+   "detail": {
+    "startedAt": 1795273368241,
+    "endedAt": 1795273369909,
+    "marks": {
+     "gyaru": 1795273369476,
+     "ending": 1795273369909
+    }
+   }
+  },
+  {
+   "name": "reload restores text, radio, photo",
+   "pass": true
+  },
+  {
+   "name": "JSON export has labeled evaluations and photo",
+   "pass": true,
+   "detail": {
+    "file": "XETOPIA_검수결과_20261121-2302.json",
+    "bytes": 772101
+   }
+  },
+  {
+   "name": "JSON export lists scenes with results",
+   "pass": true
+  },
+  {
+   "name": "HTML report contains verdicts, texts and photo",
+   "pass": true,
+   "detail": {
+    "file": "XETOPIA_검수보고서_20261121-2302.html"
+   }
+  },
+  {
+   "name": "Markdown summary contains every station and requests",
+   "pass": true
+  },
+  {
+   "name": "requests board aggregates notes from stations",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "name": "new browser session restores records",
+   "pass": true
+  },
+  {
+   "name": "reset clears this browser",
+   "pass": true
+  },
+  {
+   "name": "import restores all evaluations from exported file",
+   "pass": true,
+   "detail": {
+    "m": "S1 메모: 영상 좋음",
+    "v": "fix",
+    "ph": 1,
+    "t": 1795273369476
+   }
+  },
+  {
+   "name": "fresh profile starts empty",
+   "pass": true
+  },
+  {
+   "name": "fresh profile shows imported summary",
+   "pass": true
+  },
+  {
+   "name": "390px no horizontal scroll #overview",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "390px no horizontal scroll #s3",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "390px no horizontal scroll #final",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "390px no horizontal scroll #summary",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "sound sample plays without error toast",
+   "pass": true
+  },
+  {
+   "name": "no page or console errors",
+   "pass": true,
+   "detail": []
+  }
+ ],
+ "passed": 50,
+ "total": 50,
+ "errors": []
+}
