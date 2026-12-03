@@ -1,0 +1,184 @@
+{
+  "passed": true,
+  "protocol": "file:",
+  "offline": true,
+  "pairedFrames": 21,
+  "imagesChecked": 42,
+  "sheet": [
+    4038,
+    1969
+  ],
+  "mobileWidth": 390,
+  "errors": [],
+  "network": [],
+  "checks": [
+    {
+      "section": "pickup",
+      "frame": 0,
+      "images": [
+        "../browser/baseline-final/pickup-0.png",
+        "../browser/cp21-r1/pickup-0.png"
+      ]
+    },
+    {
+      "section": "pickup",
+      "frame": 1,
+      "images": [
+        "../browser/baseline-final/pickup-1.png",
+        "../browser/cp21-r1/pickup-1.png"
+      ]
+    },
+    {
+      "section": "pickup",
+      "frame": 2,
+      "images": [
+        "../browser/baseline-final/pickup-2.png",
+        "../browser/cp21-r1/pickup-2.png"
+      ]
+    },
+    {
+      "section": "use",
+      "frame": 0,
+      "images": [
+        "../browser/baseline-final/use-0.png",
+        "../browser/cp21-r1/use-0.png"
+      ]
+    },
+    {
+      "section": "use",
+      "frame": 1,
+      "images": [
+        "../browser/baseline-final/use-1.png",
+        "../browser/cp21-r1/use-1.png"
+      ]
+    },
+    {
+      "section": "use",
+      "frame": 2,
+      "images": [
+        "../browser/baseline-final/use-2.png",
+        "../browser/cp21-r1/use-2.png"
+      ]
+    },
+    {
+      "section": "phase-1",
+      "frame": 0,
+      "images": [
+        "../browser/baseline-final/phase-1-0.png",
+        "../browser/cp21-r1/phase-1-0.png"
+      ]
+    },
+    {
+      "section": "phase-1",
+      "frame": 1,
+      "images": [
+        "../browser/baseline-final/phase-1-1.png",
+        "../browser/cp21-r1/phase-1-1.png"
+      ]
+    },
+    {
+      "section": "phase-1",
+      "frame": 2,
+      "images": [
+        "../browser/baseline-final/phase-1-2.png",
+        "../browser/cp21-r1/phase-1-2.png"
+      ]
+    },
+    {
+      "section": "summon-2",
+      "frame": 0,
+      "images": [
+        "../browser/baseline-final/summon-2-0.png",
+        "../browser/cp21-r1/summon-2-0.png"
+      ]
+    },
+    {
+      "section": "summon-2",
+      "frame": 1,
+      "images": [
+        "../browser/baseline-final/summon-2-1.png",
+        "../browser/cp21-r1/summon-2-1.png"
+      ]
+    },
+    {
+      "section": "summon-2",
+      "frame": 2,
+      "images": [
+        "../browser/baseline-final/summon-2-2.png",
+        "../browser/cp21-r1/summon-2-2.png"
+      ]
+    },
+    {
+      "section": "phase-2",
+      "frame": 0,
+      "images": [
+        "../browser/baseline-final/phase-2-0.png",
+        "../browser/cp21-r1/phase-2-0.png"
+      ]
+    },
+    {
+      "section": "phase-2",
+      "frame": 1,
+      "images": [
+        "../browser/baseline-final/phase-2-1.png",
+        "../browser/cp21-r1/phase-2-1.png"
+      ]
+    },
+    {
+      "section": "phase-2",
+      "frame": 2,
+      "images": [
+        "../browser/baseline-final/phase-2-2.png",
+        "../browser/cp21-r1/phase-2-2.png"
+      ]
+    },
+    {
+      "section": "summon-3",
+      "frame": 0,
+      "images": [
+        "../browser/baseline-final/summon-3-0.png",
+        "../browser/cp21-r1/summon-3-0.png"
+      ]
+    },
+    {
+      "section": "summon-3",
+      "frame": 1,
+      "images": [
+        "../browser/baseline-final/summon-3-1.png",
+        "../browser/cp21-r1/summon-3-1.png"
+      ]
+    },
+    {
+      "section": "summon-3",
+      "frame": 2,
+      "images": [
+        "../browser/baseline-final/summon-3-2.png",
+        "../browser/cp21-r1/summon-3-2.png"
+      ]
+    },
+    {
+      "section": "phase-3",
+      "frame": 0,
+      "images": [
+        "../browser/baseline-final/phase-3-0.png",
+        "../browser/cp21-r1/phase-3-0.png"
+      ]
+    },
+    {
+      "section": "phase-3",
+      "frame": 1,
+      "images": [
+        "../browser/baseline-final/phase-3-1.png",
+        "../browser/cp21-r1/phase-3-1.png"
+      ]
+    },
+    {
+      "section": "phase-3",
+      "frame": 2,
+      "images": [
+        "../browser/baseline-final/phase-3-2.png",
+        "../browser/cp21-r1/phase-3-2.png"
+      ]
+    }
+  ]
+}

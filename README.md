@@ -1,6 +1,13 @@
-# XETOPIA · CP20-r2
+# XETOPIA · 초판 v0.1.0
 
-**[전체 게임 실행](http://127.0.0.1:5173/checkpoints/cp20-r2/)** · [인수인계](XETOPIA_HANDOFF.md) · [CP20 검사](docs/CP20_VERIFICATION.md)
+**[▶ 웹에서 바로 하기](https://q-icecake.github.io/xetopia/)**  
+**[Windows에서 하기 · ZIP 받기](https://github.com/Q-icecake/xetopia/releases/tag/v0.1.0)** — ZIP의 압축을 풀고 **XETOPIA 시작.exe**를 두 번 누르세요.
+
+갸루의 거리에서 출발해 사라진 빛을 찾는 수학 퍼즐 게임입니다. 키보드와 마우스가 있는 컴퓨터에서 플레이해 주세요. [그림으로 보는 시작 안내](release/v0.1.0/RELEASE_NOTES_KO.md)
+
+## 개발자용 안내
+
+**[로컬에서 전체 게임 실행](http://127.0.0.1:5173/checkpoints/cp21-r3/)** · [인수인계](XETOPIA_HANDOFF.md) · [CP20 검사 기록](docs/CP20_VERIFICATION.md)
 
 ## 이 저장소
 
@@ -8,7 +15,7 @@
 
 | 위치 | 내용 |
 |---|---|
-| `game/checkpoints/<id>/` | 바로 실행할 수 있는 고정본. 최신은 `cp20-r2` (오프닝 V00·하트 규칙·타격감·효과·게임 소리) |
+| `game/checkpoints/<id>/` | 바로 실행할 수 있는 고정본. 초판은 `cp21-r3`. `cp20-r2`에서 오프닝 V00·하트 규칙·타격감·효과·게임 소리를 제공했다. |
 | `game/world/`, `game/minigames/`, `game/boss/` | 월드·퍼즐·보스 소스 |
 | `game/verification/`, `game/world/tests/` | 자동 검사 |
 | `video/` | 영상 V00 Remotion 프로젝트 |
@@ -23,7 +30,7 @@ Node만 있으면 됩니다(npm 설치·빌드 불필요). 저장소 루트에�
 node game/server.mjs
 ~~~
 
-브라우저에서 `http://127.0.0.1:5173/checkpoints/cp20-r2/`를 엽니다. 포트를 바꾸려면 `PORT` 환경 변수를 씁니다.
+브라우저에서 `http://127.0.0.1:5173/checkpoints/cp21-r3/`를 엽니다. 포트를 바꾸려면 `PORT` 환경 변수를 씁니다.
 
 ### 테스트
 
@@ -55,9 +62,9 @@ node --test game/verification/session.test.mjs game/verification/guide.test.mjs 
 node .\game\server.mjs
 ~~~
 
-[CP20 전체 한 판](http://127.0.0.1:5173/checkpoints/cp20-r2/)을 연다. 터미널에 표시되는 주소로 접속할 때는 끝을 `cp20-r2/`로 바꾼다. 터미널 종료는 Ctrl+C. 고정본 실행은 Node만 필요하며 npm 설치·빌드는 필요 없다. file://로 열지 않는다. 포트가 사용 중이면 기존 서버를 종료하지 말고 PORT 환경 변수로 다른 포트를 사용한다.
+[초판 전체 한 판](http://127.0.0.1:5173/checkpoints/cp21-r3/)을 연다. 터미널의 전체 게임 주소는 `cp21-r3/`로 끝난다. 터미널 종료는 Ctrl+C. 고정본 실행은 Node만 필요하며 npm 설치·빌드는 필요 없다. file://로 열지 않는다. 포트가 사용 중이면 기존 서버를 종료하지 말고 PORT 환경 변수로 다른 포트를 사용한다.
 
-[스도쿠 점검](http://127.0.0.1:5173/checkpoints/cp20-r2/puzzles.html?puzzle=sudoku) · [전력망 점검](http://127.0.0.1:5173/checkpoints/cp20-r2/puzzles.html?puzzle=grid) · [아카리 점검](http://127.0.0.1:5173/checkpoints/cp20-r2/puzzles.html?puzzle=akari) · [이전 고정본/개발실](http://127.0.0.1:5173/dev/)
+[스도쿠 점검](http://127.0.0.1:5173/checkpoints/cp21-r3/puzzles.html?puzzle=sudoku) · [전력망 점검](http://127.0.0.1:5173/checkpoints/cp21-r3/puzzles.html?puzzle=grid) · [아카리 점검](http://127.0.0.1:5173/checkpoints/cp21-r3/puzzles.html?puzzle=akari) · [이전 고정본/개발실](http://127.0.0.1:5173/dev/)
 
 A/D·좌우 이동, Space 점프, E 상호작용, F 스윙, W/S·상하 사다리, Esc/P 일시정지. 보스는 Q 합친 빛도 사용한다. 가이드 안에서 Esc 또는 닫기를 누르면 입력을 보관한다. 같은 페이지에서 다시 열면 이어가고 새로고침/새 게임은 초기화한다.
 

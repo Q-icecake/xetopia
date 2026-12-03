@@ -1,0 +1,19 @@
+﻿✔ 30–21, 20–11 and 10–1 select three stages; an actual hit at either threshold summons just two (7.2477ms)
+✔ a charged Q crossing 20 still deals two, clears previous attacks and cannot skip the stagger (0.7768ms)
+✔ the minion shield blocks F and Q even in recovery; each separate F defeat charges exactly one (0.5706ms)
+✔ a slow shadow respects the four-heart contact rule and one-second invulnerability (0.6959ms)
+✔ every floor warning leaves five whole safe tiles, including a reachable neighbour on both edges (4.0059ms)
+✔ stage three gives both attacks a warning, a half-second break, then the full counter window (0.5218ms)
+✔ only the last unshielded counter wins; restart restores all four hearts, the arena and two lights (0.2931ms)
+✔ all eight chests and devices map to the matching numeral without treating gates or bells as locks (1.0815ms)
+✔ only the matching key unlocks its badge; first use takes 600 ms, later uses 300 ms, within R8 (0.506ms)
+✔ reduced motion mounts in the input call; cancel, failed mount and map restart cannot spend a key (0.2605ms)
+✔ each live map still validates position and ownership independently of the display and puzzle result (3.9954ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 332.6875

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "D-06",
+  "title": "영상 V01~V24 제작 도구 채택(Remotion 공식 패키지·스킬 최신판)과 Codex ultra 사용 승인",
+  "area": "decision",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "done",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "install",
+      "cost-ultra"
+    ],
+    "status": "verified",
+    "quote": "1+2하고 그리고 codex를 6.2astra ultra도 맘대로 다 써도 되. 우리 지금 codex 사용한도가 넘쳐.",
+    "at": "2026-12-01",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": null,
+    "scopeSha256": null,
+    "legacy": null
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "decision": {
+    "at": "2026-12-01",
+    "context": "사용자: 검수 전에 영상을 먼저 만들자. 도구 후보 5개 중 1(Remotion 공식 확장 패키지)과 2(Remotion 공식 스킬 최신판) 채택. 3 Remocn, 4 Runway MCP, 5 DepthFlow는 채택하지 않음",
+    "codex": "gpt-6.2-astra / ultra 사용 허용(사용자 원문 위). 실행마다 costFlags에 ultra를 기록하고 이 작업 ID(D-06)를 근거로 적는다. README §10 규칙 문서 자체는 바꾸지 않았다",
+    "priority": "사용자: 중요한 것은 스타일과 미적인 부분, 영상의 질"
+  },
+  "result": {
+    "at": "2026-12-01",
+    "installed": [
+      "video/: @remotion/transitions·motion-blur·noise·paths 4.0.542 정확 고정(paths는 이미 하위 의존으로 있었음). 함께 들어온 하위 의존: @remotion/shapes 4.0.542, simplex-noise. 백업 %TEMP%\\xetopia-video-package(-lock).json.bak, 되돌리기 git checkout -- video/package.json video/package-lock.json 후 npm.cmd ci",
+      "프로젝트 Codex 스킬 .agents/skills/: remotion-best-practices·markup·studio·render·docs·multimedia, remotion-dev/skills 고정 커밋 10b5cd071dbddba63e0cf14f651a0dea529eae53(2026-11-30), 원본 보관 %LOCALAPPDATA%\\XetopiaTools\\archives\\remotion-dev__skills\\. 되돌리기: 여섯 폴더 삭제"
+    ],
+    "checks": [
+      "tsc --noEmit exit 0",
+      "네 패키지 require 버전 4.0.542 확인, esbuild 0.28.1 동작 확인"
+    ]
+  },
+  "unverified": [
+    "새 Codex 세션이 프로젝트 스킬을 실제로 읽는지(다음 Codex 실행에서 확인)",
+    "remotion-dev/skills 저장소에 LICENSE 파일 없음. Codex 큐레이션 플러그인 매니페스트는 MIT로 표기. 공개 저장소에 이 스킬 사본을 커밋하지 않는다",
+    "스킬 일부는 4.0.543 이상 기능(예: transitions motionBlur 4.0.545)을 다룬다. 런타임은 4.0.542 유지, 업그레이드는 별도 승인",
+    "스킬 안의 'npx remotion add' 같은 설치 지시는 AGENTS 4절(설치 승인)이 우선"
+  ],
+  "next": "영상 품질·미적 기준 도구(사용자 채택 대기) → V01 장면 명세 → Codex 실행",
+  "log": [
+    {
+      "at": "2026-12-01",
+      "to": "done",
+      "by": "Master",
+      "note": "도구 1+2 설치, ultra 승인 기록"
+    }
+  ],
+  "rev": 1,
+  "updated": "2026-12-01"
+}

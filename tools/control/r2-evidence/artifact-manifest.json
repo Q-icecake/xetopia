@@ -1,0 +1,102 @@
+{
+  "generatedAt": "2026-11-20T01:23:59.501Z",
+  "note": "Report and this manifest excluded from self hashing.",
+  "artifacts": [
+    {
+      "path": "tools/control/lib/runs.mjs",
+      "bytes": 8428,
+      "lines": 115,
+      "sha256": "9d4fd7493281f72b691453da7e4793d10df277dacd74f1834087d131750fc214"
+    },
+    {
+      "path": "tools/control/lib/checks.mjs",
+      "bytes": 14544,
+      "lines": 197,
+      "sha256": "55d50c05816836fb0905420b83ec3949b435a3f776d00eef97d9e132c086251b"
+    },
+    {
+      "path": "tools/control/lib/status.mjs",
+      "bytes": 4081,
+      "lines": 38,
+      "sha256": "b1a84435b2fb67d27430d49d44bdb13c1a224e3081172d001046e15092c25016"
+    },
+    {
+      "path": "tools/control/lib/io.mjs",
+      "bytes": 7735,
+      "lines": 150,
+      "sha256": "5b6798869c0d5ff3657698291375abb7596f76f05b0bccb283c0662eb4350760"
+    },
+    {
+      "path": "tools/control/cp.test.mjs",
+      "bytes": 33599,
+      "lines": 442,
+      "sha256": "ee4a6af1e0813474aa7c2da05ccf652bb16d2116913c138e12299e7c3439d58f"
+    },
+    {
+      "path": "tools/control/verify-r2.mjs",
+      "bytes": 5030,
+      "lines": 66,
+      "sha256": "a97742a03a4471bc4ebc8f39c8ce1d8662a02a00d0154ec7c84753ee84b99080"
+    },
+    {
+      "path": "docs/control/out/STATUS.md",
+      "bytes": 5632,
+      "lines": 61,
+      "sha256": "c91bd57dca59290f66db1f8a414e8475f985480092b42ef5a35893740da24825"
+    },
+    {
+      "path": "docs/control/out/check-E-03.json",
+      "bytes": 84942,
+      "lines": 2988,
+      "sha256": "8485cb5747b48ba2c9f343d32cfd14c98e97642cc5ce7488e8245285f3f45049"
+    },
+    {
+      "path": "docs/control/out/check-I-01.json",
+      "bytes": 657738,
+      "lines": 19482,
+      "sha256": "9450044357f894078974588c21848ebaf843a19e9fc0d9c38df16905f2b22175"
+    },
+    {
+      "path": "tools/control/r2-evidence/baseline.json",
+      "bytes": 59341,
+      "lines": 1733,
+      "sha256": "67701b551cb192bc0a97661f989b16461e8cafaa0b7833bc02ac288fd5f0b0dc"
+    },
+    {
+      "path": "tools/control/r2-evidence/live.json",
+      "bytes": 95691,
+      "lines": 2696,
+      "sha256": "3f8b9848ada900d0e55b3b837fe456ce50457b1716400629dd249735e16fafc3"
+    },
+    {
+      "path": "tools/control/r2-evidence/r1-check-E-03.json",
+      "bytes": 78066,
+      "lines": 2773,
+      "sha256": "fd73c0a078e4eb65b105895fb9c4a4bcf6b8804ae00bd41dfc0e5335db2416ff"
+    },
+    {
+      "path": "tools/control/r2-evidence/r1-check-I-01.json",
+      "bytes": 651145,
+      "lines": 19286,
+      "sha256": "99a390a8bd59b1ab86a4bef44b5c761dfab506854f69d255399a36ebe4590e00"
+    },
+    {
+      "path": "tools/control/r2-evidence/r1-report.md",
+      "bytes": 16844,
+      "lines": 231,
+      "sha256": "0b3a0698f67f375ce16dd7ce7162d916e98419006cf928c1a57cb7176d7850af"
+    },
+    {
+      "path": "tools/control/r2-evidence/r1-STATUS.md",
+      "bytes": 6199,
+      "lines": 72,
+      "sha256": "d1ec3bd7a0dca5c4cc80a48ce18bb4cf2e67c537bbe0b7d16ea001b8eb6e06b9"
+    },
+    {
+      "path": "tools/control/r2-evidence/test-results.txt",
+      "bytes": 3844,
+      "lines": 53,
+      "sha256": "0dcd9398f8a7245e2e054f2f5814e0bae4631ff6e38ab15a2cb1848e19310a06"
+    }
+  ]
+}

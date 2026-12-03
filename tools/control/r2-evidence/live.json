@@ -1,0 +1,2696 @@
+{
+  "version": "1.1.0",
+  "node": "v26.12.1",
+  "started": "2026-11-20T01:22:40.560Z",
+  "ended": "2026-11-20T01:22:59.058Z",
+  "commands": [
+    {
+      "command": "node tools/control/cp.mjs status",
+      "exitCode": 2,
+      "signal": null,
+      "elapsedMs": 608,
+      "stdout": "FAIL docs/control/out/STATUS.md\n",
+      "stderr": ""
+    },
+    {
+      "command": "node tools/control/cp.mjs check E-03",
+      "exitCode": 2,
+      "signal": null,
+      "elapsedMs": 2155,
+      "stdout": "C01 WARN items=1\nC02 PASS items=1\nC03 PASS items=1\nC04 FAIL items=1\nC05 FAIL items=6\nC06 PASS items=1\nC07 WARN items=1\nC08 WARN items=205\nC09 PASS items=1\nC10 PASS items=1\nC11 PASS items=1\nC12 WARN items=1\nC13 PASS items=1\nFAIL docs/control/out/check-E-03.json\n",
+      "stderr": ""
+    },
+    {
+      "command": "node tools/control/cp.mjs check I-01",
+      "exitCode": 2,
+      "signal": null,
+      "elapsedMs": 14820,
+      "stdout": "C01 WARN items=1\nC02 PASS items=1\nC03 FAIL items=1\nC04 FAIL items=3\nC05 FAIL items=5\nC06 FAIL items=3\nC07 WARN items=1\nC08 PASS items=1660\nC09 PASS items=1\nC10 PASS items=1\nC11 PASS items=1\nC12 FAIL items=2\nC13 WARN items=2\nFAIL docs/control/out/check-I-01.json\n",
+      "stderr": ""
+    }
+  ],
+  "before": {
+    "at": "2026-11-20T01:22:40.814Z",
+    "entries": [
+      {
+        "path": "../../../../AppData/Roaming/codex-dispatch/runs.jsonl",
+        "size": 220847,
+        "sha256": "94ccc7e06bb399b5f927daaf8ebcfdf7715d220427d50bbcae41443d660a9350"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g01-sudoku-click-intro.events.jsonl",
+        "size": 419981,
+        "sha256": "5eb55e63a63ef5b084ef36878794ff23c77415b90f9bd0ca2b05c29a4cc22722"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g01-sudoku-click-intro.log",
+        "size": 607911,
+        "sha256": "3c58ac30f41ba015fd9c864c6707efcdb6f79a8b90933aceccac301ef8919883"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g01-sudoku-click-intro.md",
+        "size": 652,
+        "sha256": "6fe3a850eab9ef813256047156436f2a4254c76af060aa57665e632f5e5caad5"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g01-sudoku-click-intro.progress.log",
+        "size": 18319,
+        "sha256": "216fa90a5cc89c9cc19f69285cc9f4a5ecb1eb98031a39015d15aae3e0bddbb2"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03-sudoku-think-first.events.jsonl",
+        "size": 576991,
+        "sha256": "31f2e8cf8360793e63c11035e07929e5700861a77d837fc91b618ba0fedb7990"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03-sudoku-think-first.log",
+        "size": 928584,
+        "sha256": "a3887bdcbe5fc0cd561717ce5bc4e963e835ef6739814e22eab4638907c3b7cc"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03-sudoku-think-first.md",
+        "size": 849,
+        "sha256": "7611a3abd9f64a5f0c067d91dddf771987a7232a8eae9f860105bfd5878d2e3a"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03-sudoku-think-first.progress.log",
+        "size": 20415,
+        "sha256": "c32dda4b5fdb819ea1ec9fedd9ae7939cf98adedc6be793f05f54d6ead010a62"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03b-sudoku-composition.events.jsonl",
+        "size": 358820,
+        "sha256": "eaf9d792212598f6f780b530cae188d546a6e1c5cad30c44186c6e227fa828bf"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03b-sudoku-composition.log",
+        "size": 594818,
+        "sha256": "f0c1103ddd60747c08c1413f2ef198ffc40a10b46de1109fe3d866f6d78c00e3"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03b-sudoku-composition.md",
+        "size": 670,
+        "sha256": "a5348ef1e019cee84397d8ea608b7b9d84ca34f011090443fd569129da232073"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03b-sudoku-composition.progress.log",
+        "size": 17726,
+        "sha256": "d2f74ba1ec4fc14a3f8455c25d991c50ed48a2534178a6a39bf01789161042ec"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03c-sudoku-show-then-solo.events.jsonl",
+        "size": 384012,
+        "sha256": "d9755f7814c35587f9ed25cbc19db4ea6fcab312a316f3147f48f4c944eb3c82"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03c-sudoku-show-then-solo.log",
+        "size": 617864,
+        "sha256": "e098807023187bdcdd07d2c84c42962fdbeb24e6a766d69745bb23f6acf37a07"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03c-sudoku-show-then-solo.md",
+        "size": 623,
+        "sha256": "21e45d0773bb30b26a96b4a93845bcd46293ebee9a552b1b75f6ac514630a01c"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03c-sudoku-show-then-solo.progress.log",
+        "size": 20367,
+        "sha256": "ee20f59da6972c18dab816721acb744cd0c14304fdc4de857e6f8a68cde322a9"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03d-sudoku-wonder-first.events.jsonl",
+        "size": 398179,
+        "sha256": "571533aeefa666870a81c7e0cf3d79e9927e7acd327d7c052e9acea3440da8b3"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03d-sudoku-wonder-first.log",
+        "size": 543011,
+        "sha256": "33d9983dea176c7cd2a8f663103014318aed1dd27c0363d6e1f33441f52e753b"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03d-sudoku-wonder-first.md",
+        "size": 764,
+        "sha256": "85464a25f633d3aa4874ede6b43ea3e3b95ca6547fc4a890a0f40b28474dcc6e"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03d-sudoku-wonder-first.progress.log",
+        "size": 15452,
+        "sha256": "79668d9655f5c2773e1855a1a32caffd3a1e6f2a292ceeea2444bcef63d174e4"
+      },
+      {
+        "path": ".codex-runs/E-03-r1.events.jsonl",
+        "size": 207814,
+        "sha256": "97df1b758f890e5108c2786a6c218e61f1d797e659daa15439fdf7909631dab0"
+      },
+      {
+        "path": ".codex-runs/E-03-r1.log",
+        "size": 352074,
+        "sha256": "fc78b2d34f8a03a52042837fe15db78bcf8a8093e1c36a2de7e95bf84b8303bc"
+      },
+      {
+        "path": ".codex-runs/E-03-r1.md",
+        "size": 793,
+        "sha256": "a819f266538601f7f6344fa2340465a7f7ece52dea918ed1a101901bdaa32b14"
+      },
+      {
+        "path": ".codex-runs/E-03-r1.progress.log",
+        "size": 9461,
+        "sha256": "2e7631859c85cc691d9dd643b0a4539abdd51eec475c161355d380428f9627c4"
+      },
+      {
+        "path": ".codex-runs/E-03-r2.events.jsonl",
+        "size": 139055,
+        "sha256": "562d3619ed8f1d7d809c6ff0f16e781326a347454212e8e6739fe86120b0bcf8"
+      },
+      {
+        "path": ".codex-runs/E-03-r2.log",
+        "size": 363358,
+        "sha256": "bb6768495d7208684f561b661d34eaf4be32cfa774794d79b59ce18ed97cfedd"
+      },
+      {
+        "path": ".codex-runs/E-03-r2.progress.log",
+        "size": 3576,
+        "sha256": "ed58a26612ea5b7e0663c519e075324aba46d6173b876064e8509eea2f16f846"
+      },
+      {
+        "path": ".codex-runs/a10-audio-processed.events.jsonl",
+        "size": 193153,
+        "sha256": "bdf7829ff9b1ec3f3abf06873b2c310510e0c0c4e69d4ba3e0a3a4eafa6aab09"
+      },
+      {
+        "path": ".codex-runs/a10-audio-processed.log",
+        "size": 304472,
+        "sha256": "be1c247ecec6b8f2646da243bcd214a0c13ddc4f91614830245255bf58f7f368"
+      },
+      {
+        "path": ".codex-runs/a10-audio-processed.md",
+        "size": 2644,
+        "sha256": "e37f194c7833b127f93fc7feff614652aa1300f93bef359a4be5770fc6e5420a"
+      },
+      {
+        "path": ".codex-runs/a10-audio-processed.progress.log",
+        "size": 8357,
+        "sha256": "8606907dd8ac10d974f52cdb8bbd6fd448835106344a3949c0f2029bf3dd4e2f"
+      },
+      {
+        "path": ".codex-runs/a11-game-audio-staging.events.jsonl",
+        "size": 255179,
+        "sha256": "b94b45651e29afd8e789fadd548d356fd3871ed14f73e70082ddcf857f98bb51"
+      },
+      {
+        "path": ".codex-runs/a11-game-audio-staging.log",
+        "size": 540671,
+        "sha256": "d31ec709826e108180cc6871f2a75ebc5324ead6fc34457238141b6c5fda7cc9"
+      },
+      {
+        "path": ".codex-runs/a11-game-audio-staging.md",
+        "size": 1619,
+        "sha256": "cc9da938ee50308531b87f2ee068459138923f7fa265761f29a1fccdec67d81c"
+      },
+      {
+        "path": ".codex-runs/a11-game-audio-staging.progress.log",
+        "size": 10934,
+        "sha256": "cad8b3a955042d84d1c67661d7aa3136aabff97bff5a5002349358980bb432a4"
+      },
+      {
+        "path": ".codex-runs/animatic-v4.events.jsonl",
+        "size": 157319,
+        "sha256": "7b4dbdbcde2ebd003eaff0627d5468052af4208f24522e03403182c9dd48d974"
+      },
+      {
+        "path": ".codex-runs/animatic-v4.log",
+        "size": 243045,
+        "sha256": "cd1209192f6ba23757e040bda76a730571db99ee76d16552b1cadae124fe3241"
+      },
+      {
+        "path": ".codex-runs/animatic-v4.md",
+        "size": 663,
+        "sha256": "3d67bd4f8d0f4a2614665c6b5b414d6a3ca56277ed9f1ec363d3630805ef46ae"
+      },
+      {
+        "path": ".codex-runs/animatic-v4.progress.log",
+        "size": 7469,
+        "sha256": "25ce935772d1f5b667c0e90461204e7b9ce38bb5f0ffd2da8a5e5574f38f762a"
+      },
+      {
+        "path": ".codex-runs/g02a-feedback-survey.events.jsonl",
+        "size": 235472,
+        "sha256": "e04392521ff28441a77e2d2688e3bc15b1d7c3803d23149dc2144e64393ba027"
+      },
+      {
+        "path": ".codex-runs/g02a-feedback-survey.log",
+        "size": 322384,
+        "sha256": "691ed3095f4c8cd27fe72fb3b0362f718fc7e92a748c093d3d5706f24e9b56db"
+      },
+      {
+        "path": ".codex-runs/g02a-feedback-survey.md",
+        "size": 14327,
+        "sha256": "9e3dae23f93d1ac0cc0a92771f18fb3c5ced2ec35db5a121b891986b91ee5223"
+      },
+      {
+        "path": ".codex-runs/g02a-feedback-survey.progress.log",
+        "size": 5396,
+        "sha256": "3657392e3c84d80440629d389be169f9bc494273f0ef026dc2ba51b38aab9d37"
+      },
+      {
+        "path": ".codex-runs/phase2-readonly.events.jsonl",
+        "size": 51050,
+        "sha256": "879d0c40a5013406b0de9ffdd4b4ea2314d7230982999a95a6c9e55c0dec2cfe"
+      },
+      {
+        "path": ".codex-runs/phase2-readonly.log",
+        "size": 54707,
+        "sha256": "cab2a02edde337a4aeaba79c9cb92714944cefb7990608edb964c1e845088f34"
+      },
+      {
+        "path": ".codex-runs/phase2-readonly.md",
+        "size": 2596,
+        "sha256": "e37a68dd0bd3e8f9dc4b553a7b255772d448e385895f972aa56faa5ddade95cf"
+      },
+      {
+        "path": ".codex-runs/phase2-readonly.progress.log",
+        "size": 2304,
+        "sha256": "99fd2be685c65051fcc0ae6b5fee018c620cce064cb1768836bfe60ff542a091"
+      },
+      {
+        "path": ".codex-runs/pre-T02-protected.sha",
+        "size": 318325,
+        "sha256": "d96a1beec72fba040f6e6684f7e7c28ad9d589b45a3355f7db05ef2aed69ccb1"
+      },
+      {
+        "path": ".codex-runs/pre-T03-protected.sha",
+        "size": 340558,
+        "sha256": "27ca152a56d9101214eaf60eb7c49cc588e3e65458aa59741e722db7a3b8e3dc"
+      },
+      {
+        "path": ".codex-runs/pre-T05-protected.sha",
+        "size": 387900,
+        "sha256": "8f95eb79a08c02c8cf7be8726b48280d2f7bc7f358fd4e6da61125f0cf88ed2a"
+      },
+      {
+        "path": ".codex-runs/pre-T06-protected.sha",
+        "size": 472215,
+        "sha256": "92108358530e534617331e2fcc4c6fdfc29e4cc98b9f6e84128e9ed9bd20844a"
+      },
+      {
+        "path": ".codex-runs/pre-T07-protected.sha",
+        "size": 561574,
+        "sha256": "8556cfe87adc1d7ec85fbd27f602b3241802892c0ccc11bbe51b4698274f4ec9"
+      },
+      {
+        "path": ".codex-runs/pre-T08-protected.sha",
+        "size": 2511109,
+        "sha256": "0223521d69e4f78637661345f5bfa0234b4195cc77709ead8c97f792c17309a5"
+      },
+      {
+        "path": ".codex-runs/pre-T09-protected.sha",
+        "size": 2778766,
+        "sha256": "38e9fcb12aa7effa9bfd7b709c38c2ac1adc8b69d586c31c3978f83a677f6c06"
+      },
+      {
+        "path": ".codex-runs/pre-T10-protected.sha",
+        "size": 2780267,
+        "sha256": "789a9f689533281cca76dddb32e1773e4c033d90586d3bd855950ccea65a14a9"
+      },
+      {
+        "path": ".codex-runs/pre-T11-protected.sha",
+        "size": 2798723,
+        "sha256": "0ab8f3c27bc621f1c6abe2020905ac7ab854fc52af074c44d0558125201bedca"
+      },
+      {
+        "path": ".codex-runs/pre-T12-protected.sha",
+        "size": 3254323,
+        "sha256": "989cce8075e6fe7ba2979227a7d6f1c2c934bcdd13aa0ef5f3ceb350fc3bdbf5"
+      },
+      {
+        "path": ".codex-runs/pre-T13-protected.sha",
+        "size": 4217655,
+        "sha256": "41a20f9bde357c02acb276be573b4d10cbfbf7b57837cf6af63af7b135105f3b"
+      },
+      {
+        "path": ".codex-runs/pre-T14-protected.sha",
+        "size": 4274385,
+        "sha256": "6105cbca2906a26f576d6f0b66efcf81ffcbfe4a6e1493b2f806c15c72295e6b"
+      },
+      {
+        "path": ".codex-runs/pre-T15-protected.sha",
+        "size": 4538670,
+        "sha256": "bbb4d2c7ea32c7271159b4c97d367a7ecfac689a76282d04065fa545bc9e1615"
+      },
+      {
+        "path": ".codex-runs/pre-T16-protected.sha",
+        "size": 4756471,
+        "sha256": "babb78472b01bc4f58d2755eba5625a42be547b13ca79e79bec7e95c5ff45733"
+      },
+      {
+        "path": ".codex-runs/pre-T17-protected.sha",
+        "size": 5150617,
+        "sha256": "ff0aa84a2768cb111849f35a71681a0d41b29f539a5107f044d130b325bd01ee"
+      },
+      {
+        "path": ".codex-runs/t01-scene-kit.events.jsonl",
+        "size": 346265,
+        "sha256": "6a4ef193396cd81a71c03859a0d3f8249fe4235a1bdc7981e086d093aa9df1a4"
+      },
+      {
+        "path": ".codex-runs/t01-scene-kit.log",
+        "size": 491295,
+        "sha256": "733f64a5757131e07c544291aa16d32ffc413660387a493387a0a346fdbbc47b"
+      },
+      {
+        "path": ".codex-runs/t01-scene-kit.md",
+        "size": 833,
+        "sha256": "8bc51539a179c4da4163d40170beb4123023e7ff37ca28ec5a945546efc6ac54"
+      },
+      {
+        "path": ".codex-runs/t01-scene-kit.progress.log",
+        "size": 18075,
+        "sha256": "70824b4527e46882f713183486adb77eef67c7b1165f4602700e937d550b0c06"
+      },
+      {
+        "path": ".codex-runs/t02-map-stages.events.jsonl",
+        "size": 331294,
+        "sha256": "e8de8b1329514accefddfea50871ca83ee61ad4c2bb0c7b3df8c75bbe0e89311"
+      },
+      {
+        "path": ".codex-runs/t02-map-stages.log",
+        "size": 440656,
+        "sha256": "e07c9c8b157e382fce615d91717680a8459a9399e903e2b95353cd032c3982fb"
+      },
+      {
+        "path": ".codex-runs/t02-map-stages.md",
+        "size": 593,
+        "sha256": "0339178ae553609c24084d734e2e8dbfe0142953e7b0e247eaa461f737cee4d1"
+      },
+      {
+        "path": ".codex-runs/t02-map-stages.progress.log",
+        "size": 11915,
+        "sha256": "4411f0fbb0bca11fc8c8f9ec512bc6e111697300882cc94d608cf0b5c9045803"
+      },
+      {
+        "path": ".codex-runs/t03-v00-art.events.jsonl",
+        "size": 228764,
+        "sha256": "7f799fcc1208c3ebb04b5cb4b31619480a481ba6f7b079a7396e896d0982e718"
+      },
+      {
+        "path": ".codex-runs/t03-v00-art.log",
+        "size": 416675,
+        "sha256": "755885de86ac57b51cb56ece2595e6923acc310b31be0900d4b15a83279ef370"
+      },
+      {
+        "path": ".codex-runs/t03-v00-art.md",
+        "size": 609,
+        "sha256": "fe513156440bccec4bd7ca97125c4b5be780a78bd0689f3c889e01d0a636ff4d"
+      },
+      {
+        "path": ".codex-runs/t03-v00-art.progress.log",
+        "size": 10425,
+        "sha256": "6069a6c1943c330a7cad547fa6fcd5f19229a13c81dbaf8151a4ead2767fa6ee"
+      },
+      {
+        "path": ".codex-runs/t05-style-study.events.jsonl",
+        "size": 241629,
+        "sha256": "1b263b8c000c51f1f80fe6d396a20646d962290b2bf08fa7d0b457133ce01b66"
+      },
+      {
+        "path": ".codex-runs/t05-style-study.log",
+        "size": 421909,
+        "sha256": "bc40eed19e4f4236bb8267e2164153a280f3deefa95ec06092841062fada9f1c"
+      },
+      {
+        "path": ".codex-runs/t05-style-study.md",
+        "size": 694,
+        "sha256": "518ce9619498ae11d1b68ce863bf8ec1a4db22571630cedf12f352e6be5a3198"
+      },
+      {
+        "path": ".codex-runs/t05-style-study.progress.log",
+        "size": 9783,
+        "sha256": "7e26b7a8aa0c287c1f45df66d531470457950898118095f4a5ac69c5f767113a"
+      },
+      {
+        "path": ".codex-runs/t06-b-variants.events.jsonl",
+        "size": 258018,
+        "sha256": "f15c26e665d301fc3ceff2e51d3688d8c1e8e5741ff4783c94165dea904709c6"
+      },
+      {
+        "path": ".codex-runs/t06-b-variants.log",
+        "size": 379090,
+        "sha256": "cd2e922317516b1396b6f9a01779c6c09b1e83108a61c955112e6906e710cdec"
+      },
+      {
+        "path": ".codex-runs/t06-b-variants.md",
+        "size": 692,
+        "sha256": "feab2268fd48b6711482107ac219a9b85ae4d262404659af52f2164f740b2230"
+      },
+      {
+        "path": ".codex-runs/t06-b-variants.progress.log",
+        "size": 10539,
+        "sha256": "098a5548254fa9e0dd413bf389be5a2ff84664d1200272afa0a4622d08ec11b9"
+      },
+      {
+        "path": ".codex-runs/t07-wide-styles.events.jsonl",
+        "size": 302102,
+        "sha256": "274d648e40ecc1f351571f02af2513ce2b36e8975f4ac1457be97bff3c2e96cc"
+      },
+      {
+        "path": ".codex-runs/t07-wide-styles.log",
+        "size": 388293,
+        "sha256": "0106b05c4027794c381259ff6ce87e8d64912661e8ce7ba9c67598ae16d9ae6c"
+      },
+      {
+        "path": ".codex-runs/t07-wide-styles.md",
+        "size": 695,
+        "sha256": "025ee56904f04bb79d7aaa0e8fab9cfe787c58ff879a64a16542066581d8fe17"
+      },
+      {
+        "path": ".codex-runs/t07-wide-styles.progress.log",
+        "size": 11601,
+        "sha256": "e87654bb530ab264df5e7ee22d8be6235d5eef21b19d56f50e2a43380cdcc8f0"
+      },
+      {
+        "path": ".codex-runs/t08-real-styles.events.jsonl",
+        "size": 237876,
+        "sha256": "d87917c2cc0e5534d142097887dca05b3f5f7e64ae04712bb622d8c999468279"
+      },
+      {
+        "path": ".codex-runs/t08-real-styles.log",
+        "size": 452468,
+        "sha256": "b077f57733ff77f904dc0e101e619232074fbd19593edd572bee24ec9c96e51e"
+      },
+      {
+        "path": ".codex-runs/t08-real-styles.md",
+        "size": 872,
+        "sha256": "41ff94c0a95f1fe1a1dd7b5564318b07d344e803bb0c6ef58f70e19d94c6332c"
+      },
+      {
+        "path": ".codex-runs/t08-real-styles.progress.log",
+        "size": 13057,
+        "sha256": "20eb85e31330aa4c58b917da4a57fc75ee37e6084faf6f71b2d16c5a734187be"
+      },
+      {
+        "path": ".codex-runs/t09-gen-r1.events.jsonl",
+        "size": 225215,
+        "sha256": "61eb16ce50ac707b93ec45a9190094b042fdd246414c68f69cd88487c7b1d32b"
+      },
+      {
+        "path": ".codex-runs/t09-gen-r1.log",
+        "size": 372399,
+        "sha256": "7085d267821804b6ca4ab2c50db805997238dcec11a207e58a5fff231fa013c6"
+      },
+      {
+        "path": ".codex-runs/t09-gen-r1.progress.log",
+        "size": 4728,
+        "sha256": "e5ae8d143e95a0ea11a0d0d8742da1f145e0ab87d14a0bc37ab6f02546d3c3a6"
+      },
+      {
+        "path": ".codex-runs/t10-concept-frames.events.jsonl",
+        "size": 363161,
+        "sha256": "0f21fc3250f21b263d232e4f04fdc376a8a2c228a4c34969782311d5b1fe98ee"
+      },
+      {
+        "path": ".codex-runs/t10-concept-frames.log",
+        "size": 416707,
+        "sha256": "2dbea3eb8be7dce9326d2417ee3b22ccf8bc458a267fd7df7ef636891a48c3c6"
+      },
+      {
+        "path": ".codex-runs/t10-concept-frames.md",
+        "size": 855,
+        "sha256": "689753c553fec5ecfeffb72ec0ef9ff2cadcc045723577ff27e22a9175b33dae"
+      },
+      {
+        "path": ".codex-runs/t10-concept-frames.progress.log",
+        "size": 20856,
+        "sha256": "aca88a266671253937744e587b4027c78aaf716e0b3c3c5cc18e4d78eb8bbcfe"
+      },
+      {
+        "path": ".codex-runs/t11-v5-shell-k8.events.jsonl",
+        "size": 429054,
+        "sha256": "2aca549fa4d7cacda7527260e533ef5fb5c68aa35a07a911de9670b9a86b4f0a"
+      },
+      {
+        "path": ".codex-runs/t11-v5-shell-k8.log",
+        "size": 626928,
+        "sha256": "0c82d9eba92ba4cc8c2ecc0e7272e45cedfd4ace02bd38e1045ab10139353aea"
+      },
+      {
+        "path": ".codex-runs/t11-v5-shell-k8.md",
+        "size": 1275,
+        "sha256": "6aefe0784cb3033bfe7db70944eed8d59a07eeb381eeec9adfff3669009ecf5a"
+      },
+      {
+        "path": ".codex-runs/t11-v5-shell-k8.progress.log",
+        "size": 25398,
+        "sha256": "1ea355e6307e45e90bd510c7f41dd7383260ac6eee95340756e1fb311ebdd47b"
+      },
+      {
+        "path": ".codex-runs/t12-worlds-k1-k3.events.jsonl",
+        "size": 590011,
+        "sha256": "3039ccc35692a843efc5d7931a460f78e7197fc1d4701fdf8ae80053235ac839"
+      },
+      {
+        "path": ".codex-runs/t12-worlds-k1-k3.log",
+        "size": 827379,
+        "sha256": "fc6f2dbd70fceafa16f431b999dcb31b5a4efa59cfc2462137037d044d6ba93f"
+      },
+      {
+        "path": ".codex-runs/t12-worlds-k1-k3.md",
+        "size": 895,
+        "sha256": "9226408d40cfda14afcd92dff5a2a3e49fa1fb6a844bc6177168933b54fb529e"
+      },
+      {
+        "path": ".codex-runs/t12-worlds-k1-k3.progress.log",
+        "size": 34715,
+        "sha256": "609f0cbd0f6dc450fdc6035ae360549f46fd4e37dd2beee83939915ef58a0e2f"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration-r2.events.jsonl",
+        "unavailable": true
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration-r2.log",
+        "unavailable": true
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration-r2.progress.log",
+        "unavailable": true
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration.events.jsonl",
+        "size": 139243,
+        "sha256": "49b3779258468e324891b4f524675e9a2bc87233cee5a585a9dd10a903943c2e"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration.log",
+        "size": 166159,
+        "sha256": "f0eedcb468b24c6e316d328cfc312cc7394740f5adc592f748c02eee74ad1aab"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration.md",
+        "size": 518,
+        "sha256": "84dab2336b12862a563c01d8947f90ca2f535fb97a8dc3feedb82bbb5ef58ac4"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration.progress.log",
+        "size": 5475,
+        "sha256": "4d4ec07f741de9e6aac06c93901827355509a4f23911408b2d370715843b5d52"
+      },
+      {
+        "path": ".codex-runs/t13-worlds-k4-k6.events.jsonl",
+        "size": 273705,
+        "sha256": "e7e49c3edaf74c02e64d3d2604422d85dd180b8102803c336a6dd535e8355032"
+      },
+      {
+        "path": ".codex-runs/t13-worlds-k4-k6.log",
+        "size": 481605,
+        "sha256": "485c38311bb87a4f903c8d0e9a9b4351f60118572e32b97d3bffa044df32cd41"
+      },
+      {
+        "path": ".codex-runs/t13-worlds-k4-k6.progress.log",
+        "size": 9976,
+        "sha256": "1aeff29cd18bc22600d157a210cccec87bdc2ff2f38e60ad5b76290d9b940987"
+      },
+      {
+        "path": ".codex-runs/t14-k7-dc.events.jsonl",
+        "size": 437025,
+        "sha256": "b62dd666afa53d7add87696fc29a5f977e8a3aa007b91142ce553257f24376d1"
+      },
+      {
+        "path": ".codex-runs/t14-k7-dc.log",
+        "size": 728256,
+        "sha256": "8e1a61e396f2ed08c65ab155fdf40bfd386f762068cc8cc3b82ab0ab2e5c1050"
+      },
+      {
+        "path": ".codex-runs/t14-k7-dc.md",
+        "size": 919,
+        "sha256": "c1824d0cf573fca945402e9bfaccf885ef18e784862021f4d102625fd4349e10"
+      },
+      {
+        "path": ".codex-runs/t14-k7-dc.progress.log",
+        "size": 19411,
+        "sha256": "52d6c375c704244e5a5a0cf4850356c56f6e3a31158d8291f2f418ae854b6188"
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme-r2.progress.log",
+        "unavailable": true
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme.events.jsonl",
+        "size": 91783,
+        "sha256": "3f110e039268acdf56d68998e8d28e69b5001093e050c9dff5fa53d71d32a53a"
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme.log",
+        "size": 97909,
+        "sha256": "95abd920ab0ded9560a3bd0a3e154c0a6e8c412eb99679a2079debf4d397f12e"
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme.md",
+        "size": 559,
+        "sha256": "779d38512fe49c5b45416303fb4167bdf11b6e21e167d24ad6118214bac9abc2"
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme.progress.log",
+        "size": 3944,
+        "sha256": "e43ed1d8ac8bf6146044a0c12ee4d195e76b2e8e6eb657d44a13e7d8a9c57fe9"
+      },
+      {
+        "path": ".codex-runs/t15-dc-r2.events.jsonl",
+        "size": 236411,
+        "sha256": "00c6ca5466efdf28e08ffd3938cd8ed6a49344fb30a3617ec2d50b630afe8bf5"
+      },
+      {
+        "path": ".codex-runs/t15-dc-r2.log",
+        "size": 393790,
+        "sha256": "4996b7bc08af039f8cdd8450515cf1ede20c1206938de73b4d49bbc5f7e3e5f4"
+      },
+      {
+        "path": ".codex-runs/t15-dc-r2.md",
+        "size": 772,
+        "sha256": "99a455a175929b9c2f3df11a67ebf3860111f231eb88a748c3bb9037421023e4"
+      },
+      {
+        "path": ".codex-runs/t15-dc-r2.progress.log",
+        "size": 10754,
+        "sha256": "ec774847e75791706d2e93b5828c9d0190c5fe39eaa093c845b498409b3d46e7"
+      },
+      {
+        "path": ".codex-runs/t16-dc-r3.events.jsonl",
+        "size": 211070,
+        "sha256": "04de234f484866316c552bfeedfdc1e9c0fa8e01e40d46f227371f438610e3d5"
+      },
+      {
+        "path": ".codex-runs/t16-dc-r3.log",
+        "size": 1427789,
+        "sha256": "f6b50f8b498e9a1d44375d5353aa9349d89e2558ecbf65d737548493824e6c20"
+      },
+      {
+        "path": ".codex-runs/t16-dc-r3.md",
+        "size": 1214,
+        "sha256": "bb4bb85db32b991ec912cf12f095459a29c78be9e6c6f3199e8b9842f2c173cf"
+      },
+      {
+        "path": ".codex-runs/t16-dc-r3.progress.log",
+        "size": 10451,
+        "sha256": "9738956ee679193b890853cfce3aaf5e31a14efbecc1533c5590aa92ff34efa2"
+      },
+      {
+        "path": ".codex-runs/t17-v00-game-link.events.jsonl",
+        "size": 98640,
+        "sha256": "626195c4e23f4c37310db120fb5c15440ad2ab91589fa32459a8f4ed14a71c1e"
+      },
+      {
+        "path": ".codex-runs/t17-v00-game-link.log",
+        "size": 1168826,
+        "sha256": "c87987775a70ecc6c7d1cc383320da39b152f1567a39ee736ab1dc6902be9e9d"
+      },
+      {
+        "path": ".codex-runs/t17-v00-game-link.progress.log",
+        "size": 2470,
+        "sha256": "15304ccd3bd3fb9a0949cb74ee700c71f682f095989539602d34d326c901f89d"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft1.events.jsonl",
+        "size": 147458,
+        "sha256": "543fc415c5ab8e954c3dcbf7da61fa7371789bcbca5e5fcdcf1b40b4c804d86a"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft1.log",
+        "size": 211573,
+        "sha256": "b3c4c21b9b4f1058ce4addc21f6681583fbb7156b609b65ef5c134c7867094ac"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft1.md",
+        "size": 779,
+        "sha256": "01e1c873d132ef0a5868b40394c654bfc99378fa5dcea0f39ff534bda47c5ce0"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft1.progress.log",
+        "size": 6226,
+        "sha256": "d1631511e0838d807874a3b8801e6f8e477a0434527c4e54bd606ef06f8cc42d"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft10.events.jsonl",
+        "size": 293106,
+        "sha256": "0cde98268bc66e3e2279cef647e289e50fe778ca90694c6f2a595e7e8d71d93f"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft10.log",
+        "size": 373485,
+        "sha256": "9b2fcdbc11c3ad5b90b99b4f161628d107c1f0a62d7b5058435cb39231179758"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft10.md",
+        "size": 933,
+        "sha256": "d94a787bb57337c98924017fc57db0ed7cd0f77b411c6321747989984256ecbf"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft10.progress.log",
+        "size": 7437,
+        "sha256": "094a6149d32797d6ec00eae6cd1a3f1c9144b000d37ed240211b38ff09240920"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft2.events.jsonl",
+        "size": 209681,
+        "sha256": "cd3f477527145058e402e619f167739d8a797eb233c72f96835f6230767982be"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft2.log",
+        "size": 349730,
+        "sha256": "29fe77ac0835a0042cd156b708cf9e7322dd9d5af3a72c626e4285b8fbe347b8"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft2.md",
+        "size": 677,
+        "sha256": "946c6c9311250be5b83a0c4984f3c3225a90f01fc47a14fd52aa0f7f2bb6abbb"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft2.progress.log",
+        "size": 7655,
+        "sha256": "d2bac75bf70055f480e1437f79532954c5a2e75d039d944582a537c874557a01"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft3.events.jsonl",
+        "size": 140152,
+        "sha256": "2457c4d5c6d11ec9598ee55c1ecc0f97c8fe54fdd2c9f7ab0e5f15ed9e4c3f38"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft3.log",
+        "size": 213405,
+        "sha256": "8896a22cd82361f45e57a6fc2b0752b65b6acab0d36e81c59bc5e66a637c9bad"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft3.md",
+        "size": 541,
+        "sha256": "a5e962582928ed30d88d3d141c41c043fd95c1b9ce9277454c6291c52fcdaa31"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft3.progress.log",
+        "size": 5400,
+        "sha256": "f4aea097775b640146eb50c9f3ccdce40d926c7cf3ce51e338073147c0a02857"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft4.events.jsonl",
+        "size": 162416,
+        "sha256": "f3d000457896879aaca46939319c6cb8cd2af522715504317c530e5d0d9dabed"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft4.log",
+        "size": 244906,
+        "sha256": "c871600d385b7b286084b34b6fbef9d2b10940581fb2bf1e1a3506ba8f55cbb4"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft4.md",
+        "size": 737,
+        "sha256": "e3808cb2cf58d2f4bac922706e2f59f5c9d69e793ebd7185c42fdbb78a13db8c"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft4.progress.log",
+        "size": 5062,
+        "sha256": "667b44b9eda1daf9469221a3a6ef535c5815dcfa7a6bed3d37e608e61d881c88"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft5.events.jsonl",
+        "size": 149240,
+        "sha256": "607b87d6ef6c4dc25ae4545c3f09f7047bf6d82c9328d53f3bdab7bcf6ab4bd0"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft5.log",
+        "size": 259552,
+        "sha256": "84a82a5f6b4757bab775ad114d3f4def7bfd005dde30581bce564567252bf7b9"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft5.md",
+        "size": 765,
+        "sha256": "d1590a3fcc419f2edc950792bc7b75e0aee2a75f5528f2565b94fa5765edf2e2"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft5.progress.log",
+        "size": 6284,
+        "sha256": "2338a740f4ccb3cf13005a03ce4d42aeef5db66211379938fe8027b1e9ab8f04"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft6.events.jsonl",
+        "size": 174596,
+        "sha256": "f12660c23aeff5134bf7ff4f5779598d43d85a9c59d6040fc30a0dc4da9c6a42"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft6.log",
+        "size": 293533,
+        "sha256": "176c276126c9d6c3d3fb86db3f3d197bf83d852c5f959fd16768c3190766d99d"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft6.md",
+        "size": 570,
+        "sha256": "2fd973625d3462d35a1f6a99f9e6c493f5b64ed01d94ef29b5378b09e27e677e"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft6.progress.log",
+        "size": 7544,
+        "sha256": "cf1e3499df9759509fc2aa0d7a41fa12a1d6b9b446ff7884298d0809fa3e03b0"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft7.events.jsonl",
+        "size": 122366,
+        "sha256": "33be54b9227f0c6ce9c548c03ed212033177b1dab4f42f4d5c14fc8cbcbe90c6"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft7.log",
+        "size": 350385,
+        "sha256": "8ed59684dd028f96cc9f9e710d80cddb6cb6f6404ac6f8e5bb529a0d6c35202c"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft7.md",
+        "size": 355,
+        "sha256": "6068dec947743b9452909baf66591af5001d840000f6a1cc71e34391235d2e11"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft7.progress.log",
+        "size": 6595,
+        "sha256": "852a410894fc8a4d859fe5dab508d39b885ab7dc5c0023df8f3e387f1057607a"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft8.events.jsonl",
+        "size": 167833,
+        "sha256": "f0eecaa1a2c487e246c4beccab407f518ad16a51cc107f3c15cf2c5a56e76091"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft8.log",
+        "size": 315110,
+        "sha256": "ca3d4dc06b300301b98a63554ae467ebc5595899c80f7bbf9fcdc13ca5fc1728"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft8.md",
+        "size": 1148,
+        "sha256": "249785a292f39f04c2ff0905c48103a8ad0ee65fbcc569d534c25ff9fd08641d"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft8.progress.log",
+        "size": 9304,
+        "sha256": "a5898579e4f66dd269e0ae8c4383e6122a54486c548ae3a4b3b8b0763fa0cb38"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft9.events.jsonl",
+        "size": 216427,
+        "sha256": "9ec4cb1ee75822da5737cc6d38f216c102218b425156b8c5295c8968c328ce57"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft9.log",
+        "size": 376973,
+        "sha256": "58ef4ef6ac291e6024dd750d895e4c368b5c9bb8a5bbc0f5975f5e8578a19f42"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft9.md",
+        "size": 759,
+        "sha256": "1451ca0d6566cc972106d9e2ed8dfb68c3a1f213fd99f034ef1d7bdad2b348c2"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft9.progress.log",
+        "size": 8441,
+        "sha256": "124c8a1479a7cb96ac0a83d76928fa762804df38c1de38632cc34ba5e91e0b06"
+      },
+      {
+        "path": ".git/index",
+        "size": 185737,
+        "sha256": "3f27cce72f32edc9d6646f9a7a64f242491f097fa4a56a5d689d9c2840db4a43"
+      },
+      {
+        "path": "AGENTS.md",
+        "size": 10399,
+        "sha256": "b05429bd6db7f3187785144df479c5e986602d186c91a62b6284170a686ae6ff"
+      },
+      {
+        "path": "docs/control/LESSONS.md",
+        "size": 6913,
+        "sha256": "33e58ee67cf1e24aa4f98e8a7d8c6009ec312baecbdae4a5142cfe81114214cb"
+      },
+      {
+        "path": "docs/control/MIGRATION_PROMPTS.md",
+        "size": 4247,
+        "sha256": "52865aacd53c411116f3d47720836a70dd6c5b10a9aa648be613f697776bdcb6"
+      },
+      {
+        "path": "docs/control/README.md",
+        "size": 18102,
+        "sha256": "873743d77ffe0a0fe314425491bf7141338bf7a8568a25e0ca149b2ef098c9a6"
+      },
+      {
+        "path": "docs/control/config.json",
+        "size": 1396,
+        "sha256": "a926d986962e6a35ea4ff020478c43314e1009861a0d87511bdf81ccbd8e32a8"
+      },
+      {
+        "path": "docs/control/run-resolutions.json",
+        "size": 2862,
+        "sha256": "91458109132e679bfb7a6c47c7da792ccaa42def0aff6f2e711cd0166d5148f0"
+      },
+      {
+        "path": "docs/control/tasks/A-11.json",
+        "size": 3073,
+        "sha256": "09f275eb9b25d07dab3884b026dd35d30f355098385f8097ed283ce2a7bd361a"
+      },
+      {
+        "path": "docs/control/tasks/D-01.json",
+        "size": 1236,
+        "sha256": "c4ccc2be58ea6c15f72e23c14e957719363b2dd95c937e18203e0165f81f304b"
+      },
+      {
+        "path": "docs/control/tasks/D-02.json",
+        "size": 1286,
+        "sha256": "d14e923b46df94961ac439aae9802260a8f2cffb4f0ba537910705047ee63667"
+      },
+      {
+        "path": "docs/control/tasks/D-03.json",
+        "size": 1673,
+        "sha256": "84375589c63b414b87774d2f28ce75b0265fda9f042130eed3bcd516ca2b5044"
+      },
+      {
+        "path": "docs/control/tasks/D-04.json",
+        "size": 1338,
+        "sha256": "9441682d1e835bd6296b56726de393cf476514fc0b4f351451091cff5c6fc7e6"
+      },
+      {
+        "path": "docs/control/tasks/E-00.json",
+        "size": 2457,
+        "sha256": "9d83c4f3bfd3eeca1162783b71a074e34f6c47a679e730453a3c36675deb59e5"
+      },
+      {
+        "path": "docs/control/tasks/E-01.json",
+        "size": 21357,
+        "sha256": "c665d6bbb3ce6f7a1442e4871610341116d675dca93265579adcf30e5590e6d8"
+      },
+      {
+        "path": "docs/control/tasks/E-02.json",
+        "size": 2237,
+        "sha256": "4606cbd8234e0c2c45239eed6502a25c8511f52b1054c4515eab9e37a26f584a"
+      },
+      {
+        "path": "docs/control/tasks/E-03.json",
+        "size": 10289,
+        "sha256": "8a052ddd4a6b77368c65854e8d3580db9fea838f2e991042d4f54d2baed6976b"
+      },
+      {
+        "path": "docs/control/tasks/E-04.json",
+        "size": 3004,
+        "sha256": "4c71d0f950cd4ff012546599a0353f002f3b74cc6c1d5003fc18fff7bcd49a72"
+      },
+      {
+        "path": "docs/control/tasks/E-05.json",
+        "size": 1981,
+        "sha256": "f4844dd07788ceef78697f38344089cd13a9daff692ada7abe8f9953e663170e"
+      },
+      {
+        "path": "docs/control/tasks/E-06.json",
+        "size": 1815,
+        "sha256": "0d32a1efb13f1d68fdece2ea977b45018d46e26a24d2ad404d4e09541472817b"
+      },
+      {
+        "path": "docs/control/tasks/E-07.json",
+        "size": 1436,
+        "sha256": "59ed57770e7a0682170badafab426fcf21b87255faa75f18c7320c391e4f8cf2"
+      },
+      {
+        "path": "docs/control/tasks/E-07a.json",
+        "size": 4075,
+        "sha256": "a7c40511b7aa0a2733534bb3c9c22f62d880f0e66dc2788c3491bccd38357092"
+      },
+      {
+        "path": "docs/control/tasks/E-07b.json",
+        "size": 4218,
+        "sha256": "5e759e947317ec65b90ca107b4283aff559929bf49f263acfc60b4566ee3f2dc"
+      },
+      {
+        "path": "docs/control/tasks/G-02.json",
+        "size": 3101,
+        "sha256": "8e48abbed3937e658a8b7899729673fbadfa76df88e37dc4a6c20c4f126ceaa4"
+      },
+      {
+        "path": "docs/control/tasks/G-03.json",
+        "size": 4207,
+        "sha256": "5435e8091be4aa73f8380362538f1c87636158caf3fb97bb5c3ae7dceac59426"
+      },
+      {
+        "path": "docs/control/tasks/I-01.json",
+        "size": 4211,
+        "sha256": "717bf57c91cd6f4b6558720b9ba02365e65b1a3cbb68fbdc353a2be60c1b6e67"
+      },
+      {
+        "path": "docs/design/PREFERENCES.md",
+        "size": 7567,
+        "sha256": "88c9cd2546bd5addc4b150e8e3d1a159903585a9c5afe9cddb93a9cfb9495390"
+      },
+      {
+        "path": "docs/roles/engineering.md",
+        "size": 1684,
+        "sha256": "8e47984d4eef4b70f907624f2ea069ec3ee2059f4eee3e1d3a5b75a755686492"
+      },
+      {
+        "path": "docs/specs/E-03_CONTROL_PLANE_PHASE1.md",
+        "size": 20387,
+        "sha256": "e1faf58b0664184b95c3488e7cad69aed6b8fcce2dad6820da9567f6db289ac5"
+      }
+    ],
+    "errors": [
+      ".codex-runs/t13-guide-integration-r2.events.jsonl",
+      ".codex-runs/t13-guide-integration-r2.log",
+      ".codex-runs/t13-guide-integration-r2.progress.log",
+      ".codex-runs/t14-quiz-map-theme-r2.progress.log"
+    ]
+  },
+  "after": {
+    "at": "2026-11-20T01:22:58.616Z",
+    "entries": [
+      {
+        "path": "../../../../AppData/Roaming/codex-dispatch/runs.jsonl",
+        "size": 220847,
+        "sha256": "94ccc7e06bb399b5f927daaf8ebcfdf7715d220427d50bbcae41443d660a9350"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g01-sudoku-click-intro.events.jsonl",
+        "size": 419981,
+        "sha256": "5eb55e63a63ef5b084ef36878794ff23c77415b90f9bd0ca2b05c29a4cc22722"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g01-sudoku-click-intro.log",
+        "size": 607911,
+        "sha256": "3c58ac30f41ba015fd9c864c6707efcdb6f79a8b90933aceccac301ef8919883"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g01-sudoku-click-intro.md",
+        "size": 652,
+        "sha256": "6fe3a850eab9ef813256047156436f2a4254c76af060aa57665e632f5e5caad5"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g01-sudoku-click-intro.progress.log",
+        "size": 18319,
+        "sha256": "216fa90a5cc89c9cc19f69285cc9f4a5ecb1eb98031a39015d15aae3e0bddbb2"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03-sudoku-think-first.events.jsonl",
+        "size": 576991,
+        "sha256": "31f2e8cf8360793e63c11035e07929e5700861a77d837fc91b618ba0fedb7990"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03-sudoku-think-first.log",
+        "size": 928584,
+        "sha256": "a3887bdcbe5fc0cd561717ce5bc4e963e835ef6739814e22eab4638907c3b7cc"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03-sudoku-think-first.md",
+        "size": 849,
+        "sha256": "7611a3abd9f64a5f0c067d91dddf771987a7232a8eae9f860105bfd5878d2e3a"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03-sudoku-think-first.progress.log",
+        "size": 20415,
+        "sha256": "c32dda4b5fdb819ea1ec9fedd9ae7939cf98adedc6be793f05f54d6ead010a62"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03b-sudoku-composition.events.jsonl",
+        "size": 358820,
+        "sha256": "eaf9d792212598f6f780b530cae188d546a6e1c5cad30c44186c6e227fa828bf"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03b-sudoku-composition.log",
+        "size": 594818,
+        "sha256": "f0c1103ddd60747c08c1413f2ef198ffc40a10b46de1109fe3d866f6d78c00e3"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03b-sudoku-composition.md",
+        "size": 670,
+        "sha256": "a5348ef1e019cee84397d8ea608b7b9d84ca34f011090443fd569129da232073"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03b-sudoku-composition.progress.log",
+        "size": 17726,
+        "sha256": "d2f74ba1ec4fc14a3f8455c25d991c50ed48a2534178a6a39bf01789161042ec"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03c-sudoku-show-then-solo.events.jsonl",
+        "size": 384012,
+        "sha256": "d9755f7814c35587f9ed25cbc19db4ea6fcab312a316f3147f48f4c944eb3c82"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03c-sudoku-show-then-solo.log",
+        "size": 617864,
+        "sha256": "e098807023187bdcdd07d2c84c42962fdbeb24e6a766d69745bb23f6acf37a07"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03c-sudoku-show-then-solo.md",
+        "size": 623,
+        "sha256": "21e45d0773bb30b26a96b4a93845bcd46293ebee9a552b1b75f6ac514630a01c"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03c-sudoku-show-then-solo.progress.log",
+        "size": 20367,
+        "sha256": "ee20f59da6972c18dab816721acb744cd0c14304fdc4de857e6f8a68cde322a9"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03d-sudoku-wonder-first.events.jsonl",
+        "size": 398179,
+        "sha256": "571533aeefa666870a81c7e0cf3d79e9927e7acd327d7c052e9acea3440da8b3"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03d-sudoku-wonder-first.log",
+        "size": 543011,
+        "sha256": "33d9983dea176c7cd2a8f663103014318aed1dd27c0363d6e1f33441f52e753b"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03d-sudoku-wonder-first.md",
+        "size": 764,
+        "sha256": "85464a25f633d3aa4874ede6b43ea3e3b95ca6547fc4a890a0f40b28474dcc6e"
+      },
+      {
+        "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03d-sudoku-wonder-first.progress.log",
+        "size": 15452,
+        "sha256": "79668d9655f5c2773e1855a1a32caffd3a1e6f2a292ceeea2444bcef63d174e4"
+      },
+      {
+        "path": ".codex-runs/E-03-r1.events.jsonl",
+        "size": 207814,
+        "sha256": "97df1b758f890e5108c2786a6c218e61f1d797e659daa15439fdf7909631dab0"
+      },
+      {
+        "path": ".codex-runs/E-03-r1.log",
+        "size": 352074,
+        "sha256": "fc78b2d34f8a03a52042837fe15db78bcf8a8093e1c36a2de7e95bf84b8303bc"
+      },
+      {
+        "path": ".codex-runs/E-03-r1.md",
+        "size": 793,
+        "sha256": "a819f266538601f7f6344fa2340465a7f7ece52dea918ed1a101901bdaa32b14"
+      },
+      {
+        "path": ".codex-runs/E-03-r1.progress.log",
+        "size": 9461,
+        "sha256": "2e7631859c85cc691d9dd643b0a4539abdd51eec475c161355d380428f9627c4"
+      },
+      {
+        "path": ".codex-runs/E-03-r2.events.jsonl",
+        "size": 139481,
+        "sha256": "720a32ad6f00e38f8425f83384ebd24ea46e69a6a1f92b594eab1f5fd3498f71"
+      },
+      {
+        "path": ".codex-runs/E-03-r2.log",
+        "size": 363828,
+        "sha256": "728cf3c4186539ccf0ff354a2f6738d5f18b5e5412362fd87418a14a14071838"
+      },
+      {
+        "path": ".codex-runs/E-03-r2.progress.log",
+        "size": 3961,
+        "sha256": "8a85b9d41d1d0d3f9612cee09d7925b101073d65013662b9dcb75aa1f6707cbe"
+      },
+      {
+        "path": ".codex-runs/a10-audio-processed.events.jsonl",
+        "size": 193153,
+        "sha256": "bdf7829ff9b1ec3f3abf06873b2c310510e0c0c4e69d4ba3e0a3a4eafa6aab09"
+      },
+      {
+        "path": ".codex-runs/a10-audio-processed.log",
+        "size": 304472,
+        "sha256": "be1c247ecec6b8f2646da243bcd214a0c13ddc4f91614830245255bf58f7f368"
+      },
+      {
+        "path": ".codex-runs/a10-audio-processed.md",
+        "size": 2644,
+        "sha256": "e37f194c7833b127f93fc7feff614652aa1300f93bef359a4be5770fc6e5420a"
+      },
+      {
+        "path": ".codex-runs/a10-audio-processed.progress.log",
+        "size": 8357,
+        "sha256": "8606907dd8ac10d974f52cdb8bbd6fd448835106344a3949c0f2029bf3dd4e2f"
+      },
+      {
+        "path": ".codex-runs/a11-game-audio-staging.events.jsonl",
+        "size": 255179,
+        "sha256": "b94b45651e29afd8e789fadd548d356fd3871ed14f73e70082ddcf857f98bb51"
+      },
+      {
+        "path": ".codex-runs/a11-game-audio-staging.log",
+        "size": 540671,
+        "sha256": "d31ec709826e108180cc6871f2a75ebc5324ead6fc34457238141b6c5fda7cc9"
+      },
+      {
+        "path": ".codex-runs/a11-game-audio-staging.md",
+        "size": 1619,
+        "sha256": "cc9da938ee50308531b87f2ee068459138923f7fa265761f29a1fccdec67d81c"
+      },
+      {
+        "path": ".codex-runs/a11-game-audio-staging.progress.log",
+        "size": 10934,
+        "sha256": "cad8b3a955042d84d1c67661d7aa3136aabff97bff5a5002349358980bb432a4"
+      },
+      {
+        "path": ".codex-runs/animatic-v4.events.jsonl",
+        "size": 157319,
+        "sha256": "7b4dbdbcde2ebd003eaff0627d5468052af4208f24522e03403182c9dd48d974"
+      },
+      {
+        "path": ".codex-runs/animatic-v4.log",
+        "size": 243045,
+        "sha256": "cd1209192f6ba23757e040bda76a730571db99ee76d16552b1cadae124fe3241"
+      },
+      {
+        "path": ".codex-runs/animatic-v4.md",
+        "size": 663,
+        "sha256": "3d67bd4f8d0f4a2614665c6b5b414d6a3ca56277ed9f1ec363d3630805ef46ae"
+      },
+      {
+        "path": ".codex-runs/animatic-v4.progress.log",
+        "size": 7469,
+        "sha256": "25ce935772d1f5b667c0e90461204e7b9ce38bb5f0ffd2da8a5e5574f38f762a"
+      },
+      {
+        "path": ".codex-runs/g02a-feedback-survey.events.jsonl",
+        "size": 235472,
+        "sha256": "e04392521ff28441a77e2d2688e3bc15b1d7c3803d23149dc2144e64393ba027"
+      },
+      {
+        "path": ".codex-runs/g02a-feedback-survey.log",
+        "size": 322384,
+        "sha256": "691ed3095f4c8cd27fe72fb3b0362f718fc7e92a748c093d3d5706f24e9b56db"
+      },
+      {
+        "path": ".codex-runs/g02a-feedback-survey.md",
+        "size": 14327,
+        "sha256": "9e3dae23f93d1ac0cc0a92771f18fb3c5ced2ec35db5a121b891986b91ee5223"
+      },
+      {
+        "path": ".codex-runs/g02a-feedback-survey.progress.log",
+        "size": 5396,
+        "sha256": "3657392e3c84d80440629d389be169f9bc494273f0ef026dc2ba51b38aab9d37"
+      },
+      {
+        "path": ".codex-runs/phase2-readonly.events.jsonl",
+        "size": 51050,
+        "sha256": "879d0c40a5013406b0de9ffdd4b4ea2314d7230982999a95a6c9e55c0dec2cfe"
+      },
+      {
+        "path": ".codex-runs/phase2-readonly.log",
+        "size": 54707,
+        "sha256": "cab2a02edde337a4aeaba79c9cb92714944cefb7990608edb964c1e845088f34"
+      },
+      {
+        "path": ".codex-runs/phase2-readonly.md",
+        "size": 2596,
+        "sha256": "e37a68dd0bd3e8f9dc4b553a7b255772d448e385895f972aa56faa5ddade95cf"
+      },
+      {
+        "path": ".codex-runs/phase2-readonly.progress.log",
+        "size": 2304,
+        "sha256": "99fd2be685c65051fcc0ae6b5fee018c620cce064cb1768836bfe60ff542a091"
+      },
+      {
+        "path": ".codex-runs/pre-T02-protected.sha",
+        "size": 318325,
+        "sha256": "d96a1beec72fba040f6e6684f7e7c28ad9d589b45a3355f7db05ef2aed69ccb1"
+      },
+      {
+        "path": ".codex-runs/pre-T03-protected.sha",
+        "size": 340558,
+        "sha256": "27ca152a56d9101214eaf60eb7c49cc588e3e65458aa59741e722db7a3b8e3dc"
+      },
+      {
+        "path": ".codex-runs/pre-T05-protected.sha",
+        "size": 387900,
+        "sha256": "8f95eb79a08c02c8cf7be8726b48280d2f7bc7f358fd4e6da61125f0cf88ed2a"
+      },
+      {
+        "path": ".codex-runs/pre-T06-protected.sha",
+        "size": 472215,
+        "sha256": "92108358530e534617331e2fcc4c6fdfc29e4cc98b9f6e84128e9ed9bd20844a"
+      },
+      {
+        "path": ".codex-runs/pre-T07-protected.sha",
+        "size": 561574,
+        "sha256": "8556cfe87adc1d7ec85fbd27f602b3241802892c0ccc11bbe51b4698274f4ec9"
+      },
+      {
+        "path": ".codex-runs/pre-T08-protected.sha",
+        "size": 2511109,
+        "sha256": "0223521d69e4f78637661345f5bfa0234b4195cc77709ead8c97f792c17309a5"
+      },
+      {
+        "path": ".codex-runs/pre-T09-protected.sha",
+        "size": 2778766,
+        "sha256": "38e9fcb12aa7effa9bfd7b709c38c2ac1adc8b69d586c31c3978f83a677f6c06"
+      },
+      {
+        "path": ".codex-runs/pre-T10-protected.sha",
+        "size": 2780267,
+        "sha256": "789a9f689533281cca76dddb32e1773e4c033d90586d3bd855950ccea65a14a9"
+      },
+      {
+        "path": ".codex-runs/pre-T11-protected.sha",
+        "size": 2798723,
+        "sha256": "0ab8f3c27bc621f1c6abe2020905ac7ab854fc52af074c44d0558125201bedca"
+      },
+      {
+        "path": ".codex-runs/pre-T12-protected.sha",
+        "size": 3254323,
+        "sha256": "989cce8075e6fe7ba2979227a7d6f1c2c934bcdd13aa0ef5f3ceb350fc3bdbf5"
+      },
+      {
+        "path": ".codex-runs/pre-T13-protected.sha",
+        "size": 4217655,
+        "sha256": "41a20f9bde357c02acb276be573b4d10cbfbf7b57837cf6af63af7b135105f3b"
+      },
+      {
+        "path": ".codex-runs/pre-T14-protected.sha",
+        "size": 4274385,
+        "sha256": "6105cbca2906a26f576d6f0b66efcf81ffcbfe4a6e1493b2f806c15c72295e6b"
+      },
+      {
+        "path": ".codex-runs/pre-T15-protected.sha",
+        "size": 4538670,
+        "sha256": "bbb4d2c7ea32c7271159b4c97d367a7ecfac689a76282d04065fa545bc9e1615"
+      },
+      {
+        "path": ".codex-runs/pre-T16-protected.sha",
+        "size": 4756471,
+        "sha256": "babb78472b01bc4f58d2755eba5625a42be547b13ca79e79bec7e95c5ff45733"
+      },
+      {
+        "path": ".codex-runs/pre-T17-protected.sha",
+        "size": 5150617,
+        "sha256": "ff0aa84a2768cb111849f35a71681a0d41b29f539a5107f044d130b325bd01ee"
+      },
+      {
+        "path": ".codex-runs/t01-scene-kit.events.jsonl",
+        "size": 346265,
+        "sha256": "6a4ef193396cd81a71c03859a0d3f8249fe4235a1bdc7981e086d093aa9df1a4"
+      },
+      {
+        "path": ".codex-runs/t01-scene-kit.log",
+        "size": 491295,
+        "sha256": "733f64a5757131e07c544291aa16d32ffc413660387a493387a0a346fdbbc47b"
+      },
+      {
+        "path": ".codex-runs/t01-scene-kit.md",
+        "size": 833,
+        "sha256": "8bc51539a179c4da4163d40170beb4123023e7ff37ca28ec5a945546efc6ac54"
+      },
+      {
+        "path": ".codex-runs/t01-scene-kit.progress.log",
+        "size": 18075,
+        "sha256": "70824b4527e46882f713183486adb77eef67c7b1165f4602700e937d550b0c06"
+      },
+      {
+        "path": ".codex-runs/t02-map-stages.events.jsonl",
+        "size": 331294,
+        "sha256": "e8de8b1329514accefddfea50871ca83ee61ad4c2bb0c7b3df8c75bbe0e89311"
+      },
+      {
+        "path": ".codex-runs/t02-map-stages.log",
+        "size": 440656,
+        "sha256": "e07c9c8b157e382fce615d91717680a8459a9399e903e2b95353cd032c3982fb"
+      },
+      {
+        "path": ".codex-runs/t02-map-stages.md",
+        "size": 593,
+        "sha256": "0339178ae553609c24084d734e2e8dbfe0142953e7b0e247eaa461f737cee4d1"
+      },
+      {
+        "path": ".codex-runs/t02-map-stages.progress.log",
+        "size": 11915,
+        "sha256": "4411f0fbb0bca11fc8c8f9ec512bc6e111697300882cc94d608cf0b5c9045803"
+      },
+      {
+        "path": ".codex-runs/t03-v00-art.events.jsonl",
+        "size": 228764,
+        "sha256": "7f799fcc1208c3ebb04b5cb4b31619480a481ba6f7b079a7396e896d0982e718"
+      },
+      {
+        "path": ".codex-runs/t03-v00-art.log",
+        "size": 416675,
+        "sha256": "755885de86ac57b51cb56ece2595e6923acc310b31be0900d4b15a83279ef370"
+      },
+      {
+        "path": ".codex-runs/t03-v00-art.md",
+        "size": 609,
+        "sha256": "fe513156440bccec4bd7ca97125c4b5be780a78bd0689f3c889e01d0a636ff4d"
+      },
+      {
+        "path": ".codex-runs/t03-v00-art.progress.log",
+        "size": 10425,
+        "sha256": "6069a6c1943c330a7cad547fa6fcd5f19229a13c81dbaf8151a4ead2767fa6ee"
+      },
+      {
+        "path": ".codex-runs/t05-style-study.events.jsonl",
+        "size": 241629,
+        "sha256": "1b263b8c000c51f1f80fe6d396a20646d962290b2bf08fa7d0b457133ce01b66"
+      },
+      {
+        "path": ".codex-runs/t05-style-study.log",
+        "size": 421909,
+        "sha256": "bc40eed19e4f4236bb8267e2164153a280f3deefa95ec06092841062fada9f1c"
+      },
+      {
+        "path": ".codex-runs/t05-style-study.md",
+        "size": 694,
+        "sha256": "518ce9619498ae11d1b68ce863bf8ec1a4db22571630cedf12f352e6be5a3198"
+      },
+      {
+        "path": ".codex-runs/t05-style-study.progress.log",
+        "size": 9783,
+        "sha256": "7e26b7a8aa0c287c1f45df66d531470457950898118095f4a5ac69c5f767113a"
+      },
+      {
+        "path": ".codex-runs/t06-b-variants.events.jsonl",
+        "size": 258018,
+        "sha256": "f15c26e665d301fc3ceff2e51d3688d8c1e8e5741ff4783c94165dea904709c6"
+      },
+      {
+        "path": ".codex-runs/t06-b-variants.log",
+        "size": 379090,
+        "sha256": "cd2e922317516b1396b6f9a01779c6c09b1e83108a61c955112e6906e710cdec"
+      },
+      {
+        "path": ".codex-runs/t06-b-variants.md",
+        "size": 692,
+        "sha256": "feab2268fd48b6711482107ac219a9b85ae4d262404659af52f2164f740b2230"
+      },
+      {
+        "path": ".codex-runs/t06-b-variants.progress.log",
+        "size": 10539,
+        "sha256": "098a5548254fa9e0dd413bf389be5a2ff84664d1200272afa0a4622d08ec11b9"
+      },
+      {
+        "path": ".codex-runs/t07-wide-styles.events.jsonl",
+        "size": 302102,
+        "sha256": "274d648e40ecc1f351571f02af2513ce2b36e8975f4ac1457be97bff3c2e96cc"
+      },
+      {
+        "path": ".codex-runs/t07-wide-styles.log",
+        "size": 388293,
+        "sha256": "0106b05c4027794c381259ff6ce87e8d64912661e8ce7ba9c67598ae16d9ae6c"
+      },
+      {
+        "path": ".codex-runs/t07-wide-styles.md",
+        "size": 695,
+        "sha256": "025ee56904f04bb79d7aaa0e8fab9cfe787c58ff879a64a16542066581d8fe17"
+      },
+      {
+        "path": ".codex-runs/t07-wide-styles.progress.log",
+        "size": 11601,
+        "sha256": "e87654bb530ab264df5e7ee22d8be6235d5eef21b19d56f50e2a43380cdcc8f0"
+      },
+      {
+        "path": ".codex-runs/t08-real-styles.events.jsonl",
+        "size": 237876,
+        "sha256": "d87917c2cc0e5534d142097887dca05b3f5f7e64ae04712bb622d8c999468279"
+      },
+      {
+        "path": ".codex-runs/t08-real-styles.log",
+        "size": 452468,
+        "sha256": "b077f57733ff77f904dc0e101e619232074fbd19593edd572bee24ec9c96e51e"
+      },
+      {
+        "path": ".codex-runs/t08-real-styles.md",
+        "size": 872,
+        "sha256": "41ff94c0a95f1fe1a1dd7b5564318b07d344e803bb0c6ef58f70e19d94c6332c"
+      },
+      {
+        "path": ".codex-runs/t08-real-styles.progress.log",
+        "size": 13057,
+        "sha256": "20eb85e31330aa4c58b917da4a57fc75ee37e6084faf6f71b2d16c5a734187be"
+      },
+      {
+        "path": ".codex-runs/t09-gen-r1.events.jsonl",
+        "size": 225215,
+        "sha256": "61eb16ce50ac707b93ec45a9190094b042fdd246414c68f69cd88487c7b1d32b"
+      },
+      {
+        "path": ".codex-runs/t09-gen-r1.log",
+        "size": 372399,
+        "sha256": "7085d267821804b6ca4ab2c50db805997238dcec11a207e58a5fff231fa013c6"
+      },
+      {
+        "path": ".codex-runs/t09-gen-r1.progress.log",
+        "size": 4728,
+        "sha256": "e5ae8d143e95a0ea11a0d0d8742da1f145e0ab87d14a0bc37ab6f02546d3c3a6"
+      },
+      {
+        "path": ".codex-runs/t10-concept-frames.events.jsonl",
+        "size": 363161,
+        "sha256": "0f21fc3250f21b263d232e4f04fdc376a8a2c228a4c34969782311d5b1fe98ee"
+      },
+      {
+        "path": ".codex-runs/t10-concept-frames.log",
+        "size": 416707,
+        "sha256": "2dbea3eb8be7dce9326d2417ee3b22ccf8bc458a267fd7df7ef636891a48c3c6"
+      },
+      {
+        "path": ".codex-runs/t10-concept-frames.md",
+        "size": 855,
+        "sha256": "689753c553fec5ecfeffb72ec0ef9ff2cadcc045723577ff27e22a9175b33dae"
+      },
+      {
+        "path": ".codex-runs/t10-concept-frames.progress.log",
+        "size": 20856,
+        "sha256": "aca88a266671253937744e587b4027c78aaf716e0b3c3c5cc18e4d78eb8bbcfe"
+      },
+      {
+        "path": ".codex-runs/t11-v5-shell-k8.events.jsonl",
+        "size": 429054,
+        "sha256": "2aca549fa4d7cacda7527260e533ef5fb5c68aa35a07a911de9670b9a86b4f0a"
+      },
+      {
+        "path": ".codex-runs/t11-v5-shell-k8.log",
+        "size": 626928,
+        "sha256": "0c82d9eba92ba4cc8c2ecc0e7272e45cedfd4ace02bd38e1045ab10139353aea"
+      },
+      {
+        "path": ".codex-runs/t11-v5-shell-k8.md",
+        "size": 1275,
+        "sha256": "6aefe0784cb3033bfe7db70944eed8d59a07eeb381eeec9adfff3669009ecf5a"
+      },
+      {
+        "path": ".codex-runs/t11-v5-shell-k8.progress.log",
+        "size": 25398,
+        "sha256": "1ea355e6307e45e90bd510c7f41dd7383260ac6eee95340756e1fb311ebdd47b"
+      },
+      {
+        "path": ".codex-runs/t12-worlds-k1-k3.events.jsonl",
+        "size": 590011,
+        "sha256": "3039ccc35692a843efc5d7931a460f78e7197fc1d4701fdf8ae80053235ac839"
+      },
+      {
+        "path": ".codex-runs/t12-worlds-k1-k3.log",
+        "size": 827379,
+        "sha256": "fc6f2dbd70fceafa16f431b999dcb31b5a4efa59cfc2462137037d044d6ba93f"
+      },
+      {
+        "path": ".codex-runs/t12-worlds-k1-k3.md",
+        "size": 895,
+        "sha256": "9226408d40cfda14afcd92dff5a2a3e49fa1fb6a844bc6177168933b54fb529e"
+      },
+      {
+        "path": ".codex-runs/t12-worlds-k1-k3.progress.log",
+        "size": 34715,
+        "sha256": "609f0cbd0f6dc450fdc6035ae360549f46fd4e37dd2beee83939915ef58a0e2f"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration-r2.events.jsonl",
+        "unavailable": true
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration-r2.log",
+        "unavailable": true
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration-r2.progress.log",
+        "unavailable": true
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration.events.jsonl",
+        "size": 139243,
+        "sha256": "49b3779258468e324891b4f524675e9a2bc87233cee5a585a9dd10a903943c2e"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration.log",
+        "size": 166159,
+        "sha256": "f0eedcb468b24c6e316d328cfc312cc7394740f5adc592f748c02eee74ad1aab"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration.md",
+        "size": 518,
+        "sha256": "84dab2336b12862a563c01d8947f90ca2f535fb97a8dc3feedb82bbb5ef58ac4"
+      },
+      {
+        "path": ".codex-runs/t13-guide-integration.progress.log",
+        "size": 5475,
+        "sha256": "4d4ec07f741de9e6aac06c93901827355509a4f23911408b2d370715843b5d52"
+      },
+      {
+        "path": ".codex-runs/t13-worlds-k4-k6.events.jsonl",
+        "size": 273705,
+        "sha256": "e7e49c3edaf74c02e64d3d2604422d85dd180b8102803c336a6dd535e8355032"
+      },
+      {
+        "path": ".codex-runs/t13-worlds-k4-k6.log",
+        "size": 481605,
+        "sha256": "485c38311bb87a4f903c8d0e9a9b4351f60118572e32b97d3bffa044df32cd41"
+      },
+      {
+        "path": ".codex-runs/t13-worlds-k4-k6.progress.log",
+        "size": 9976,
+        "sha256": "1aeff29cd18bc22600d157a210cccec87bdc2ff2f38e60ad5b76290d9b940987"
+      },
+      {
+        "path": ".codex-runs/t14-k7-dc.events.jsonl",
+        "size": 437025,
+        "sha256": "b62dd666afa53d7add87696fc29a5f977e8a3aa007b91142ce553257f24376d1"
+      },
+      {
+        "path": ".codex-runs/t14-k7-dc.log",
+        "size": 728256,
+        "sha256": "8e1a61e396f2ed08c65ab155fdf40bfd386f762068cc8cc3b82ab0ab2e5c1050"
+      },
+      {
+        "path": ".codex-runs/t14-k7-dc.md",
+        "size": 919,
+        "sha256": "c1824d0cf573fca945402e9bfaccf885ef18e784862021f4d102625fd4349e10"
+      },
+      {
+        "path": ".codex-runs/t14-k7-dc.progress.log",
+        "size": 19411,
+        "sha256": "52d6c375c704244e5a5a0cf4850356c56f6e3a31158d8291f2f418ae854b6188"
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme-r2.progress.log",
+        "unavailable": true
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme.events.jsonl",
+        "size": 91783,
+        "sha256": "3f110e039268acdf56d68998e8d28e69b5001093e050c9dff5fa53d71d32a53a"
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme.log",
+        "size": 97909,
+        "sha256": "95abd920ab0ded9560a3bd0a3e154c0a6e8c412eb99679a2079debf4d397f12e"
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme.md",
+        "size": 559,
+        "sha256": "779d38512fe49c5b45416303fb4167bdf11b6e21e167d24ad6118214bac9abc2"
+      },
+      {
+        "path": ".codex-runs/t14-quiz-map-theme.progress.log",
+        "size": 3944,
+        "sha256": "e43ed1d8ac8bf6146044a0c12ee4d195e76b2e8e6eb657d44a13e7d8a9c57fe9"
+      },
+      {
+        "path": ".codex-runs/t15-dc-r2.events.jsonl",
+        "size": 236411,
+        "sha256": "00c6ca5466efdf28e08ffd3938cd8ed6a49344fb30a3617ec2d50b630afe8bf5"
+      },
+      {
+        "path": ".codex-runs/t15-dc-r2.log",
+        "size": 393790,
+        "sha256": "4996b7bc08af039f8cdd8450515cf1ede20c1206938de73b4d49bbc5f7e3e5f4"
+      },
+      {
+        "path": ".codex-runs/t15-dc-r2.md",
+        "size": 772,
+        "sha256": "99a455a175929b9c2f3df11a67ebf3860111f231eb88a748c3bb9037421023e4"
+      },
+      {
+        "path": ".codex-runs/t15-dc-r2.progress.log",
+        "size": 10754,
+        "sha256": "ec774847e75791706d2e93b5828c9d0190c5fe39eaa093c845b498409b3d46e7"
+      },
+      {
+        "path": ".codex-runs/t16-dc-r3.events.jsonl",
+        "size": 211070,
+        "sha256": "04de234f484866316c552bfeedfdc1e9c0fa8e01e40d46f227371f438610e3d5"
+      },
+      {
+        "path": ".codex-runs/t16-dc-r3.log",
+        "size": 1427789,
+        "sha256": "f6b50f8b498e9a1d44375d5353aa9349d89e2558ecbf65d737548493824e6c20"
+      },
+      {
+        "path": ".codex-runs/t16-dc-r3.md",
+        "size": 1214,
+        "sha256": "bb4bb85db32b991ec912cf12f095459a29c78be9e6c6f3199e8b9842f2c173cf"
+      },
+      {
+        "path": ".codex-runs/t16-dc-r3.progress.log",
+        "size": 10451,
+        "sha256": "9738956ee679193b890853cfce3aaf5e31a14efbecc1533c5590aa92ff34efa2"
+      },
+      {
+        "path": ".codex-runs/t17-v00-game-link.events.jsonl",
+        "size": 98640,
+        "sha256": "626195c4e23f4c37310db120fb5c15440ad2ab91589fa32459a8f4ed14a71c1e"
+      },
+      {
+        "path": ".codex-runs/t17-v00-game-link.log",
+        "size": 1168826,
+        "sha256": "c87987775a70ecc6c7d1cc383320da39b152f1567a39ee736ab1dc6902be9e9d"
+      },
+      {
+        "path": ".codex-runs/t17-v00-game-link.progress.log",
+        "size": 2470,
+        "sha256": "15304ccd3bd3fb9a0949cb74ee700c71f682f095989539602d34d326c901f89d"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft1.events.jsonl",
+        "size": 147458,
+        "sha256": "543fc415c5ab8e954c3dcbf7da61fa7371789bcbca5e5fcdcf1b40b4c804d86a"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft1.log",
+        "size": 211573,
+        "sha256": "b3c4c21b9b4f1058ce4addc21f6681583fbb7156b609b65ef5c134c7867094ac"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft1.md",
+        "size": 779,
+        "sha256": "01e1c873d132ef0a5868b40394c654bfc99378fa5dcea0f39ff534bda47c5ce0"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft1.progress.log",
+        "size": 6226,
+        "sha256": "d1631511e0838d807874a3b8801e6f8e477a0434527c4e54bd606ef06f8cc42d"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft10.events.jsonl",
+        "size": 293106,
+        "sha256": "0cde98268bc66e3e2279cef647e289e50fe778ca90694c6f2a595e7e8d71d93f"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft10.log",
+        "size": 373485,
+        "sha256": "9b2fcdbc11c3ad5b90b99b4f161628d107c1f0a62d7b5058435cb39231179758"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft10.md",
+        "size": 933,
+        "sha256": "d94a787bb57337c98924017fc57db0ed7cd0f77b411c6321747989984256ecbf"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft10.progress.log",
+        "size": 7437,
+        "sha256": "094a6149d32797d6ec00eae6cd1a3f1c9144b000d37ed240211b38ff09240920"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft2.events.jsonl",
+        "size": 209681,
+        "sha256": "cd3f477527145058e402e619f167739d8a797eb233c72f96835f6230767982be"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft2.log",
+        "size": 349730,
+        "sha256": "29fe77ac0835a0042cd156b708cf9e7322dd9d5af3a72c626e4285b8fbe347b8"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft2.md",
+        "size": 677,
+        "sha256": "946c6c9311250be5b83a0c4984f3c3225a90f01fc47a14fd52aa0f7f2bb6abbb"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft2.progress.log",
+        "size": 7655,
+        "sha256": "d2bac75bf70055f480e1437f79532954c5a2e75d039d944582a537c874557a01"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft3.events.jsonl",
+        "size": 140152,
+        "sha256": "2457c4d5c6d11ec9598ee55c1ecc0f97c8fe54fdd2c9f7ab0e5f15ed9e4c3f38"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft3.log",
+        "size": 213405,
+        "sha256": "8896a22cd82361f45e57a6fc2b0752b65b6acab0d36e81c59bc5e66a637c9bad"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft3.md",
+        "size": 541,
+        "sha256": "a5e962582928ed30d88d3d141c41c043fd95c1b9ce9277454c6291c52fcdaa31"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft3.progress.log",
+        "size": 5400,
+        "sha256": "f4aea097775b640146eb50c9f3ccdce40d926c7cf3ce51e338073147c0a02857"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft4.events.jsonl",
+        "size": 162416,
+        "sha256": "f3d000457896879aaca46939319c6cb8cd2af522715504317c530e5d0d9dabed"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft4.log",
+        "size": 244906,
+        "sha256": "c871600d385b7b286084b34b6fbef9d2b10940581fb2bf1e1a3506ba8f55cbb4"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft4.md",
+        "size": 737,
+        "sha256": "e3808cb2cf58d2f4bac922706e2f59f5c9d69e793ebd7185c42fdbb78a13db8c"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft4.progress.log",
+        "size": 5062,
+        "sha256": "667b44b9eda1daf9469221a3a6ef535c5815dcfa7a6bed3d37e608e61d881c88"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft5.events.jsonl",
+        "size": 149240,
+        "sha256": "607b87d6ef6c4dc25ae4545c3f09f7047bf6d82c9328d53f3bdab7bcf6ab4bd0"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft5.log",
+        "size": 259552,
+        "sha256": "84a82a5f6b4757bab775ad114d3f4def7bfd005dde30581bce564567252bf7b9"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft5.md",
+        "size": 765,
+        "sha256": "d1590a3fcc419f2edc950792bc7b75e0aee2a75f5528f2565b94fa5765edf2e2"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft5.progress.log",
+        "size": 6284,
+        "sha256": "2338a740f4ccb3cf13005a03ce4d42aeef5db66211379938fe8027b1e9ab8f04"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft6.events.jsonl",
+        "size": 174596,
+        "sha256": "f12660c23aeff5134bf7ff4f5779598d43d85a9c59d6040fc30a0dc4da9c6a42"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft6.log",
+        "size": 293533,
+        "sha256": "176c276126c9d6c3d3fb86db3f3d197bf83d852c5f959fd16768c3190766d99d"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft6.md",
+        "size": 570,
+        "sha256": "2fd973625d3462d35a1f6a99f9e6c493f5b64ed01d94ef29b5378b09e27e677e"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft6.progress.log",
+        "size": 7544,
+        "sha256": "cf1e3499df9759509fc2aa0d7a41fa12a1d6b9b446ff7884298d0809fa3e03b0"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft7.events.jsonl",
+        "size": 122366,
+        "sha256": "33be54b9227f0c6ce9c548c03ed212033177b1dab4f42f4d5c14fc8cbcbe90c6"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft7.log",
+        "size": 350385,
+        "sha256": "8ed59684dd028f96cc9f9e710d80cddb6cb6f6404ac6f8e5bb529a0d6c35202c"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft7.md",
+        "size": 355,
+        "sha256": "6068dec947743b9452909baf66591af5001d840000f6a1cc71e34391235d2e11"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft7.progress.log",
+        "size": 6595,
+        "sha256": "852a410894fc8a4d859fe5dab508d39b885ab7dc5c0023df8f3e387f1057607a"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft8.events.jsonl",
+        "size": 167833,
+        "sha256": "f0eecaa1a2c487e246c4beccab407f518ad16a51cc107f3c15cf2c5a56e76091"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft8.log",
+        "size": 315110,
+        "sha256": "ca3d4dc06b300301b98a63554ae467ebc5595899c80f7bbf9fcdc13ca5fc1728"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft8.md",
+        "size": 1148,
+        "sha256": "249785a292f39f04c2ff0905c48103a8ad0ee65fbcc569d534c25ff9fd08641d"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft8.progress.log",
+        "size": 9304,
+        "sha256": "a5898579e4f66dd269e0ae8c4383e6122a54486c548ae3a4b3b8b0763fa0cb38"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft9.events.jsonl",
+        "size": 216427,
+        "sha256": "9ec4cb1ee75822da5737cc6d38f216c102218b425156b8c5295c8968c328ce57"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft9.log",
+        "size": 376973,
+        "sha256": "58ef4ef6ac291e6024dd750d895e4c368b5c9bb8a5bbc0f5975f5e8578a19f42"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft9.md",
+        "size": 759,
+        "sha256": "1451ca0d6566cc972106d9e2ed8dfb68c3a1f213fd99f034ef1d7bdad2b348c2"
+      },
+      {
+        "path": ".codex-runs/v00-style-draft9.progress.log",
+        "size": 8441,
+        "sha256": "124c8a1479a7cb96ac0a83d76928fa762804df38c1de38632cc34ba5e91e0b06"
+      },
+      {
+        "path": ".git/index",
+        "size": 185737,
+        "sha256": "3f27cce72f32edc9d6646f9a7a64f242491f097fa4a56a5d689d9c2840db4a43"
+      },
+      {
+        "path": "AGENTS.md",
+        "size": 10399,
+        "sha256": "b05429bd6db7f3187785144df479c5e986602d186c91a62b6284170a686ae6ff"
+      },
+      {
+        "path": "docs/control/LESSONS.md",
+        "size": 6913,
+        "sha256": "33e58ee67cf1e24aa4f98e8a7d8c6009ec312baecbdae4a5142cfe81114214cb"
+      },
+      {
+        "path": "docs/control/MIGRATION_PROMPTS.md",
+        "size": 4247,
+        "sha256": "52865aacd53c411116f3d47720836a70dd6c5b10a9aa648be613f697776bdcb6"
+      },
+      {
+        "path": "docs/control/README.md",
+        "size": 18102,
+        "sha256": "873743d77ffe0a0fe314425491bf7141338bf7a8568a25e0ca149b2ef098c9a6"
+      },
+      {
+        "path": "docs/control/config.json",
+        "size": 1396,
+        "sha256": "a926d986962e6a35ea4ff020478c43314e1009861a0d87511bdf81ccbd8e32a8"
+      },
+      {
+        "path": "docs/control/run-resolutions.json",
+        "size": 2862,
+        "sha256": "91458109132e679bfb7a6c47c7da792ccaa42def0aff6f2e711cd0166d5148f0"
+      },
+      {
+        "path": "docs/control/tasks/A-11.json",
+        "size": 3073,
+        "sha256": "09f275eb9b25d07dab3884b026dd35d30f355098385f8097ed283ce2a7bd361a"
+      },
+      {
+        "path": "docs/control/tasks/D-01.json",
+        "size": 1236,
+        "sha256": "c4ccc2be58ea6c15f72e23c14e957719363b2dd95c937e18203e0165f81f304b"
+      },
+      {
+        "path": "docs/control/tasks/D-02.json",
+        "size": 1286,
+        "sha256": "d14e923b46df94961ac439aae9802260a8f2cffb4f0ba537910705047ee63667"
+      },
+      {
+        "path": "docs/control/tasks/D-03.json",
+        "size": 1673,
+        "sha256": "84375589c63b414b87774d2f28ce75b0265fda9f042130eed3bcd516ca2b5044"
+      },
+      {
+        "path": "docs/control/tasks/D-04.json",
+        "size": 1338,
+        "sha256": "9441682d1e835bd6296b56726de393cf476514fc0b4f351451091cff5c6fc7e6"
+      },
+      {
+        "path": "docs/control/tasks/E-00.json",
+        "size": 2457,
+        "sha256": "9d83c4f3bfd3eeca1162783b71a074e34f6c47a679e730453a3c36675deb59e5"
+      },
+      {
+        "path": "docs/control/tasks/E-01.json",
+        "size": 21357,
+        "sha256": "c665d6bbb3ce6f7a1442e4871610341116d675dca93265579adcf30e5590e6d8"
+      },
+      {
+        "path": "docs/control/tasks/E-02.json",
+        "size": 2237,
+        "sha256": "4606cbd8234e0c2c45239eed6502a25c8511f52b1054c4515eab9e37a26f584a"
+      },
+      {
+        "path": "docs/control/tasks/E-03.json",
+        "size": 10289,
+        "sha256": "8a052ddd4a6b77368c65854e8d3580db9fea838f2e991042d4f54d2baed6976b"
+      },
+      {
+        "path": "docs/control/tasks/E-04.json",
+        "size": 3004,
+        "sha256": "4c71d0f950cd4ff012546599a0353f002f3b74cc6c1d5003fc18fff7bcd49a72"
+      },
+      {
+        "path": "docs/control/tasks/E-05.json",
+        "size": 1981,
+        "sha256": "f4844dd07788ceef78697f38344089cd13a9daff692ada7abe8f9953e663170e"
+      },
+      {
+        "path": "docs/control/tasks/E-06.json",
+        "size": 1815,
+        "sha256": "0d32a1efb13f1d68fdece2ea977b45018d46e26a24d2ad404d4e09541472817b"
+      },
+      {
+        "path": "docs/control/tasks/E-07.json",
+        "size": 1436,
+        "sha256": "59ed57770e7a0682170badafab426fcf21b87255faa75f18c7320c391e4f8cf2"
+      },
+      {
+        "path": "docs/control/tasks/E-07a.json",
+        "size": 4075,
+        "sha256": "a7c40511b7aa0a2733534bb3c9c22f62d880f0e66dc2788c3491bccd38357092"
+      },
+      {
+        "path": "docs/control/tasks/E-07b.json",
+        "size": 4218,
+        "sha256": "5e759e947317ec65b90ca107b4283aff559929bf49f263acfc60b4566ee3f2dc"
+      },
+      {
+        "path": "docs/control/tasks/G-02.json",
+        "size": 3101,
+        "sha256": "8e48abbed3937e658a8b7899729673fbadfa76df88e37dc4a6c20c4f126ceaa4"
+      },
+      {
+        "path": "docs/control/tasks/G-03.json",
+        "size": 4207,
+        "sha256": "5435e8091be4aa73f8380362538f1c87636158caf3fb97bb5c3ae7dceac59426"
+      },
+      {
+        "path": "docs/control/tasks/I-01.json",
+        "size": 4211,
+        "sha256": "717bf57c91cd6f4b6558720b9ba02365e65b1a3cbb68fbdc353a2be60c1b6e67"
+      },
+      {
+        "path": "docs/design/PREFERENCES.md",
+        "size": 7567,
+        "sha256": "88c9cd2546bd5addc4b150e8e3d1a159903585a9c5afe9cddb93a9cfb9495390"
+      },
+      {
+        "path": "docs/roles/engineering.md",
+        "size": 1684,
+        "sha256": "8e47984d4eef4b70f907624f2ea069ec3ee2059f4eee3e1d3a5b75a755686492"
+      },
+      {
+        "path": "docs/specs/E-03_CONTROL_PLANE_PHASE1.md",
+        "size": 20387,
+        "sha256": "e1faf58b0664184b95c3488e7cad69aed6b8fcce2dad6820da9567f6db289ac5"
+      }
+    ],
+    "errors": [
+      ".codex-runs/t13-guide-integration-r2.events.jsonl",
+      ".codex-runs/t13-guide-integration-r2.log",
+      ".codex-runs/t13-guide-integration-r2.progress.log",
+      ".codex-runs/t14-quiz-map-theme-r2.progress.log"
+    ]
+  },
+  "comparison": {
+    "identical": false,
+    "changes": [
+      {
+        "path": ".codex-runs/E-03-r2.events.jsonl",
+        "before": {
+          "path": ".codex-runs/E-03-r2.events.jsonl",
+          "size": 139055,
+          "sha256": "562d3619ed8f1d7d809c6ff0f16e781326a347454212e8e6739fe86120b0bcf8"
+        },
+        "after": {
+          "path": ".codex-runs/E-03-r2.events.jsonl",
+          "size": 139481,
+          "sha256": "720a32ad6f00e38f8425f83384ebd24ea46e69a6a1f92b594eab1f5fd3498f71"
+        }
+      },
+      {
+        "path": ".codex-runs/E-03-r2.log",
+        "before": {
+          "path": ".codex-runs/E-03-r2.log",
+          "size": 363358,
+          "sha256": "bb6768495d7208684f561b661d34eaf4be32cfa774794d79b59ce18ed97cfedd"
+        },
+        "after": {
+          "path": ".codex-runs/E-03-r2.log",
+          "size": 363828,
+          "sha256": "728cf3c4186539ccf0ff354a2f6738d5f18b5e5412362fd87418a14a14071838"
+        }
+      },
+      {
+        "path": ".codex-runs/E-03-r2.progress.log",
+        "before": {
+          "path": ".codex-runs/E-03-r2.progress.log",
+          "size": 3576,
+          "sha256": "ed58a26612ea5b7e0663c519e075324aba46d6173b876064e8509eea2f16f846"
+        },
+        "after": {
+          "path": ".codex-runs/E-03-r2.progress.log",
+          "size": 3961,
+          "sha256": "8a85b9d41d1d0d3f9612cee09d7925b101073d65013662b9dcb75aa1f6707cbe"
+        }
+      }
+    ]
+  },
+  "runs": {
+    "at": "2026-11-20T01:22:59.058Z",
+    "processProviderAvailable": false,
+    "counts": {
+      "main": {
+        "UNKNOWN": 3,
+        "EXECUTED": 31,
+        "INTERRUPTED": 3
+      },
+      "guide": {
+        "EXECUTED": 5
+      }
+    },
+    "all": [
+      {
+        "name": "t13-guide-integration-r2",
+        "repo": "main",
+        "source": "progress-only",
+        "observedAt": "2009-04-24T16:16:37.177Z",
+        "status": "UNKNOWN",
+        "reason": "progress-unavailable",
+        "observedStatus": "UNKNOWN",
+        "resolutionInvalid": [
+          "fingerprint-unverified"
+        ],
+        "blocking": true
+      },
+      {
+        "name": "t14-quiz-map-theme-r2",
+        "repo": "main",
+        "source": "progress-only",
+        "observedAt": "2009-04-24T16:16:37.177Z",
+        "status": "UNKNOWN",
+        "reason": "progress-unavailable",
+        "observedStatus": "UNKNOWN",
+        "resolutionInvalid": [
+          "fingerprint-unverified"
+        ],
+        "blocking": true
+      },
+      {
+        "id": "phase2-readonly-1794352876303-21488",
+        "name": "phase2-readonly",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-10T23:22:44.480Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "v00-style-draft1-1794353144532-38648",
+        "name": "v00-style-draft1",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-10T23:33:31.630Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "v00-style-draft2-1794353980267-39504",
+        "name": "v00-style-draft2",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-10T23:54:25.519Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "v00-style-draft3-1794357328023-32124",
+        "name": "v00-style-draft3",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T00:44:29.852Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "v00-style-draft4-1794358926929-36500",
+        "name": "v00-style-draft4",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T01:10:00.481Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "v00-style-draft5-1794360002516-23180",
+        "name": "v00-style-draft5",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T01:31:07.385Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "v00-style-draft6-1794360816288-27552",
+        "name": "v00-style-draft6",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T01:43:41.464Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "v00-style-draft7-1794373833523-21860",
+        "name": "v00-style-draft7",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T05:22:47.101Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "v00-style-draft8-1794382102637-27936",
+        "name": "v00-style-draft8",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T07:57:15.640Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "v00-style-draft9-1794389731755-10932",
+        "name": "v00-style-draft9",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T09:48:29.917Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "v00-style-draft10-1794390777403-17328",
+        "name": "v00-style-draft10",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T10:07:52.230Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "animatic-v4-1794401011320-18664",
+        "name": "animatic-v4",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T12:59:47.541Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t01-scene-kit-1794402650048-43136",
+        "name": "t01-scene-kit",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T14:08:50.480Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t02-map-stages-1794409669193-45088",
+        "name": "t02-map-stages",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T15:26:46.484Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t03-v00-art-1794411139312-44452",
+        "name": "t03-v00-art",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T16:03:59.530Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t05-style-study-1794413948396-24320",
+        "name": "t05-style-study",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T16:49:55.389Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t06-b-variants-1794416208738-40796",
+        "name": "t06-b-variants",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T17:26:34.487Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t07-wide-styles-1794418062252-43108",
+        "name": "t07-wide-styles",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T18:01:30.007Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t08-real-styles-1794434556577-37036",
+        "name": "t08-real-styles",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T22:40:44.973Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t09-gen-r1-1794437368953-17068",
+        "name": "t09-gen-r1",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T22:55:04.990Z",
+        "status": "INTERRUPTED",
+        "reason": "interrupted-event",
+        "observedStatus": "INTERRUPTED",
+        "blocking": false
+      },
+      {
+        "id": "t10-concept-frames-1794438213887-41492",
+        "name": "t10-concept-frames",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T23:44:12.684Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t11-v5-shell-k8-1794441956131-37308",
+        "name": "t11-v5-shell-k8",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-12T01:24:40.158Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t12-worlds-k1-k3-1794447195206-44716",
+        "name": "t12-worlds-k1-k3",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-12T03:12:01.609Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t13-worlds-k4-k6-1794453760839-37068",
+        "name": "t13-worlds-k4-k6",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-12T03:44:34.296Z",
+        "status": "INTERRUPTED",
+        "reason": "interrupted-event",
+        "observedStatus": "INTERRUPTED",
+        "blocking": false
+      },
+      {
+        "id": "t14-k7-dc-1794455895571-9000",
+        "name": "t14-k7-dc",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-12T04:38:07.082Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t15-dc-r2-1794459174733-29100",
+        "name": "t15-dc-r2",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-12T05:18:54.347Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t16-dc-r3-1794461123991-27132",
+        "name": "t16-dc-r3",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-12T05:43:38.493Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "a10-audio-processed-1794464160056-43636",
+        "name": "a10-audio-processed",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-12T06:33:26.785Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "name": "t13-guide-integration",
+        "repo": "main",
+        "source": "progress-only",
+        "observedAt": "2026-11-12T16:13:24.000Z",
+        "status": "EXECUTED",
+        "reason": "progress-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "name": "t14-quiz-map-theme",
+        "repo": "main",
+        "source": "progress-only",
+        "observedAt": "2026-11-12T16:16:02.000Z",
+        "status": "EXECUTED",
+        "reason": "progress-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "a11-game-audio-staging-1794525776512-10052",
+        "name": "a11-game-audio-staging",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-12T23:43:43.131Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "t17-v00-game-link-1794533157403-2724",
+        "name": "t17-v00-game-link",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-13T01:27:50.745Z",
+        "status": "INTERRUPTED",
+        "reason": "interrupted-event",
+        "observedStatus": "INTERRUPTED",
+        "blocking": false
+      },
+      {
+        "id": "g01-sudoku-click-intro-1794587927770-20284",
+        "name": "g01-sudoku-click-intro",
+        "repo": "guide",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-13T17:09:39.344Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "g02a-feedback-survey-1794591782334-52216",
+        "name": "g02a-feedback-survey",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-13T17:47:20.474Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "g03-sudoku-think-first-1794592413210-6496",
+        "name": "g03-sudoku-think-first",
+        "repo": "guide",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-13T19:01:36.580Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "g03b-sudoku-composition-1794596551788-49956",
+        "name": "g03b-sudoku-composition",
+        "repo": "guide",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-13T19:37:03.683Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "g03c-sudoku-show-then-solo-1794815478261-14880",
+        "name": "g03c-sudoku-show-then-solo",
+        "repo": "guide",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-16T08:29:45.236Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "g03d-sudoku-wonder-first-1794819203850-28720",
+        "name": "g03d-sudoku-wonder-first",
+        "repo": "guide",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-16T09:22:48.678Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "E-03-r1-1795130945040-2300",
+        "name": "E-03-r1",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-19T23:51:09.101Z",
+        "processUnchecked": true,
+        "status": "EXECUTED",
+        "reason": "end-and-report",
+        "observedStatus": "EXECUTED",
+        "blocking": false
+      },
+      {
+        "id": "E-03-r2-1795137510266-16300",
+        "name": "E-03-r2",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-20T01:22:57.458Z",
+        "status": "UNKNOWN",
+        "reason": "process-unavailable",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      }
+    ],
+    "blocking": [
+      {
+        "name": "t13-guide-integration-r2",
+        "repo": "main",
+        "source": "progress-only",
+        "observedAt": "2009-04-24T16:16:37.177Z",
+        "status": "UNKNOWN",
+        "reason": "progress-unavailable",
+        "observedStatus": "UNKNOWN",
+        "resolutionInvalid": [
+          "fingerprint-unverified"
+        ],
+        "blocking": true
+      },
+      {
+        "name": "t14-quiz-map-theme-r2",
+        "repo": "main",
+        "source": "progress-only",
+        "observedAt": "2009-04-24T16:16:37.177Z",
+        "status": "UNKNOWN",
+        "reason": "progress-unavailable",
+        "observedStatus": "UNKNOWN",
+        "resolutionInvalid": [
+          "fingerprint-unverified"
+        ],
+        "blocking": true
+      },
+      {
+        "id": "E-03-r2-1795137510266-16300",
+        "name": "E-03-r2",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-20T01:22:57.458Z",
+        "status": "UNKNOWN",
+        "reason": "process-unavailable",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      }
+    ],
+    "resolved": [],
+    "issues": [
+      {
+        "reason": "progress-unavailable",
+        "repo": "main",
+        "name": "t13-guide-integration-r2"
+      },
+      {
+        "reason": "progress-unavailable",
+        "repo": "main",
+        "name": "t14-quiz-map-theme-r2"
+      }
+    ]
+  }
+}

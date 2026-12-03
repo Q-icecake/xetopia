@@ -1,0 +1,209 @@
+{
+  "id": "V09_C03",
+  "cutId": "V09_C03",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V09_C03.png",
+  "rawSha256": "39dc70b783f7c2428bc063d8e853549f09a12da845451dd7fecea329af4154d8",
+  "rawSize": [
+    1586,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V09_C03.png",
+  "sha256": "8e91f02ff952e29f22782ff83493315e65caa6b51cea31ee4661a03d849c2146",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    84.42,
+    92.703,
+    57.729
+  ],
+  "meanRGB": [
+    43.774,
+    100.685,
+    57.772
+  ],
+  "baseRGB": [
+    47.0,
+    107.0,
+    69.0
+  ],
+  "shadeRGB": [
+    24.0,
+    61.0,
+    42.0
+  ],
+  "deltaEToBase": 0.022816,
+  "deltaEToShade": 0.134426,
+  "mean8bitRGB": [
+    44,
+    101,
+    58
+  ],
+  "paletteInBounds": true,
+  "gradeGamma": [
+    [
+      2.20002,
+      0.90612,
+      0.90562
+    ]
+  ],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 141782,
+  "rawBlueCyanOutside": 63533,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    523915
+  ],
+  "blueCyanRegions": [
+    {
+      "role": "AI 계산 · 위 갈래",
+      "polygon": [
+        [
+          490,
+          274
+        ],
+        [
+          538,
+          245
+        ],
+        [
+          739,
+          245
+        ],
+        [
+          792,
+          230
+        ],
+        [
+          841,
+          221
+        ],
+        [
+          850,
+          278
+        ],
+        [
+          802,
+          306
+        ],
+        [
+          591,
+          310
+        ],
+        [
+          530,
+          326
+        ],
+        [
+          485,
+          330
+        ]
+      ],
+      "blueCyanPixels": 42657
+    },
+    {
+      "role": "AI 계산 · 가운데 갈래",
+      "polygon": [
+        [
+          399,
+          427
+        ],
+        [
+          448,
+          403
+        ],
+        [
+          764,
+          398
+        ],
+        [
+          802,
+          398
+        ],
+        [
+          802,
+          468
+        ],
+        [
+          425,
+          468
+        ],
+        [
+          384,
+          472
+        ]
+      ],
+      "blueCyanPixels": 41576
+    },
+    {
+      "role": "AI 계산 · 아래 갈래",
+      "polygon": [
+        [
+          401,
+          568
+        ],
+        [
+          444,
+          580
+        ],
+        [
+          835,
+          572
+        ],
+        [
+          838,
+          653
+        ],
+        [
+          764,
+          656
+        ],
+        [
+          448,
+          640
+        ],
+        [
+          389,
+          608
+        ]
+      ],
+      "blueCyanPixels": 57549
+    }
+  ],
+  "x": {
+    "bodyPixels": 72088,
+    "ringPixels": 56884,
+    "bodyMeanOKLab": [
+      0.70312,
+      0.045541,
+      0.128889
+    ],
+    "ringMeanOKLab": [
+      0.545726,
+      -0.063528,
+      0.046502
+    ],
+    "deltaE_OK": 0.208462,
+    "signedDeltaL": 0.157394,
+    "absDeltaL": 0.157394,
+    "bodyBoundsPx": [
+      304,
+      449,
+      573,
+      825
+    ],
+    "heightFraction": 0.31333333333333335
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "cropPermille": [
+      23,
+      12,
+      977,
+      966
+    ]
+  }
+}

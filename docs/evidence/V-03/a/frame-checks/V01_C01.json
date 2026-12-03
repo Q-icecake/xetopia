@@ -1,0 +1,59 @@
+{
+  "id": "V01_C01",
+  "cutId": "V01_C01",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V01_C01.png",
+  "rawSha256": "0bbc4845bc16376038294ea68a27ce22f11b5ceea53eda5fcad8f299abcfb533",
+  "rawSize": [
+    1586,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V01_C01.png",
+  "sha256": "0ba00c12a8eb0ac68b4c6f997f25aa15f5dbbb020b5e44215930336f8203f8b3",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    147.749,
+    62.476,
+    90.478
+  ],
+  "meanRGB": [
+    167.141,
+    89.479,
+    150.68
+  ],
+  "baseRGB": [
+    242.0,
+    154.0,
+    198.0
+  ],
+  "shadeRGB": [
+    155.0,
+    79.0,
+    143.0
+  ],
+  "deltaEToBase": 0.212103,
+  "deltaEToShade": 0.035511,
+  "paletteInBounds": true,
+  "gradeGamma": [
+    [
+      0.75796,
+      0.7272,
+      0.50106
+    ]
+  ],
+  "blueCyanTotal": 0,
+  "rawBlueCyanOutside": 0,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    0
+  ],
+  "blueCyanRegions": [],
+  "x": null,
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  }
+}

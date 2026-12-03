@@ -22,6 +22,7 @@
 | 게임 실행·상태 계약·코드 위치 | `README.md`, `XETOPIA_HANDOFF.md`(CP16-r2), `docs/CP16_VERIFICATION.md` |
 | 플레이 평가 기준 | `docs/design/10_PLAYTEST_RUBRIC.md` (변경 명세의 평가·개선 라운드 기준) |
 | 사용자 검수(변경 이력·체험·평가) | `deliverables/XETOPIA_Game_Review_Studio.html` (E-13, 원본 `docs/evidence/E-13/studio.src.html`) |
+| GPT-6용 전체 브리핑(2026-12-01 시점) | `docs/handoff/GPT6_BRIEFING_2026-12-01.md`, 묶음 `deliverables/XETOPIA_GPT6_BRIEF_2026-12-01.zip` |
 | 게임 변경 결정 | `docs/specs/G-02_PLAYTEST_FEEDBACK_2026-11-14.md`, 영상 연결 `docs/specs/T17_V00_GAME_LINK.md` |
 | 미니게임 가이드 | 가이드 저장소 `HANDOFF.txt`·`DECISIONS.txt`·`BACKLOG.json`, `docs/handoff/MINIGAME_SESSION_HANDOFF_2026-11-13.md` |
 | 영상 진행·결정 | `docs/design/00_START_HERE.md` §5(사용자 결정)·§7(교훈), `05_PRODUCTION_PLAN.md` |

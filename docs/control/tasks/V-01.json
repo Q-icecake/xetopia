@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "id": "V-01",
+  "title": "주요 영상 후보: V00 대체 편집(74초)·V20 보스 도입·V21 엔딩 저해상도 완주본",
+  "area": "video",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "baseline": {
+    "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+    "checkpoint": "cp20-r2"
+  },
+  "spec": "docs/specs/V-01-r2_C09_GAZE.md",
+  "sources": [
+    "사용자 첨부 Film Kit(GPT-6 작성) → docs/evidence/V-01/kit/, 해시 docs/evidence/V-01/kit-sha256.txt",
+    "docs/handoff/GPT6_BRIEFING_2026-12-01.md"
+  ],
+  "paths": {
+    "write": [
+      "video/src/film/v5/candidates/**",
+      "video/out/film-v5/candidates/V-01/r4a/**",
+      "video/out/film-v5/candidates/V-01/r4b/**",
+      "docs/evidence/V-01/run/**",
+      "docs/specs/V-01_MAIN_FILMS_V00ALT_V20_V21.report.md"
+    ],
+    "read": [
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "docs/design/07_STYLE_LOCK.md",
+      "video/**",
+      "game/boss/**",
+      "game/art/**",
+      "docs/evidence/V-01/kit/**",
+      "video/out/film-v5/candidates/V-01/r3/**",
+      "docs/evidence/V-01/review/**",
+      "XETOPIA_Art_Handoff/**"
+    ],
+    "protect": [
+      "game/**",
+      "video/src/film/v5/worlds/**",
+      "video/out/film-v5/V00/**",
+      "docs/planning/**",
+      "story_handoff_cp15/**",
+      "video/package.json",
+      "video/package-lock.json",
+      "docs/evidence/V-01/kit/**",
+      "video/out/film-v5/candidates/V-01/r1/**",
+      "video/out/film-v5/candidates/V-01/r2/**",
+      "video/out/film-v5/candidates/V-01/r3/**",
+      "docs/evidence/V-01/review/**",
+      "XETOPIA_Art_Handoff/**"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "V-01-r2",
+    "text": "작업 ID V-01 (수정 r2). docs/specs/V-01-r2_C09_GAZE.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다."
+  },
+  "design": {
+    "prefs": [
+      "V1",
+      "V2",
+      "V3",
+      "V5",
+      "V7",
+      "W1",
+      "W4"
+    ],
+    "keep": [
+      "V00 확정본의 X 모양·색·테두리와 자막 규격",
+      "V00 마지막 프레임과 갸루 맵 시작 화면의 일치",
+      "AI는 파란 결과물로만(떠다니는 몸 없음)"
+    ]
+  },
+  "approval": {
+    "required": true,
+    "kinds": [
+      "video-candidate-revision"
+    ],
+    "status": "verified",
+    "quote": "필요한 수정은 DispatchDock으로 Codex에 넘기고, 나는 전후 화면과 채택 이유를 한 번에 볼 수 있게 해 줘.",
+    "at": "2026-12-02T15:39:14.044Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "V-01",
+      "repo": "main",
+      "baseline": {
+        "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+        "checkpoint": "cp20-r2"
+      },
+      "specPath": "docs/specs/V-01-r2_C09_GAZE.md",
+      "specSha256": "ceffec532a02f8e6ecfbae3ea514af445b1c7fb31224d083da61a6076643db5c",
+      "dispatchText": "작업 ID V-01 (수정 r2). docs/specs/V-01-r2_C09_GAZE.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "e94e3544f160be10d6d6f4e7bda7bdce316c1d44304aae6418f16dc206668397",
+      "write": [
+        "video/src/film/v5/candidates/**",
+        "video/out/film-v5/candidates/V-01/r4a/**",
+        "video/out/film-v5/candidates/V-01/r4b/**",
+        "docs/evidence/V-01/run/**",
+        "docs/specs/V-01_MAIN_FILMS_V00ALT_V20_V21.report.md"
+      ],
+      "protect": [
+        "game/**",
+        "video/src/film/v5/worlds/**",
+        "video/out/film-v5/V00/**",
+        "docs/planning/**",
+        "story_handoff_cp15/**",
+        "video/package.json",
+        "video/package-lock.json",
+        "docs/evidence/V-01/kit/**",
+        "video/out/film-v5/candidates/V-01/r1/**",
+        "video/out/film-v5/candidates/V-01/r2/**",
+        "video/out/film-v5/candidates/V-01/r3/**",
+        "docs/evidence/V-01/review/**",
+        "XETOPIA_Art_Handoff/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "365cb06aa2dd33cd192a5ed69be65ec76f24ef02d334df71a9171f2a629f738c",
+    "legacy": null
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "unverified": [
+    "참고 작품(迷因水母 뉴턴 편)의 실제 화면은 Claude·Codex 모두 보지 못함",
+    "키트 production-assets 세 장의 생성 도구·권리(외부 GPT-6 키트)"
+  ],
+  "next": "D-07(그림체 D 채택)로 대체. V-01 r3는 연출·타이밍 기준으로 V-02에서 재사용",
+  "log": [
+    {
+      "at": "2026-12-02",
+      "to": "awaiting_approval",
+      "by": "Master",
+      "note": "Film Kit 검토, 명세 작성, 키트 사본·해시 기록"
+    },
+    {
+      "at": "2026-12-02",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “B·B로 시작”. 오프닝 B·보스 B를 탐색 기준으로"
+    },
+    {
+      "at": "2026-12-02",
+      "to": "approved",
+      "by": "Master",
+      "note": "실행 전 검사 C06(쓰기 경로가 kit 보호와 겹침) 수정: evidence 쓰기를 V-01/run/**로 좁힘, 명세에 유지할 장점 절 추가. 승인 범위는 좁아졌을 뿐 내용 동일"
+    },
+    {
+      "at": "2026-12-02",
+      "to": "running",
+      "by": "Master",
+      "note": "DispatchDock V-01-r1, gpt-6.2-astra/ultra"
+    },
+    {
+      "at": "2026-12-02",
+      "to": "approved",
+      "by": "Master",
+      "note": "r1 검수 pass-notes. r2(C09 시선, 한 곳만) 명세·승인. astra/xhigh"
+    },
+    {
+      "at": "2026-12-02",
+      "to": "running",
+      "by": "Master",
+      "note": "DispatchDock V-01-r2"
+    },
+    {
+      "at": "2026-12-02",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "사용자 “D가 젤 좋은거 같애. 앞으로 다 D처럼하면 될거 같은데?” → r2(C09 잔글씨 밝기)는 의미가 없어져 DispatchDock --stop으로 중단. r4a/r4b 출력 없음"
+    }
+  ],
+  "rev": 7,
+  "updated": "2026-12-02",
+  "runs": [
+    {
+      "name": "V-01-r1",
+      "repo": "main",
+      "startedLocal": "2026-12-02T22:59:39+08:00",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-12-02T15:39:14.042Z",
+      "evidence": ".codex-runs/V-01-r1.md"
+    },
+    {
+      "name": "V-01-r2",
+      "repo": "main",
+      "startedLocal": "Wed Dec 02 2026 23:40:57 GMT+0800 (中国标准时间)",
+      "runStatus": "INTERRUPTED",
+      "observedAt": "2026-12-02T15:45:58.694Z",
+      "evidence": ".codex-runs/V-01-r2.progress.log (DispatchDock --stop, 산출물 없음)"
+    }
+  ],
+  "review": {
+    "verdict": "pass-notes",
+    "at": "2026-12-02",
+    "by": "Claude design (Master)",
+    "run": "V-01-r1",
+    "artifact": "video/out/film-v5/candidates/V-01/r3/V-01_ALL.mp4",
+    "evidence": "docs/evidence/V-01/review/40.5s-compare-grid.png",
+    "notes": "기술 검사 PASS(2,220/1,035/930f). V00 C09~C10 흐름 좋음(r3가 A·B·D보다 나음). 남은 문제: C09 칠판 잔글씨가 채워진 칸과 경쟁 → r2. V21 C02~C05는 큰 빈 무대에 작은 소품이라 절정이 약함 → 다음 수정 후보. 마지막 프레임 파랑 예외는 확정본과 같은 화소라 유지",
+    "keepChecked": true
+  },
+  "reviewHistory": [
+    {
+      "verdict": "pass-notes",
+      "at": "2026-12-02",
+      "by": "Claude design (Master)",
+      "run": "V-01-r1",
+      "artifact": "video/out/film-v5/candidates/V-01/r3/V-01_ALL.mp4",
+      "evidence": "docs/evidence/V-01/review/40.5s-compare-grid.png",
+      "notes": "기술 검사 PASS(2,220/1,035/930f). V00 C09~C10 흐름 좋음(r3가 A·B·D보다 나음). 남은 문제: C09 칠판 잔글씨가 채워진 칸과 경쟁 → r2. V21 C02~C05는 큰 빈 무대에 작은 소품이라 절정이 약함 → 다음 수정 후보. 마지막 프레임 파랑 예외는 확정본과 같은 화소라 유지",
+      "keepChecked": true
+    }
+  ]
+}

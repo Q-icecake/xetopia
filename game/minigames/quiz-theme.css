@@ -32,11 +32,11 @@ dialog.story-quiz[data-stage=ice] {
   --quiz-backdrop:url('./assets/quiz/ice-backdrop.webp');
 }
 dialog.story-quiz[data-stage=horror] {
-  --quiz-base:#1e1030; --quiz-panel:#2a1640e6; --quiz-line:#b48ad8;
-  --quiz-ink:#f6ecff; --quiz-accent:#ffb45c; --quiz-accent-ink:#1e1030;
-  --quiz-light:#f6ecff; --quiz-dark:#2a1640; --quiz-primary:#ffb45c;
-  --quiz-bubble:#f6ecff; --quiz-shadow:#1e1030;
-  --quiz-backdrop:url('./assets/quiz/horror-backdrop.webp');
+  --quiz-base:#3d3742; --quiz-panel:#2a1640e6; --quiz-line:#b48ad8;
+  --quiz-ink:#f6ecff; --quiz-accent:#e5bac8; --quiz-accent-ink:#1e1030;
+  --quiz-light:#cdbca6; --quiz-dark:#2a1640; --quiz-primary:#e3c27a;
+  --quiz-bubble:#d9cab5; --quiz-shadow:#1e1030;
+  --quiz-backdrop:url('./assets/quiz/horror-backdrop-b.webp');
 }
 dialog.story-quiz[data-stage] *,dialog.story-quiz[data-stage] *::before,dialog.story-quiz[data-stage] *::after { box-sizing:border-box; }
 dialog.story-quiz[data-stage] .choice-header { align-items:start; gap:12px; }

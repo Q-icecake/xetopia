@@ -1,0 +1,45 @@
+{
+  "head": "3ef5c4669710192219985e29feb143a9fc98ffba",
+  "originalFiles": 1154,
+  "expectedSourceEdits": [
+    "game/checkpoints/index.json",
+    "game/dev/index.html",
+    "game/server.mjs",
+    "game/minigames/quiz-theme.css"
+  ],
+  "changes": [
+    {
+      "path": "game/checkpoints/index.json",
+      "before": "fccddaedae0d660395569ec682d7f54d85efcb46e6da326220676fce4d21cf79",
+      "after": "3f7291159ddd00eafe57597c23d9012df0177b87978b427c819a765cd99411d5"
+    },
+    {
+      "path": "game/dev/index.html",
+      "before": "286eb0ee10d74f849490097d342663053a51fb88ef608f6d1f00e4dca84ed416",
+      "after": "40fddc4edd899ed49ef32cc6f2192144aa0e475120feb9dcc8a395d62099537f"
+    },
+    {
+      "path": "game/server.mjs",
+      "before": "6e362a6460226ad255071761df22f2d42d194b4b9bec86d5f03e741dfef98999",
+      "after": "e2c6d92b98a7ad477218ea0c39e62ed3c9f2364d2f1e44404b6bfafe0d20ed54"
+    },
+    {
+      "path": "game/minigames/quiz-theme.css",
+      "before": "3afaa6c84cd5cad75e6da994d12f88f6727ef93a6ae7808543be442f79791bd9",
+      "after": "84d5f7902e493e1c3f072171f77ea61bfef7a3985923d230739b87c6b9a88fd5"
+    }
+  ],
+  "protectedChanges": [],
+  "oldCheckpoints": 26,
+  "distFiles": 98,
+  "previousManifest": "5fc81023559536454addb7705eed54f290362e93e3b59d7cb44b822a760ce629",
+  "checkpointManifest": "5b5d48878e9363c9cc709744e9a4ed775b1f944fb33434feddcde26e45809d08",
+  "buildMatched": 26,
+  "activeBuildFiles": 24,
+  "retainedUnreferencedFirstBuildFiles": [
+    "assets/game-5y-OTJ0m.js",
+    "assets/game-BeRBuWVY.css"
+  ],
+  "externalAudio": 86,
+  "masterPreflightUnchanged": "1233795e2c14398555e8de619419f07914898747e9d65b6ed6d915b0168eed17"
+}

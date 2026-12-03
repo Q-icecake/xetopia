@@ -1,0 +1,177 @@
+{
+  "status": "검수용 믹스 제안",
+  "source": "audio-design §Core workflow · assets.json note · A-11/r3 보고 · 현재 파일 측정",
+  "routing": {
+    "master": [
+      "목소리",
+      "효과",
+      "환경",
+      "음악"
+    ],
+    "priority": [
+      "목소리",
+      "효과",
+      "음악"
+    ],
+    "units": "게인은 dB. 재생기의 선형 gain = 10^(dB/20). 사용자 음량과 덕킹은 별도 게인."
+  },
+  "targets": {
+    "master": {
+      "truePeakCeilingDBTP": -1,
+      "proposedIntegratedLUFS": -24,
+      "toleranceLU": 2,
+      "reference": "스피커 재생 초안. 동일 설정의 게임→영상→게임 묶음 전체를 BS.1770으로 측정. 스킬의 휴대기기 -18±2는 별도 참고. 휴대폰용 큐 표가 마스터 음량을 결정하지 않는다."
+    },
+    "music": "슬롯별 아래 OGG 실측 LUFS를 기준. 보스·공포·아이스·섬의 실제 게임 반복 사이 쉼 1.5초, B08·B09는 네이티브 루프.",
+    "sfx": {
+      "softMomentaryLUFS": [
+        -28,
+        -24
+      ],
+      "accentMomentaryLUFS": [
+        -24,
+        -18
+      ],
+      "proposedBusPeakDBTP": -6,
+      "note": "제안. 짧은 효과는 400ms 순간 최대와 true peak를 확인. 침묵 패딩 기준을 함께 기록. 400ms 미만 파일의 단독 통합 LUFS는 목표 판정에서 제외."
+    },
+    "ambience": {
+      "proposedIntegratedLUFS": [
+        -36,
+        -32
+      ],
+      "note": "섬 S38·아이스 S39·갸루 S63 루프. 성당 S61은 일부 컷만 한 번. A01~04의 다시 들리는 거리를 청취."
+    },
+    "futureVoice": {
+      "proposedShortTermLUFS": -20,
+      "toleranceLU": 2,
+      "proposedPeakDBTP": -4,
+      "reservedHz": [
+        1000,
+        4000
+      ],
+      "note": "미래의 대사만. 짧은 문장은 여러 대사 묶음으로 측정. 자음이 묻히면 해당 대역 음악 다이내믹 EQ 최대 -2 dB 제안."
+    }
+  },
+  "ducking": {
+    "rules": [
+      {
+        "key": "일반 효과→음악",
+        "gainDB": -2,
+        "attackMs": 10,
+        "releaseMs": 180
+      },
+      {
+        "key": "큰 충돌·복구→음악",
+        "gainDB": -3,
+        "attackMs": 8,
+        "releaseMs": 260
+      },
+      {
+        "key": "미래 목소리→음악·환경",
+        "gainDB": -6,
+        "attackMs": 8,
+        "releaseMs": 400
+      },
+      {
+        "key": "미래 목소리→효과",
+        "gainDB": -3,
+        "attackMs": 8,
+        "releaseMs": 300
+      }
+    ],
+    "overlap": "중첩 시 같은 버스에서 가장 큰 감쇠만 사용. 말과 효과 동시 -6 dB. 무음의 예약 자리만으로는 덕킹을 작동하지 않음.",
+    "skillReference": "보이스 키 약 -30 dB, 4:1~8:1, 어택 ≤10ms, 릴리스 300~500ms 출발점. A-11 게임 성공 꼬리는 별도 -6 dB/복귀 400ms. 영화 효과 깊이는 제안."
+  },
+  "mapLevels": [
+    {
+      "slot": "M01",
+      "map": "갸루",
+      "track": "B09",
+      "gameFile": "video/public/audio/game-20261112/processed/ogg/B09_loop.ogg",
+      "gameReferenceLUFS": -23.9,
+      "gameReferenceDBTP": -12.2,
+      "bakedSourceGainDB": -11.9,
+      "proposedFilmTrimDB": 0,
+      "proposedBedLUFS": -23.9,
+      "note": "게임 가공본 체감과 인계 레벨 유지"
+    },
+    {
+      "slot": "M02",
+      "map": "무인도",
+      "track": "B06",
+      "gameFile": "video/public/audio/game-20261112/processed/ogg/B06.ogg",
+      "gameReferenceLUFS": -26.1,
+      "gameReferenceDBTP": -11.3,
+      "bakedSourceGainDB": 8.3,
+      "proposedFilmTrimDB": 0,
+      "proposedBedLUFS": -26.1,
+      "note": "게임 가공 게인을 추가로 더하지 않음. B06 사용자 -2 dB 반영"
+    },
+    {
+      "slot": "M03",
+      "map": "아이스",
+      "track": "B02",
+      "gameFile": "video/public/audio/game-20261112/processed/ogg/B02.ogg",
+      "gameReferenceLUFS": -24,
+      "gameReferenceDBTP": -9.7,
+      "bakedSourceGainDB": 1.8,
+      "proposedFilmTrimDB": 0,
+      "proposedBedLUFS": -24,
+      "note": "게임 가공본 체감과 인계 레벨 유지"
+    },
+    {
+      "slot": "M04",
+      "map": "공포",
+      "track": "B04",
+      "gameFile": "video/public/audio/game-20261112/processed/ogg/B04.ogg",
+      "gameReferenceLUFS": -24,
+      "gameReferenceDBTP": -10.1,
+      "bakedSourceGainDB": 5.8,
+      "proposedFilmTrimDB": 0,
+      "proposedBedLUFS": -24,
+      "note": "게임 가공본 체감과 인계 레벨 유지"
+    },
+    {
+      "slot": "M05",
+      "map": "퍼즐",
+      "track": "B08",
+      "gameFile": "video/public/audio/game-20261112/processed/ogg/B08_loop.ogg",
+      "gameReferenceLUFS": -27,
+      "gameReferenceDBTP": -16.4,
+      "bakedSourceGainDB": -15.5,
+      "proposedFilmTrimDB": 0,
+      "proposedBedLUFS": -27,
+      "note": "게임 가공본 체감과 인계 레벨 유지"
+    },
+    {
+      "slot": "M06",
+      "map": "보스",
+      "track": "B15",
+      "gameFile": "video/public/audio/game-20261112/processed/ogg/B15.ogg",
+      "gameReferenceLUFS": -24.1,
+      "gameReferenceDBTP": -12.4,
+      "bakedSourceGainDB": -5.4,
+      "proposedFilmTrimDB": 0,
+      "proposedBedLUFS": -24.1,
+      "note": "게임 가공본 체감과 인계 레벨 유지"
+    },
+    {
+      "slot": "M07",
+      "map": "엔딩",
+      "track": "B02",
+      "gameFile": "video/public/audio/game-20261112/processed/ogg/B02.ogg",
+      "gameReferenceLUFS": -24,
+      "gameReferenceDBTP": -9.7,
+      "bakedSourceGainDB": 1.8,
+      "proposedFilmTrimDB": 0,
+      "proposedBedLUFS": -24,
+      "note": "게임 가공본 체감과 인계 레벨 유지"
+    }
+  ],
+  "acceptance": [
+    "A/B 동일 음량 설정으로 게임↔영상과 V00 루프 경계·B15 내부 이음을 헤드폰과 부스 스피커로 청취",
+    "최종 음성이 있을 때 전체 믹스 통합 크기·진짜 최고점·가독성·펌핑을 다시 측정",
+    "현재 실제 합산 믹스·부스 출력·음성 측정은 미실시"
+  ]
+}

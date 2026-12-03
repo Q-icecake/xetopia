@@ -1,0 +1,181 @@
+{
+  "id": "V14_C02",
+  "cutId": "V14_C02",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V14_C02.png",
+  "rawSha256": "317fb818889be782a71e57b977625e73218c22895606bdcb41cdc3e1a744e295",
+  "rawSize": [
+    1586,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V14_C02.png",
+  "sha256": "29c190de56c82ffcbbdbef6fda33e739df1b295e5124d596c80871bb4c98f4db",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    170.458,
+    130.844,
+    128.395
+  ],
+  "meanRGB": [
+    201.901,
+    184.555,
+    184.055
+  ],
+  "baseRGB": [
+    246.0,
+    226.0,
+    184.0
+  ],
+  "shadeRGB": [
+    156.0,
+    143.0,
+    184.0
+  ],
+  "deltaEToBase": 0.131457,
+  "deltaEToShade": 0.137366,
+  "mean8bitRGB": [
+    202,
+    185,
+    184
+  ],
+  "paletteInBounds": true,
+  "gradeGamma": [
+    [
+      0.92588,
+      0.69796,
+      0.56788
+    ]
+  ],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 0,
+  "rawBlueCyanOutside": 0,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    223713,
+    0
+  ],
+  "blueCyanRegions": [],
+  "x": {
+    "bodyPixels": 99889,
+    "ringPixels": 69888,
+    "bodyMeanOKLab": [
+      0.758592,
+      0.050767,
+      0.131403
+    ],
+    "ringMeanOKLab": [
+      0.585749,
+      0.020111,
+      0.022106
+    ],
+    "deltaE_OK": 0.206786,
+    "signedDeltaL": 0.172843,
+    "absDeltaL": 0.172843,
+    "bodyBoundsPx": [
+      94,
+      643,
+      427,
+      1091
+    ],
+    "heightFraction": 0.37333333333333335
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "toneRamp": [
+      "#342542",
+      "#856A8D",
+      "#D9BCAC",
+      "#FCE7C4",
+      "#FFF7D9"
+    ],
+    "palettePosition": 0.5,
+    "broadActorProtection": 18,
+    "toneOriginalMix": 0.38,
+    "goldRegions": [
+      [
+        [
+          267,
+          265
+        ],
+        [
+          358,
+          265
+        ],
+        [
+          361,
+          423
+        ],
+        [
+          339,
+          512
+        ],
+        [
+          286,
+          512
+        ],
+        [
+          264,
+          423
+        ]
+      ],
+      [
+        [
+          462,
+          265
+        ],
+        [
+          553,
+          265
+        ],
+        [
+          555,
+          423
+        ],
+        [
+          534,
+          512
+        ],
+        [
+          481,
+          512
+        ],
+        [
+          459,
+          423
+        ]
+      ],
+      [
+        [
+          661,
+          265
+        ],
+        [
+          752,
+          265
+        ],
+        [
+          755,
+          423
+        ],
+        [
+          733,
+          512
+        ],
+        [
+          680,
+          512
+        ],
+        [
+          659,
+          423
+        ]
+      ]
+    ],
+    "goldFeather": 27,
+    "wallShadow": 0.52
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "V10_C01",
+  "cutId": "V10_C01",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V10_C01.png",
+  "rawSha256": "5145fe1b5221943bfa828eda24037d71ce4c264d09121cdbc44912c5943e35c5",
+  "rawSize": [
+    1586,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V10_C01.png",
+  "sha256": "2c804ac2d99756412ca1c77cd616b35362f26c0421089fa990c6885ef53c23c8",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    133.964,
+    109.605,
+    111.256
+  ],
+  "meanRGB": [
+    133.964,
+    109.605,
+    111.256
+  ],
+  "baseRGB": [
+    184.0,
+    178.0,
+    166.0
+  ],
+  "shadeRGB": [
+    108.0,
+    102.0,
+    94.0
+  ],
+  "deltaEToBase": 0.206548,
+  "deltaEToShade": 0.054771,
+  "paletteInBounds": true,
+  "gradeGamma": [],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 10098,
+  "rawBlueCyanOutside": 50,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    50
+  ],
+  "blueCyanRegions": [
+    {
+      "role": "AI ∎ 행렬의 1번째 결과물",
+      "polygon": [
+        [
+          541,
+          373
+        ],
+        [
+          584,
+          369
+        ],
+        [
+          584,
+          438
+        ],
+        [
+          541,
+          442
+        ]
+      ],
+      "blueCyanPixels": 4596
+    },
+    {
+      "role": "AI ∎ 행렬의 2번째 결과물",
+      "polygon": [
+        [
+          671,
+          350
+        ],
+        [
+          714,
+          346
+        ],
+        [
+          714,
+          415
+        ],
+        [
+          671,
+          419
+        ]
+      ],
+      "blueCyanPixels": 3076
+    },
+    {
+      "role": "AI ∎ 행렬의 3번째 결과물",
+      "polygon": [
+        [
+          772,
+          335
+        ],
+        [
+          815,
+          331
+        ],
+        [
+          815,
+          400
+        ],
+        [
+          772,
+          404
+        ]
+      ],
+      "blueCyanPixels": 2426
+    }
+  ],
+  "x": {
+    "bodyPixels": 82332,
+    "ringPixels": 56356,
+    "bodyMeanOKLab": [
+      0.734035,
+      0.052321,
+      0.123409
+    ],
+    "ringMeanOKLab": [
+      0.585224,
+      0.028677,
+      0.012406
+    ],
+    "deltaE_OK": 0.187151,
+    "signedDeltaL": 0.148811,
+    "absDeltaL": 0.148811,
+    "bodyBoundsPx": [
+      563,
+      238,
+      851,
+      620
+    ],
+    "heightFraction": 0.31833333333333336
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  }
+}

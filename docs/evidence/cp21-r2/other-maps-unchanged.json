@@ -1,0 +1,131 @@
+{
+  "method": "전체 뷰포트의 모든 RGBA 화소 일치. 마스크·허용 오차 없음. 같은 브라우저, 고정 시계, 실제 이동 키 입력.",
+  "browser": "158.0.4370.45",
+  "maps": {
+    "gyaru": {
+      "urls": [
+        "http://127.0.0.1:5173/checkpoints/cp21-r1/",
+        "http://127.0.0.1:5173/checkpoints/cp21-r2/"
+      ],
+      "question": "왕이 넘어지면?",
+      "selection": "crown",
+      "hp": 4,
+      "pairs": [
+        {
+          "state": "open",
+          "paths": [
+            "browser/gyaru-cp21-r1-open.png",
+            "browser/gyaru-cp21-r2-open.png"
+          ],
+          "sha256": [
+            "2c6b8bb9b4851d14da0a47095840ce384aef87be69df6bc537c18b1ef1399517",
+            "2c6b8bb9b4851d14da0a47095840ce384aef87be69df6bc537c18b1ef1399517"
+          ],
+          "width": 1280,
+          "height": 800,
+          "comparedPixels": 1024000,
+          "pixelsDifferent": 0
+        },
+        {
+          "state": "selected",
+          "paths": [
+            "browser/gyaru-cp21-r1-selected.png",
+            "browser/gyaru-cp21-r2-selected.png"
+          ],
+          "sha256": [
+            "14bc3ac438e1666cf2b61b1d0f8a86fb8e3901f64511346271c2839afe4d7fce",
+            "14bc3ac438e1666cf2b61b1d0f8a86fb8e3901f64511346271c2839afe4d7fce"
+          ],
+          "width": 1280,
+          "height": 800,
+          "comparedPixels": 1024000,
+          "pixelsDifferent": 0
+        }
+      ]
+    },
+    "island": {
+      "urls": [
+        "http://127.0.0.1:5173/checkpoints/cp21-r1/?inspectStage=island",
+        "http://127.0.0.1:5173/checkpoints/cp21-r2/?inspectStage=island"
+      ],
+      "question": "같은 기호는 같은 값이야. ◆ + ◆ = 6, ◆ + ● = 7일 때 ●는?",
+      "selection": "2",
+      "hp": 2,
+      "pairs": [
+        {
+          "state": "open",
+          "paths": [
+            "browser/island-cp21-r1-open.png",
+            "browser/island-cp21-r2-open.png"
+          ],
+          "sha256": [
+            "d566337e1e6daad728cba13de82196e5762ff0f80cd3d7406259e48d78a19d72",
+            "d566337e1e6daad728cba13de82196e5762ff0f80cd3d7406259e48d78a19d72"
+          ],
+          "width": 1280,
+          "height": 800,
+          "comparedPixels": 1024000,
+          "pixelsDifferent": 0
+        },
+        {
+          "state": "selected",
+          "paths": [
+            "browser/island-cp21-r1-selected.png",
+            "browser/island-cp21-r2-selected.png"
+          ],
+          "sha256": [
+            "b3e6cfc97bc93ee5d6e02dd34715c9a368d42d9321f0adc1782db2c146ed2f1a",
+            "b3e6cfc97bc93ee5d6e02dd34715c9a368d42d9321f0adc1782db2c146ed2f1a"
+          ],
+          "width": 1280,
+          "height": 800,
+          "comparedPixels": 1024000,
+          "pixelsDifferent": 0
+        }
+      ]
+    },
+    "ice": {
+      "urls": [
+        "http://127.0.0.1:5173/checkpoints/cp21-r1/?inspectStage=ice",
+        "http://127.0.0.1:5173/checkpoints/cp21-r2/?inspectStage=ice"
+      ],
+      "question": "−8℃에서 온도가 3℃씩 네 번 올라갔어. 지금은 몇 ℃일까?",
+      "selection": "-5",
+      "hp": 2,
+      "pairs": [
+        {
+          "state": "open",
+          "paths": [
+            "browser/ice-cp21-r1-open.png",
+            "browser/ice-cp21-r2-open.png"
+          ],
+          "sha256": [
+            "68ffb022d9177edc8917292a32e551a22d4657442f2ce706f0d8fc85ce9f2125",
+            "68ffb022d9177edc8917292a32e551a22d4657442f2ce706f0d8fc85ce9f2125"
+          ],
+          "width": 1280,
+          "height": 800,
+          "comparedPixels": 1024000,
+          "pixelsDifferent": 0
+        },
+        {
+          "state": "selected",
+          "paths": [
+            "browser/ice-cp21-r1-selected.png",
+            "browser/ice-cp21-r2-selected.png"
+          ],
+          "sha256": [
+            "014fc9fba6c958c57174fffc20cd71a451b41f93ddd2a86b24576393ccd04feb",
+            "014fc9fba6c958c57174fffc20cd71a451b41f93ddd2a86b24576393ccd04feb"
+          ],
+          "width": 1280,
+          "height": 800,
+          "comparedPixels": 1024000,
+          "pixelsDifferent": 0
+        }
+      ]
+    }
+  },
+  "totalPixels": 6144000,
+  "differentPixels": 0
+}

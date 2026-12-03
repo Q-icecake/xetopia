@@ -1,0 +1,82 @@
+{
+  "world": "docs/evidence/cp21-r2/browser/horror-world.png",
+  "method": "All decoded pixels; IEC sRGB to linear WCAG relative luminance, HSV percentages",
+  "metrics": {
+    "world": {
+      "width": 1280,
+      "height": 800,
+      "meanRGB": [
+        79.604224609375,
+        41.569880859375,
+        105.0935283203125
+      ],
+      "meanLuminance": 0.08393779553721951,
+      "blueCyanPercent": 0.07099609375,
+      "pinkMagentaPercent": 3.5462890625
+    },
+    "original": {
+      "width": 1280,
+      "height": 801,
+      "meanRGB": [
+        59.553125,
+        23.502007256554307,
+        88.63952676342072
+      ],
+      "meanLuminance": 0.03847087291712783,
+      "blueCyanPercent": 0.012484394506866416,
+      "pinkMagentaPercent": 5.2539794007490634,
+      "worldGap": 0.045466922620091686
+    },
+    "a": {
+      "width": 1280,
+      "height": 801,
+      "meanRGB": [
+        51.44800834893883,
+        48.516077559300875,
+        54.98057018570537
+      ],
+      "meanLuminance": 0.04287870494414379,
+      "blueCyanPercent": 0.06622581148564295,
+      "pinkMagentaPercent": 0.015410424469413233,
+      "worldGap": 0.04105909059307573
+    },
+    "b": {
+      "width": 1280,
+      "height": 801,
+      "meanRGB": [
+        58.30559944600499,
+        57.37861657303371,
+        66.00084074594257
+      ],
+      "meanLuminance": 0.05351565826749663,
+      "blueCyanPercent": 0.013362203495630462,
+      "pinkMagentaPercent": 0.008192883895131085,
+      "worldGap": 0.030422137269722885
+    }
+  },
+  "vars": {
+    "base": "333137",
+    "panel": "2a1640e6",
+    "line": "b48ad8",
+    "ink": "f6ecff",
+    "accent": "e5bac8",
+    "accent-ink": "1e1030",
+    "light": "cdbca6",
+    "dark": "2a1640",
+    "primary": "e3c27a",
+    "bubble": "d9cab5",
+    "shadow": "1e1030"
+  },
+  "contrast": {
+    "card": 8.809317687147654,
+    "bubble": 11.1482850307753,
+    "selected": 10.400330693809803,
+    "submit": 10.464093776402837,
+    "questionMinimum": 12.297937517036972
+  },
+  "cardLuminance": 0.5169874911640738,
+  "submittedWrong": {
+    "opacity": 0.66,
+    "contrast": 4.5609333878340514
+  }
+}

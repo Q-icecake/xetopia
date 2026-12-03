@@ -1,0 +1,141 @@
+{
+  "id": "V17_C02",
+  "cutId": "V17_C02",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V17_C02.png",
+  "rawSha256": "3654a3ef0c9093dfc2a3b3edac379188e9aea3590798133ea6cff633ba3b7c5e",
+  "rawSize": [
+    1586,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V17_C02.png",
+  "sha256": "ce2b642062404d5df83617e68546cc4bf480e208f7e6a15c433df2bba6811605",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    108.542,
+    67.366,
+    93.086
+  ],
+  "meanRGB": [
+    41.893,
+    30.724,
+    52.001
+  ],
+  "baseRGB": [
+    42.0,
+    34.0,
+    56.0
+  ],
+  "shadeRGB": [
+    18.0,
+    14.0,
+    28.0
+  ],
+  "deltaEToBase": 0.011394,
+  "deltaEToShade": 0.086314,
+  "mean8bitRGB": [
+    42,
+    31,
+    52
+  ],
+  "paletteInBounds": true,
+  "gradeGamma": [
+    [
+      3.73256,
+      1.93768,
+      1.73652
+    ],
+    [
+      1.19375,
+      0.94495,
+      0.99975
+    ]
+  ],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 65980,
+  "rawBlueCyanOutside": 5139,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    974261,
+    952291
+  ],
+  "blueCyanRegions": [
+    {
+      "role": "AI 증명 · 오른쪽 위 한 칸",
+      "polygon": [
+        [
+          500,
+          54
+        ],
+        [
+          546,
+          54
+        ],
+        [
+          601,
+          81
+        ],
+        [
+          659,
+          158
+        ],
+        [
+          700,
+          254
+        ],
+        [
+          704,
+          315
+        ],
+        [
+          591,
+          327
+        ],
+        [
+          582,
+          273
+        ],
+        [
+          555,
+          227
+        ],
+        [
+          502,
+          208
+        ]
+      ],
+      "blueCyanPixels": 65980
+    }
+  ],
+  "x": {
+    "bodyPixels": 89570,
+    "ringPixels": 67002,
+    "bodyMeanOKLab": [
+      0.700197,
+      0.065607,
+      0.126187
+    ],
+    "ringMeanOKLab": [
+      0.285126,
+      0.012813,
+      -0.008601
+    ],
+    "deltaE_OK": 0.43959,
+    "signedDeltaL": 0.415071,
+    "absDeltaL": 0.415071,
+    "bodyBoundsPx": [
+      790,
+      684,
+      1122,
+      1082
+    ],
+    "heightFraction": 0.33166666666666667
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  }
+}

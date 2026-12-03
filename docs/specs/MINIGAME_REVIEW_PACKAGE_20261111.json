@@ -1,0 +1,39 @@
+{
+  "role": "engineering",
+  "goal": "CP15 미니게임 안내/연습/새 실전의 무설치 단일 HTML 배포",
+  "input": "game/checkpoints/cp15-r1",
+  "hashes": {
+    "puzzles.html": "264997e46bde5065c7334c66a86a3472309e2408ccb43234ff32ede9e92d93f3",
+    "assets/puzzles-_Z8-XR-j.js": "2e7f688c9fe05691ce74a7fb66e5ededc1db87746111d744ffd34fdf8e958fbb",
+    "assets/sudoku-course-CfReFjdT.js": "6888b329f5cdf7355e06e0d0742d2f1dc4dbd44d913746181c70e0cd564cb676",
+    "assets/sudoku-course-bPkNxE-t.css": "0bdce6051cba70ee65ebe2e07c77459902d51ccb92a17962f6391392d4e8182b",
+    "assets/puzzles-BBvT3yvK.css": "80c240740a511405dce45250a3f097456e95311a179fb64699bcde109ff6f4c7"
+  },
+  "allowed": [
+    "tools/review-pack/*",
+    "deliverables/minigame-review-20261111/*",
+    "deliverables/XETOPIA_minigames_20261111.zip",
+    "docs/specs/MINIGAME_REVIEW_PACKAGE_20261111.json"
+  ],
+  "forbidden": [
+    "game 및 원본 수정",
+    "새 체크포인트",
+    "외부 업로드",
+    "커밋",
+    "설치"
+  ],
+  "tests": [
+    "file:// Edge 오프라인 코스 완주",
+    "담당별 첫 화면",
+    "소스 SHA256 보존"
+  ],
+  "outputs": [
+    "미니게임별 단일 HTML 3개",
+    "실행 안내",
+    "피드백 양식",
+    "ZIP",
+    "검증 기록"
+  ],
+  "done": "세 코스 실제 입력 완주 및 원본 해시 일치",
+  "unfinishedRuns": "기존 progress.log 모두 exit=0 종료 확인"
+}

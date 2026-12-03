@@ -1,0 +1,2773 @@
+{
+  "tool": "xetopia-control-plane",
+  "version": "1.0.0",
+  "generatedAt": "2026-11-20T01:18:13.085Z",
+  "root": "C:\\Users\\q_ice\\OneDrive\\Main\\Codex\\수과탐게임",
+  "task": "E-03",
+  "verdict": "FAIL",
+  "checks": [
+    {
+      "code": "C01",
+      "verdict": "WARN",
+      "items": [
+        {
+          "verdict": "WARN",
+          "reason": "unset"
+        }
+      ]
+    },
+    {
+      "code": "C02",
+      "verdict": "PASS",
+      "items": [
+        {
+          "verdict": "PASS",
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "code": "C03",
+      "verdict": "PASS",
+      "items": [
+        {
+          "verdict": "PASS",
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "code": "C04",
+      "verdict": "PASS",
+      "items": [
+        {
+          "verdict": "PASS",
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "code": "C05",
+      "verdict": "FAIL",
+      "items": [
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "v00-style-draft4",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "v00-style-draft6",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "v00-style-draft7",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "v00-style-draft8",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "v00-style-draft9",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "v00-style-draft10",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "animatic-v4",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "t02-map-stages",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "t07-wide-styles",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "t10-concept-frames",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "t16-dc-r3",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "g02a-feedback-survey",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "guide",
+          "name": "g03b-sudoku-composition",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "guide",
+          "name": "g03d-sudoku-wonder-first",
+          "status": "UNKNOWN"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "progress-after-end",
+          "repo": "main",
+          "name": "E-03-r1",
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "code": "C06",
+      "verdict": "PASS",
+      "items": [
+        {
+          "verdict": "PASS",
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "code": "C07",
+      "verdict": "WARN",
+      "items": [
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "docs/control/out/STATUS.md"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "docs/control/out/check-E-03.json"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "docs/control/out/check-E-07a.json"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "docs/control/out/check-G-03.json"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "docs/control/out/check-I-01.json"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "docs/specs/E-03_CONTROL_PLANE_PHASE1.report.md"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/cp.mjs"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/cp.test.mjs"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/lib/checks.mjs"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/lib/io.mjs"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/lib/providers.mjs"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/lib/registry.mjs"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/lib/runs.mjs"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/lib/status.mjs"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/live-verification.json"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/test-results.txt"
+        },
+        {
+          "verdict": "WARN",
+          "reason": "write-uncommitted",
+          "path": "tools/control/verify-live.mjs"
+        }
+      ]
+    },
+    {
+      "code": "C08",
+      "verdict": "FAIL",
+      "items": [
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/specs/E-03_CONTROL_PLANE_PHASE1.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "AGENTS.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/roles/engineering.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/config.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/LESSONS.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/MIGRATION_PROMPTS.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/out/check-E-03.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/out/check-E-07a.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/out/check-G-03.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/out/check-I-01.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/out/STATUS.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/README.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/run-resolutions.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/A-11.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/D-01.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/D-02.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/D-03.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/D-04.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/E-00.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/E-01.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/E-02.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/E-03.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/E-04.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/E-05.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/E-06.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/E-07.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/E-07a.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/E-07b.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/G-02.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/G-03.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/control/tasks/I-01.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/design/PREFERENCES.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/a10-audio-processed.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/a10-audio-processed.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/a10-audio-processed.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/a10-audio-processed.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/a11-game-audio-staging.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/a11-game-audio-staging.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/a11-game-audio-staging.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/a11-game-audio-staging.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/animatic-v4.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/animatic-v4.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/animatic-v4.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/animatic-v4.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/E-03-r1.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/E-03-r1.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/E-03-r1.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/E-03-r1.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/g02a-feedback-survey.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/g02a-feedback-survey.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/g02a-feedback-survey.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/g02a-feedback-survey.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/phase2-readonly.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/phase2-readonly.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/phase2-readonly.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/phase2-readonly.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T02-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T03-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T05-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T06-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T07-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T08-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T09-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T10-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T11-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T12-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T13-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T14-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T15-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T16-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/pre-T17-protected.sha",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t01-scene-kit.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t01-scene-kit.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t01-scene-kit.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t01-scene-kit.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t02-map-stages.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t02-map-stages.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t02-map-stages.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t02-map-stages.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t03-v00-art.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t03-v00-art.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t03-v00-art.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t03-v00-art.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t05-style-study.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t05-style-study.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t05-style-study.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t05-style-study.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t06-b-variants.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t06-b-variants.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t06-b-variants.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t06-b-variants.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t07-wide-styles.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t07-wide-styles.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t07-wide-styles.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t07-wide-styles.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t08-real-styles.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t08-real-styles.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t08-real-styles.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t08-real-styles.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t09-gen-r1.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t09-gen-r1.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t09-gen-r1.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t10-concept-frames.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t10-concept-frames.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t10-concept-frames.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t10-concept-frames.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t11-v5-shell-k8.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t11-v5-shell-k8.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t11-v5-shell-k8.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t11-v5-shell-k8.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t12-worlds-k1-k3.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t12-worlds-k1-k3.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t12-worlds-k1-k3.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t12-worlds-k1-k3.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "sandbox-entry-missing",
+          "path": ".codex-runs/t13-guide-integration-r2.events.jsonl",
+          "inheritance": "off"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "sandbox-entry-missing",
+          "path": ".codex-runs/t13-guide-integration-r2.log",
+          "inheritance": "off"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "sandbox-entry-missing",
+          "path": ".codex-runs/t13-guide-integration-r2.progress.log",
+          "inheritance": "off"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t13-guide-integration.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t13-guide-integration.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t13-guide-integration.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t13-guide-integration.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t13-worlds-k4-k6.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t13-worlds-k4-k6.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t13-worlds-k4-k6.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t14-k7-dc.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t14-k7-dc.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t14-k7-dc.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t14-k7-dc.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "FAIL",
+          "reason": "sandbox-entry-missing",
+          "path": ".codex-runs/t14-quiz-map-theme-r2.progress.log",
+          "inheritance": "off"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t14-quiz-map-theme.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t14-quiz-map-theme.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t14-quiz-map-theme.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t14-quiz-map-theme.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t15-dc-r2.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t15-dc-r2.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t15-dc-r2.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t15-dc-r2.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t16-dc-r3.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t16-dc-r3.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t16-dc-r3.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t16-dc-r3.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t17-v00-game-link.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t17-v00-game-link.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/t17-v00-game-link.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft1.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft1.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft1.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft1.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft10.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft10.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft10.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft10.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft2.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft2.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft2.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft2.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft3.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft3.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft3.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft3.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft4.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft4.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft4.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft4.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft5.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft5.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft5.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft5.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft6.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft6.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft6.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft6.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft7.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft7.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft7.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft7.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft8.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft8.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft8.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft8.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft9.events.jsonl",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft9.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft9.md",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": ".codex-runs/v00-style-draft9.progress.log",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/cp.mjs",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/cp.test.mjs",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/lib/checks.mjs",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/lib/io.mjs",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/lib/providers.mjs",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/lib/registry.mjs",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/lib/runs.mjs",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/lib/status.mjs",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/live-verification.json",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/test-results.txt",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "tools/control/verify-live.mjs",
+          "inheritance": "on"
+        },
+        {
+          "verdict": "PASS",
+          "reason": "sandbox-entry",
+          "path": "docs/specs/E-03_CONTROL_PLANE_PHASE1.report.md",
+          "inheritance": "on"
+        }
+      ]
+    },
+    {
+      "code": "C09",
+      "verdict": "PASS",
+      "items": [
+        {
+          "verdict": "PASS",
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "code": "C10",
+      "verdict": "PASS",
+      "items": [
+        {
+          "verdict": "PASS",
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "code": "C11",
+      "verdict": "PASS",
+      "items": [
+        {
+          "verdict": "PASS",
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "code": "C12",
+      "verdict": "PASS",
+      "items": [
+        {
+          "verdict": "PASS",
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "code": "C13",
+      "verdict": "PASS",
+      "items": [
+        {
+          "verdict": "PASS",
+          "reason": "ok"
+        }
+      ]
+    }
+  ],
+  "runs": {
+    "blocking": [
+      {
+        "id": "v00-style-draft4-1794358926929-36500",
+        "name": "v00-style-draft4",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T01:10:00.481Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "v00-style-draft6-1794360816288-27552",
+        "name": "v00-style-draft6",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T01:43:41.464Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "v00-style-draft7-1794373833523-21860",
+        "name": "v00-style-draft7",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T05:22:47.101Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "v00-style-draft8-1794382102637-27936",
+        "name": "v00-style-draft8",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T07:57:15.640Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "v00-style-draft9-1794389731755-10932",
+        "name": "v00-style-draft9",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T09:48:29.917Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "v00-style-draft10-1794390777403-17328",
+        "name": "v00-style-draft10",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T10:07:52.230Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "animatic-v4-1794401011320-18664",
+        "name": "animatic-v4",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T12:59:47.541Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "t02-map-stages-1794409669193-45088",
+        "name": "t02-map-stages",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T15:26:46.484Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "t07-wide-styles-1794418062252-43108",
+        "name": "t07-wide-styles",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T18:01:30.007Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "t10-concept-frames-1794438213887-41492",
+        "name": "t10-concept-frames",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-11T23:44:12.684Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "t16-dc-r3-1794461123991-27132",
+        "name": "t16-dc-r3",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-12T05:43:38.493Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "g02a-feedback-survey-1794591782334-52216",
+        "name": "g02a-feedback-survey",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-13T17:47:20.474Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "g03b-sudoku-composition-1794596551788-49956",
+        "name": "g03b-sudoku-composition",
+        "repo": "guide",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-13T19:37:03.683Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "g03d-sudoku-wonder-first-1794819203850-28720",
+        "name": "g03d-sudoku-wonder-first",
+        "repo": "guide",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-16T09:22:48.678Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      },
+      {
+        "id": "E-03-r1-1795130945040-2300",
+        "name": "E-03-r1",
+        "repo": "main",
+        "source": "runs.jsonl",
+        "observedAt": "2026-11-19T23:51:09.101Z",
+        "status": "UNKNOWN",
+        "reason": "progress-after-end",
+        "observedStatus": "UNKNOWN",
+        "blocking": true
+      }
+    ],
+    "resolved": [
+      {
+        "name": "t14-quiz-map-theme-r2",
+        "repo": "main",
+        "source": "progress-only",
+        "observedAt": "2026-11-12T22:25:56.000Z",
+        "status": "RESOLVED(ENDED)",
+        "reason": "evidence-resolution",
+        "observedStatus": "UNKNOWN",
+        "blocking": false
+      },
+      {
+        "name": "t13-guide-integration-r2",
+        "repo": "main",
+        "source": "progress-only",
+        "observedAt": "2026-11-12T22:36:53.000Z",
+        "status": "RESOLVED(ENDED)",
+        "reason": "evidence-resolution",
+        "observedStatus": "UNKNOWN",
+        "blocking": false
+      }
+    ]
+  },
+  "dispatchPreview": {
+    "executable": "node",
+    "args": [
+      "C:\\Users\\q_ice\\.claude\\skills\\codex-dispatch\\codex-task.mjs",
+      "작업 ID E-03 재작업 r2. docs/specs/E-03_CONTROL_PLANE_PHASE1.md의 10절(재작업 r2)만 수행하고, 명세의 테스트와 8절 실제 환경 확인을 다시 실행한 뒤 보고서 끝에 r2 절을 덧붙여 보고하라.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "--role",
+      "engineering",
+      "--name",
+      "E-03-r2",
+      "--model",
+      "gpt-6.1-sol",
+      "--effort",
+      "high",
+      "--sandbox",
+      "workspace-write"
+    ],
+    "command": "node \"C:\\\\Users\\\\q_ice\\\\.claude\\\\skills\\\\codex-dispatch\\\\codex-task.mjs\" \"작업 ID E-03 재작업 r2. docs/specs/E-03_CONTROL_PLANE_PHASE1.md의 10절(재작업 r2)만 수행하고, 명세의 테스트와 8절 실제 환경 확인을 다시 실행한 뒤 보고서 끝에 r2 절을 덧붙여 보고하라.\\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.\" \"--role\" \"engineering\" \"--name\" \"E-03-r2\" \"--model\" \"gpt-6.1-sol\" \"--effort\" \"high\" \"--sandbox\" \"workspace-write\"",
+    "executed": false,
+    "note": "표시 전용. shell에 전달하지 않는다."
+  },
+  "sources": [
+    {
+      "path": "docs/control/config.json",
+      "mtime": "2026-11-19T23:54:46.920Z",
+      "size": 1396
+    },
+    {
+      "path": "docs/control/run-resolutions.json",
+      "mtime": "2026-11-19T23:23:07.243Z",
+      "size": 2862
+    },
+    {
+      "path": "../../../../AppData/Roaming/codex-dispatch/config.json",
+      "mtime": "2026-10-25T04:16:54.288Z",
+      "size": 197
+    },
+    {
+      "path": "docs/control/tasks/A-11.json",
+      "mtime": "2026-11-19T23:26:54.714Z",
+      "size": 3073,
+      "sha256": "09f275eb9b25d07dab3884b026dd35d30f355098385f8097ed283ce2a7bd361a"
+    },
+    {
+      "path": "docs/control/tasks/D-01.json",
+      "mtime": "2026-11-19T23:26:54.683Z",
+      "size": 1236,
+      "sha256": "c4ccc2be58ea6c15f72e23c14e957719363b2dd95c937e18203e0165f81f304b"
+    },
+    {
+      "path": "docs/control/tasks/D-02.json",
+      "mtime": "2026-11-19T23:26:54.684Z",
+      "size": 1286,
+      "sha256": "d14e923b46df94961ac439aae9802260a8f2cffb4f0ba537910705047ee63667"
+    },
+    {
+      "path": "docs/control/tasks/D-03.json",
+      "mtime": "2026-11-19T23:26:54.705Z",
+      "size": 1673,
+      "sha256": "84375589c63b414b87774d2f28ce75b0265fda9f042130eed3bcd516ca2b5044"
+    },
+    {
+      "path": "docs/control/tasks/D-04.json",
+      "mtime": "2026-11-19T23:26:54.687Z",
+      "size": 1338,
+      "sha256": "9441682d1e835bd6296b56726de393cf476514fc0b4f351451091cff5c6fc7e6"
+    },
+    {
+      "path": "docs/control/tasks/E-00.json",
+      "mtime": "2026-11-19T23:26:54.707Z",
+      "size": 2457,
+      "sha256": "9d83c4f3bfd3eeca1162783b71a074e34f6c47a679e730453a3c36675deb59e5"
+    },
+    {
+      "path": "docs/control/tasks/E-01.json",
+      "mtime": "2026-11-20T00:11:37.043Z",
+      "size": 21357,
+      "sha256": "c665d6bbb3ce6f7a1442e4871610341116d675dca93265579adcf30e5590e6d8"
+    },
+    {
+      "path": "docs/control/tasks/E-02.json",
+      "mtime": "2026-11-19T23:26:54.691Z",
+      "size": 2237,
+      "sha256": "4606cbd8234e0c2c45239eed6502a25c8511f52b1054c4515eab9e37a26f584a"
+    },
+    {
+      "path": "docs/control/tasks/E-03.json",
+      "mtime": "2026-11-20T01:18:06.563Z",
+      "size": 9686,
+      "sha256": "81e235837295228f6eece0618ff3f851286427e322e78c08aa104f2d1a20390a"
+    },
+    {
+      "path": "docs/control/tasks/E-04.json",
+      "mtime": "2026-11-19T23:26:54.695Z",
+      "size": 3004,
+      "sha256": "4c71d0f950cd4ff012546599a0353f002f3b74cc6c1d5003fc18fff7bcd49a72"
+    },
+    {
+      "path": "docs/control/tasks/E-05.json",
+      "mtime": "2026-11-19T23:26:54.696Z",
+      "size": 1981,
+      "sha256": "f4844dd07788ceef78697f38344089cd13a9daff692ada7abe8f9953e663170e"
+    },
+    {
+      "path": "docs/control/tasks/E-06.json",
+      "mtime": "2026-11-19T23:26:54.698Z",
+      "size": 1815,
+      "sha256": "0d32a1efb13f1d68fdece2ea977b45018d46e26a24d2ad404d4e09541472817b"
+    },
+    {
+      "path": "docs/control/tasks/E-07.json",
+      "mtime": "2026-11-20T00:10:00.519Z",
+      "size": 1436,
+      "sha256": "59ed57770e7a0682170badafab426fcf21b87255faa75f18c7320c391e4f8cf2"
+    },
+    {
+      "path": "docs/control/tasks/E-07a.json",
+      "mtime": "2026-11-20T00:10:00.521Z",
+      "size": 4075,
+      "sha256": "a7c40511b7aa0a2733534bb3c9c22f62d880f0e66dc2788c3491bccd38357092"
+    },
+    {
+      "path": "docs/control/tasks/E-07b.json",
+      "mtime": "2026-11-20T00:10:00.521Z",
+      "size": 4218,
+      "sha256": "5e759e947317ec65b90ca107b4283aff559929bf49f263acfc60b4566ee3f2dc"
+    },
+    {
+      "path": "docs/control/tasks/G-02.json",
+      "mtime": "2026-11-19T23:26:54.711Z",
+      "size": 3101,
+      "sha256": "8e48abbed3937e658a8b7899729673fbadfa76df88e37dc4a6c20c4f126ceaa4"
+    },
+    {
+      "path": "docs/control/tasks/G-03.json",
+      "mtime": "2026-11-19T23:26:54.713Z",
+      "size": 4207,
+      "sha256": "5435e8091be4aa73f8380362538f1c87636158caf3fb97bb5c3ae7dceac59426"
+    },
+    {
+      "path": "docs/control/tasks/I-01.json",
+      "mtime": "2026-11-19T23:26:54.709Z",
+      "size": 4211,
+      "sha256": "717bf57c91cd6f4b6558720b9ba02365e65b1a3cbb68fbdc353a2be60c1b6e67"
+    },
+    {
+      "path": "../../../../AppData/Roaming/codex-dispatch/runs.jsonl",
+      "mtime": "2026-11-19T23:51:09.101Z",
+      "size": 219786
+    },
+    {
+      "path": ".codex-runs/phase2-readonly.progress.log",
+      "mtime": "2026-11-10T23:22:44.480Z",
+      "size": 2304
+    },
+    {
+      "path": ".codex-runs/phase2-readonly.md",
+      "mtime": "2026-11-10T23:22:43.956Z",
+      "size": 2596
+    },
+    {
+      "path": ".codex-runs/v00-style-draft1.progress.log",
+      "mtime": "2026-11-10T23:33:31.630Z",
+      "size": 6226
+    },
+    {
+      "path": ".codex-runs/v00-style-draft1.md",
+      "mtime": "2026-11-10T23:33:31.366Z",
+      "size": 779
+    },
+    {
+      "path": ".codex-runs/v00-style-draft2.progress.log",
+      "mtime": "2026-11-10T23:54:25.518Z",
+      "size": 7655
+    },
+    {
+      "path": ".codex-runs/v00-style-draft2.md",
+      "mtime": "2026-11-10T23:54:24.947Z",
+      "size": 677
+    },
+    {
+      "path": ".codex-runs/v00-style-draft3.progress.log",
+      "mtime": "2026-11-11T00:44:29.852Z",
+      "size": 5400
+    },
+    {
+      "path": ".codex-runs/v00-style-draft3.md",
+      "mtime": "2026-11-11T00:44:29.819Z",
+      "size": 541
+    },
+    {
+      "path": ".codex-runs/v00-style-draft4.progress.log",
+      "mtime": "2026-11-11T01:10:00.481Z",
+      "size": 5062
+    },
+    {
+      "path": ".codex-runs/v00-style-draft4.md",
+      "mtime": "2026-11-11T01:10:00.207Z",
+      "size": 737
+    },
+    {
+      "path": ".codex-runs/v00-style-draft5.progress.log",
+      "mtime": "2026-11-11T01:31:07.385Z",
+      "size": 6284
+    },
+    {
+      "path": ".codex-runs/v00-style-draft5.md",
+      "mtime": "2026-11-11T01:31:07.347Z",
+      "size": 765
+    },
+    {
+      "path": ".codex-runs/v00-style-draft6.progress.log",
+      "mtime": "2026-11-11T01:43:41.464Z",
+      "size": 7544
+    },
+    {
+      "path": ".codex-runs/v00-style-draft6.md",
+      "mtime": "2026-11-11T01:43:41.429Z",
+      "size": 570
+    },
+    {
+      "path": ".codex-runs/v00-style-draft7.progress.log",
+      "mtime": "2026-11-11T05:22:47.101Z",
+      "size": 6595
+    },
+    {
+      "path": ".codex-runs/v00-style-draft7.md",
+      "mtime": "2026-11-11T05:22:46.566Z",
+      "size": 355
+    },
+    {
+      "path": ".codex-runs/v00-style-draft8.progress.log",
+      "mtime": "2026-11-11T07:57:15.640Z",
+      "size": 9304
+    },
+    {
+      "path": ".codex-runs/v00-style-draft8.md",
+      "mtime": "2026-11-11T07:57:14.771Z",
+      "size": 1148
+    },
+    {
+      "path": ".codex-runs/v00-style-draft9.progress.log",
+      "mtime": "2026-11-11T09:48:29.917Z",
+      "size": 8441
+    },
+    {
+      "path": ".codex-runs/v00-style-draft9.md",
+      "mtime": "2026-11-11T09:48:28.698Z",
+      "size": 759
+    },
+    {
+      "path": ".codex-runs/v00-style-draft10.progress.log",
+      "mtime": "2026-11-11T10:07:52.230Z",
+      "size": 7437
+    },
+    {
+      "path": ".codex-runs/v00-style-draft10.md",
+      "mtime": "2026-11-11T10:07:51.950Z",
+      "size": 933
+    },
+    {
+      "path": ".codex-runs/animatic-v4.progress.log",
+      "mtime": "2026-11-11T12:59:47.541Z",
+      "size": 7469
+    },
+    {
+      "path": ".codex-runs/animatic-v4.md",
+      "mtime": "2026-11-11T12:59:47.258Z",
+      "size": 663
+    },
+    {
+      "path": ".codex-runs/t01-scene-kit.progress.log",
+      "mtime": "2026-11-11T14:08:50.480Z",
+      "size": 18075
+    },
+    {
+      "path": ".codex-runs/t01-scene-kit.md",
+      "mtime": "2026-11-11T14:08:50.052Z",
+      "size": 833
+    },
+    {
+      "path": ".codex-runs/t02-map-stages.progress.log",
+      "mtime": "2026-11-11T15:26:46.484Z",
+      "size": 11915
+    },
+    {
+      "path": ".codex-runs/t02-map-stages.md",
+      "mtime": "2026-11-11T15:26:45.723Z",
+      "size": 593
+    },
+    {
+      "path": ".codex-runs/t03-v00-art.progress.log",
+      "mtime": "2026-11-11T16:03:59.530Z",
+      "size": 10425
+    },
+    {
+      "path": ".codex-runs/t03-v00-art.md",
+      "mtime": "2026-11-11T16:03:59.223Z",
+      "size": 609
+    },
+    {
+      "path": ".codex-runs/t05-style-study.progress.log",
+      "mtime": "2026-11-11T16:49:55.389Z",
+      "size": 9783
+    },
+    {
+      "path": ".codex-runs/t05-style-study.md",
+      "mtime": "2026-11-11T16:49:54.760Z",
+      "size": 694
+    },
+    {
+      "path": ".codex-runs/t06-b-variants.progress.log",
+      "mtime": "2026-11-11T17:26:34.487Z",
+      "size": 10539
+    },
+    {
+      "path": ".codex-runs/t06-b-variants.md",
+      "mtime": "2026-11-11T17:26:33.923Z",
+      "size": 692
+    },
+    {
+      "path": ".codex-runs/t07-wide-styles.progress.log",
+      "mtime": "2026-11-11T18:01:30.007Z",
+      "size": 11601
+    },
+    {
+      "path": ".codex-runs/t07-wide-styles.md",
+      "mtime": "2026-11-11T18:01:29.440Z",
+      "size": 695
+    },
+    {
+      "path": ".codex-runs/t08-real-styles.progress.log",
+      "mtime": "2026-11-11T22:40:44.973Z",
+      "size": 13057
+    },
+    {
+      "path": ".codex-runs/t08-real-styles.md",
+      "mtime": "2026-11-11T22:40:44.903Z",
+      "size": 872
+    },
+    {
+      "path": ".codex-runs/t09-gen-r1.progress.log",
+      "mtime": "2026-11-11T22:55:04.990Z",
+      "size": 4728
+    },
+    {
+      "path": ".codex-runs/t10-concept-frames.progress.log",
+      "mtime": "2026-11-11T23:44:12.684Z",
+      "size": 20856
+    },
+    {
+      "path": ".codex-runs/t10-concept-frames.md",
+      "mtime": "2026-11-11T23:44:12.349Z",
+      "size": 855
+    },
+    {
+      "path": ".codex-runs/t11-v5-shell-k8.progress.log",
+      "mtime": "2026-11-12T01:24:40.158Z",
+      "size": 25398
+    },
+    {
+      "path": ".codex-runs/t11-v5-shell-k8.md",
+      "mtime": "2026-11-12T01:24:39.597Z",
+      "size": 1275
+    },
+    {
+      "path": ".codex-runs/t12-worlds-k1-k3.progress.log",
+      "mtime": "2026-11-12T03:12:01.609Z",
+      "size": 34715
+    },
+    {
+      "path": ".codex-runs/t12-worlds-k1-k3.md",
+      "mtime": "2026-11-12T03:12:01.013Z",
+      "size": 895
+    },
+    {
+      "path": ".codex-runs/t13-worlds-k4-k6.progress.log",
+      "mtime": "2026-11-12T03:44:34.296Z",
+      "size": 9976
+    },
+    {
+      "path": ".codex-runs/t14-k7-dc.progress.log",
+      "mtime": "2026-11-12T04:38:07.082Z",
+      "size": 19411
+    },
+    {
+      "path": ".codex-runs/t14-k7-dc.md",
+      "mtime": "2026-11-12T04:38:06.531Z",
+      "size": 919
+    },
+    {
+      "path": ".codex-runs/t15-dc-r2.progress.log",
+      "mtime": "2026-11-12T05:18:54.347Z",
+      "size": 10754
+    },
+    {
+      "path": ".codex-runs/t15-dc-r2.md",
+      "mtime": "2026-11-12T05:18:54.035Z",
+      "size": 772
+    },
+    {
+      "path": ".codex-runs/t16-dc-r3.progress.log",
+      "mtime": "2026-11-12T05:43:38.493Z",
+      "size": 10451
+    },
+    {
+      "path": ".codex-runs/t16-dc-r3.md",
+      "mtime": "2026-11-12T05:43:38.183Z",
+      "size": 1214
+    },
+    {
+      "path": ".codex-runs/a10-audio-processed.progress.log",
+      "mtime": "2026-11-12T06:33:26.785Z",
+      "size": 8357
+    },
+    {
+      "path": ".codex-runs/a10-audio-processed.md",
+      "mtime": "2026-11-12T06:33:26.521Z",
+      "size": 2644
+    },
+    {
+      "path": ".codex-runs/a11-game-audio-staging.progress.log",
+      "mtime": "2026-11-12T23:43:43.131Z",
+      "size": 10934
+    },
+    {
+      "path": ".codex-runs/a11-game-audio-staging.md",
+      "mtime": "2026-11-12T23:43:42.968Z",
+      "size": 1619
+    },
+    {
+      "path": ".codex-runs/t17-v00-game-link.progress.log",
+      "mtime": "2026-11-13T01:27:50.745Z",
+      "size": 2470
+    },
+    {
+      "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g01-sudoku-click-intro.progress.log",
+      "mtime": "2026-11-13T17:09:39.344Z",
+      "size": 18319
+    },
+    {
+      "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g01-sudoku-click-intro.md",
+      "mtime": "2026-11-13T17:09:39.188Z",
+      "size": 652
+    },
+    {
+      "path": ".codex-runs/g02a-feedback-survey.progress.log",
+      "mtime": "2026-11-13T17:47:20.474Z",
+      "size": 5396
+    },
+    {
+      "path": ".codex-runs/g02a-feedback-survey.md",
+      "mtime": "2026-11-13T17:47:20.317Z",
+      "size": 14327
+    },
+    {
+      "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03-sudoku-think-first.progress.log",
+      "mtime": "2026-11-13T19:01:36.580Z",
+      "size": 20415
+    },
+    {
+      "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03-sudoku-think-first.md",
+      "mtime": "2026-11-13T19:01:36.546Z",
+      "size": 849
+    },
+    {
+      "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03b-sudoku-composition.progress.log",
+      "mtime": "2026-11-13T19:37:03.683Z",
+      "size": 17726
+    },
+    {
+      "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03b-sudoku-composition.md",
+      "mtime": "2026-11-13T19:37:03.528Z",
+      "size": 670
+    },
+    {
+      "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03c-sudoku-show-then-solo.progress.log",
+      "mtime": "2026-11-16T08:29:45.236Z",
+      "size": 20367
+    },
+    {
+      "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03c-sudoku-show-then-solo.md",
+      "mtime": "2026-11-16T08:29:45.078Z",
+      "size": 623
+    },
+    {
+      "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03d-sudoku-wonder-first.progress.log",
+      "mtime": "2026-11-16T09:22:48.678Z",
+      "size": 15452
+    },
+    {
+      "path": "../XETOPIA_가이드_원본/XETOPIA_GUIDE_CODEX_WORKSPACE/.codex-runs/g03d-sudoku-wonder-first.md",
+      "mtime": "2026-11-16T09:22:48.504Z",
+      "size": 764
+    },
+    {
+      "path": ".codex-runs/E-03-r1.progress.log",
+      "mtime": "2026-11-19T23:51:09.101Z",
+      "size": 9461
+    },
+    {
+      "path": ".codex-runs/E-03-r1.md",
+      "mtime": "2026-11-19T23:51:08.951Z",
+      "size": 793
+    },
+    {
+      "path": ".codex-runs/t13-guide-integration-r2.progress.log",
+      "mtime": "2026-11-12T22:36:53.000Z",
+      "size": 14382
+    },
+    {
+      "path": ".codex-runs/t13-guide-integration.progress.log",
+      "mtime": "2026-11-12T16:13:24.000Z",
+      "size": 5475
+    },
+    {
+      "path": ".codex-runs/t13-guide-integration.md",
+      "mtime": "2026-11-12T16:13:24.000Z",
+      "size": 518
+    },
+    {
+      "path": ".codex-runs/t14-quiz-map-theme-r2.progress.log",
+      "mtime": "2026-11-12T22:25:56.000Z",
+      "size": 9347
+    },
+    {
+      "path": ".codex-runs/t14-quiz-map-theme.progress.log",
+      "mtime": "2026-11-12T16:16:02.000Z",
+      "size": 3944
+    },
+    {
+      "path": ".codex-runs/t14-quiz-map-theme.md",
+      "mtime": "2026-11-12T16:16:01.000Z",
+      "size": 559
+    },
+    {
+      "path": "docs/specs/E-03_CONTROL_PLANE_PHASE1.md",
+      "mtime": "2026-11-20T00:06:41.447Z",
+      "size": 20387
+    },
+    {
+      "path": "AGENTS.md",
+      "mtime": "2026-11-10T17:38:22.436Z",
+      "size": 10399
+    },
+    {
+      "path": "docs/roles/engineering.md",
+      "mtime": "2026-11-10T16:23:55.050Z",
+      "size": 1684
+    },
+    {
+      "path": "docs/control/LESSONS.md",
+      "mtime": "2026-11-19T23:54:21.127Z",
+      "size": 6913
+    },
+    {
+      "path": "docs/control/MIGRATION_PROMPTS.md",
+      "mtime": "2026-11-19T23:27:51.546Z",
+      "size": 4247
+    },
+    {
+      "path": "docs/control/out/check-E-03.json",
+      "mtime": "2026-11-19T23:55:24.001Z",
+      "size": 76614
+    },
+    {
+      "path": "docs/control/out/check-E-07a.json",
+      "mtime": "2026-11-20T00:11:14.578Z",
+      "size": 1723412
+    },
+    {
+      "path": "docs/control/out/check-G-03.json",
+      "mtime": "2026-11-19T23:55:40.227Z",
+      "size": 28257
+    },
+    {
+      "path": "docs/control/out/check-I-01.json",
+      "mtime": "2026-11-19T23:55:38.476Z",
+      "size": 651145
+    },
+    {
+      "path": "docs/control/out/STATUS.md",
+      "mtime": "2026-11-20T00:11:15.562Z",
+      "size": 6199
+    },
+    {
+      "path": "docs/control/README.md",
+      "mtime": "2026-11-19T23:54:47.020Z",
+      "size": 18102
+    },
+    {
+      "path": "docs/design/PREFERENCES.md",
+      "mtime": "2026-11-19T23:27:31.400Z",
+      "size": 7567
+    },
+    {
+      "path": ".codex-runs/a10-audio-processed.events.jsonl",
+      "mtime": "2026-11-12T06:33:14.818Z",
+      "size": 193153
+    },
+    {
+      "path": ".codex-runs/a10-audio-processed.log",
+      "mtime": "2026-11-12T06:33:14.817Z",
+      "size": 304472
+    },
+    {
+      "path": ".codex-runs/a11-game-audio-staging.events.jsonl",
+      "mtime": "2026-11-12T23:43:40.248Z",
+      "size": 255179
+    },
+    {
+      "path": ".codex-runs/a11-game-audio-staging.log",
+      "mtime": "2026-11-12T23:43:40.247Z",
+      "size": 540671
+    },
+    {
+      "path": ".codex-runs/animatic-v4.events.jsonl",
+      "mtime": "2026-11-11T12:59:36.745Z",
+      "size": 157319
+    },
+    {
+      "path": ".codex-runs/animatic-v4.log",
+      "mtime": "2026-11-11T12:59:36.745Z",
+      "size": 243045
+    },
+    {
+      "path": ".codex-runs/E-03-r1.events.jsonl",
+      "mtime": "2026-11-19T23:51:06.381Z",
+      "size": 207814
+    },
+    {
+      "path": ".codex-runs/E-03-r1.log",
+      "mtime": "2026-11-19T23:51:06.381Z",
+      "size": 352074
+    },
+    {
+      "path": ".codex-runs/g02a-feedback-survey.events.jsonl",
+      "mtime": "2026-11-13T17:47:18.129Z",
+      "size": 235472
+    },
+    {
+      "path": ".codex-runs/g02a-feedback-survey.log",
+      "mtime": "2026-11-13T17:47:18.128Z",
+      "size": 322384
+    },
+    {
+      "path": ".codex-runs/phase2-readonly.events.jsonl",
+      "mtime": "2026-11-10T23:22:35.624Z",
+      "size": 51050
+    },
+    {
+      "path": ".codex-runs/phase2-readonly.log",
+      "mtime": "2026-11-10T23:22:35.624Z",
+      "size": 54707
+    },
+    {
+      "path": ".codex-runs/pre-T02-protected.sha",
+      "mtime": "2026-11-11T15:07:38.621Z",
+      "size": 318325
+    },
+    {
+      "path": ".codex-runs/pre-T03-protected.sha",
+      "mtime": "2026-11-11T15:32:06.131Z",
+      "size": 340558
+    },
+    {
+      "path": ".codex-runs/pre-T05-protected.sha",
+      "mtime": "2026-11-11T16:18:49.486Z",
+      "size": 387900
+    },
+    {
+      "path": ".codex-runs/pre-T06-protected.sha",
+      "mtime": "2026-11-11T16:56:33.910Z",
+      "size": 472215
+    },
+    {
+      "path": ".codex-runs/pre-T07-protected.sha",
+      "mtime": "2026-11-11T17:27:13.941Z",
+      "size": 561574
+    },
+    {
+      "path": ".codex-runs/pre-T08-protected.sha",
+      "mtime": "2026-11-11T22:02:30.230Z",
+      "size": 2511109
+    },
+    {
+      "path": ".codex-runs/pre-T09-protected.sha",
+      "mtime": "2026-11-11T22:49:18.917Z",
+      "size": 2778766
+    },
+    {
+      "path": ".codex-runs/pre-T10-protected.sha",
+      "mtime": "2026-11-11T23:03:22.149Z",
+      "size": 2780267
+    },
+    {
+      "path": ".codex-runs/pre-T11-protected.sha",
+      "mtime": "2026-11-12T00:05:55.937Z",
+      "size": 2798723
+    },
+    {
+      "path": ".codex-runs/pre-T12-protected.sha",
+      "mtime": "2026-11-12T01:33:08.848Z",
+      "size": 3254323
+    },
+    {
+      "path": ".codex-runs/pre-T13-protected.sha",
+      "mtime": "2026-11-12T03:22:35.418Z",
+      "size": 4217655
+    },
+    {
+      "path": ".codex-runs/pre-T14-protected.sha",
+      "mtime": "2026-11-12T03:58:15.313Z",
+      "size": 4274385
+    },
+    {
+      "path": ".codex-runs/pre-T15-protected.sha",
+      "mtime": "2026-11-12T04:52:54.521Z",
+      "size": 4538670
+    },
+    {
+      "path": ".codex-runs/pre-T16-protected.sha",
+      "mtime": "2026-11-12T05:25:23.724Z",
+      "size": 4756471
+    },
+    {
+      "path": ".codex-runs/pre-T17-protected.sha",
+      "mtime": "2026-11-13T01:25:51.766Z",
+      "size": 5150617
+    },
+    {
+      "path": ".codex-runs/t01-scene-kit.events.jsonl",
+      "mtime": "2026-11-11T14:08:36.718Z",
+      "size": 346265
+    },
+    {
+      "path": ".codex-runs/t01-scene-kit.log",
+      "mtime": "2026-11-11T14:08:36.718Z",
+      "size": 491295
+    },
+    {
+      "path": ".codex-runs/t02-map-stages.events.jsonl",
+      "mtime": "2026-11-11T15:26:31.880Z",
+      "size": 331294
+    },
+    {
+      "path": ".codex-runs/t02-map-stages.log",
+      "mtime": "2026-11-11T15:26:31.878Z",
+      "size": 440656
+    },
+    {
+      "path": ".codex-runs/t03-v00-art.events.jsonl",
+      "mtime": "2026-11-11T16:03:53.845Z",
+      "size": 228764
+    },
+    {
+      "path": ".codex-runs/t03-v00-art.log",
+      "mtime": "2026-11-11T16:03:53.844Z",
+      "size": 416675
+    },
+    {
+      "path": ".codex-runs/t05-style-study.events.jsonl",
+      "mtime": "2026-11-11T16:49:43.422Z",
+      "size": 241629
+    },
+    {
+      "path": ".codex-runs/t05-style-study.log",
+      "mtime": "2026-11-11T16:49:43.422Z",
+      "size": 421909
+    },
+    {
+      "path": ".codex-runs/t06-b-variants.events.jsonl",
+      "mtime": "2026-11-11T17:26:23.244Z",
+      "size": 258018
+    },
+    {
+      "path": ".codex-runs/t06-b-variants.log",
+      "mtime": "2026-11-11T17:26:23.244Z",
+      "size": 379090
+    },
+    {
+      "path": ".codex-runs/t07-wide-styles.events.jsonl",
+      "mtime": "2026-11-11T18:01:25.373Z",
+      "size": 302102
+    },
+    {
+      "path": ".codex-runs/t07-wide-styles.log",
+      "mtime": "2026-11-11T18:01:25.373Z",
+      "size": 388293
+    },
+    {
+      "path": ".codex-runs/t08-real-styles.events.jsonl",
+      "mtime": "2026-11-11T22:40:34.085Z",
+      "size": 237876
+    },
+    {
+      "path": ".codex-runs/t08-real-styles.log",
+      "mtime": "2026-11-11T22:40:34.109Z",
+      "size": 452468
+    },
+    {
+      "path": ".codex-runs/t09-gen-r1.events.jsonl",
+      "mtime": "2026-11-11T22:55:04.989Z",
+      "size": 225215
+    },
+    {
+      "path": ".codex-runs/t09-gen-r1.log",
+      "mtime": "2026-11-11T22:55:04.989Z",
+      "size": 372399
+    },
+    {
+      "path": ".codex-runs/t10-concept-frames.events.jsonl",
+      "mtime": "2026-11-11T23:44:08.484Z",
+      "size": 363161
+    },
+    {
+      "path": ".codex-runs/t10-concept-frames.log",
+      "mtime": "2026-11-11T23:44:08.483Z",
+      "size": 416707
+    },
+    {
+      "path": ".codex-runs/t11-v5-shell-k8.events.jsonl",
+      "mtime": "2026-11-12T01:24:34.279Z",
+      "size": 429054
+    },
+    {
+      "path": ".codex-runs/t11-v5-shell-k8.log",
+      "mtime": "2026-11-12T01:24:34.301Z",
+      "size": 626928
+    },
+    {
+      "path": ".codex-runs/t12-worlds-k1-k3.events.jsonl",
+      "mtime": "2026-11-12T03:11:46.792Z",
+      "size": 590011
+    },
+    {
+      "path": ".codex-runs/t12-worlds-k1-k3.log",
+      "mtime": "2026-11-12T03:11:46.815Z",
+      "size": 827379
+    },
+    {
+      "path": ".codex-runs/t13-guide-integration-r2.events.jsonl",
+      "mtime": "2026-11-12T22:36:50.000Z",
+      "size": 368032
+    },
+    {
+      "path": ".codex-runs/t13-guide-integration-r2.log",
+      "mtime": "2026-11-12T22:36:50.000Z",
+      "size": 875557
+    },
+    {
+      "path": ".codex-runs/t13-guide-integration.events.jsonl",
+      "mtime": "2026-11-12T16:13:21.000Z",
+      "size": 139243
+    },
+    {
+      "path": ".codex-runs/t13-guide-integration.log",
+      "mtime": "2026-11-12T16:13:21.000Z",
+      "size": 166159
+    },
+    {
+      "path": ".codex-runs/t13-worlds-k4-k6.events.jsonl",
+      "mtime": "2026-11-12T03:44:34.296Z",
+      "size": 273705
+    },
+    {
+      "path": ".codex-runs/t13-worlds-k4-k6.log",
+      "mtime": "2026-11-12T03:44:34.296Z",
+      "size": 481605
+    },
+    {
+      "path": ".codex-runs/t14-k7-dc.events.jsonl",
+      "mtime": "2026-11-12T04:37:55.081Z",
+      "size": 437025
+    },
+    {
+      "path": ".codex-runs/t14-k7-dc.log",
+      "mtime": "2026-11-12T04:37:55.080Z",
+      "size": 728256
+    },
+    {
+      "path": ".codex-runs/t14-quiz-map-theme.events.jsonl",
+      "mtime": "2026-11-12T16:15:58.000Z",
+      "size": 91783
+    },
+    {
+      "path": ".codex-runs/t14-quiz-map-theme.log",
+      "mtime": "2026-11-12T16:15:58.000Z",
+      "size": 97909
+    },
+    {
+      "path": ".codex-runs/t15-dc-r2.events.jsonl",
+      "mtime": "2026-11-12T05:18:40.820Z",
+      "size": 236411
+    },
+    {
+      "path": ".codex-runs/t15-dc-r2.log",
+      "mtime": "2026-11-12T05:18:40.819Z",
+      "size": 393790
+    },
+    {
+      "path": ".codex-runs/t16-dc-r3.events.jsonl",
+      "mtime": "2026-11-12T05:43:25.967Z",
+      "size": 211070
+    },
+    {
+      "path": ".codex-runs/t16-dc-r3.log",
+      "mtime": "2026-11-12T05:43:25.965Z",
+      "size": 1427789
+    },
+    {
+      "path": ".codex-runs/t17-v00-game-link.events.jsonl",
+      "mtime": "2026-11-13T01:27:50.745Z",
+      "size": 98640
+    },
+    {
+      "path": ".codex-runs/t17-v00-game-link.log",
+      "mtime": "2026-11-13T01:27:50.744Z",
+      "size": 1168826
+    },
+    {
+      "path": ".codex-runs/v00-style-draft1.events.jsonl",
+      "mtime": "2026-11-10T23:33:21.101Z",
+      "size": 147458
+    },
+    {
+      "path": ".codex-runs/v00-style-draft1.log",
+      "mtime": "2026-11-10T23:33:21.101Z",
+      "size": 211573
+    },
+    {
+      "path": ".codex-runs/v00-style-draft10.events.jsonl",
+      "mtime": "2026-11-11T10:07:48.318Z",
+      "size": 293106
+    },
+    {
+      "path": ".codex-runs/v00-style-draft10.log",
+      "mtime": "2026-11-11T10:07:48.317Z",
+      "size": 373485
+    },
+    {
+      "path": ".codex-runs/v00-style-draft2.events.jsonl",
+      "mtime": "2026-11-10T23:54:13.930Z",
+      "size": 209681
+    },
+    {
+      "path": ".codex-runs/v00-style-draft2.log",
+      "mtime": "2026-11-10T23:54:13.930Z",
+      "size": 349730
+    },
+    {
+      "path": ".codex-runs/v00-style-draft3.events.jsonl",
+      "mtime": "2026-11-11T00:44:19.439Z",
+      "size": 140152
+    },
+    {
+      "path": ".codex-runs/v00-style-draft3.log",
+      "mtime": "2026-11-11T00:44:19.439Z",
+      "size": 213405
+    },
+    {
+      "path": ".codex-runs/v00-style-draft4.events.jsonl",
+      "mtime": "2026-11-11T01:09:49.516Z",
+      "size": 162416
+    },
+    {
+      "path": ".codex-runs/v00-style-draft4.log",
+      "mtime": "2026-11-11T01:09:49.516Z",
+      "size": 244906
+    },
+    {
+      "path": ".codex-runs/v00-style-draft5.events.jsonl",
+      "mtime": "2026-11-11T01:31:00.572Z",
+      "size": 149240
+    },
+    {
+      "path": ".codex-runs/v00-style-draft5.log",
+      "mtime": "2026-11-11T01:31:00.571Z",
+      "size": 259552
+    },
+    {
+      "path": ".codex-runs/v00-style-draft6.events.jsonl",
+      "mtime": "2026-11-11T01:43:30.551Z",
+      "size": 174596
+    },
+    {
+      "path": ".codex-runs/v00-style-draft6.log",
+      "mtime": "2026-11-11T01:43:30.551Z",
+      "size": 293533
+    },
+    {
+      "path": ".codex-runs/v00-style-draft7.events.jsonl",
+      "mtime": "2026-11-11T05:22:41.955Z",
+      "size": 122366
+    },
+    {
+      "path": ".codex-runs/v00-style-draft7.log",
+      "mtime": "2026-11-11T05:22:41.955Z",
+      "size": 350385
+    },
+    {
+      "path": ".codex-runs/v00-style-draft8.events.jsonl",
+      "mtime": "2026-11-11T07:57:01.728Z",
+      "size": 167833
+    },
+    {
+      "path": ".codex-runs/v00-style-draft8.log",
+      "mtime": "2026-11-11T07:57:01.727Z",
+      "size": 315110
+    },
+    {
+      "path": ".codex-runs/v00-style-draft9.events.jsonl",
+      "mtime": "2026-11-11T09:48:03.641Z",
+      "size": 216427
+    },
+    {
+      "path": ".codex-runs/v00-style-draft9.log",
+      "mtime": "2026-11-11T09:48:03.640Z",
+      "size": 376973
+    },
+    {
+      "path": "tools/control/cp.mjs",
+      "mtime": "2026-11-19T23:35:47.450Z",
+      "size": 4878
+    },
+    {
+      "path": "tools/control/cp.test.mjs",
+      "mtime": "2026-11-19T23:46:31.247Z",
+      "size": 25763
+    },
+    {
+      "path": "tools/control/lib/checks.mjs",
+      "mtime": "2026-11-19T23:40:05.645Z",
+      "size": 14234
+    },
+    {
+      "path": "tools/control/lib/io.mjs",
+      "mtime": "2026-11-19T23:44:06.287Z",
+      "size": 7735
+    },
+    {
+      "path": "tools/control/lib/providers.mjs",
+      "mtime": "2026-11-19T23:46:28.942Z",
+      "size": 4737
+    },
+    {
+      "path": "tools/control/lib/registry.mjs",
+      "mtime": "2026-11-19T23:32:02.828Z",
+      "size": 3706
+    },
+    {
+      "path": "tools/control/lib/runs.mjs",
+      "mtime": "2026-11-19T23:46:29.742Z",
+      "size": 7894
+    },
+    {
+      "path": "tools/control/lib/status.mjs",
+      "mtime": "2026-11-19T23:46:30.509Z",
+      "size": 3762
+    },
+    {
+      "path": "tools/control/live-verification.json",
+      "mtime": "2026-11-19T23:46:52.263Z",
+      "size": 72829
+    },
+    {
+      "path": "tools/control/test-results.txt",
+      "mtime": "2026-11-19T23:46:34.444Z",
+      "size": 2889
+    },
+    {
+      "path": "tools/control/verify-live.mjs",
+      "mtime": "2026-11-19T23:40:42.238Z",
+      "size": 3131
+    },
+    {
+      "path": "docs/specs/E-03_CONTROL_PLANE_PHASE1.report.md",
+      "mtime": "2026-11-19T23:50:38.131Z",
+      "size": 16844
+    }
+  ],
+  "limits": [
+    "check는 검사 도구이지 접근 제어가 아니다. 실행을 막거나 승인하지 않고 결과만 보고한다.",
+    "협조 규칙이다. 다른 PC, 다른 폴더 및 앱의 Codex 실행은 보지 못한다.",
+    "OneDrive 동기화 진행률은 읽지 못한다. 파일 속성과 충돌 사본 의심만 검사한다.",
+    "프로세스와 파일은 수집 시점의 관찰값이며 실행 중 바뀔 수 있다. ACL 항목은 유효 접근 권한 증명이 아니다.",
+    "글롭 교집합은 고정 디렉터리 접두어로 보수적으로 판단한다. 링크는 따라가지 않는다.",
+    "쓰기 범위 텍스트 비밀값 검사는 1MB 이하 파일만 검사한다. 명시 입력·대상 실행 로그에는 이 제한을 적용하지 않는다. 지정 패턴 검사는 비밀값 부재의 증명이 아니다."
+  ]
+}

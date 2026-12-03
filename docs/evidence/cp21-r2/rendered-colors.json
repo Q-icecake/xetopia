@@ -1,0 +1,47 @@
+{
+  "method": "Exact RGB counts on original 1280x800 screenshots. The initial focus ring also uses the accent.",
+  "colors": {
+    "card": "cdbca6",
+    "bubble": "d9cab5",
+    "selected": "e5bac8",
+    "submit": "e3c27a"
+  },
+  "counts": {
+    "browser/horror-a-open.png": {
+      "card": 119053,
+      "bubble": 0,
+      "selected": 1111,
+      "submit": 5172
+    },
+    "browser/horror-a-selected.png": {
+      "card": 119053,
+      "bubble": 0,
+      "selected": 18305,
+      "submit": 5172
+    },
+    "browser/horror-a-wrong.png": {
+      "card": 119053,
+      "bubble": 24353,
+      "selected": 18054,
+      "submit": 5172
+    },
+    "browser/horror-b-open.png": {
+      "card": 119053,
+      "bubble": 0,
+      "selected": 1111,
+      "submit": 5172
+    },
+    "browser/horror-b-selected.png": {
+      "card": 119053,
+      "bubble": 0,
+      "selected": 18305,
+      "submit": 5172
+    },
+    "browser/horror-b-wrong.png": {
+      "card": 119053,
+      "bubble": 24353,
+      "selected": 18054,
+      "submit": 5172
+    }
+  }
+}

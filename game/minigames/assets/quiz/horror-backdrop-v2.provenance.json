@@ -1,0 +1,40 @@
+{
+  "reference": "game/art/generated/horror-background-v2.png",
+  "referenceSha256": "6d441715be165d192431b57ac0a2251cc288335d1bbb627df6d57b536aac7ccb",
+  "method": "Chromium Canvas2D resize + image/webp quality 0.73",
+  "channel": "msedge",
+  "browser": "158.0.4370.45",
+  "script": "game/browser-tests/g02e-assets.mjs",
+  "assets": [
+    {
+      "variant": "a",
+      "source": "game/art/generated/horror-quiz-backdrop-a.png",
+      "sourceSha256": "5fcf73a511072a36033c236573a074f7ba7fd5bf347f92bbadae08973aa0d8a1",
+      "destination": "game/minigames/assets/quiz/horror-backdrop-a.webp",
+      "sha256": "8728333eea8c5fd2c154c6e7835e8f69115712e04b8616166cca762911fa66be",
+      "bytes": 74172,
+      "sourceWidth": 1585,
+      "sourceHeight": 992,
+      "width": 1280,
+      "height": 801,
+      "tool": "Codex built-in image_gen edit",
+      "prompt": "game/art/horror-quiz-prompts.json",
+      "promptSha256": "0bdbc1689657d8829b11cee5129a03be36e332e64ce893c9435a9b6dfb8eaf60",
+      "fullPrompt": "Edit this exact XETOPIA cathedral back wall, landscape 1585:992, a straight-on hand-drawn cute-spooky cartoon game background. Keep the same geometry, the beveled stone columns, tree silhouettes inside the upper pointed windows, the small lower Gothic windows and wall sconces. Erase all roses, thorn vines, flower vines, draped fabric and banners. Replace them with dark stone and a few small iron chains. The important color correction: bricks and outlines are NEUTRAL CHARCOAL GRAY with an extremely subtle cool violet tint. For stone use concrete palette samples #37363d, #45434d, #55525e, #68656e; in all violet stone BLUE channel > RED > GREEN. The stone is almost monochrome, saturation below 15 percent; absolutely no wine-red, maroon, magenta, pink or brown-purple areas, even in deepest shadows. Light enough for the individual bricks and ink contours to read. Gothic windows stay softly violet/lilac, never blue or cyan. Small localized candles warm the side sconces with old gold. Yellow GREEN reflected lava light rises from the lower edge, soft but distinct (olive to leaf green, never turquoise). Keep the center quiet and dark, the outer carvings a visible mid-grey violet, and the green and gold limited to the edges. Preserve the source's rounded, thick ink lines, hand-drawn stone shapes and slightly playful gothic mood. An empty flat rear wall. No text, letters, characters, people, faces, enemies, floor, platforms, panels, UI, HUD or external border. Same wide aspect and opaque background."
+    },
+    {
+      "variant": "b",
+      "source": "game/art/generated/horror-quiz-backdrop-b.png",
+      "sourceSha256": "19dad2c7015bc17b99644080554f5b01a546ed16abf71556a310534d6b871bf4",
+      "destination": "game/minigames/assets/quiz/horror-backdrop-b.webp",
+      "sha256": "917fb8a949faa3a80bfbc9abe55128816116f45ec1d5586edc50c622fa0b3b09",
+      "bytes": 63566,
+      "sourceWidth": 1585,
+      "sourceHeight": 992,
+      "width": 1280,
+      "height": 801,
+      "tool": "Canvas2D pixel transformation",
+      "script": "game/browser-tests/g02e-assets.mjs"
+    }
+  ]
+}

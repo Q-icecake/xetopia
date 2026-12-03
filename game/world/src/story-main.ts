@@ -7,7 +7,9 @@ import './guidance.css';
 import './film.css';
 import {Opening, showOpening} from './film-player.ts';
 import {MAX_HEARTS,HINT_AFTER,HEART_LABELS,HEART_EVENTS,type HeartSite} from './hearts.ts';
-import {FEEL_EVENTS} from './feel.ts';
+import {FEEL_EVENTS,reducedMotion} from './feel.ts';
+import {KeyLocks, keyForDevice, NUMERAL, SLOTS} from './key-locks.ts';
+import {KeyDisplay} from './key-display.ts';
 import {hudEffect} from './vfx.ts';
 import {WorldGuide,STORY,HazardWarning} from './guidance.ts';
 import '../../sudoku.css';
@@ -49,6 +51,8 @@ let jump=false,attack=false,disposed=false,lastUI='',game:Phaser.Game;
 let choiceHandle:PuzzleHandle|null=null,choiceSaved:any=null,choiceContext:any=null;
 let riddleSound:ReturnType<typeof audio.puzzleSound>|null=null;
 const worldGuide=new WorldGuide($('#viewport'));
+const locks=new KeyLocks();
+const keyDisplay=new KeyDisplay($('#viewport'));
 let restarting=false, reasonTimer=0, restartTimer=0, recapTimer=0, heartView='';
 const hazardWarning=new HazardWarning($('#heart-warning'),()=>audio.play('P02'));
 const choiceResults:any[]=[],received=new Set<string>();
@@ -83,7 +87,7 @@ function closeEmptyPuzzle(){
 }
 function restartSequence(site:HeartSite,reset:()=>void){
   if(restarting)return;
-  restarting=true;clear();const overlay=$('#heart-restart');
+  restarting=true;locks.cancel();keyDisplay.clear();clear();const overlay=$('#heart-restart');
   const fromDialog=world.mode==='puzzle';
   const start=()=>{
     if(fromDialog)closeEmptyPuzzle();
@@ -158,7 +162,7 @@ function enterBoss(){const context=campaign.beginBoss();if(!context)return;clear
   lastUI='';returned();
 });audio.leaveMap();}
 function openRiddle(){
-  if(choiceHandle||world!==campaign.gyaru||!campaign.gyaru.beginQuiz('riddle'))return;
+  if(choiceHandle||world!==campaign.gyaru||!campaign.gyaru.beginQuiz('riddle'))return false;
   const context={stageId:'gyaru',slotId:'gyaru.nonsense',attemptId:crypto.randomUUID()};choiceContext=context;
   const sound=audio.puzzleSound(context.attemptId);riddleSound=sound;
   choiceHandle=mountChoice($('#puzzle-container'),{...context,puzzle:GYARU_RIDDLE,snapshot:choiceSaved,audio:sound,hearts:campaign.puzzleHearts(context.slotId,'quiz')},(result:any,saved:any)=>{
@@ -167,15 +171,31 @@ function openRiddle(){
     sound.close(result.outcome);riddleSound=null;
     choiceHandle?.destroy();choiceHandle=null;const accepted=campaign.gyaru.finishQuiz('riddle',result.outcome==='solved');
     if(accepted&&result.outcome==='solved')audio.play('P07');returned();
-  });sound.open();
+  });sound.open();return true;
 }
 function interact(){
-  if(restarting||world.mode!=='world'||boss)return;
+  if(restarting||locks.pending||world.mode!=='world'||boss)return;
   if(world instanceof HorrorModel&&world.onBell&&!world.bridge){world.stopBell();focus();renderUI();return;}
   clear();storyNotice='';const near=world.nearby();
-  const needsFirst=near==='riddle'||near==='first';
-  const needsSecond=near==='math'||near==='second'||near==='grid'||near==='akari';
-  if((needsFirst&&!world.keys.key1)||(needsSecond&&!world.keys.key2))audio.play('W09');
+  const slot=keyForDevice(near);
+  if(slot){
+    if(!world.keys[slot]){
+      audio.play('W09');keyDisplay.shake(slot);
+      storyNotice=slot==='key1'?'첫 번째 열쇠가 필요해.':world instanceof GyaruModel?'원형 적을 모두 물리치고 두 번째 열쇠를 챙겨봐.':'두 번째 열쇠가 필요해.';
+    }else{
+      const map=world;
+      const open=()=>{
+        if(disposed||restarting||world!==map||map.mode!=='world'||map.nearby()!==near)return false;
+        if(map instanceof GyaruModel)return near==='riddle'?openRiddle():sudoku.open();
+        if(map instanceof IslandModel)return near==='first'?islandFirst.open():grid.open();
+        if(map instanceof IceModel)return near==='first'?iceFirst.open():akari.open();
+        return horrorBridges[slot==='key1'?'first':'second'].open();
+      };
+      const use=locks.start(slot,reducedMotion(),open);
+      if(use)keyDisplay.fly(slot,null,use.duration);
+    }
+    renderUI();return;
+  }
   if(near==='exit'){
     if(segmentReview&&world.useExit()){storyNotice='개발 구간 점검 완료 · 전체 한 판 진행과 별도 기록';renderUI();return;}
     if(world.useExit()&&campaign.advance()){
@@ -187,19 +207,10 @@ function interact(){
         else if(world instanceof HorrorModel)game.scene.add('horror',new HorrorScene(campaign.horror,tick),true);}
       lastUI='';if(campaign.stage==='boss')enterBoss();else focus();
     }
-  }else if(world instanceof IslandModel){if(near==='first'){if(!world.keys.key1)storyNotice='첫 번째 열쇠가 필요해.';else islandFirst.open();}else if(near==='grid'){if(!world.keys.key2)storyNotice='두 번째 열쇠가 필요해.';else grid.open();}
-  }else if(world instanceof IceModel){if(near==='first'){if(!world.keys.key1)storyNotice='첫 번째 열쇠가 필요해.';else iceFirst.open();}else if(near==='akari'){if(!world.keys.key2)storyNotice='두 번째 열쇠가 필요해.';else akari.open();}
-  }else if(world instanceof HorrorModel){if(near==='first'||near==='second')horrorBridges[near].open();
-  }else if(near==='riddle'){
-    if(!world.keys.key1)$('#world-message').textContent='첫 번째 열쇠가 필요해.';
-    else if(!world.quiz.riddle)openRiddle();
-  } else if(near==='math'){
-    if(!world.keys.key2)$('#world-message').textContent='원형 적을 모두 물리치고 두 번째 열쇠를 챙겨봐.';
-    else if(!world.quiz.math)sudoku.open();
   }
   renderUI();
 }
-function pause(){if(!restarting&&!opening.active&&world.mode==='world'){clear();world.pause();audio.pauseGame();renderUI();$('#resume').focus();}}
+function pause(){if(!restarting&&!opening.active&&world.mode==='world'){locks.cancel();keyDisplay.clear();clear();world.pause();audio.pauseGame();renderUI();$('#resume').focus();}}
 function resume(){clear();world.resume();audio.resumeGame();focus();renderUI();}
 function renderUI(){
   const world=campaign.current;
@@ -221,13 +232,20 @@ function renderUI(){
   if(worst&&!marker.hidden){marker.style.left=worst.x/9.6+'%';marker.style.top=Math.min(97,worst.y/6)+'%';}
   const near=world.nearby(),gyaru=world instanceof GyaruModel,island=world instanceof IslandModel,horror=world instanceof HorrorModel;
   const deviceSolved=world instanceof IslandModel?world.powerRestored:world instanceof IceModel?world.pathLit:false;
-  const inventory=`<span class="${world.keys.key1?'found':''}">열쇠Ⅰ</span><span class="${world.keys.key2?'found':''}">열쇠Ⅱ</span><b>상자 ${world.solvedCount} / 2</b>`;
+  const solved=world instanceof GyaruModel?{key1:world.quiz.riddle,key2:world.quiz.math}:{key1:world.quiz.first,key2:world.quiz.second};
+  locks.bind(world.keys,solved);
+  const inventory=SLOTS.map(slot=>{
+    const found=world.keys[slot],used=found&&locks.state(slot)==='open';
+    return '<span data-slot="'+slot+'" class="'+(found?'found':'')+'">열쇠'+NUMERAL[slot]+(used?' · 사용함':'')+'</span>';
+  }).join('')+'<b>상자 '+world.solvedCount+' / 2</b>';
   const id=[campaign.stage,world.stageId,world.mode,world.objective,near,atBell,bell?.bellPhase,world.player.hp,inventory,storyNotice].join(':');
-  if(id===lastUI)return;lastUI=id;
+  const keyUI=id+locks.state('key1')+locks.state('key2')+opening.active+!!boss+restarting;
+  if(keyUI===lastUI)return;lastUI=keyUI;
   $('#viewport').dataset.mode=world.mode;$('#viewport').dataset.stage=world.stageId;document.body.dataset.stage=world.stageId;
   $('.world-name>span').textContent='XETOPIA · CHAPTER '+(gyaru?'01':island?'02':horror?'04':'03');$('h1').textContent=gyaru?'갸루 · 빛을 잃은 거리':island?'무인도 · 잠든 유적':horror?'공포 · 침묵한 성당':'아이스 · 얼음 속의 빛';
   drawHearts();
   $('#inventory').innerHTML=inventory;
+  keyDisplay.update(world.stageId,world.keys,locks,world.mode==='world'&&!boss&&!opening.active&&!restarting);
   $('#objective').textContent=campaign.stage==='ending'?'모든 길에 빛이 돌아왔어.':world.objective;
   $('#pause-panel').hidden=world.mode!=='paused'||!!boss;$('#complete-panel').hidden=campaign.stage!=='ending';
   const solvedNear=world instanceof GyaruModel?((near==='riddle'||near==='math')&&world.quiz[near]):near==='first'?world.quiz.first:(near==='second'||near==='grid'||near==='akari')?world.quiz.second:false;
@@ -240,6 +258,7 @@ function renderUI(){
 }
 function tick(delta:number){
   if(disposed||opening.active)return;
+  if(locks.pending){locks.advance(delta);renderUI();return;}
   if(world.mode==='world'||restarting){
     world.feel.frame(Math.min(delta,50),dt=>{
       if(restarting||world.mode!=='world')return;
@@ -253,7 +272,7 @@ const controls=['KeyA','KeyD','KeyW','KeyS','ArrowLeft','ArrowRight','ArrowUp','
 window.addEventListener('keydown',e=>{
   if(restarting||opening.active||!controls.includes(e.code)||world.mode==='puzzle'||boss||e.repeat)return;
   if(e.code==='Escape'||e.code==='KeyP'){e.preventDefault();world.mode==='paused'?resume():pause();return;}
-  if(e.target instanceof Element&&e.target.closest('button,input,a,dialog'))return;e.preventDefault();if(world.mode!=='world')return;
+  if(e.target instanceof Element&&e.target.closest('button,input,a,dialog'))return;e.preventDefault();if(world.mode!=='world'||locks.pending)return;
   if(e.code==='KeyE'){interact();return;}if(e.code==='Space')jump=true;if(e.code==='KeyF')attack=true;held.add(e.code);
 },{signal:abort.signal});
 window.addEventListener('keyup',e=>held.delete(e.code),{signal:abort.signal});
@@ -272,7 +291,7 @@ game=new Phaser.Game({type:Phaser.CANVAS,width:1920,height:1200,parent:'canvas-h
 function destroy(){
   if(disposed)return;disposed=true;clearTimeout(reasonTimer);clearTimeout(restartTimer);clearTimeout(recapTimer);clear();choiceContext=null;
   if(choiceHandle){choiceSaved=choiceHandle.getSnapshot();choiceHandle.destroy();choiceHandle=null;campaign.gyaru.finishQuiz('riddle',false);}
-  sudoku.destroy();grid.destroy();akari.destroy();islandFirst.destroy();iceFirst.destroy();Object.values(horrorBridges).forEach(b=>b.destroy());boss?.destroy();boss=null;campaign.cancelBoss();audio.disposeAudio();worldGuide.destroy();abort.abort();game.destroy(true);
+  sudoku.destroy();grid.destroy();akari.destroy();islandFirst.destroy();iceFirst.destroy();Object.values(horrorBridges).forEach(b=>b.destroy());boss?.destroy();boss=null;campaign.cancelBoss();audio.disposeAudio();locks.cancel();keyDisplay.destroy();worldGuide.destroy();abort.abort();game.destroy(true);
 }
 window.addEventListener('pagehide',destroy,{signal:abort.signal});
 Object.defineProperty(window,'xetopiaInspect',{value:()=>structuredClone({buildScope:segmentReview?'segment-review':'campaign',world:{...world.snapshot(),feel:world.feel.snapshot(),invincibleMs:world.invincibleMs},campaign:campaign.snapshot(),sudoku:sudoku.inspect(),grid:grid.inspect(),islandFirst:islandFirst.inspect(),iceFirst:iceFirst.inspect(),akari:akari.inspect(),horrorQuizzes:Object.fromEntries(Object.entries(horrorBridges).map(([k,v])=>[k,v.inspect()])),boss:boss?.inspect()??null,riddle:{mounted:!!choiceHandle,snapshot:choiceHandle?.getSnapshot()??choiceSaved,results:choiceResults},held:[...held],disposed,film:{V00:opening.inspect()}}),writable:false,configurable:false});

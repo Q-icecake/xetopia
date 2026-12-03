@@ -1,0 +1,53 @@
+Command: node --test tools/control/cp.test.mjs
+Exit code: 0
+Final run stdout (2026-11-20):
+✔ T01 damaged JSON and required fields fail target and appear in status (90.1043ms)
+✔ T02 duplicate content ID and malformed filename are detected (84.0854ms)
+✔ T03 missing predecessors, mutual cycles and self cycles (92.0437ms)
+✔ T04 approval marker excludes history but detects approved spec changes (80.8042ms)
+✔ T05 missing runs log and incomplete start stay unknown (58.1082ms)
+✔ T06 automatic run suffix warns as unlisted and declared missing run warns (37.6096ms)
+✔ T07 live managed process stays running with old log; interrupted is distinct (53.0377ms)
+✔ T08 failed end, stale orphaned process, and progress-only failed marker (74.637ms)
+✔ T09 protected writes, active overlap and narrow approved exception (101.8116ms)
+✔ T10 Windows separator, case folding, boundary and glob semantics (30.9747ms)
+✔ T11 another task running blocks the target globally (30.8893ms)
+✔ T12 secret in log fails with no value or machine name in output (33.8575ms)
+✔ T13 OneDrive numbered and uppercase copies and recall bits (36.4818ms)
+✔ T14 original hashes stay identical and all new files are under out (65.787ms)
+✔ T15 status restores owner, state, next, blockers, latest run and closed summary (25.2967ms)
+✔ A1 guide-only running process blocks main task (31.7388ms)
+✔ A2 resolution requires evidence, current fingerprint, process check and abandonment quote (201.7239ms)
+✔ A3 recent logs, recycled PID, provider failure and progress after end stay unknown (106.4529ms)
+✔ A4 approved repo and current HEAD must match; unavailable Git cannot verify baseline (77.8834ms)
+✔ A5 scope detects all execution changes and supports DispatchDock defaults (193.6524ms)
+✔ A6 design needs known preferences, keep and a spec heading (91.3442ms)
+✔ A7 source header, newer output guard and atomic retry failure preserve old bytes (63.5898ms)
+✔ A8 corrupt referring record and zero exit without report never become executed (59.5913ms)
+✔ A9 console is ASCII including Korean paths and errors; help states inspection limit (38.9741ms)
+✔ B01 unavailable providers, missing ACL, lock, staged and dirty writes (45.8721ms)
+✔ B02 invalid UTF-8 fails, BOM warns, unrelated registry errors warn target (47.161ms)
+✔ B03 all required secret kinds and multiline key payload are redacted (0.2014ms)
+✔ B04 unreadable progress stays unknown and resolution fingerprint is unverified (10.8487ms)
+✔ B05 target run logs over 1MB are scanned; source write text retains size cap (34.2175ms)
+✔ B06 atomic retry stops if a newer writer wins; status is also guarded (35.1591ms)
+✔ B07 exit codes, process-only report-free status, and 8KB status cap (182.2694ms)
+✔ B08 malformed ID and null run entries are registry errors without crashing status (36.9536ms)
+✔ R01 end plus 1ms with matching marker and report is executed and unblocked (158.5188ms)
+✔ R02 mtime beyond grace plus one second remains blocking unknown (31.9653ms)
+✔ R03 progress exit must match the single integer end exit (119.9637ms)
+✔ R04 end without a final matching progress marker remains unknown (98.8545ms)
+✔ R05 only plausible processes connected to this run conflict with its end (145.6214ms)
+✔ R06 unavailable processes retain completed verdict and display processUnchecked (42.2714ms)
+✔ R07 configured grace controls the same end plus ten second record (83.9674ms)
+✔ R08 matching nonzero end needs no report and is failed without blocking (90.3232ms)
+✔ R09 guide running run still blocks main after main end is verified (36.1698ms)
+✔ R10 implicit model and effort fail; explicit DispatchDock defaults are compared (246.9686ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3324.0759

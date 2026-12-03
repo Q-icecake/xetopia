@@ -1,0 +1,132 @@
+{
+  "id": "V07_C01-teal",
+  "cutId": "V07_C01",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V07_C01-teal.png",
+  "rawSha256": "7ee59fd68357a69190f39b916c3706dfee3de68c0463020558c1fc4af33d127e",
+  "rawSize": [
+    1585,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V07_C01-teal.png",
+  "sha256": "96d44d395a48e9bed4271451068fea03545eeeca529ce81b086f12cd58538661",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    74.136,
+    80.091,
+    46.88
+  ],
+  "meanRGB": [
+    74.137,
+    80.091,
+    46.846
+  ],
+  "baseRGB": [
+    142.0,
+    126.0,
+    88.0
+  ],
+  "shadeRGB": [
+    60.0,
+    52.0,
+    36.0
+  ],
+  "deltaEToBase": 0.183121,
+  "deltaEToShade": 0.093859,
+  "paletteInBounds": true,
+  "gradeGamma": [],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 41477,
+  "rawBlueCyanOutside": 3513,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    3513
+  ],
+  "blueCyanRegions": [
+    {
+      "role": "미정 청록 조각 · X 홈",
+      "polygon": [
+        [
+          231,
+          46
+        ],
+        [
+          281,
+          46
+        ],
+        [
+          281,
+          150
+        ],
+        [
+          238,
+          150
+        ]
+      ],
+      "blueCyanPixels": 6037
+    },
+    {
+      "role": "미정 청록 조각 · 반쪽 석비 발광",
+      "polygon": [
+        [
+          430,
+          69
+        ],
+        [
+          563,
+          50
+        ],
+        [
+          563,
+          350
+        ],
+        [
+          459,
+          377
+        ],
+        [
+          428,
+          327
+        ]
+      ],
+      "blueCyanPixels": 35440
+    }
+  ],
+  "x": {
+    "bodyPixels": 77524,
+    "ringPixels": 64159,
+    "bodyMeanOKLab": [
+      0.69985,
+      0.040755,
+      0.131284
+    ],
+    "ringMeanOKLab": [
+      0.494119,
+      -0.019094,
+      0.058257
+    ],
+    "deltaE_OK": 0.226363,
+    "signedDeltaL": 0.205731,
+    "absDeltaL": 0.205731,
+    "bodyBoundsPx": [
+      320,
+      107,
+      626,
+      468
+    ],
+    "heightFraction": 0.30083333333333334
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "cropPermille": [
+      315,
+      135,
+      945,
+      765
+    ]
+  }
+}

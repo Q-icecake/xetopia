@@ -1,0 +1,12 @@
+{
+  "extraction": "Windows 탐색기의 압축(Zip) 폴더 풀기",
+  "rootItems": [
+    "자료",
+    "XETOPIA 시작.exe"
+  ],
+  "action": "탐색기에서 새 폴더의 실행 파일 더블클릭",
+  "launcherWindowPresent": true,
+  "defaultBrowser": "Microsoft Edge",
+  "gameTabTitle": "XETOPIA · 갸루의 두 상자",
+  "warningObserved": false
+}

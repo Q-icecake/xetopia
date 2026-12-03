@@ -1,0 +1,19 @@
+{
+  "profiles": [
+    {"id":"NA","speaker":"narration","name":"내레이션 A","anchor":"N1","ko":"따뜻하고 차분한 40대 남성 이야기꾼. 낮지만 무겁지 않음, 동화를 읽어 주듯 또렷함, 과장 없는 자연스러운 숨","en":"A warm, calm male storyteller in his forties. Low and light, with the clarity of someone reading a fairy tale aloud. Breathe naturally."},
+    {"id":"NB","speaker":"narration","name":"내레이션 B","anchor":"N1","ko":"맑고 부드러운 30대 여성 이야기꾼. 다큐멘터리 해설처럼 담백, 끝을 올리지 않음","en":"A clear, gentle female storyteller in her thirties. Use the plain delivery of a documentary narrator and keep phrase endings level."},
+    {"id":"XA","speaker":"char_x","name":"X A","anchor":"X2","ko":"작고 동그란 캐릭터. 밝고 호기심 많은 10대 초반 느낌의 중성적 목소리, 살짝 허스키, 말이 빠르고 생기 있음","en":"A small, round character with a bright, curious, androgynous early-teen voice. Slightly husky, quick and lively."},
+    {"id":"XB","speaker":"char_x","name":"X B","anchor":"X2","ko":"늙은 수학자가 꿈속에서 작아진 느낌. 젊고 가볍지만 차분한 지혜가 남은 목소리","en":"An elderly mathematician grown small in a dream. A young, light voice carrying the quiet wisdom of old age."},
+    {"id":"B","speaker":"boss","name":"파수꾼","anchor":"B1","ko":"오래된 성당에 울리는 깊고 낮은 노년 목소리, 위엄 있고 단호함","en":"A deep, low elderly voice resonating in an old cathedral. Dignified and firm."}
+  ],
+  "acting": {
+    "N1":{"ko":"담담하게 소개","en":"Introduce him matter-of-factly."},
+    "N2":{"ko":"잠시 멈췄다 조용히 묻듯","en":"Pause briefly, then ask quietly."},
+    "N3":{"ko":"벅차오르되 절제","en":"Let emotion swell, keeping it restrained."},
+    "X1":{"ko":"깜짝 놀라 어리둥절","en":"Startled and bewildered."},
+    "X2":{"ko":"신나서 외침","en":"Call out in delight."},
+    "X3":{"ko":"따뜻하게 웃으며 건넴","en":"Pass it on with a warm smile."},
+    "B1":{"ko":"화내며 단언","en":"Declare it angrily and with conviction."},
+    "B2":{"ko":"무너지며 작고 떨리게","en":"Let your resolve crumble into a small, trembling voice."}
+  }
+}

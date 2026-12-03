@@ -1,0 +1,40 @@
+✔ T01 damaged JSON and required fields fail target and appear in status (84.9478ms)
+✔ T02 duplicate content ID and malformed filename are detected (63.9285ms)
+✔ T03 missing predecessors, mutual cycles and self cycles (72.9108ms)
+✔ T04 approval marker excludes history but detects approved spec changes (67.6093ms)
+✔ T05 missing runs log and incomplete start stay unknown (50.6564ms)
+✔ T06 automatic run suffix warns as unlisted and declared missing run warns (28.4446ms)
+✔ T07 live managed process stays running with old log; interrupted is distinct (38.6194ms)
+✔ T08 failed end, stale orphaned process, and progress-only failed marker (59.3489ms)
+✔ T09 protected writes, active overlap and narrow approved exception (92.7261ms)
+✔ T10 Windows separator, case folding, boundary and glob semantics (26.2173ms)
+✔ T11 another task running blocks the target globally (27.369ms)
+✔ T12 secret in log fails with no value or machine name in output (29.8737ms)
+✔ T13 OneDrive numbered and uppercase copies and recall bits (29.1537ms)
+✔ T14 original hashes stay identical and all new files are under out (51.3946ms)
+✔ T15 status restores owner, state, next, blockers, latest run and closed summary (19.4718ms)
+✔ A1 guide-only running process blocks main task (25.7598ms)
+✔ A2 resolution requires evidence, current fingerprint, process check and abandonment quote (189.306ms)
+✔ A3 recent logs, recycled PID, provider failure and progress after end stay unknown (94.4019ms)
+✔ A4 approved repo and current HEAD must match; unavailable Git cannot verify baseline (69.1243ms)
+✔ A5 scope detects all execution changes and supports DispatchDock defaults (185.3355ms)
+✔ A6 design needs known preferences, keep and a spec heading (81.4762ms)
+✔ A7 source header, newer output guard and atomic retry failure preserve old bytes (50.0709ms)
+✔ A8 corrupt referring record and zero exit without report never become executed (55.3079ms)
+✔ A9 console is ASCII including Korean paths and errors; help states inspection limit (26.1458ms)
+✔ B01 unavailable providers, missing ACL, lock, staged and dirty writes (42.7447ms)
+✔ B02 invalid UTF-8 fails, BOM warns, unrelated registry errors warn target (43.7851ms)
+✔ B03 all required secret kinds and multiline key payload are redacted (0.1851ms)
+✔ B04 unreadable progress stays unknown and resolution fingerprint is unverified (10.3488ms)
+✔ B05 target run logs over 1MB are scanned; source write text retains size cap (32.7719ms)
+✔ B06 atomic retry stops if a newer writer wins; status is also guarded (34.1767ms)
+✔ B07 exit codes, process-only report-free status, and 8KB status cap (198.6518ms)
+✔ B08 malformed ID and null run entries are registry errors without crashing status (49.1429ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2038.7593

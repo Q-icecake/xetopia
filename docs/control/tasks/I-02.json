@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "I-02",
+  "title": "초판 v0.1.0 배포 꾸러미(웹·Windows 더블클릭)",
+  "area": "integration",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "baseline": {
+    "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+    "checkpoint": "cp21-r3"
+  },
+  "spec": "docs/specs/R-01_FIRST_RELEASE_PACKAGE.md",
+  "sources": [
+    "사용자 초판 요청"
+  ],
+  "paths": {
+    "write": [
+      "release/**",
+      "tools/release/**",
+      "README.md",
+      "docs/evidence/R-01/**",
+      "docs/specs/R-01_FIRST_RELEASE_PACKAGE.report.md"
+    ],
+    "read": [
+      "game/**",
+      "AGENTS.md",
+      "docs/**"
+    ],
+    "protect": [
+      "game/**",
+      "video/**",
+      "docs/planning/**",
+      "story_handoff_cp15/**",
+      "AGENTS.md"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "I-02-r1",
+    "text": "작업 ID I-02 (초판 배포 꾸러미). docs/specs/R-01_FIRST_RELEASE_PACKAGE.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 게임 파일은 읽기만 한다.\nvideo/와 game/에는 쓰지 않는다. git add·commit·push와 GitHub 작업은 하지 않는다(AGENTS.md 우선, Master가 한다). npm·pip 설치 금지, Node 내장 기능만 쓴다. 쓰기는 명세 5절의 허용 경로뿐이다."
+  },
+  "design": {
+    "keep": [
+      "게임 규칙·데이터 불변"
+    ]
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "unverified": [
+    "다른 PC 실행",
+    "GitHub Pages 업로드"
+  ],
+  "next": "Pages 배포 확인 → v0.1.0 릴리스",
+  "log": [
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “초판으로 github에 올려줘” + “컴퓨터를 완전히 모르는 사람도 쉽게”. 웹 링크 + Windows SEA exe. V-02-r10과 병렬(경로 분리)"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "I-02-r1 검수: 웹 80MB·ZIP 111MB, 첫 상자까지 오류 0. 사용자 “ㅇㅇㅇ”로 커밋·Pages·릴리스 진행"
+    }
+  ],
+  "rev": 1,
+  "updated": "2026-12-04",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "release-build"
+    ],
+    "status": "verified",
+    "quote": "release는 다운하기 쉽고 컴퓨터를 완전히 모르는 사람도 쉽게쉽게 할수 있게 해줘.",
+    "at": "2026-12-03T21:43:30.693Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "I-02",
+      "repo": "main",
+      "baseline": {
+        "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+        "checkpoint": "cp21-r3"
+      },
+      "specPath": "docs/specs/R-01_FIRST_RELEASE_PACKAGE.md",
+      "specSha256": "3460690baa4f3274714dee2d2a63d8949c2e06f09b0cfd50d55a9853c467ec3f",
+      "dispatchText": "작업 ID I-02 (초판 배포 꾸러미). docs/specs/R-01_FIRST_RELEASE_PACKAGE.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 게임 파일은 읽기만 한다.\nvideo/와 game/에는 쓰지 않는다. git add·commit·push와 GitHub 작업은 하지 않는다(AGENTS.md 우선, Master가 한다). npm·pip 설치 금지, Node 내장 기능만 쓴다. 쓰기는 명세 5절의 허용 경로뿐이다.",
+      "dispatchTextSha256": "1e3ae56bc7870f0203226c27d32bf3975cebd712426dde5d29d0ca1a42428088",
+      "write": [
+        "release/**",
+        "tools/release/**",
+        "README.md",
+        "docs/evidence/R-01/**",
+        "docs/specs/R-01_FIRST_RELEASE_PACKAGE.report.md"
+      ],
+      "protect": [
+        "game/**",
+        "video/**",
+        "docs/planning/**",
+        "story_handoff_cp15/**",
+        "AGENTS.md"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "bcb563e6344c27029a1ecbced9c80e269e60e793345badcc0bb4a5cb84166ce4",
+    "legacy": null
+  }
+}

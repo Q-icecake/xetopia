@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대사 청취 평가 · XETOPIA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f2ec;color:#172d2d;font:16px/1.55 "Malgun Gothic",system-ui,sans-serif}
+main{max-width:880px;margin:auto;padding:24px 16px 60px}header{border-bottom:2px solid #25463f;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:14px}
+h1{font-size:clamp(1.3rem,4vw,2rem);margin:0}h2{font-size:1.1rem;margin:0 0 10px}
+button,select,textarea{font:inherit;color:inherit}button,select{background:#fff;border:1px solid #a9b4ac;border-radius:6px;padding:.45em .65em}
+button{cursor:pointer}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #1a7f75}
+#export{background:#245447;color:white;font-size:.92rem;white-space:nowrap}
+nav{margin:18px 0;display:flex;flex-wrap:wrap;gap:10px}label{font-weight:650}select{margin-left:5px}
+article,details{padding:clamp(14px,3vw,26px);background:#fff;border:1px solid #ced2c7;border-radius:10px}
+blockquote{margin:4px 0 12px;font-size:clamp(1.18rem,3vw,1.65rem);font-weight:650;word-break:keep-all;overflow-wrap:anywhere}
+audio{width:100%;margin:8px 0}#fit{margin:0;color:#4e6159}.over,#fit.over{color:#ad302b;font-weight:bold}
+fieldset{border:0;margin:10px 0;padding:0;min-width:0}legend{font-weight:650}
+.stars{display:inline-flex;gap:3px}.stars button{width:42px;height:40px;border:1px solid #c8d2c9;color:#445c51;padding:0;font-size:1.35rem}.stars .lit{background:#265c4c;color:#fff}
+textarea{display:block;width:100%;resize:vertical;min-height:65px;border:1px solid #a9b4ac;border-radius:5px;padding:8px}
+footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px}#status{font-size:.88rem}details{margin-top:14px}summary{cursor:pointer;font-weight:bold}
+table{font-size:.9rem;width:100%;border-collapse:collapse;margin-top:12px}td,th{padding:5px 2px;text-align:right;border-bottom:1px solid #e1e6de}td:first-child,th:first-child{text-align:left}
+</style>
+<main><header><h1>대사 청취 평가</h1><button id="export">결과 내보내기</button></header>
+<nav><label>대사<select id="line"></select></label><label>후보<select id="take"></select></label></nav>
+<article><blockquote id="quote"></blockquote><p id="fit"></p><audio controls preload="metadata" aria-label="선택한 후보 재생"></audio>
+<div id="ratings"></div><label for="memo">메모</label><textarea id="memo" placeholder="기억에 남은 발음이나 연기를 적어 주세요."></textarea>
+<footer><span id="status" role="status"></span><button id="next">다음 후보 →</button></footer></article>
+<details><summary>전체 후보 길이표</summary><table><thead><tr><th>후보</th><th>길이(초)</th><th>목표(초)</th><th>차이(초)</th></tr></thead><tbody id="times"></tbody></table></details></main>
+<script>
+const session = /*SESSION*/null;
+const el = id => document.getElementById(id);
+const rows = session.rows, storeKey = 'xetopia-tts-' + session.session;
+const metrics = ['AI티 적음','캐릭터에 맞음','또렷함'];
+const audio = document.querySelector('audio');
+let scores = {}, active, url, storageOk = true;
+try {scores = JSON.parse(localStorage.getItem(storeKey) || '{}')} catch {storageOk = false}
+function status() {
+  const done = rows.filter(r => metrics.every(m => scores[r.token]?.[m])).length;
+  el('status').textContent = (storageOk ? '브라우저에 저장' : '임시 보관 · 창을 닫기 전 내보내세요') +
+    ' · 평가 ' + done + '/' + rows.length + (session.missing ? ' · 생성 누락 ' + session.missing : '');
+}
+function save() {
+  try {localStorage.setItem(storeKey, JSON.stringify(scores)); storageOk = true} catch {storageOk = false}
+  status();
+}
+function paint() {
+  document.querySelectorAll('.stars').forEach((group, i) => {
+    const value = scores[active.token]?.[metrics[i]] || 0;
+    [...group.children].forEach((b,j) => {
+      b.textContent = j < value ? '★' : '☆';
+      b.classList.toggle('lit', j < value);
+      b.setAttribute('aria-pressed', String(j+1 === value));
+    });
+  });
+}
+function choose() {
+  active = rows.find(r => r.token === el('take').value);
+  audio.pause();
+  if (url) URL.revokeObjectURL(url);
+  const binary = atob(el('wav-' + active.token).textContent);
+  url = URL.createObjectURL(new Blob([Uint8Array.from(binary,c => c.charCodeAt(0))],{type:'audio/wav'}));
+  audio.src = url;
+  el('quote').textContent = active.text;
+  el('fit').textContent = '길이 ' + active.duration_s.toFixed(2) + '초 / 목표 ' + active.target_s.toFixed(2) +
+    '초 · ' + (active.delta_s > 0 ? active.delta_s.toFixed(2) + '초 초과' : '컷 안에 들어감');
+  el('fit').classList.toggle('over',active.delta_s > 0);
+  el('memo').value = scores[active.token]?.memo || '';
+  paint(); status();
+}
+function candidates(token) {
+  const select = el('take');
+  select.replaceChildren();
+  rows.filter(r => r.line === el('line').value).forEach(r => select.add(new Option(r.token,r.token)));
+  if (token) select.value = token;
+  choose();
+}
+function init() {
+  new Set(rows.map(r => r.line)).forEach(id => el('line').add(new Option(id,id)));
+  metrics.forEach(metric => {
+    const field = document.createElement('fieldset'), legend = document.createElement('legend'), group = document.createElement('div');
+    legend.textContent = metric; group.className = 'stars';
+    for(let n=1;n<=5;n++) {
+      const b = document.createElement('button');
+      b.setAttribute('aria-label',metric+' '+n+'점');
+      b.onclick = () => {(scores[active.token] ||= {})[metric] = n; paint(); save()};
+      group.append(b);
+    }
+    field.append(legend,group); el('ratings').append(field);
+  });
+  rows.forEach(r => {
+    const row = el('times').insertRow();
+    if(r.delta_s > 0) row.className = 'over';
+    [r.token,r.duration_s.toFixed(2),r.target_s.toFixed(2),(r.delta_s>0?'+':'')+r.delta_s.toFixed(2)].forEach(v => row.insertCell().textContent=v);
+  });
+  el('line').onchange = () => candidates();
+  el('take').onchange = choose;
+  el('memo').oninput = e => {(scores[active.token] ||= {}).memo = e.target.value; save()};
+  el('next').onclick = () => {
+    const next = rows[(rows.indexOf(active)+1)%rows.length];
+    el('line').value = next.line; candidates(next.token);
+  };
+  el('export').onclick = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify({session:session.session,scores},null,2)],{type:'application/json'}));
+    a.download = '청취평가-'+session.session.slice(0,8)+'.json';
+    a.click(); setTimeout(() => URL.revokeObjectURL(a.href),2000);
+  };
+  candidates();
+}
+window.addEventListener('DOMContentLoaded',init);
+</script>
+<!-- WAV_DATA -->
+</html>

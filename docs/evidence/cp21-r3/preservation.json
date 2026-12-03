@@ -1,0 +1,47 @@
+{
+  "baseline": "3ef5c4669710192219985e29feb143a9fc98ffba",
+  "beforeFiles": 1218,
+  "changed": {
+    "game/checkpoints/index.json": {
+      "before": "3f7291159ddd00eafe57597c23d9012df0177b87978b427c819a765cd99411d5",
+      "after": "56809fcd58540d0273ed25ba50f90462a8869ba0fbc5dede282a07cd19cda0fe"
+    },
+    "game/dev/index.html": {
+      "before": "40fddc4edd899ed49ef32cc6f2192144aa0e475120feb9dcc8a395d62099537f",
+      "after": "9b2e911f0c973f5c13611c475736cdb0df844202cdd25e4d55606a2a15fa87df"
+    },
+    "game/minigames/quiz-theme.css": {
+      "before": "84d5f7902e493e1c3f072171f77ea61bfef7a3985923d230739b87c6b9a88fd5",
+      "after": "dd815392646eda389ae6407b69b6545ed3714e3fda02a63e3a9badc078852daf"
+    },
+    "game/server.mjs": {
+      "before": "e2c6d92b98a7ad477218ea0c39e62ed3c9f2364d2f1e44404b6bfafe0d20ed54",
+      "after": "41cb83614f433fc168607197da6d9ae3dbe80459574a57bd3c32b28ffb441adc"
+    }
+  },
+  "unchanged": 1214,
+  "protectedTreesMatch": true,
+  "distFiles": 98,
+  "oldCheckpoints": 27,
+  "oldManifest": "5b5d48878e9363c9cc709744e9a4ed775b1f944fb33434feddcde26e45809d08",
+  "newManifest": "395fc877cdb59779136d605f19033d55c5050d2b819922e48da38783395bb9f3",
+  "buildFilesMatch": 24,
+  "backdropSha256": "917fb8a949faa3a80bfbc9abe55128816116f45ec1d5586edc50c622fa0b3b09",
+  "sharedAudioEntriesVerified": 86,
+  "regressionFailuresFromBothLogs": [
+    [
+      "game\\world\\tests\\quiz-theme.test.mjs:11:1",
+      "game\\world\\tests\\quiz-theme.test.mjs:21:1"
+    ],
+    [
+      "game\\world\\tests\\quiz-theme.test.mjs:11:1",
+      "game\\world\\tests\\quiz-theme.test.mjs:21:1"
+    ]
+  ],
+  "httpByteMatches": {
+    "http://127.0.0.1:5173/checkpoints/cp21-r3/": 200,
+    "http://127.0.0.1:5173/checkpoints/cp21-r3/checkpoint.json": 200,
+    "http://127.0.0.1:5173/checkpoints/cp21-r3/assets/game-A9QcZest.css": 200,
+    "http://127.0.0.1:5173/checkpoints/cp21-r3/assets/horror-backdrop-b-CqFP-1wH.webp": 200
+  }
+}

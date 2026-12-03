@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "id": "V-03",
+  "title": "나머지 22편 D 그림체 (단계 b: 48컷 움직임·22편 완주본)",
+  "area": "video",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "blocked",
+  "repo": "main",
+  "after": [],
+  "baseline": {
+    "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+    "checkpoint": "cp20-r2"
+  },
+  "spec": "docs/specs/V-03b_D_MOTION_22.md",
+  "sources": [
+    "D-07 사용자 결정",
+    "V-02 최종 30컷",
+    "사용자 “색 대본부터”, “A 흰빛 얼음”"
+  ],
+  "paths": {
+    "write": [
+      "video/src/film/v5/candidates/V03/**",
+      "video/src/Root.tsx",
+      "video/public/art/film-v5/V03D/motion/**",
+      "video/out/film-v5/candidates/V-03/m1/**",
+      "video/out/film-v5/candidates/V-03/m2/**",
+      "video/out/film-v5/candidates/V-03/m3/**",
+      "docs/evidence/V-03/m/**",
+      "docs/specs/V-03b_D_MOTION_22.report.md"
+    ],
+    "read": [
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "docs/design/07_STYLE_LOCK.md",
+      "docs/evidence/V-03/review/**",
+      "docs/evidence/V-02/**",
+      "video/public/art/film-v5/V02D/**",
+      "video/out/film-v5/candidates/V-02/**",
+      "docs/evidence/cp20-r1/campaign-final/**",
+      "game/art/**",
+      "game/checkpoints/cp20-r2/**",
+      "XETOPIA_Art_Handoff/**",
+      "video/src/**",
+      "video/public/art/film-v5/**",
+      "video/out/film-v5/candidates/**",
+      "docs/evidence/V-01/**",
+      "docs/evidence/V-03/**",
+      ".agents/skills/**",
+      "docs/setup/SKILL_REGISTRY.md"
+    ],
+    "protect": [
+      "game/**",
+      "video/package.json",
+      "video/package-lock.json",
+      "video/public/art/film-v5/V02D/**",
+      "video/out/film-v5/V00/**",
+      "video/out/film-v5/candidates/V-02/**",
+      "docs/evidence/V-02/**",
+      "docs/evidence/V-03/review/**",
+      "docs/planning/**",
+      "story_handoff_cp15/**",
+      "XETOPIA_Art_Handoff/**",
+      "video/src/film/v5/candidates/V01/**",
+      "video/src/film/v5/candidates/V02/**",
+      "video/src/film/v5/worlds/**",
+      "video/src/kit/**",
+      "video/public/art/film-v5/V03D/originals/**",
+      "video/public/art/film-v5/V03D/raw/**",
+      "video/public/art/film-v5/V03D/rejects/**",
+      "video/public/art/film-v5/V03D/layers/**",
+      "video/out/film-v5/candidates/V-03/a/**",
+      "docs/evidence/V-03/a/**"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "ultra",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": [
+      "ultra"
+    ]
+  },
+  "dispatch": {
+    "name": "V-03-r2",
+    "text": "작업 ID V-03 (단계 b, 22편 움직임). docs/specs/V-03b_D_MOTION_22.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 0절의 Remotion 스킬을 가장 먼저 읽는다.\n같은 시간에 게임 작업 G-02e가 game/ 아래에서 돌고 있으니 game/는 건드리지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다. video/src/Root.tsx는 새 등록만 덧붙인다."
+  },
+  "design": {
+    "keep": [
+      "V-02 최종 30컷의 그림체·X 모델·빛",
+      "X와 배경 분리",
+      "장면별 색 변화"
+    ]
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "unverified": [],
+  "next": "V-02c 시제품 → 사용자 방향 선택 → V-03b 명세 개정 후 재실행",
+  "log": [
+    {
+      "at": "2026-12-03",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “색 대본부터”·“A 흰빛 얼음” → 명세·승인, 병렬 허용(“codex는 병렬로 시켜도 문제없어”)"
+    },
+    {
+      "at": "2026-12-03",
+      "to": "approved",
+      "by": "Master",
+      "note": "C05 live-process(V-02-r6) FAIL은 사용자 병렬 허용(2026-12-03 “codex는 병렬로 시켜도 문제없어”)으로 진행. 쓰기 경로 겹침 없음(V03D·candidates/V-03·evidence/V-03 vs V02 코드·V02D/motion/r6·candidates/V-02/b4–b5)"
+    },
+    {
+      "at": "2026-12-03",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “효과음 넣기”: 움직임 확정 뒤 영상 효과음 단계 추가 예정. 게임 소리 묶음 game-20261112 우선, CC0 기본, 목소리·TTS 금지, SKILL_REGISTRY의 SFXMint 우선 규칙"
+    },
+    {
+      "at": "2026-12-03",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "V-03-r1 검수 pass-notes"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "사용자 “에메랄드”: 무인도 조각색 결정"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “모든 만들어 해야 하는 영상을 다 하자.” → V-03b 명세(48컷 움직임·22편 1920×1200), astra/ultra. b6 사용자 상영 확인 전이지만 사용자 지시로 진행. 소리는 다음 단계에서 25편 한꺼번에"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "C05 live-process(G-02e-r1) FAIL은 사용자 병렬 허용(“codex는 병렬로 시켜도 문제없어”)으로 진행. 경로 겹침 없음(game/ vs video/)"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "blocked",
+      "by": "Master",
+      "note": "V-03-r2 중단(DispatchDock --stop). 사용자 b6 “동적인 요소가 너무 적어” → “멈추고 시제품”. 남은 것: V03D/motion 40항목(V01–V05 층), candidates/V03 코드 일부(Root 미등록). 다음 실행에서 검토 후 재사용"
+    }
+  ],
+  "rev": 1,
+  "updated": "2026-12-04",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "video-candidate",
+      "image-gen",
+      "cost-ultra"
+    ],
+    "status": "verified",
+    "quote": "모든 만들어 해야 하는 영상을 다 하자.",
+    "at": "2026-12-03T18:51:49.026Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "V-03",
+      "repo": "main",
+      "baseline": {
+        "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+        "checkpoint": "cp20-r2"
+      },
+      "specPath": "docs/specs/V-03b_D_MOTION_22.md",
+      "specSha256": "fb3eb4e0f9f7f6f273629f86e4195c1911f117e6b2a48cd3b76a566906d51b8e",
+      "dispatchText": "작업 ID V-03 (단계 b, 22편 움직임). docs/specs/V-03b_D_MOTION_22.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 0절의 Remotion 스킬을 가장 먼저 읽는다.\n같은 시간에 게임 작업 G-02e가 game/ 아래에서 돌고 있으니 game/는 건드리지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다. video/src/Root.tsx는 새 등록만 덧붙인다.",
+      "dispatchTextSha256": "f080c9139614e912bfa619de30147b3fe7bd12f92c7bd8352cf89b926de1ff31",
+      "write": [
+        "video/src/film/v5/candidates/V03/**",
+        "video/src/Root.tsx",
+        "video/public/art/film-v5/V03D/motion/**",
+        "video/out/film-v5/candidates/V-03/m1/**",
+        "video/out/film-v5/candidates/V-03/m2/**",
+        "video/out/film-v5/candidates/V-03/m3/**",
+        "docs/evidence/V-03/m/**",
+        "docs/specs/V-03b_D_MOTION_22.report.md"
+      ],
+      "protect": [
+        "game/**",
+        "video/package.json",
+        "video/package-lock.json",
+        "video/public/art/film-v5/V02D/**",
+        "video/out/film-v5/V00/**",
+        "video/out/film-v5/candidates/V-02/**",
+        "docs/evidence/V-02/**",
+        "docs/evidence/V-03/review/**",
+        "docs/planning/**",
+        "story_handoff_cp15/**",
+        "XETOPIA_Art_Handoff/**",
+        "video/src/film/v5/candidates/V01/**",
+        "video/src/film/v5/candidates/V02/**",
+        "video/src/film/v5/worlds/**",
+        "video/src/kit/**",
+        "video/public/art/film-v5/V03D/originals/**",
+        "video/public/art/film-v5/V03D/raw/**",
+        "video/public/art/film-v5/V03D/rejects/**",
+        "video/public/art/film-v5/V03D/layers/**",
+        "video/out/film-v5/candidates/V-03/a/**",
+        "docs/evidence/V-03/a/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "ultra",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": [
+        "ultra"
+      ]
+    },
+    "scopeSha256": "82cc3578091a4c91d9535543b8b96506b690c7ab44f724977b73d867adf5854e",
+    "legacy": null,
+    "ultraBasis": "D-06",
+    "choices": "에메랄드 조각, 흰빛 얼음 A, V-02 b6 움직임 방식"
+  },
+  "runs": [
+    {
+      "name": "V-03-r1",
+      "repo": "main",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-12-03T15:53:40.863Z",
+      "evidence": ".codex-runs/V-03-r1.md"
+    }
+  ],
+  "review": {
+    "verdict": "pass-notes",
+    "at": "2026-12-03",
+    "by": "Claude design (Master)",
+    "run": "V-03-r1",
+    "artifact": "video/out/film-v5/candidates/V-03/a/colorscript.png",
+    "evidence": "video/out/film-v5/candidates/V-03/a/full-arc.png",
+    "notes": "48컷 그림체·X 모델·맵별 색(갸루 분홍→무인도 초록→흰빛 라벤더 얼음→보라 성당→진홍 보스 문) 일관, 파랑은 AI 몫에만. 남은 점: V01_C01에 튀어나오는 큰 ?가 없음(움직임 단계에서 합성), V12_C03 금빛 다리가 위에 붙여 넣은 듯 떠 보임, 무인도 조각색 사용자 미정(추천 에메랄드)",
+    "keepChecked": true
+  },
+  "decision": {
+    "islandPiece": {
+      "answer": "에메랄드",
+      "at": "2026-12-03T18:39:42.952Z",
+      "meaning": "무인도 분필 조각은 에메랄드 초록(-emerald 판 사용). V5 visualAction의 “청록”과 다름: 화면 규칙(청록은 AI 몫)을 우선한 사용자 결정. V5 원문은 고치지 않음",
+      "affects": [
+        "V07_C01",
+        "V09_C01",
+        "V15_C01",
+        "게임의 무인도 조각 색은 별도 확인"
+      ]
+    }
+  }
+}

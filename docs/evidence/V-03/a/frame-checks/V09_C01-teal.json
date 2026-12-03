@@ -1,0 +1,244 @@
+{
+  "id": "V09_C01-teal",
+  "cutId": "V09_C01",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V09_C01-teal.png",
+  "rawSha256": "15ad10a2a5c4d29a50a7d0e3bc13250906644a91f2c67ed8e5daf9c39cf51d12",
+  "rawSize": [
+    1586,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V09_C01-teal.png",
+  "sha256": "569d33ee661c4bd57c6f6663e71546980e959ef9352e66f2a4f7721d1d38a0e2",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    63.6,
+    94.046,
+    47.278
+  ],
+  "meanRGB": [
+    43.813,
+    96.15,
+    45.227
+  ],
+  "baseRGB": [
+    58.0,
+    122.0,
+    78.0
+  ],
+  "shadeRGB": [
+    24.0,
+    61.0,
+    42.0
+  ],
+  "deltaEToBase": 0.085755,
+  "deltaEToShade": 0.122844,
+  "paletteInBounds": true,
+  "gradeGamma": [
+    [
+      1.60582,
+      0.9736,
+      0.80622
+    ]
+  ],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 118264,
+  "rawBlueCyanOutside": 30418,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    1125992
+  ],
+  "blueCyanRegions": [
+    {
+      "role": "미정 청록 분필과 그 빛",
+      "polygon": [
+        [
+          524,
+          285
+        ],
+        [
+          579,
+          231
+        ],
+        [
+          663,
+          227
+        ],
+        [
+          700,
+          308
+        ],
+        [
+          702,
+          415
+        ],
+        [
+          654,
+          465
+        ],
+        [
+          572,
+          473
+        ],
+        [
+          529,
+          419
+        ]
+      ],
+      "blueCyanPixels": 78347
+    },
+    {
+      "role": "미정 청록 조각 · 석비 문양",
+      "polygon": [
+        [
+          712,
+          242
+        ],
+        [
+          755,
+          204
+        ],
+        [
+          813,
+          223
+        ],
+        [
+          827,
+          288
+        ],
+        [
+          822,
+          423
+        ],
+        [
+          791,
+          450
+        ],
+        [
+          721,
+          442
+        ],
+        [
+          707,
+          369
+        ]
+      ],
+      "blueCyanPixels": 39917
+    }
+  ],
+  "x": {
+    "bodyPixels": 91112,
+    "ringPixels": 65533,
+    "bodyMeanOKLab": [
+      0.756256,
+      0.035337,
+      0.146902
+    ],
+    "ringMeanOKLab": [
+      0.495404,
+      -0.052432,
+      0.053484
+    ],
+    "deltaE_OK": 0.290644,
+    "signedDeltaL": 0.260852,
+    "absDeltaL": 0.260852,
+    "bodyBoundsPx": [
+      481,
+      313,
+      791,
+      718
+    ],
+    "heightFraction": 0.3375
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "goldRegions": [
+      [
+        [
+          339,
+          242
+        ],
+        [
+          389,
+          215
+        ],
+        [
+          490,
+          231
+        ],
+        [
+          563,
+          231
+        ],
+        [
+          599,
+          196
+        ],
+        [
+          630,
+          188
+        ],
+        [
+          666,
+          196
+        ],
+        [
+          712,
+          235
+        ],
+        [
+          748,
+          273
+        ],
+        [
+          750,
+          323
+        ],
+        [
+          731,
+          323
+        ],
+        [
+          690,
+          258
+        ],
+        [
+          661,
+          231
+        ],
+        [
+          625,
+          219
+        ],
+        [
+          596,
+          227
+        ],
+        [
+          553,
+          262
+        ],
+        [
+          517,
+          281
+        ],
+        [
+          469,
+          285
+        ],
+        [
+          404,
+          265
+        ],
+        [
+          351,
+          285
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1838 @@
+{
+  "V01_C01": {
+    "x": null,
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V02_C01": {
+    "x": [
+      172,
+      335,
+      395,
+      752
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V02_C02": {
+    "x": [
+      660,
+      350,
+      942,
+      848
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "backgroundShade": 0.25
+  },
+  "V03_C01": {
+    "x": [
+      139,
+      377,
+      349,
+      798
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V04_C01": {
+    "x": [
+      361,
+      142,
+      716,
+      785
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V04_C02": {
+    "x": [
+      555,
+      265,
+      805,
+      754
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V04_C02-r2"
+  },
+  "V04_C02-start": {
+    "x": [
+      615,
+      273,
+      841,
+      681
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V04_C03": {
+    "x": [
+      106,
+      219,
+      399,
+      792
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V05_C01": {
+    "x": [
+      596,
+      342,
+      788,
+      715
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "regions": [
+      {
+        "role": "AI가 채운 칠판 한 칸",
+        "polygon": [
+          [
+            611,
+            165
+          ],
+          [
+            690,
+            173
+          ],
+          [
+            685,
+            300
+          ],
+          [
+            606,
+            281
+          ]
+        ]
+      }
+    ]
+  },
+  "V05_C02": {
+    "x": [
+      500,
+      96,
+      897,
+      700
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V05_C03": {
+    "x": [
+      450,
+      108,
+      728,
+      608
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V05_C04": {
+    "x": null,
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "regions": [
+      {
+        "role": "AI ∎ 결과물 더미 (섬 위 세 단)",
+        "polygon": [
+          [
+            678,
+            265
+          ],
+          [
+            700,
+            235
+          ],
+          [
+            733,
+            231
+          ],
+          [
+            752,
+            219
+          ],
+          [
+            779,
+            215
+          ],
+          [
+            781,
+            173
+          ],
+          [
+            805,
+            169
+          ],
+          [
+            817,
+            154
+          ],
+          [
+            846,
+            154
+          ],
+          [
+            846,
+            173
+          ],
+          [
+            863,
+            185
+          ],
+          [
+            885,
+            185
+          ],
+          [
+            928,
+            181
+          ],
+          [
+            935,
+            212
+          ],
+          [
+            889,
+            223
+          ],
+          [
+            858,
+            223
+          ],
+          [
+            856,
+            250
+          ],
+          [
+            882,
+            265
+          ],
+          [
+            877,
+            292
+          ],
+          [
+            822,
+            300
+          ],
+          [
+            810,
+            281
+          ],
+          [
+            745,
+            292
+          ],
+          [
+            736,
+            277
+          ],
+          [
+            678,
+            285
+          ]
+        ]
+      }
+    ]
+  },
+  "V05_C05": {
+    "x": [
+      180,
+      373,
+      353,
+      704
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V06_C01": {
+    "x": null,
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V07_C02": {
+    "x": [
+      594,
+      273,
+      834,
+      746
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V08_C01": {
+    "x": null,
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V08_C01-r2"
+  },
+  "V07_C01-emerald": {
+    "x": [
+      159,
+      54,
+      337,
+      400
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "cropPermille": [
+      315,
+      135,
+      945,
+      765
+    ]
+  },
+  "V07_C01-teal": {
+    "x": [
+      159,
+      54,
+      337,
+      400
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "cropPermille": [
+      315,
+      135,
+      945,
+      765
+    ],
+    "regions": [
+      {
+        "role": "미정 청록 조각 · X 홈",
+        "polygon": [
+          [
+            231,
+            46
+          ],
+          [
+            281,
+            46
+          ],
+          [
+            281,
+            150
+          ],
+          [
+            238,
+            150
+          ]
+        ]
+      },
+      {
+        "role": "미정 청록 조각 · 반쪽 석비 발광",
+        "polygon": [
+          [
+            430,
+            69
+          ],
+          [
+            563,
+            50
+          ],
+          [
+            563,
+            350
+          ],
+          [
+            459,
+            377
+          ],
+          [
+            428,
+            327
+          ]
+        ]
+      }
+    ]
+  },
+  "V09_C01-emerald": {
+    "x": [
+      240,
+      235,
+      423,
+      600
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "goldRegions": [
+      [
+        [
+          339,
+          242
+        ],
+        [
+          389,
+          215
+        ],
+        [
+          490,
+          231
+        ],
+        [
+          563,
+          231
+        ],
+        [
+          599,
+          196
+        ],
+        [
+          630,
+          188
+        ],
+        [
+          666,
+          196
+        ],
+        [
+          712,
+          235
+        ],
+        [
+          748,
+          273
+        ],
+        [
+          750,
+          323
+        ],
+        [
+          731,
+          323
+        ],
+        [
+          690,
+          258
+        ],
+        [
+          661,
+          231
+        ],
+        [
+          625,
+          219
+        ],
+        [
+          596,
+          227
+        ],
+        [
+          553,
+          262
+        ],
+        [
+          517,
+          281
+        ],
+        [
+          469,
+          285
+        ],
+        [
+          404,
+          265
+        ],
+        [
+          351,
+          285
+        ]
+      ]
+    ]
+  },
+  "V09_C01-teal": {
+    "x": [
+      240,
+      235,
+      423,
+      600
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "regions": [
+      {
+        "role": "미정 청록 분필과 그 빛",
+        "polygon": [
+          [
+            524,
+            285
+          ],
+          [
+            579,
+            231
+          ],
+          [
+            663,
+            227
+          ],
+          [
+            700,
+            308
+          ],
+          [
+            702,
+            415
+          ],
+          [
+            654,
+            465
+          ],
+          [
+            572,
+            473
+          ],
+          [
+            529,
+            419
+          ]
+        ]
+      },
+      {
+        "role": "미정 청록 조각 · 석비 문양",
+        "polygon": [
+          [
+            712,
+            242
+          ],
+          [
+            755,
+            204
+          ],
+          [
+            813,
+            223
+          ],
+          [
+            827,
+            288
+          ],
+          [
+            822,
+            423
+          ],
+          [
+            791,
+            450
+          ],
+          [
+            721,
+            442
+          ],
+          [
+            707,
+            369
+          ]
+        ]
+      }
+    ],
+    "goldRegions": [
+      [
+        [
+          339,
+          242
+        ],
+        [
+          389,
+          215
+        ],
+        [
+          490,
+          231
+        ],
+        [
+          563,
+          231
+        ],
+        [
+          599,
+          196
+        ],
+        [
+          630,
+          188
+        ],
+        [
+          666,
+          196
+        ],
+        [
+          712,
+          235
+        ],
+        [
+          748,
+          273
+        ],
+        [
+          750,
+          323
+        ],
+        [
+          731,
+          323
+        ],
+        [
+          690,
+          258
+        ],
+        [
+          661,
+          231
+        ],
+        [
+          625,
+          219
+        ],
+        [
+          596,
+          227
+        ],
+        [
+          553,
+          262
+        ],
+        [
+          517,
+          281
+        ],
+        [
+          469,
+          285
+        ],
+        [
+          404,
+          265
+        ],
+        [
+          351,
+          285
+        ]
+      ]
+    ]
+  },
+  "V09_C02": {
+    "x": [
+      584,
+      163,
+      808,
+      569
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V09_C02-r2",
+    "goldRegions": [
+      [
+        [
+          0,
+          645
+        ],
+        [
+          420,
+          575
+        ],
+        [
+          678,
+          524
+        ],
+        [
+          870,
+          457
+        ],
+        [
+          994,
+          329
+        ],
+        [
+          994,
+          380
+        ],
+        [
+          870,
+          489
+        ],
+        [
+          700,
+          569
+        ],
+        [
+          420,
+          607
+        ],
+        [
+          0,
+          671
+        ]
+      ]
+    ],
+    "keepProp": [
+      [
+        [
+          0,
+          645
+        ],
+        [
+          420,
+          575
+        ],
+        [
+          678,
+          524
+        ],
+        [
+          870,
+          457
+        ],
+        [
+          994,
+          329
+        ],
+        [
+          994,
+          380
+        ],
+        [
+          870,
+          489
+        ],
+        [
+          700,
+          569
+        ],
+        [
+          420,
+          607
+        ],
+        [
+          0,
+          671
+        ]
+      ]
+    ]
+  },
+  "V09_C03": {
+    "x": [
+      147,
+      350,
+      311,
+      713
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "regions": [
+      {
+        "role": "AI 계산 · 위 갈래",
+        "polygon": [
+          [
+            490,
+            274
+          ],
+          [
+            538,
+            245
+          ],
+          [
+            739,
+            245
+          ],
+          [
+            792,
+            230
+          ],
+          [
+            841,
+            221
+          ],
+          [
+            850,
+            278
+          ],
+          [
+            802,
+            306
+          ],
+          [
+            591,
+            310
+          ],
+          [
+            530,
+            326
+          ],
+          [
+            485,
+            330
+          ]
+        ]
+      },
+      {
+        "role": "AI 계산 · 가운데 갈래",
+        "polygon": [
+          [
+            399,
+            427
+          ],
+          [
+            448,
+            403
+          ],
+          [
+            764,
+            398
+          ],
+          [
+            802,
+            398
+          ],
+          [
+            802,
+            468
+          ],
+          [
+            425,
+            468
+          ],
+          [
+            384,
+            472
+          ]
+        ]
+      },
+      {
+        "role": "AI 계산 · 아래 갈래",
+        "polygon": [
+          [
+            401,
+            568
+          ],
+          [
+            444,
+            580
+          ],
+          [
+            835,
+            572
+          ],
+          [
+            838,
+            653
+          ],
+          [
+            764,
+            656
+          ],
+          [
+            448,
+            640
+          ],
+          [
+            389,
+            608
+          ]
+        ]
+      }
+    ],
+    "cropPermille": [
+      23,
+      12,
+      977,
+      966
+    ]
+  },
+  "V09_C04": {
+    "x": [
+      524,
+      173,
+      712,
+      519
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "cropPermille": [
+      70,
+      140,
+      930,
+      1000
+    ],
+    "regions": [
+      {
+        "role": "AI 빛 · 돌 틈 1",
+        "polygon": [
+          [
+            137,
+            485
+          ],
+          [
+            175,
+            485
+          ],
+          [
+            173,
+            588
+          ],
+          [
+            139,
+            588
+          ]
+        ]
+      },
+      {
+        "role": "AI 빛 · 돌 틈 2",
+        "polygon": [
+          [
+            291,
+            485
+          ],
+          [
+            329,
+            485
+          ],
+          [
+            327,
+            588
+          ],
+          [
+            293,
+            588
+          ]
+        ]
+      },
+      {
+        "role": "AI 빛 · 돌 틈 3",
+        "polygon": [
+          [
+            438,
+            485
+          ],
+          [
+            476,
+            485
+          ],
+          [
+            474,
+            588
+          ],
+          [
+            440,
+            588
+          ]
+        ]
+      },
+      {
+        "role": "AI 빛 · 돌 틈 4",
+        "polygon": [
+          [
+            587,
+            485
+          ],
+          [
+            625,
+            485
+          ],
+          [
+            623,
+            588
+          ],
+          [
+            589,
+            588
+          ]
+        ]
+      },
+      {
+        "role": "AI 빛 · 돌 틈 5",
+        "polygon": [
+          [
+            743,
+            485
+          ],
+          [
+            781,
+            485
+          ],
+          [
+            779,
+            588
+          ],
+          [
+            745,
+            588
+          ]
+        ]
+      },
+      {
+        "role": "AI 빛 · 돌 틈 6",
+        "polygon": [
+          [
+            899,
+            485
+          ],
+          [
+            938,
+            485
+          ],
+          [
+            935,
+            588
+          ],
+          [
+            901,
+            588
+          ]
+        ]
+      }
+    ]
+  },
+  "V09_C04-start": {
+    "x": [
+      224,
+      181,
+      401,
+      527
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "cropPermille": [
+      70,
+      140,
+      930,
+      1000
+    ]
+  },
+  "V10_C01": {
+    "x": [
+      281,
+      173,
+      452,
+      523
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "regions": [
+      {
+        "role": "AI ∎ 행렬의 1번째 결과물",
+        "polygon": [
+          [
+            541,
+            373
+          ],
+          [
+            584,
+            369
+          ],
+          [
+            584,
+            438
+          ],
+          [
+            541,
+            442
+          ]
+        ]
+      },
+      {
+        "role": "AI ∎ 행렬의 2번째 결과물",
+        "polygon": [
+          [
+            671,
+            350
+          ],
+          [
+            714,
+            346
+          ],
+          [
+            714,
+            415
+          ],
+          [
+            671,
+            419
+          ]
+        ]
+      },
+      {
+        "role": "AI ∎ 행렬의 3번째 결과물",
+        "polygon": [
+          [
+            772,
+            335
+          ],
+          [
+            815,
+            331
+          ],
+          [
+            815,
+            400
+          ],
+          [
+            772,
+            404
+          ]
+        ]
+      }
+    ]
+  },
+  "V10_C02": {
+    "x": [
+      514,
+      223,
+      769,
+      708
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "backgroundShade": 0.45
+  },
+  "V10_C03": {
+    "x": [
+      67,
+      423,
+      260,
+      835
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "backgroundShade": 0.32
+  },
+  "V10_C04": {
+    "x": [
+      63,
+      431,
+      317,
+      915
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V10_C04-r2"
+  },
+  "V10_C05": {
+    "x": [
+      505,
+      208,
+      750,
+      681
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "backgroundShade": 0.24
+  },
+  "V11_C01": {
+    "x": [
+      200,
+      104,
+      505,
+      658
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "backgroundShade": 0.31
+  },
+  "V12_C01": {
+    "x": [
+      197,
+      225,
+      371,
+      550
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "cropPermille": [
+      35,
+      30,
+      945,
+      940
+    ],
+    "backgroundShade": 0.63,
+    "broadActorProtection": 22,
+    "wallShadow": 0.35
+  },
+  "V12_C02": {
+    "x": [
+      683,
+      423,
+      901,
+      838
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "backgroundShade": 0.27
+  },
+  "V13_C01": {
+    "x": [
+      668,
+      396,
+      916,
+      881
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "toneRamp": [
+      "#0F0C18",
+      "#1E1A2D",
+      "#39344A",
+      "#524B63",
+      "#837A94"
+    ],
+    "broadActorProtection": 18
+  },
+  "V14_C01": {
+    "x": null,
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V14_C01-r2",
+    "cropPermille": [
+      365,
+      28,
+      975,
+      638
+    ]
+  },
+  "V14_C02": {
+    "x": [
+      41,
+      519,
+      228,
+      923
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "toneRamp": [
+      "#342542",
+      "#856A8D",
+      "#D9BCAC",
+      "#FCE7C4",
+      "#FFF7D9"
+    ],
+    "palettePosition": 0.5,
+    "broadActorProtection": 18,
+    "toneOriginalMix": 0.38,
+    "goldRegions": [
+      [
+        [
+          267,
+          265
+        ],
+        [
+          358,
+          265
+        ],
+        [
+          361,
+          423
+        ],
+        [
+          339,
+          512
+        ],
+        [
+          286,
+          512
+        ],
+        [
+          264,
+          423
+        ]
+      ],
+      [
+        [
+          462,
+          265
+        ],
+        [
+          553,
+          265
+        ],
+        [
+          555,
+          423
+        ],
+        [
+          534,
+          512
+        ],
+        [
+          481,
+          512
+        ],
+        [
+          459,
+          423
+        ]
+      ],
+      [
+        [
+          661,
+          265
+        ],
+        [
+          752,
+          265
+        ],
+        [
+          755,
+          423
+        ],
+        [
+          733,
+          512
+        ],
+        [
+          680,
+          512
+        ],
+        [
+          659,
+          423
+        ]
+      ]
+    ],
+    "goldFeather": 27,
+    "wallShadow": 0.52
+  },
+  "V14_C02-start": {
+    "x": [
+      38,
+      515,
+      238,
+      923
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V14_C02-start-r2",
+    "palettePosition": 0.22,
+    "wallShadow": 0.49
+  },
+  "V12_C03": {
+    "x": [
+      696,
+      435,
+      945,
+      907
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "cropPermille": [
+      70,
+      40,
+      950,
+      920
+    ],
+    "backgroundShade": 0.26,
+    "timelineComposite": true,
+    "layerSources": [
+      "video/public/art/film-v5/V03D/raw/V12_C02.png",
+      "current take · bridge only"
+    ]
+  },
+  "V12_C03-start": {
+    "x": [
+      696,
+      435,
+      945,
+      907
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "cropPermille": [
+      70,
+      40,
+      950,
+      920
+    ],
+    "backgroundShade": 0.26,
+    "timelineComposite": true,
+    "layerSources": [
+      "video/public/art/film-v5/V03D/raw/V12_C02.png",
+      "current take · bridge only"
+    ]
+  },
+  "V14_C03": {
+    "x": [
+      389,
+      208,
+      685,
+      712
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "regions": [
+      {
+        "role": "AI 빛 · 빈 서랍 안쪽과 틈",
+        "polygon": [
+          [
+            120,
+            519
+          ],
+          [
+            252,
+            450
+          ],
+          [
+            416,
+            512
+          ],
+          [
+            474,
+            558
+          ],
+          [
+            517,
+            569
+          ],
+          [
+            502,
+            604
+          ],
+          [
+            351,
+            708
+          ],
+          [
+            125,
+            638
+          ]
+        ]
+      }
+    ],
+    "toneRamp": [
+      "#110F1B",
+      "#24202F",
+      "#443D57",
+      "#766D83",
+      "#BEB7CA"
+    ],
+    "broadActorProtection": 28,
+    "toneOriginalMix": 0.22,
+    "keepProp": [
+      [
+        [
+          120,
+          538
+        ],
+        [
+          245,
+          450
+        ],
+        [
+          512,
+          562
+        ],
+        [
+          517,
+          715
+        ],
+        [
+          361,
+          842
+        ],
+        [
+          127,
+          719
+        ]
+      ]
+    ],
+    "wallShadow": 0.2
+  },
+  "V15_C01-emerald": {
+    "x": [
+      96,
+      369,
+      339,
+      819
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V15_C01-teal": {
+    "x": [
+      96,
+      369,
+      339,
+      819
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "regions": [
+      {
+        "role": "미정 청록 조각 · 세 부분 중 가운데",
+        "polygon": [
+          [
+            212,
+            350
+          ],
+          [
+            231,
+            304
+          ],
+          [
+            260,
+            312
+          ],
+          [
+            274,
+            335
+          ],
+          [
+            257,
+            392
+          ],
+          [
+            238,
+            408
+          ],
+          [
+            202,
+            396
+          ]
+        ]
+      }
+    ]
+  },
+  "V15_C02": {
+    "x": null,
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V15_C02-r2"
+  },
+  "V15_C03": {
+    "x": [
+      440,
+      181,
+      714,
+      665
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "purpleDoor": [
+      [
+        730,
+        330
+      ],
+      [
+        970,
+        330
+      ],
+      [
+        970,
+        740
+      ],
+      [
+        730,
+        740
+      ]
+    ]
+  },
+  "V16_C01": {
+    "x": [
+      644,
+      292,
+      877,
+      754
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V16_C01-r2"
+  },
+  "V17_C01": {
+    "x": [
+      130,
+      235,
+      337,
+      654
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V17_C02": {
+    "x": [
+      397,
+      550,
+      599,
+      923
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "regions": [
+      {
+        "role": "AI 증명 · 오른쪽 위 한 칸",
+        "polygon": [
+          [
+            500,
+            54
+          ],
+          [
+            546,
+            54
+          ],
+          [
+            601,
+            81
+          ],
+          [
+            659,
+            158
+          ],
+          [
+            700,
+            254
+          ],
+          [
+            704,
+            315
+          ],
+          [
+            591,
+            327
+          ],
+          [
+            582,
+            273
+          ],
+          [
+            555,
+            227
+          ],
+          [
+            502,
+            208
+          ]
+        ]
+      }
+    ]
+  },
+  "V17_C02-start": {
+    "x": [
+      399,
+      550,
+      596,
+      919
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V17_C02-start-r2"
+  },
+  "V17_C03": {
+    "x": [
+      558,
+      65,
+      863,
+      573
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V18_C01": {
+    "x": [
+      84,
+      196,
+      332,
+      700
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V19_C01": {
+    "x": [
+      163,
+      150,
+      450,
+      704
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V19_C02": {
+    "x": [
+      113,
+      369,
+      325,
+      812
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V19_C02-r2",
+    "regions": [
+      {
+        "role": "AI 기록이 찬 증명 칸",
+        "polygon": [
+          [
+            572,
+            77
+          ],
+          [
+            620,
+            85
+          ],
+          [
+            675,
+            131
+          ],
+          [
+            709,
+            185
+          ],
+          [
+            738,
+            269
+          ],
+          [
+            748,
+            346
+          ],
+          [
+            613,
+            346
+          ],
+          [
+            608,
+            312
+          ],
+          [
+            575,
+            281
+          ]
+        ]
+      }
+    ]
+  },
+  "V19_C03": {
+    "x": [
+      603,
+      254,
+      793,
+      615
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V19_C03-r2"
+  },
+  "V19_C04": {
+    "x": null,
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V19_C04-r2"
+  },
+  "V22_C01": {
+    "x": [
+      70,
+      377,
+      296,
+      842
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V22_C01-start": {
+    "x": [
+      72,
+      377,
+      298,
+      846
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V23_C01": {
+    "x": [
+      666,
+      365,
+      901,
+      823
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V23_C01-start": {
+    "x": [
+      668,
+      362,
+      906,
+      823
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V24_C01": {
+    "x": [
+      724,
+      404,
+      930,
+      842
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  },
+  "V24_C01-start": {
+    "x": [
+      724,
+      408,
+      935,
+      842
+    ],
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "take": "V24_C01-start-r2"
+  }
+}

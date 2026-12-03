@@ -1,0 +1,167 @@
+{
+  "id": "V09_C01-emerald",
+  "cutId": "V09_C01",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V09_C01-emerald.png",
+  "rawSha256": "9bed40a52fea819724c5a7011f760544fa3b099c66808e9065741c1947d8b92a",
+  "rawSize": [
+    1585,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V09_C01-emerald.png",
+  "sha256": "07cdb0cb4d6a4d00c6085d276379a66881652c9deaea58e3b0eec793a6ee2b66",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    65.071,
+    90.017,
+    45.359
+  ],
+  "meanRGB": [
+    42.243,
+    94.077,
+    43.808
+  ],
+  "baseRGB": [
+    58.0,
+    122.0,
+    78.0
+  ],
+  "shadeRGB": [
+    24.0,
+    61.0,
+    42.0
+  ],
+  "deltaEToBase": 0.092554,
+  "deltaEToShade": 0.116144,
+  "paletteInBounds": true,
+  "gradeGamma": [
+    [
+      1.5995,
+      0.95718,
+      0.81232
+    ]
+  ],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 0,
+  "rawBlueCyanOutside": 42095,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    1158940
+  ],
+  "blueCyanRegions": [],
+  "x": {
+    "bodyPixels": 87387,
+    "ringPixels": 65626,
+    "bodyMeanOKLab": [
+      0.738042,
+      0.036023,
+      0.141523
+    ],
+    "ringMeanOKLab": [
+      0.494511,
+      -0.055651,
+      0.055354
+    ],
+    "deltaE_OK": 0.274111,
+    "signedDeltaL": 0.243531,
+    "absDeltaL": 0.243531,
+    "bodyBoundsPx": [
+      479,
+      313,
+      791,
+      716
+    ],
+    "heightFraction": 0.3358333333333333
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "goldRegions": [
+      [
+        [
+          339,
+          242
+        ],
+        [
+          389,
+          215
+        ],
+        [
+          490,
+          231
+        ],
+        [
+          563,
+          231
+        ],
+        [
+          599,
+          196
+        ],
+        [
+          630,
+          188
+        ],
+        [
+          666,
+          196
+        ],
+        [
+          712,
+          235
+        ],
+        [
+          748,
+          273
+        ],
+        [
+          750,
+          323
+        ],
+        [
+          731,
+          323
+        ],
+        [
+          690,
+          258
+        ],
+        [
+          661,
+          231
+        ],
+        [
+          625,
+          219
+        ],
+        [
+          596,
+          227
+        ],
+        [
+          553,
+          262
+        ],
+        [
+          517,
+          281
+        ],
+        [
+          469,
+          285
+        ],
+        [
+          404,
+          265
+        ],
+        [
+          351,
+          285
+        ]
+      ]
+    ]
+  }
+}

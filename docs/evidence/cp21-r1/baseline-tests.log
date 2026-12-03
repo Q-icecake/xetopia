@@ -1,0 +1,304 @@
+﻿✔ proof subtraction leaves precisely the two named 16-cell regions (4.1581ms)
+✔ both proof sums count each digit exactly eight times in 1000 complete grids (48.3145ms)
+✔ puzzle001 example is a non-question digit and its count comes from public corners (1.0412ms)
+✔ teaching fixture is a valid independent copy of 002 with one missing digit in each unit (26.6934ms)
+✔ a blank must be selected; wrong values expose real conflicts and never commit (1.7875ms)
+✔ three successful fills advance only on the transition signal, no repeat input (0.3894ms)
+✔ counting accepts only visible nines, toggles marks, and needs every location (0.4983ms)
+✔ prediction uses the fixture count, reveals only after correct choice, and does not solve the main game (3.3463ms)
+✔ skip is available in every educational stage and replay starts with three blanks (0.7839ms)
+✔ saved accepted input can resume its pending transition without another fill (0.5171ms)
+✔ every teaching checkpoint including toggles, wrong prediction and completion restores (1.6114ms)
+✔ malformed learning fields reset safely while legacy mode enters main directly (0.6741ms)
+✔ line and box selection count correct areas, including double-counted corners (2.6823ms)
+✔ four disjoint erased strips remove one layer from both calculations (21.8571ms)
+✔ proof checkpoints, back/reopen and independent snapshots retain exact work (2.9199ms)
+✔ learning completion and full proof never emit a result or increment hint usage (0.951ms)
+✔ missing input differs from explicit zero; wrong answer stays editable (4.6873ms)
+✔ partial correct answer never completes (0.485ms)
+✔ fixture003 actually needs zero and accepts it (0.5695ms)
+✔ success feedback waits for completion signal; repeated submit/complete/close emits once (1.0888ms)
+✔ closing after actual success returns solved once (0.5125ms)
+✔ correct but unsubmitted counts close as cancelled (21.9776ms)
+✔ hints and long elapsed time cannot solve or autofill (1.1097ms)
+✔ reset clears counts only, keeps assistance and active time (0.6098ms)
+✔ hidden/focus pause and closed intervals excluded, deltas restored (3.2723ms)
+✔ new hints count only the current opening while assistance stays highest (1.1425ms)
+✔ destroy is cleanup only, emits no callback, no further mutation (0.4994ms)
+✔ destroy during solved feedback also does not emit (0.5789ms)
+✔ invalid data and unsupported rules fail closed (0.5344ms)
+✔ missing host identity cannot start (0.9775ms)
+✔ corrupt/mismatched snapshots do not invent success or assistance (1.3834ms)
+✔ snapshots are defensive copies and verified feedback can resume (1.1823ms)
+✔ host rejects wrong identity/version or forged solved evidence (0.5132ms)
+✔ multiple mount sessions stay isolated (0.4489ms)
+✔ legacy snapshots resume the main puzzle without changing answers or hints (0.4465ms)
+✔ interactive proof survives cancel/reopen and snapshots are independent (0.5381ms)
+✔ learning and proof never use hints, select main answers, or complete (0.4725ms)
+✔ corrupt learning progress restarts education without discarding main answers (0.4335ms)
+✔ learning and main timing follow actual views, pause in background and resume (0.5615ms)
+✔ solved and destroyed sessions reject educational changes and freeze timing (1.1533ms)
+✔ independent challenge computes total, hidden zero and combined count above four, with one solution among 225 answer vectors (66.1312ms)
+✔ device validator rejects practice-only, stale challenge, wrong device and wrong real answer (4.0793ms)
+✔ video regions are disjoint units, 36/36/20 cells, and subtraction is exactly ring/corners on 1000 grids (42.696ms)
+✔ one-sided removal breaks equality, paired same-coordinate removal restores it, groups leave 16 cells (2.902ms)
+✔ mandatory first proof, transfer, sum vs multiset and positions survive every saved stage without awarding answers (7.4316ms)
+✔ submitted main and backup each have exactly their claimed unique solution (21.9042ms)
+✔ every one of 131072 main-board selections agrees with independent bit-mask exhaustive solution search (4410.341ms)
+✔ walls block light, numbers count orthogonal neighbors, conflicts identify both lamps and overlaps are allowed (0.5252ms)
+✔ guidance repairs arbitrary bulbs by real input, preserving submission as a separate condition (5.5983ms)
+✔ Akari host checks actual rule evidence and attempt identity; fake feedback is not restored (0.7087ms)
+✔ cached impacts start synchronously and duplicate signals do not double the sound (3.7025ms)
+✔ success tail survives puzzle close, ducks the BGM and releases in 400 ms (1.6236ms)
+✔ warning fades on the attack clock and cancelled pending sounds never start (1.0571ms)
+✔ an unavailable optional model observer cannot change physics (5.7328ms)
+✔ heart:lost follows the native source start for early, overdue and expired anchors (6.9253ms)
+✔ heart:gained follows the native source start for early, overdue and expired anchors (2.567ms)
+✔ a guide check and a solved world return can publish HP before their feedback listener runs (0.6308ms)
+✔ closed and unrelated attempts cannot supply an anchor; a gain without success keeps 150 ms (0.6851ms)
+✔ an asynchronously decoded anchor starts its clock at native start; a late follower never backdates sound (0.5916ms)
+✔ queued guide feedback is cancelled on map teardown; failed sources leave no anchor (0.6109ms)
+✔ empty and repeated choices and a practice mistake play P03 without another S86 (10.3818ms)
+✔ no eager context/assets; unlock drops old SFX and keeps only latest music per bus (5.7468ms)
+✔ prepared loop files loop natively, without wall-clock restart (3.393ms)
+✔ B02/B04/B06/B15 play to end then wait exactly 1.5 seconds (1.8841ms)
+✔ S61 waits 8–25 seconds initially and after full natural tail; never loops (0.8375ms)
+✔ same music keeps position, transfers scene ownership; transition fades over 0.8 seconds (1.2102ms)
+✔ audio position and gap countdown freeze during pause, with independent pause reasons (0.8844ms)
+✔ stopScene cancels queued, active and interval work, preserving another scene (0.8228ms)
+✔ same-sound aliases share cooldown and voice limit, even during asynchronous fetch (0.6837ms)
+✔ zero-argument input API rejects correctness, cells and option objects (0.4955ms)
+✔ unsupported OGG uses MP3; OGG decode failure falls back and all failures stay contained (42.2012ms)
+✔ preload only requested scene IDs, deduplicates sound IDs, bounds decoded cache (2.0746ms)
+✔ cache pressure between boss attempts keeps the native impact start synchronous (0.7718ms)
+✔ late SFX load cannot play after scene close or pause/resume (0.9007ms)
+✔ out-of-order music loads honor latest request and cancelled scenes (1.4815ms)
+✔ same pending background request does not create duplicate voices (0.6054ms)
+✔ bus routing starts at 0 dB, UI obeys SFX; master mute preserves volume (0.4341ms)
+✔ lifecycle unlock keys/click/touch; blur + hidden do not clear external manual pause (2.3251ms)
+✔ interval pause, crossfade pause and dispose leave no scheduled work (1.8815ms)
+✔ missing Web Audio is silent and nonfatal (0.3225ms)
+✔ catalog policy covers all prescribed mode families (0.1769ms)
+✔ rapid A to B to A transition reuses fading A without duplicate sound or restart (0.4159ms)
+✔ pending background decode resumes after pause and cannot survive disposed scene (0.5324ms)
+✔ new grid validates all4096 sets against independent connectivity; unique budget18 solution for six facilities (135.3696ms)
+✔ constraint solver agrees with exhaustive practice search and proves unique6x6 challenge with25white cells (26.4406ms)
+✔ both board courses reject practice awards, mismatched puzzle, stale attempt and unverified real evidence (50.8533ms)
+✔ boss reset, damage, invulnerability, cooldown and repeated-failure help preserve approved values (1.719ms)
+✔ one swing damages at most once and only during recovery; new swings require cooldown (1.0803ms)
+✔ moving boss remains winnable from start with only movement, jumps and separate swings (51.5467ms)
+✔ math weapon consumes two real charges, deals two only in recovery, and clears after one collision (28.8405ms)
+✔ second phase adds a third visible spike zone while preserving warning and two-second opening (0.3258ms)
+✔ boss result needs both puzzle gates, current identity and actual runtime outcome; retry retains map progress (8.2893ms)
+✔ riddle has one accepted option; blank, unknown and wrong answers stay unsolved (16.5815ms)
+✔ riddle host revalidates answer, protocol and every attempt identity (0.4764ms)
+✔ bell accepts the fixed inclusive interval, frame 323 (25.3739ms)
+✔ bell accepts the fixed inclusive interval, frame 324 (5.2329ms)
+✔ bell accepts the fixed inclusive interval, frame 360 (5.4064ms)
+✔ bell accepts the fixed inclusive interval, frame 396 (3.7101ms)
+✔ bell accepts the fixed inclusive interval, frame 397 (4.5825ms)
+✔ misses three and six each demonstrate one real-time rhythm, never grant a wider target (35.7848ms)
+✔ walking off or jumping cancels counting, reveal and demonstration without losing a heart (6.4937ms)
+✔ one clock freezes icicles, moving floors, bell and boss phase without catch-up (19.0604ms)
+✔ simultaneous hits keep the longest stop, reduced motion keeps an outline and zero displacement (0.4872ms)
+✔ contacts push only living enemies within patrol and support; player collisions keep their position (1.2283ms)
+✔ ice caps entry and preserves acceleration, braking, drag, launch velocity and jump height (0.988ms)
+✔ real inputs cross the slow ice and all three icicle lanes without taking damage (16.8576ms)
+✔ first view ignores button and Escape, only ended records a complete view once (2.8251ms)
+✔ repeat view skips via button (0.4674ms)
+✔ repeat view skips via escape (0.6303ms)
+✔ media failure releases the gate and ignores late ended events (0.2567ms)
+✔ a blocked sessionStorage getter or write permits first-view completion (1.2044ms)
+✔ a pending play gets the same manual control at 2000 visible ms, click retries (17.025ms)
+✔ media time at the deadline proves startup even before a timeupdate is delivered (1.4307ms)
+✔ only hidden tabs suspend startup and preserve the unused visible time (1.2279ms)
+✔ all 512 road sets agree with an independent disjoint-set connectivity check (15.6874ms)
+✔ disconnected cheap sets and connected expensive sets fail; invalid data and duplicate roads reject (0.4641ms)
+✔ rule validator accepts all four solutions of a synthetic equal-cost ring, not only one answer (0.369ms)
+✔ guidance can repair every selection through actual toggles and never solves without submit (31.815ms)
+✔ snapshot, active time, hint accounting, wrong answers and reset preserve distinct lifecycle state (0.8888ms)
+✔ verified feedback returns once; destroy and stale/forged results never award (0.552ms)
+✔ guide bridge rejects other attempts, duplicate and late callbacks and preserves cancelled snapshot (10.5322ms)
+✔ the full Gyaru physical route is playable without teleporting or skipping a device (41.5982ms)
+✔ lava respawns safely; invulnerability prevents repeated damage and solved flags survive (3.6862ms)
+✔ one swing cannot defeat a 2HP enemy; a new swing is required (0.8992ms)
+✔ keys and unsolved/partial quizzes never satisfy the exit gate (0.322ms)
+✔ sudoku only charges a new checked challenge board, including after restore (31.2996ms)
+✔ sudoku returns only from a verified result, automatic at 800 ms or immediately by button (3.0053ms)
+✔ grid only charges a new checked challenge board, including after restore (1.4977ms)
+✔ grid returns only from a verified result, automatic at 800 ms or immediately by button (0.8913ms)
+✔ akari only charges a new checked challenge board, including after restore (4.5479ms)
+✔ akari returns only from a verified result, automatic at 800 ms or immediately by button (2.0793ms)
+✔ gyaru restarts only the route and keeps every earned device (12.4366ms)
+✔ island restarts only the route and keeps every earned device (2.3156ms)
+✔ ice restarts only the route and keeps every earned device (1.9936ms)
+✔ horror restarts only the route and keeps every earned device (1.9141ms)
+✔ real bat and ghost collisions cost one heart and respect one second of protection (1.9295ms)
+✔ out-of-bounds fall reports the cause synchronously in all world models (1.6824ms)
+✔ choice charges only a new selected wrong answer, clears marks on close, keeps cumulative hint (0.9568ms)
+✔ third hazard approach and third map restart retain location counts, fresh campaign clears them (6.1096ms)
+✔ boss fourth hit defeats, actual gate retry keeps assistance and rejects obsolete config (1.2131ms)
+✔ full horror physics route covers three moving platforms, timed bridge, two wind floors, ladder and quizzes (63.5322ms)
+✔ button must be continuously held; 3-4 transition cannot be bypassed by jump or falling (52.1069ms)
+✔ enemies keep HP3, all damage costs one heart, death clears keys and preserves verified puzzles (0.5689ms)
+✔ two correct answers gate boss; normal enemies are not an added completion condition (0.4042ms)
+✔ image inventory has three platforms three moving spikes and two independent pendulums; pause freezes them (3.1272ms)
+✔ ice has bounded slide, stronger opposite braking and safe ground (4.4688ms)
+✔ three ice floors and both chests are reached with ordinary input; real lifecycle freezes hazards (27.7221ms)
+✔ all four answer combinations enforce AND gate and restart preserves earned state (0.7196ms)
+✔ three icicles move with different phases and triangle collision excludes empty corners (0.8929ms)
+✔ previous map results cannot replace Akari answer (7.4174ms)
+✔ three floors are reached with input only; log carries player, keys unlock separate chests (25.4639ms)
+✔ all answer combinations, key requirements, safe respawn and single award (0.6992ms)
+✔ two distinct swings defeat rocks; pause freezes hazards and physics (1.3168ms)
+✔ approved temporary questions have unique mathematically checked answers (0.3263ms)
+✔ main story only advances from completed Gyaru; island starts with independent answers (6.7969ms)
+✖ T14/T15 change presentation only; all choice logic and data strings stay identical (8.6061ms)
+✔ location chip removes only a last location segment already included in the title (1.4606ms)
+✖ T14 preserves all toy behavior, question definitions, shared CSS and existing regression tests byte for byte (5.6225ms)
+✔ Every WebP provenance entry matches the original PNG and derived asset (67.9047ms)
+✔ motion is bounded, jump lands, locked gate cannot be crossed (4.7295ms)
+✔ interaction needs actual proximity and cannot open twice (0.3696ms)
+✔ puzzle and pause freeze world clock, movement, damage and moving platform (2.9976ms)
+✔ unanswered close restores safe position without opening gate (13.5554ms)
+✔ partial education and answers survive a new mount, assistance does not solve (2.0577ms)
+✔ mismatched identity or false answer evidence never opens the gate (1.7764ms)
+✔ verified submit and feedback close apply the result once (0.7654ms)
+✔ correct but unsubmitted answers cannot unlock on close (0.8773ms)
+✔ external cleanup stores feedback but emits no completion; stale callback ignored (1.6931ms)
+✔ destroy is idempotent and permanently rejects new mounts (1.4215ms)
+✔ exit requires unlocked gate and physical proximity (1.0769ms)
+✔ death and safe restart preserve earned gate; repeated hits respect invulnerability (0.6364ms)
+✔ snapshots are defensive copies (1.0116ms)
+✔ walk keeps one texture and opacity; render sampling cannot mutate physics (4.1762ms)
+✔ landing elasticity is transient, frozen by simulation pause, and reduced motion disables transforms (0.3373ms)
+✔ actual damage creates one label; safe return protection never fabricates damage (0.3076ms)
+ℹ tests 175
+ℹ suites 0
+ℹ pass 173
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4780.051
+
+✖ failing tests:
+
+test at game\world\tests\quiz-theme.test.mjs:11:1
+✖ T14/T15 change presentation only; all choice logic and data strings stay identical (8.6061ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  ... Skipped lines
+  
+    "import {toyKind,restoreToy,changeToy,renderToy} from './toys.mjs';\n" +
+      "export const CHOICE_VERSION='choice/1';\n" +
+      "export const GYARU_RIDDLE=Object.freeze({puzzleId:'gyaru-riddle-proposed-001',title:'첫 번째 상자의 수수께끼',\n" +
+      "  question:'왕이 넘어지면?',options:[{id:'crown',label:'왕관'},{id:'king-kong',label:'킹콩'},{id:'crab',label:'킹크랩'},{id:'chestnut',label:'왕밤빵'}],\n" +
+      "  answer:'king-kong',hint:'왕을 영어로 부르고, 넘어지는 소리를 떠올려봐.',explanation:'왕(King) + 넘어지는 소리(콩)!',\n" +
+  ...
+      '\n' +
+  +   "export function heartGlyphs({hp,max},change=''){\n" +
+  +   '  return Array.from({length:max},(_,index)=>{\n' +
+  +   "    const empty=index>=hp, animate=change==='lost'&&index===hp||change==='gained'&&index===hp-1;\n" +
+  +   `    return '<i aria-hidden="true" class="heart-cell '+(empty?'empty ':'')+(animate?'heart-'+change:'')+'">'+(empty?'♡':'♥')+'</i>';\n` +
+  +   "  }).join('');\n" +
+  +   '}\n' +
+  +   "export function heartRow(info,change=''){\n" +
+  +   `  return info?'<span class="heart-pips" role="img" aria-label="하트 '+info.hp+' / '+info.max+'">'+heartGlyphs(info,change)+'</span>':'';\n` +
+  +   '}\n' +
+  +   '\n' +
+  +   'export function choiceMistakes(puzzle,saved,attemptId){\n' +
+  +   '  const wrong=new Set(saved?.attemptId===attemptId&&Array.isArray(saved.wrongChoices)?\n' +
+  +   '    saved.wrongChoices.filter(id=>evaluateChoice(puzzle,id).ok&&id!==puzzle.answer):[]);\n' +
+  +   '  return {wrong, submit(choice){\n' +
+  +   '    const result=evaluateChoice(puzzle,choice);\n' +
+  +   "    if(!result.ok)return 'empty';\n" +
+  +   "    if(result.solved)return 'solved';\n" +
+  +   "    if(wrong.has(choice))return 'repeat';\n" +
+  +   "    wrong.add(choice);return 'wrong';\n" +
+  +   '  }};\n' +
+  +   '}\n' +
+  +   '\n' +
+  +   '/** @typedef {{hp:number,max:number,failures:number,hintAfter:number}} HeartInfo\n' +
+  +   ' * @param {HTMLElement} container\n' +
+  +   ' * @param {{puzzle:any,snapshot?:any,stageId:string,slotId:string,attemptId:string,audio?:{input:()=>void,play:(id:string)=>void,verified?:(outcome:string)=>void},hearts?:{read:()=>HeartInfo,wrong:()=>HeartInfo}}} options\n' +
+  +   ' * @param {Function} onComplete */\n' +
+  +   'export function mountChoice(container,{puzzle,snapshot,stageId,slotId,attemptId,hearts=null,audio=null},onComplete){\n' +
+  +   '  const mistakes=choiceMistakes(puzzle,snapshot?.puzzleId===puzzle.puzzleId?snapshot:null,attemptId);\n' +
+  +   "  let heartInfo=hearts?.read(),change='',locked=false;\n" +
+  -   'export function mountChoice(container,{puzzle,snapshot,stageId,slotId,attemptId},onComplete){\n' +
+      '  const toy=restoreToy(snapshot?.puzzleId===puzzle.puzzleId?snapshot.toy:null);\n' +
+      '  let choice=null,submitted=false,hint=false,disposed=false,ended=false,timer=null,activeMs=0,baseMs=0,started=null,hintsUsed=0;\n' +
+      '  if(snapshot?.puzzleId===puzzle.puzzleId&&snapshot.version===1){\n' +
+      '    if(evaluateChoice(puzzle,snapshot.choice).ok)choice=snapshot.choice;\n' +
+      '    submitted=snapshot.submitted===true&&evaluateChoice(puzzle,choice).solved;\n' +
+  ...
+      '  const setActive=()=>{sync();started=!document.hidden&&document.hasFocus()&&!ended&&!submitted&&!disposed?performance.now():null;};\n' +
+  +   '  const getSnapshot=()=>{sync();return {version:1,puzzleId:puzzle.puzzleId,attemptId,wrongChoices:[...mistakes.wrong],choice,submitted,hint,toy:structuredClone(toy),activeMs:Math.round(baseMs+activeMs)};};\n' +
+  -   '  const getSnapshot=()=>{sync();return {version:1,puzzleId:puzzle.puzzleId,choice,submitted,hint,toy:structuredClone(toy),activeMs:Math.round(baseMs+activeMs)};};\n' +
+      '  const end=()=>{\n' +
+  +   '    if(disposed||ended||locked)return;sync();started=null;ended=true;clearTimeout(timer);\n' +
+  -   '    if(disposed||ended)return;sync();started=null;ended=true;clearTimeout(timer);\n' +
+      "    const outcome=submitted&&evaluateChoice(puzzle,choice).solved?'solved':'cancelled';\n" +
+      "    onComplete({contractVersion:'XETO-10M-2.0',moduleId:'choice-quiz',puzzleId:puzzle.puzzleId,stageId,slotId,attemptId,\n" +
+      "      outcome,validatorVersion:CHOICE_VERSION,answerEvidence:{choice},assistanceUsed:hint?'hint':'none',hintsUsed,activeMs:Math.round(activeMs)},getSnapshot());\n" +
+      '  };\n' +
+      "  let message='';\n" +
+      '  const render=()=>{\n' +
+      "    const focused=dialog.querySelector(':focus')?.getAttribute('data-focus');\n" +
+  +   "    change='';if(locked)dialog.querySelector('.choice-content').inert=true;\n" +
+      '    if(focused)dialog.querySelector(`[data-focus="${focused}"]`)?.focus({preventScroll:true});\n' +
+      '    if(submitted&&timer===null)timer=setTimeout(end,700);\n' +
+      '  };\n' +
+  +   "  dialog.addEventListener('click',e=>{if(locked)return;const target=e.target.closest('[data-toy]');if(target&&!submitted&&!ended&&!disposed){audio?.input();changeToy(toy,toyKind(puzzle),target.dataset.toy,target.dataset.toyValue);render();return;}const action=e.target.closest('[data-choice-act]')?.dataset.choiceAct;if(action==='close')end();if(action==='hint'&&!submitted){if(!hint){hintsUsed++;audio?.play('P02');}hint=true;render();}},{signal:abort.signal});\n" +
+  +   `  dialog.addEventListener('change',e=>{if(!locked&&!submitted&&e.target.matches('input[name="riddle"]')){audio?.input();choice=e.target.value;message='';render();}},{signal:abort.signal});\n` +
+  +   "  dialog.addEventListener('submit',e=>{e.preventDefault();if(locked||submitted||ended||disposed)return;\n" +
+  +   '    const result=mistakes.submit(choice);\n' +
+  +   "    if(result!=='solved')audio?.play('P03');\n" +
+  +   "    if(result==='solved'){sync();submitted=true;started=null;audio?.verified?.('solved');audio?.play('P04');}\n" +
+  +   "    else if(result==='empty')message='먼저 답을 하나 골라봐.';\n" +
+  +   "    else if(result==='repeat')message='이미 틀린 답이야.';\n" +
+  +   '    else if(hearts){\n' +
+  +   "      heartInfo=hearts.wrong();change='lost';locked=heartInfo.hp===0;\n" +
+  +   "      message='아직 맞지 않아. 하트 하나를 잃었어.';\n" +
+  +   "      if(heartInfo.failures>=heartInfo.hintAfter&&!hint){hint=true;hintsUsed++;audio?.play('P02');}\n" +
+  +   "    }else message='아직 맞지 않아. 다른 답도 생각해봐.';\n" +
+  +   '    render();},{signal:abort.signal});\n' +
+  -   "  dialog.addEventListener('click',e=>{const target=e.target.closest('[data-toy]');if(target&&!submitted&&!ended&&!disposed){changeToy(toy,toyKind(puzzle),target.dataset.toy,target.dataset.toyValue);render();return;}const action=e.target.closest('[data-choice-act]')?.dataset.choiceAct;if(action==='close')end();if(action==='hint'&&!submitted){if(!hint)hintsUsed++;hint=true;render();}},{signal:abort.signal});\n" +
+  -   `  dialog.addEventListener('change',e=>{if(!submitted&&e.target.matches('input[name="riddle"]')){choice=e.target.value;message='';render();}},{signal:abort.signal});\n` +
+  -   "  dialog.addEventListener('submit',e=>{e.preventDefault();if(submitted||ended||disposed)return;const result=evaluateChoice(puzzle,choice);if(result.solved){sync();submitted=true;started=null;}else message=result.ok?'아직 맞지 않아. 다른 답도 생각해봐.':'먼저 답을 하나 골라봐.';render();},{signal:abort.signal});\n" +
+      "  dialog.addEventListener('cancel',e=>{e.preventDefault();end();},{signal:abort.signal});\n" +
+      "  dialog.addEventListener('keydown',e=>{e.stopPropagation();if(e.key!=='Tab')return;const buttons=[...dialog.querySelectorAll('button:not(:disabled),input:not(:disabled)')];const first=buttons[0],last=buttons.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}},{signal:abort.signal});\n" +
+      "  dialog.addEventListener('keyup',e=>e.stopPropagation(),{signal:abort.signal});\n" +
+      "  window.addEventListener('focus',setActive,{signal:abort.signal});window.addEventListener('blur',()=>{sync();started=null;},{signal:abort.signal});document.addEventListener('visibilitychange',setActive,{signal:abort.signal});\n" +
+      "  container.append(dialog);render();dialog.showModal();dialog.querySelector('input')?.focus();setActive();\n" +
+  
+      at TestContext.<anonymous> (file:///C:/Users/q_ice/OneDrive/Main/Codex/%EC%88%98%EA%B3%BC%ED%83%90%EA%B2%8C%EC%9E%84/game/world/tests/quiz-theme.test.mjs:14:9)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'import {toyKind,restoreToy,changeToy,renderToy} from \'./toys.mjs\';\nexport const CHOICE_VERSION=\'choice/1\';\nexport const GYARU_RIDDLE=Object.freeze({puzzleId:\'gyaru-riddle-proposed-001\',title:\'첫 번째 상자의 수수께끼\',\n  question:\'왕이 넘어지면?\',options:[{id:\'crown\',label:\'왕관\'},{id:\'king-kong\',label:\'킹콩\'},{id:\'crab\',label:\'킹크랩\'},{id:\'chestnut\',label:\'왕밤빵\'}],\n  answer:\'king-kong\',hint:\'왕을 영어로 부르고, 넘어지는 소리를 떠올려봐.\',explanation:\'왕(King) + 넘어지는 소리(콩)!\',\n  status:\'provisional\',source:\'누락된 갸루 넌센스 문제의 임시안. 사용자 승인 계획의 임시 콘텐츠 범위.\'});\nexport function evaluateChoice(puzzle,choice){const ok=typeof choice===\'string\'&&!!puzzle?.options?.some(o=>o.id===choice);return {ok,solved:ok&&choice===puzzle?.answer};}\nexport function validateChoiceResult(puzzle,context,result){return !!result&&result.contractVersion===\'XETO-10M-2.0\'&&result.moduleId===\'choice-quiz\'&&result.validatorVersion===CHOICE_VERSION&&result.puzzleId===puzzle.puzzleId&&\n  [\'stageId\',\'slotId\',\'attemptId\'].every(k=>result[k]===context[k])&&[\'solved\',\'cancelled\'].includes(result.outcome)&&\n  (result.outcome!==\'solved\'||evaluateChoice(puzzle,result.answerEvidence?.choice).solved);}\n\nexport function heartGlyphs({hp,max},change=\'\'){\n  return Array.from({length:max},(_,index)=>{\n    const empty=index>=hp, animate=change===\'lost\'&&index===hp||change===\'gained\'&&index===hp-1;\n    return \'<i aria-hidden="true" class="heart-cell \'+(empty?\'empty \':\'\')+(animate?\'heart-\'+change:\'\')+\'">\'+(empty?\'♡\':\'♥\')+\'</i>\';\n  }).join(\'\');\n}\nexport function heartRow(info,change=\'\'){\n  return info?\'<span class="heart-pips" role="img" aria-label="하트 \'+info.hp+\' / \'+info.max+\'">\'+heartGlyphs(info,change)+\'</span>\':\'\';\n}\n\nexport function choiceMistakes(puzzle,saved,attemptId){\n  const wrong=new Set(saved?.attemptId===attemptId&&Array.isArray(saved.wrongChoices)?\n    saved.wrongChoices.filter(id=>evaluateChoice(puzzle,id).ok&&id!==puzzle.answer):[]);\n  return {wrong, submit(choice){\n    const result=evaluateChoice(puzzle,choice);\n    if(!result.ok)return \'empty\';\n    if(result.solved)return \'solved\';\n    if(wrong.has(choice))return \'repeat\';\n    wrong.add(choice);return \'wrong\';\n  }};\n}\n\n/** @typedef {{hp:number,max:number,failures:number,hintAfter:number}} HeartInfo\n * @param {HTMLElement} container\n * @param {{puzzle:any,snapshot?:any,stageId:string,slotId:string,attemptId:string,audio?:{input:()=>void,play:(id:string)=>void,verified?:(outcome:string)=>void},hearts?:{read:()=>HeartInfo,wrong:()=>HeartInfo}}} options\n * @param {Function} onComplete */\nexport function mountChoice(container,{puzzle,snapshot,stageId,slotId,attemptId,hearts=null,audio=null},onComplete){\n  const mistakes=choiceMistakes(puzzle,snapshot?.puzzleId===puzzle.puzzleId?snapshot:null,attemptId);\n  let heartInfo=hearts?.read(),change=\'\',locked=false;\n  const toy=restoreToy(snapshot?.puzzleId===puzzle.puzzleId?snapshot.toy:null);\n  let choice=null,submitted=false,hint=false,disposed=false,ended=false,timer=null,activeMs=0,baseMs=0,started=null,hintsUsed=0;\n  if(snapshot?.puzzleId===puzzle.puzzleId&&snapshot.version===1){\n    if(evaluateChoice(puzzle,snapshot.choice).ok)choice=snapshot.choice;\n    submitted=snapshot.submitted===true&&evaluateChoice(puzzle,choice).solved;\n    hint=snapshot.hint===true;baseMs=Number.isFinite(snapshot.activeMs)&&snapshot.activeMs>=0?snapshot.activeMs:0;\n  }\n  const abort=new AbortController();\n  const sync=()=>{if(started!==null){const now=performance.now();activeMs+=Math.max(0,now-started);started=now;}};\n  const setActive=()=>{sync();started=!document.hidden&&document.hasFocus()&&!ended&&!submitted&&!disposed?performance.now():null;};\n  const getSnapshot=()=>{sync();return {version:1,puzzleId:puzzle.puzzleId,attemptId,wrongChoices:[...mistakes.wrong],choice,submitted,hint,toy:structuredClone(toy),activeMs:Math.round(baseMs+activeMs)};};\n  const end=()=>{\n    if(disposed||ended||locked)return;sync();started=null;ended=true;clearTimeout(timer);\n    const outcome=submitted&&evaluateChoice(puzzle,choice).solved?\'solved\':\'cancelled\';\n    onComplete({contractVersion:\'XETO-10M-2.0\',moduleId:\'choice-quiz\',puzzleId:puzzle.puzzleId,stageId,slotId,attemptId,\n      outcome,validatorVersion:CHOICE_VERSION,answerEvidence:{choice},assistanceUsed:hint?\'hint\':\'none\',hintsUsed,activeMs:Math.round(activeMs)},getSnapshot());\n  };\n  let message=\'\';\n  const render=()=>{\n    const focused=dialog.querySelector(\':focus\')?.getAttribute(\'data-focus\');\n    change=\'\';if(locked)dialog.querySelector(\'.choice-content\').inert=true;\n    if(focused)dialog.querySelector(`[data-focus="${focused}"]`)?.focus({preventScroll:true});\n    if(submitted&&timer===null)timer=setTimeout(end,700);\n  };\n  dialog.addEventListener(\'click\',e=>{if(locked)return;const target=e.target.closest(\'[data-toy]\');if(target&&!submitted&&!ended&&!disposed){audio?.input();changeToy(toy,toyKind(puzzle),target.dataset.toy,target.dataset.toyValue);render();return;}const action=e.target.closest(\'[data-choice-act]\')?.dataset.choiceAct;if(action===\'close\')end();if(action===\'hint\'&&!submitted){if(!hint){hintsUsed++;audio?.play(\'P02\');}hint=true;render();}},{signal:abort.signal});\n  dialog.addEventListener(\'change\',e=>{if(!locked&&!submitted&&e.target.matches(\'input[name="riddle"]\')){audio?.input();choice=e.target.value;message=\'\';render();}},{signal:abort.signal});\n  dialog.addEventListener(\'submit\',e=>{e.preventDefault();if(locked||submitted||ended||disposed)return;\n    const result=mistakes.submit(choice);\n    if(result!==\'solved\')audio?.play(\'P03\');\n    if(result===\'solved\'){sync();submitted=true;started=null;audio?.verified?.(\'solved\');audio?.play(\'P04\');}\n    else if(result===\'empty\')message=\'먼저 답을 하나 골라봐.\';\n    else if(result===\'repeat\')message=\'이미 틀린 답이야.\';\n    else if(hearts){\n      heartInfo=hearts.wrong();change=\'lost\';locked=heartInfo.hp===0;\n      message=\'아직 맞지 않아. 하트 하나를 잃었어.\';\n      if(heartInfo.failures>=heartInfo.hintAfter&&!hint){hint=true;hintsUsed++;audio?.play(\'P02\');}\n    }else message=\'아직 맞지 않아. 다른 답도 생각해봐.\';\n    render();},{signal:abort.signal});\n  dialog.addEventListener(\'cancel\',e=>{e.preventDefault();end();},{signal:abort.signal});\n  dialog.addEventListener(\'keydown\',e=>{e.stopPropagation();if(e.key!==\'Tab\')return;const buttons=[...dialog.querySelectorAll(\'button:not(:disabled),input:not(:disabled)\')];const first=buttons[0],last=buttons.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}},{signal:abort.signal});\n  dialog.addEventListener(\'keyup\',e=>e.stopPropagation(),{signal:abort.signal});\n  window.addEventListener(\'focus\',setActive,{signal:abort.signal});window.addEventListener(\'blur\',()=>{sync();started=null;},{signal:abort.signal});document.addEventListener(\'visibilitychange\',setActive,{signal:abort.signal});\n  container.append(dialog);render();dialog.showModal();dialog.querySelector(\'input\')?.focus();setActive();\n  return {getSnapshot,destroy(){if(disposed)return;sync();started=null;disposed=true;clearTimeout(timer);abort.abort();dialog.close();dialog.remove();}};\n}\n\n',
+    expected: 'import {toyKind,restoreToy,changeToy,renderToy} from \'./toys.mjs\';\nexport const CHOICE_VERSION=\'choice/1\';\nexport const GYARU_RIDDLE=Object.freeze({puzzleId:\'gyaru-riddle-proposed-001\',title:\'첫 번째 상자의 수수께끼\',\n  question:\'왕이 넘어지면?\',options:[{id:\'crown\',label:\'왕관\'},{id:\'king-kong\',label:\'킹콩\'},{id:\'crab\',label:\'킹크랩\'},{id:\'chestnut\',label:\'왕밤빵\'}],\n  answer:\'king-kong\',hint:\'왕을 영어로 부르고, 넘어지는 소리를 떠올려봐.\',explanation:\'왕(King) + 넘어지는 소리(콩)!\',\n  status:\'provisional\',source:\'누락된 갸루 넌센스 문제의 임시안. 사용자 승인 계획의 임시 콘텐츠 범위.\'});\nexport function evaluateChoice(puzzle,choice){const ok=typeof choice===\'string\'&&!!puzzle?.options?.some(o=>o.id===choice);return {ok,solved:ok&&choice===puzzle?.answer};}\nexport function validateChoiceResult(puzzle,context,result){return !!result&&result.contractVersion===\'XETO-10M-2.0\'&&result.moduleId===\'choice-quiz\'&&result.validatorVersion===CHOICE_VERSION&&result.puzzleId===puzzle.puzzleId&&\n  [\'stageId\',\'slotId\',\'attemptId\'].every(k=>result[k]===context[k])&&[\'solved\',\'cancelled\'].includes(result.outcome)&&\n  (result.outcome!==\'solved\'||evaluateChoice(puzzle,result.answerEvidence?.choice).solved);}\n\nexport function mountChoice(container,{puzzle,snapshot,stageId,slotId,attemptId},onComplete){\n  const toy=restoreToy(snapshot?.puzzleId===puzzle.puzzleId?snapshot.toy:null);\n  let choice=null,submitted=false,hint=false,disposed=false,ended=false,timer=null,activeMs=0,baseMs=0,started=null,hintsUsed=0;\n  if(snapshot?.puzzleId===puzzle.puzzleId&&snapshot.version===1){\n    if(evaluateChoice(puzzle,snapshot.choice).ok)choice=snapshot.choice;\n    submitted=snapshot.submitted===true&&evaluateChoice(puzzle,choice).solved;\n    hint=snapshot.hint===true;baseMs=Number.isFinite(snapshot.activeMs)&&snapshot.activeMs>=0?snapshot.activeMs:0;\n  }\n  const abort=new AbortController();\n  const sync=()=>{if(started!==null){const now=performance.now();activeMs+=Math.max(0,now-started);started=now;}};\n  const setActive=()=>{sync();started=!document.hidden&&document.hasFocus()&&!ended&&!submitted&&!disposed?performance.now():null;};\n  const getSnapshot=()=>{sync();return {version:1,puzzleId:puzzle.puzzleId,choice,submitted,hint,toy:structuredClone(toy),activeMs:Math.round(baseMs+activeMs)};};\n  const end=()=>{\n    if(disposed||ended)return;sync();started=null;ended=true;clearTimeout(timer);\n    const outcome=submitted&&evaluateChoice(puzzle,choice).solved?\'solved\':\'cancelled\';\n    onComplete({contractVersion:\'XETO-10M-2.0\',moduleId:\'choice-quiz\',puzzleId:puzzle.puzzleId,stageId,slotId,attemptId,\n      outcome,validatorVersion:CHOICE_VERSION,answerEvidence:{choice},assistanceUsed:hint?\'hint\':\'none\',hintsUsed,activeMs:Math.round(activeMs)},getSnapshot());\n  };\n  let message=\'\';\n  const render=()=>{\n    const focused=dialog.querySelector(\':focus\')?.getAttribute(\'data-focus\');\n    if(focused)dialog.querySelector(`[data-focus="${focused}"]`)?.focus({preventScroll:true});\n    if(submitted&&timer===null)timer=setTimeout(end,700);\n  };\n  dialog.addEventListener(\'click\',e=>{const target=e.target.closest(\'[data-toy]\');if(target&&!submitted&&!ended&&!disposed){changeToy(toy,toyKind(puzzle),target.dataset.toy,target.dataset.toyValue);render();return;}const action=e.target.closest(\'[data-choice-act]\')?.dataset.choiceAct;if(action===\'close\')end();if(action===\'hint\'&&!submitted){if(!hint)hintsUsed++;hint=true;render();}},{signal:abort.signal});\n  dialog.addEventListener(\'change\',e=>{if(!submitted&&e.target.matches(\'input[name="riddle"]\')){choice=e.target.value;message=\'\';render();}},{signal:abort.signal});\n  dialog.addEventListener(\'submit\',e=>{e.preventDefault();if(submitted||ended||disposed)return;const result=evaluateChoice(puzzle,choice);if(result.solved){sync();submitted=true;started=null;}else message=result.ok?\'아직 맞지 않아. 다른 답도 생각해봐.\':\'먼저 답을 하나 골라봐.\';render();},{signal:abort.signal});\n  dialog.addEventListener(\'cancel\',e=>{e.preventDefault();end();},{signal:abort.signal});\n  dialog.addEventListener(\'keydown\',e=>{e.stopPropagation();if(e.key!==\'Tab\')return;const buttons=[...dialog.querySelectorAll(\'button:not(:disabled),input:not(:disabled)\')];const first=buttons[0],last=buttons.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}},{signal:abort.signal});\n  dialog.addEventListener(\'keyup\',e=>e.stopPropagation(),{signal:abort.signal});\n  window.addEventListener(\'focus\',setActive,{signal:abort.signal});window.addEventListener(\'blur\',()=>{sync();started=null;},{signal:abort.signal});document.addEventListener(\'visibilitychange\',setActive,{signal:abort.signal});\n  container.append(dialog);render();dialog.showModal();dialog.querySelector(\'input\')?.focus();setActive();\n  return {getSnapshot,destroy(){if(disposed)return;sync();started=null;disposed=true;clearTimeout(timer);abort.abort();dialog.close();dialog.remove();}};\n}\n\n',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at game\world\tests\quiz-theme.test.mjs:21:1
+✖ T14 preserves all toy behavior, question definitions, shared CSS and existing regression tests byte for byte (5.6225ms)
+  AssertionError [ERR_ASSERTION]: game/world/tests/island.test.mjs
+  + actual - expected
+  
+  + '27ac40574084bd3ba94223516e0a2e47b74b0e178ce06a75b61ca78c7ab9c2d6'
+  - '5424eb2adeb2f98670ad58193d669bed1f00623547865dd245380feebec3144f'
+  
+      at TestContext.<anonymous> (file:///C:/Users/q_ice/OneDrive/Main/Codex/%EC%88%98%EA%B3%BC%ED%83%90%EA%B2%8C%EC%9E%84/game/world/tests/quiz-theme.test.mjs:23:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '27ac40574084bd3ba94223516e0a2e47b74b0e178ce06a75b61ca78c7ab9c2d6',
+    expected: '5424eb2adeb2f98670ad58193d669bed1f00623547865dd245380feebec3144f',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

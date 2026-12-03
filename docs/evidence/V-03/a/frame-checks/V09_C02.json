@@ -1,0 +1,176 @@
+{
+  "id": "V09_C02",
+  "cutId": "V09_C02",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V09_C02-r2.png",
+  "rawSha256": "c5a44c7206186eda98f57f88c443ea233d6096e2a816fbf83a3960fcb8a45468",
+  "rawSize": [
+    1586,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V09_C02.png",
+  "sha256": "13596298513e4fb7f29ab85bce9c81556796cd9ba2faba4360cd96b79ff4155b",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    18.73,
+    28.949,
+    15.277
+  ],
+  "meanRGB": [
+    13.912,
+    28.077,
+    19.633
+  ],
+  "baseRGB": [
+    16.0,
+    36.0,
+    26.0
+  ],
+  "shadeRGB": [
+    5.0,
+    13.0,
+    8.0
+  ],
+  "deltaEToBase": 0.029888,
+  "deltaEToShade": 0.063265,
+  "mean8bitRGB": [
+    14,
+    28,
+    20
+  ],
+  "paletteInBounds": true,
+  "gradeGamma": [
+    [
+      4.99998,
+      1.01406,
+      0.88804
+    ]
+  ],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 0,
+  "rawBlueCyanOutside": 0,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    35820
+  ],
+  "blueCyanRegions": [],
+  "x": {
+    "bodyPixels": 125683,
+    "ringPixels": 77995,
+    "bodyMeanOKLab": [
+      0.718412,
+      0.040981,
+      0.136902
+    ],
+    "ringMeanOKLab": [
+      0.200317,
+      -0.026083,
+      0.007508
+    ],
+    "deltaE_OK": 0.538203,
+    "signedDeltaL": 0.518095,
+    "absDeltaL": 0.518095,
+    "bodyBoundsPx": [
+      1116,
+      203,
+      1556,
+      684
+    ],
+    "heightFraction": 0.4008333333333333
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "goldRegions": [
+      [
+        [
+          0,
+          645
+        ],
+        [
+          420,
+          575
+        ],
+        [
+          678,
+          524
+        ],
+        [
+          870,
+          457
+        ],
+        [
+          994,
+          329
+        ],
+        [
+          994,
+          380
+        ],
+        [
+          870,
+          489
+        ],
+        [
+          700,
+          569
+        ],
+        [
+          420,
+          607
+        ],
+        [
+          0,
+          671
+        ]
+      ]
+    ],
+    "keepProp": [
+      [
+        [
+          0,
+          645
+        ],
+        [
+          420,
+          575
+        ],
+        [
+          678,
+          524
+        ],
+        [
+          870,
+          457
+        ],
+        [
+          994,
+          329
+        ],
+        [
+          994,
+          380
+        ],
+        [
+          870,
+          489
+        ],
+        [
+          700,
+          569
+        ],
+        [
+          420,
+          607
+        ],
+        [
+          0,
+          671
+        ]
+      ]
+    ]
+  }
+}

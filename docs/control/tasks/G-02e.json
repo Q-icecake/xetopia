@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "id": "G-02e",
+  "title": "공포 퀴즈 배경 (나) 보라 유지 적용 (cp21-r3)",
+  "area": "game",
+  "owner": {
+    "role": "design",
+    "session": "미니게임 작업 인수인계",
+    "machine": "executor",
+    "sessionId": "local_719cad52-4d94-407e-8a14-de8374e4a4ae"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "baseline": {
+    "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+    "checkpoint": "cp21-r2"
+  },
+  "spec": "docs/specs/G-02e-r2_HORROR_QUIZ_BACKDROP_B.md",
+  "sources": [
+    "G-02 피드백 9",
+    "G-02d quiz-compare 캡처",
+    "사용자 “색만 맞추기” → “아니다. 배경까지.”(2026-12-04)",
+    "D-05 안 A"
+  ],
+  "paths": {
+    "write": [
+      "game/minigames/quiz-theme.css",
+      "game/browser-tests/g02e-r2-*.mjs",
+      "game/checkpoints/cp21-r3/**",
+      "game/checkpoints/index.json",
+      "game/dev/index.html",
+      "game/server.mjs",
+      "docs/evidence/cp21-r3/**",
+      "docs/specs/G-02e-r2_HORROR_QUIZ_BACKDROP_B.report.md"
+    ],
+    "read": [
+      "game/**",
+      "docs/specs/**",
+      "docs/evidence/cp21-r1/**",
+      "docs/evidence/cp21-r2/**"
+    ],
+    "protectExceptions": [
+      "game/checkpoints/cp21-r3/**",
+      "game/checkpoints/index.json"
+    ],
+    "protect": [
+      "game/checkpoints/cp21-r1/**",
+      "game/checkpoints/cp20-r2/**",
+      "game/checkpoints/cp20-r1/**",
+      "game/world/tests/quiz-theme.test.mjs",
+      "game/minigames/choice.mjs",
+      "game/minigames/toys.mjs",
+      "game/minigames/experience.css",
+      "game/minigames/assets/quiz/provenance.json",
+      "game/minigames/assets/quiz/horror-backdrop.webp",
+      "game/minigames/assets/quiz/gyaru-backdrop.webp",
+      "game/minigames/assets/quiz/island-backdrop.webp",
+      "game/minigames/assets/quiz/ice-backdrop.webp",
+      "game/art/provenance.json",
+      "game/art/horror-prompts.json",
+      "game/art/generated/horror-background-v2.png",
+      "game/package.json",
+      "game/package-lock.json",
+      "video/**",
+      "story_handoff_cp15/**",
+      "docs/planning/**",
+      "game/checkpoints/cp21-r2/**",
+      "game/minigames/assets/quiz/horror-backdrop-a.webp",
+      "game/minigames/assets/quiz/horror-backdrop-b.webp",
+      "game/minigames/assets/quiz/horror-backdrop-v2.provenance.json"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "G-02e-r2",
+    "text": "작업 ID G-02e (수정 r2). docs/specs/G-02e-r2_HORROR_QUIZ_BACKDROP_B.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\n같은 시간에 영상 작업 V-02-r8이 video/ 아래에서 돌고 있으니 video/는 건드리지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다."
+  },
+  "design": {
+    "keep": [
+      "성당 뒷벽 손그림체·보라 패널",
+      "다른 세 맵 퀴즈 화면",
+      "G-02d 열쇠 연출"
+    ]
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "unverified": [
+    "새 양피지 바탕에서 퍼즐 장난감 선이 잘 보이는지",
+    "배경 후보 (가)/(나) 중 사용자 선호"
+  ],
+  "next": "사용자 cp21-r3 플레이 확인",
+  "log": [
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “색만 맞추기” 뒤 “아니다. 배경까지.” → D-05 안 A 전체(새 배경 두 후보 + 색 변수). 기존 quiz 자산·provenance는 quiz-theme.test가 잠가 새 파일로만. 병렬 허용(영상 작업과 경로 겹침 없음)"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "G-02e-r1 검수 pass-notes: 회귀 184/186(기준 실패 2 동일), 대비 최소 4.56, 다른 세 맵 픽셀 동일, 열림 620/314ms. accent는 취소선 대비 때문에 #e5bac8로 밝힘. 디자인 메모: (가)는 회색 돌벽이라 보라 월드보다 차갑고 회색 쪽, (나)는 보라 유지·아래 초록이 넓음. 사용자 선택 필요"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “(나) 보라 유지” → r2 명세(배경 b, base 색 재조정, cp21-r3). C05 live-process(V-02-r8)는 병렬 허용"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "G-02e-r2 검수 pass-notes: 배경 b, base #3d3742, 회귀 184/186(기준 실패 동일), 열림 615/312ms, 다른 맵 동일. 메모: (나)는 라벤더 회보라로 월드보다 채도 낮음"
+    }
+  ],
+  "rev": 1,
+  "updated": "2026-12-04",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "game-change",
+      "new-checkpoint"
+    ],
+    "status": "verified",
+    "quote": "(나) 보라 유지",
+    "at": "2026-12-03T19:12:56.558Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "G-02e",
+      "repo": "main",
+      "baseline": {
+        "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+        "checkpoint": "cp21-r2"
+      },
+      "specPath": "docs/specs/G-02e-r2_HORROR_QUIZ_BACKDROP_B.md",
+      "specSha256": "9efd342e3f890a1bad0bee68c0c092b8682d9c96a1004aba96e3922ca9f792ff",
+      "dispatchText": "작업 ID G-02e (수정 r2). docs/specs/G-02e-r2_HORROR_QUIZ_BACKDROP_B.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\n같은 시간에 영상 작업 V-02-r8이 video/ 아래에서 돌고 있으니 video/는 건드리지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "18add8362b891d41ac41cb182221b16fd15fea11cbd4dd33d6f940c6a82fe275",
+      "write": [
+        "game/minigames/quiz-theme.css",
+        "game/browser-tests/g02e-r2-*.mjs",
+        "game/checkpoints/cp21-r3/**",
+        "game/checkpoints/index.json",
+        "game/dev/index.html",
+        "game/server.mjs",
+        "docs/evidence/cp21-r3/**",
+        "docs/specs/G-02e-r2_HORROR_QUIZ_BACKDROP_B.report.md"
+      ],
+      "protect": [
+        "game/checkpoints/cp21-r1/**",
+        "game/checkpoints/cp20-r2/**",
+        "game/checkpoints/cp20-r1/**",
+        "game/world/tests/quiz-theme.test.mjs",
+        "game/minigames/choice.mjs",
+        "game/minigames/toys.mjs",
+        "game/minigames/experience.css",
+        "game/minigames/assets/quiz/provenance.json",
+        "game/minigames/assets/quiz/horror-backdrop.webp",
+        "game/minigames/assets/quiz/gyaru-backdrop.webp",
+        "game/minigames/assets/quiz/island-backdrop.webp",
+        "game/minigames/assets/quiz/ice-backdrop.webp",
+        "game/art/provenance.json",
+        "game/art/horror-prompts.json",
+        "game/art/generated/horror-background-v2.png",
+        "game/package.json",
+        "game/package-lock.json",
+        "video/**",
+        "story_handoff_cp15/**",
+        "docs/planning/**",
+        "game/checkpoints/cp21-r2/**",
+        "game/minigames/assets/quiz/horror-backdrop-a.webp",
+        "game/minigames/assets/quiz/horror-backdrop-b.webp",
+        "game/minigames/assets/quiz/horror-backdrop-v2.provenance.json"
+      ],
+      "protectExceptions": [
+        "game/checkpoints/cp21-r3/**",
+        "game/checkpoints/index.json"
+      ],
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "9179beb64a113133bd22a05e9bb809982b20eefa00bf2aefbfc6ea90721336ad",
+    "legacy": null
+  },
+  "runs": [
+    {
+      "name": "G-02e-r1",
+      "result": "pass-notes"
+    },
+    {
+      "name": "G-02e-r2",
+      "result": "pass-notes"
+    }
+  ]
+}

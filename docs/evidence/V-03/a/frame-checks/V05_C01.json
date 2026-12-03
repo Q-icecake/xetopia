@@ -1,0 +1,100 @@
+{
+  "id": "V05_C01",
+  "cutId": "V05_C01",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V05_C01.png",
+  "rawSha256": "deac1996b7a509c0702c2e7a6238ec968b0fd4775a965cf8ef6eed9f78707e19",
+  "rawSize": [
+    1586,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V05_C01.png",
+  "sha256": "e08df8b02c91e0e80b1e3ab57e8168a27923673e9ea86c531d877623b37fe6e5",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    115.124,
+    63.818,
+    75.984
+  ],
+  "meanRGB": [
+    115.125,
+    63.818,
+    75.984
+  ],
+  "baseRGB": [
+    138.0,
+    92.0,
+    134.0
+  ],
+  "shadeRGB": [
+    61.0,
+    42.0,
+    64.0
+  ],
+  "deltaEToBase": 0.113367,
+  "deltaEToShade": 0.130413,
+  "paletteInBounds": true,
+  "gradeGamma": [],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 5748,
+  "rawBlueCyanOutside": 201,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    201
+  ],
+  "blueCyanRegions": [
+    {
+      "role": "AI가 채운 칠판 한 칸",
+      "polygon": [
+        [
+          611,
+          165
+        ],
+        [
+          690,
+          173
+        ],
+        [
+          685,
+          300
+        ],
+        [
+          606,
+          281
+        ]
+      ],
+      "blueCyanPixels": 5748
+    }
+  ],
+  "x": {
+    "bodyPixels": 91341,
+    "ringPixels": 62446,
+    "bodyMeanOKLab": [
+      0.709638,
+      0.069026,
+      0.122621
+    ],
+    "ringMeanOKLab": [
+      0.519753,
+      0.073159,
+      0.020708
+    ],
+    "deltaE_OK": 0.215545,
+    "signedDeltaL": 0.189886,
+    "absDeltaL": 0.189886,
+    "bodyBoundsPx": [
+      1161,
+      430,
+      1495,
+      834
+    ],
+    "heightFraction": 0.33666666666666667
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  }
+}

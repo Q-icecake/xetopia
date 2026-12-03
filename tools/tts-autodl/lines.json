@@ -1,0 +1,10 @@
+[
+  {"id":"N1","cut":"V00_C02","speaker":"narration","cut_s":5.0,"target_s":4.7,"text":"이 이야기의 주인공 X는, 평생 한 문제를 붙잡은 수학자다."},
+  {"id":"N2","cut":"V00_C10","speaker":"narration","cut_s":4.0,"target_s":3.7,"text":"그럼 X의 평생은… 뭐였을까."},
+  {"id":"N3","cut":"V21_C03","speaker":"narration","cut_s":5.5,"target_s":5.2,"text":"X가 그어 온 선들이 하나로 이어졌다. 혼자 달리는 경주가 아니라, 이어달리기였다."},
+  {"id":"X1","cut":"V00_C14","speaker":"char_x","cut_s":3.5,"target_s":3.2,"text":"어? 몸이 왜 이렇게 말랑말랑하지?"},
+  {"id":"X2","cut":"V02_C01","speaker":"char_x","cut_s":5.0,"target_s":4.7,"text":"풀었다! 이 짜릿함 때문에 다들 매달리는구나!"},
+  {"id":"X3","cut":"V21_C06","speaker":"char_x","cut_s":4.5,"target_s":4.2,"text":"1등이 아니어도 괜찮아. 이번엔 네가 전할 차례야. 바통 받아!"},
+  {"id":"B1","cut":"V20_C01","speaker":"boss","cut_s":4.5,"target_s":4.2,"text":"이곳엔 최초의 증명만 새겨진다! 기계 따위는 믿을 수 없다!"},
+  {"id":"B2","cut":"V21_C01","speaker":"boss","cut_s":4.0,"target_s":3.7,"text":"아… 최초가 아니면 잊힐까 봐, 두려웠던 거구나."}
+]

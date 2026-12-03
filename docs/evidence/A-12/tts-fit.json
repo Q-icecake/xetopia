@@ -1,0 +1,4323 @@
+{
+  "fps": 30,
+  "method": {
+    "pronunciation": {
+      "AI": "에이아이",
+      "X": "엑스",
+      "x": "엑스",
+      "60": "육십",
+      "1": "일",
+      "3": "삼",
+      "4": "사"
+    },
+    "spokenSyllables": "공백과 문장부호 제외. 표기 글자 수와 별도로 영문·숫자 독음을 환산.",
+    "sentencePause": "문장 안의 마침표·물음표·느낌표 다음에 말이 남으면 0.3초. 쉼표·말줄임표·끝 대시·마지막 문장 뒤에는 고정 쉼을 더하지 않음.",
+    "subtitle": "타자에는 공백·부호 포함. f0에서 첫 글자, 이후 ceil(2.5 × 글자 색인). 끝 프레임 뒤 45f 이상. V-03b 두 쪽은 P=min(20, 컷길이−45−전체 타자길이), 3f 녹이기와 끝 유지 예산으로 제한. V-02 다섯 곳은 b6 보고표 시각.",
+    "fit": "음성은 f0 시작, 컷 전체 사용. 45f는 자막 완성 후 읽을 시간이며 음성 끝 여백으로 이중 공제하지 않음. 추정 길이는 올림 전 비교. 쪽 전환은 음성 1쪽 끝부터 2쪽 발화 직전 사이인지 판정."
+  },
+  "options": [
+    {
+      "option": "지금 자막 유지",
+      "impact": "기존 쪽과 45f 읽기 여백을 보존한다. pageSync 차이만큼 말과 화면의 쪽이 일찍 또는 늦게 바뀔 수 있다."
+    },
+    {
+      "option": "향후 실제 발화에 타자 동기화",
+      "impact": "문장·쪽의 시작을 발화에 맞출 수 있다. 컷 후반까지 말하는 대사는 마지막 글자 뒤 45f와 충돌할 수 있어 실제 녹음 길이와 조정 가능 구간을 다시 계산해야 한다."
+    }
+  ],
+  "decision": "TODO(design) · 방식 미정",
+  "lines": [
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C01",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "수학에서 x는 ‘아직 모르는 수’를 뜻한다.",
+      "cutFrames": 135,
+      "cutSeconds": 4.5,
+      "printedGlyphs": 24,
+      "writtenAlphanumeric": 16,
+      "hangulBlocks": 15,
+      "spokenSyllables": 17,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.0909,
+          "slackSeconds": 1.4091,
+          "overflow": false,
+          "neededFrames": 93
+        },
+        "6.5": {
+          "readSeconds": 2.6154,
+          "slackSeconds": 1.8846,
+          "overflow": false,
+          "neededFrames": 79
+        },
+        "7.5": {
+          "readSeconds": 2.2667,
+          "slackSeconds": 2.2333,
+          "overflow": false,
+          "neededFrames": 68
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "수학에서 x는 ‘아직 모르는 수’를 뜻한다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 58,
+        "typingSpanFrames": 59,
+        "tailFrames": 76,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "이 이야기의 주인공 X는, 평생 한 문제를 붙잡은 수학자다.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 33,
+      "writtenAlphanumeric": 23,
+      "hangulBlocks": 22,
+      "spokenSyllables": 24,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.3636,
+          "slackSeconds": 0.6364,
+          "overflow": false,
+          "neededFrames": 131
+        },
+        "6.5": {
+          "readSeconds": 3.6923,
+          "slackSeconds": 1.3077,
+          "overflow": false,
+          "neededFrames": 111
+        },
+        "7.5": {
+          "readSeconds": 3.2,
+          "slackSeconds": 1.8,
+          "overflow": false,
+          "neededFrames": 96
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "이 이야기의 주인공 X는, 평생 한 문제를 붙잡은 수학자다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 80,
+        "typingSpanFrames": 81,
+        "tailFrames": 69,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C03",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "아무도 풀지 못한 문제. 그 답이 들어갈 마지막 한 칸은 늘 비어 있었다.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 41,
+      "writtenAlphanumeric": 27,
+      "hangulBlocks": 27,
+      "spokenSyllables": 27,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.2091,
+          "slackSeconds": -0.2091,
+          "overflow": true,
+          "neededFrames": 157,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.6364,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 1.9364,
+            "subtitleMinusVoiceSeconds": -0.6697,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.4538,
+          "slackSeconds": 0.5462,
+          "overflow": false,
+          "neededFrames": 134,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.3846,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 1.6846,
+            "subtitleMinusVoiceSeconds": -0.4179,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 3.9,
+          "slackSeconds": 1.1,
+          "overflow": false,
+          "neededFrames": 117,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.2,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 1.5,
+            "subtitleMinusVoiceSeconds": -0.2333,
+            "switchInsideVoicePause": true,
+            "assessment": "문장 쉼 안에서 전환"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-02b-r7 보고 실측 프레임표",
+        "pages": [
+          "아무도 풀지 못한 문제.",
+          "그 답이 들어갈 마지막 한 칸은 늘 비어 있었다."
+        ],
+        "pageStartFrames": [
+          0,
+          38
+        ],
+        "pageOneHoldFrames": 4,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 103,
+        "typingSpanFrames": 104,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C04",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "계절이 수없이 바뀌는 동안, X는 날마다 그 칸 앞에 섰다.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 33,
+      "writtenAlphanumeric": 22,
+      "hangulBlocks": 21,
+      "spokenSyllables": 23,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.1818,
+          "slackSeconds": 0.8182,
+          "overflow": false,
+          "neededFrames": 126
+        },
+        "6.5": {
+          "readSeconds": 3.5385,
+          "slackSeconds": 1.4615,
+          "overflow": false,
+          "neededFrames": 107
+        },
+        "7.5": {
+          "readSeconds": 3.0667,
+          "slackSeconds": 1.9333,
+          "overflow": false,
+          "neededFrames": 92
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "계절이 수없이 바뀌는 동안, X는 날마다 그 칸 앞에 섰다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 80,
+        "typingSpanFrames": 81,
+        "tailFrames": 69,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C05",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "몇 번이나 거의 닿았다. 하지만 마지막 하나가 늘 모자랐다.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 33,
+      "writtenAlphanumeric": 23,
+      "hangulBlocks": 23,
+      "spokenSyllables": 23,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.4818,
+          "slackSeconds": 0.5182,
+          "overflow": false,
+          "neededFrames": 135
+        },
+        "6.5": {
+          "readSeconds": 3.8385,
+          "slackSeconds": 1.1615,
+          "overflow": false,
+          "neededFrames": 116
+        },
+        "7.5": {
+          "readSeconds": 3.3667,
+          "slackSeconds": 1.6333,
+          "overflow": false,
+          "neededFrames": 101
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "몇 번이나 거의 닿았다. 하지만 마지막 하나가 늘 모자랐다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 80,
+        "typingSpanFrames": 81,
+        "tailFrames": 69,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C06",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "그래도 언젠가는 자기 힘으로 채울 거라 믿었다.",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 26,
+      "writtenAlphanumeric": 19,
+      "hangulBlocks": 19,
+      "spokenSyllables": 19,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.4545,
+          "slackSeconds": 0.5455,
+          "overflow": false,
+          "neededFrames": 104
+        },
+        "6.5": {
+          "readSeconds": 2.9231,
+          "slackSeconds": 1.0769,
+          "overflow": false,
+          "neededFrames": 88
+        },
+        "7.5": {
+          "readSeconds": 2.5333,
+          "slackSeconds": 1.4667,
+          "overflow": false,
+          "neededFrames": 76
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "그래도 언젠가는 자기 힘으로 채울 거라 믿었다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 63,
+        "typingSpanFrames": 64,
+        "tailFrames": 56,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C07",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "그런데 요즘, AI가 수학자들이 수십 년 못 푼 문제들을 풀기 시작했다.",
+      "cutFrames": 165,
+      "cutSeconds": 5.5,
+      "printedGlyphs": 40,
+      "writtenAlphanumeric": 28,
+      "hangulBlocks": 26,
+      "spokenSyllables": 30,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.4545,
+          "slackSeconds": 0.0455,
+          "overflow": false,
+          "neededFrames": 164,
+          "pageSync": {
+            "voiceFirstEndSeconds": 0.9091,
+            "boundaryPauseSeconds": 0,
+            "voiceSecondStartSeconds": 0.9091,
+            "subtitleMinusVoiceSeconds": 0.3909,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.6154,
+          "slackSeconds": 0.8846,
+          "overflow": false,
+          "neededFrames": 139,
+          "pageSync": {
+            "voiceFirstEndSeconds": 0.7692,
+            "boundaryPauseSeconds": 0,
+            "voiceSecondStartSeconds": 0.7692,
+            "subtitleMinusVoiceSeconds": 0.5308,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        },
+        "7.5": {
+          "readSeconds": 4.0,
+          "slackSeconds": 1.5,
+          "overflow": false,
+          "neededFrames": 120,
+          "pageSync": {
+            "voiceFirstEndSeconds": 0.6667,
+            "boundaryPauseSeconds": 0,
+            "voiceSecondStartSeconds": 0.6667,
+            "subtitleMinusVoiceSeconds": 0.6333,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-02b-r7 보고 실측 프레임표",
+        "pages": [
+          "그런데 요즘,",
+          "AI가 수학자들이 수십 년 못 푼 문제들을 풀기 시작했다."
+        ],
+        "pageStartFrames": [
+          0,
+          39
+        ],
+        "pageOneHoldFrames": 20,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 117,
+        "typingSpanFrames": 118,
+        "tailFrames": 47,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C08",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "어느 아침, X의 칸도 이미 채워져 있었다. 단 몇 시간 만에.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 35,
+      "writtenAlphanumeric": 22,
+      "hangulBlocks": 21,
+      "spokenSyllables": 23,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.4818,
+          "slackSeconds": 0.5182,
+          "overflow": false,
+          "neededFrames": 135
+        },
+        "6.5": {
+          "readSeconds": 3.8385,
+          "slackSeconds": 1.1615,
+          "overflow": false,
+          "neededFrames": 116
+        },
+        "7.5": {
+          "readSeconds": 3.3667,
+          "slackSeconds": 1.6333,
+          "overflow": false,
+          "neededFrames": 101
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "어느 아침, X의 칸도 이미 채워져 있었다. 단 몇 시간 만에."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 85,
+        "typingSpanFrames": 86,
+        "tailFrames": 64,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C10",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "그럼 X의 평생은… 뭐였을까.",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 16,
+      "writtenAlphanumeric": 11,
+      "hangulBlocks": 10,
+      "spokenSyllables": 12,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.1818,
+          "slackSeconds": 1.8182,
+          "overflow": false,
+          "neededFrames": 66
+        },
+        "6.5": {
+          "readSeconds": 1.8462,
+          "slackSeconds": 2.1538,
+          "overflow": false,
+          "neededFrames": 56
+        },
+        "7.5": {
+          "readSeconds": 1.6,
+          "slackSeconds": 2.4,
+          "overflow": false,
+          "neededFrames": 48
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "그럼 X의 평생은… 뭐였을까."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 38,
+        "typingSpanFrames": 39,
+        "tailFrames": 81,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C11",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "title_card",
+      "text": "AI가 증명까지 해내는 시대, 수학자는 이제 무엇을 해야 할까?",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 35,
+      "writtenAlphanumeric": 25,
+      "hangulBlocks": 23,
+      "spokenSyllables": 27,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.9091,
+          "slackSeconds": 0.0909,
+          "overflow": false,
+          "neededFrames": 148
+        },
+        "6.5": {
+          "readSeconds": 4.1538,
+          "slackSeconds": 0.8462,
+          "overflow": false,
+          "neededFrames": 125
+        },
+        "7.5": {
+          "readSeconds": 3.6,
+          "slackSeconds": 1.4,
+          "overflow": false,
+          "neededFrames": 108
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "AI가 증명까지 해내는 시대, 수학자는 이제 무엇을 해야 할까?"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 85,
+        "typingSpanFrames": 86,
+        "tailFrames": 64,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C12",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "지쳐 잠든 꿈속에서, X는 다시 처음처럼 작아졌다.",
+      "cutFrames": 135,
+      "cutSeconds": 4.5,
+      "printedGlyphs": 28,
+      "writtenAlphanumeric": 20,
+      "hangulBlocks": 19,
+      "spokenSyllables": 21,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.8182,
+          "slackSeconds": 0.6818,
+          "overflow": false,
+          "neededFrames": 115
+        },
+        "6.5": {
+          "readSeconds": 3.2308,
+          "slackSeconds": 1.2692,
+          "overflow": false,
+          "neededFrames": 97
+        },
+        "7.5": {
+          "readSeconds": 2.8,
+          "slackSeconds": 1.7,
+          "overflow": false,
+          "neededFrames": 84
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "지쳐 잠든 꿈속에서, X는 다시 처음처럼 작아졌다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 68,
+        "typingSpanFrames": 69,
+        "tailFrames": 66,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C13",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "이제 X와 함께, 그 답을 찾으러 가 보자.",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 24,
+      "writtenAlphanumeric": 15,
+      "hangulBlocks": 14,
+      "spokenSyllables": 16,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.9091,
+          "slackSeconds": 1.0909,
+          "overflow": false,
+          "neededFrames": 88
+        },
+        "6.5": {
+          "readSeconds": 2.4615,
+          "slackSeconds": 1.5385,
+          "overflow": false,
+          "neededFrames": 74
+        },
+        "7.5": {
+          "readSeconds": 2.1333,
+          "slackSeconds": 1.8667,
+          "overflow": false,
+          "neededFrames": 64
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "이제 X와 함께, 그 답을 찾으러 가 보자."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 58,
+        "typingSpanFrames": 59,
+        "tailFrames": 61,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C14",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "어? 몸이 왜 이렇게 말랑말랑하지?",
+      "cutFrames": 105,
+      "cutSeconds": 3.5,
+      "printedGlyphs": 19,
+      "writtenAlphanumeric": 13,
+      "hangulBlocks": 13,
+      "spokenSyllables": 13,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.6636,
+          "slackSeconds": 0.8364,
+          "overflow": false,
+          "neededFrames": 80
+        },
+        "6.5": {
+          "readSeconds": 2.3,
+          "slackSeconds": 1.2,
+          "overflow": false,
+          "neededFrames": 69
+        },
+        "7.5": {
+          "readSeconds": 2.0333,
+          "slackSeconds": 1.4667,
+          "overflow": false,
+          "neededFrames": 61
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "어? 몸이 왜 이렇게 말랑말랑하지?"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 45,
+        "typingSpanFrames": 46,
+        "tailFrames": 59,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C15",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "내 분필! 조각이 저 상자로 들어갔어. 저게 있어야 길을 그리는데.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 37,
+      "writtenAlphanumeric": 25,
+      "hangulBlocks": 25,
+      "spokenSyllables": 25,
+      "sentencePauseCount": 2,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.1455,
+          "slackSeconds": -0.1455,
+          "overflow": true,
+          "neededFrames": 155
+        },
+        "6.5": {
+          "readSeconds": 4.4462,
+          "slackSeconds": 0.5538,
+          "overflow": false,
+          "neededFrames": 134
+        },
+        "7.5": {
+          "readSeconds": 3.9333,
+          "slackSeconds": 1.0667,
+          "overflow": false,
+          "neededFrames": 118
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "내 분필! 조각이 저 상자로 들어갔어. 저게 있어야 길을 그리는데."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 90,
+        "typingSpanFrames": 91,
+        "tailFrames": 59,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V00",
+      "cutId": "V00_C16",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "뭘 해야 할지는 아직 몰라. 일단 저 상자부터 열어 보자!",
+      "cutFrames": 195,
+      "cutSeconds": 6.5,
+      "printedGlyphs": 32,
+      "writtenAlphanumeric": 21,
+      "hangulBlocks": 21,
+      "spokenSyllables": 21,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.1182,
+          "slackSeconds": 2.3818,
+          "overflow": false,
+          "neededFrames": 124
+        },
+        "6.5": {
+          "readSeconds": 3.5308,
+          "slackSeconds": 2.9692,
+          "overflow": false,
+          "neededFrames": 106
+        },
+        "7.5": {
+          "readSeconds": 3.1,
+          "slackSeconds": 3.4,
+          "overflow": false,
+          "neededFrames": 93
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "뭘 해야 할지는 아직 몰라. 일단 저 상자부터 열어 보자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 78,
+        "typingSpanFrames": 79,
+        "tailFrames": 116,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V01",
+      "cutId": "V01_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "어라, 문제가 좀 엉뚱한데? 살짝 비틀어서 보자!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 27,
+      "writtenAlphanumeric": 18,
+      "hangulBlocks": 18,
+      "spokenSyllables": 18,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.5727,
+          "slackSeconds": 0.4273,
+          "overflow": false,
+          "neededFrames": 108
+        },
+        "6.5": {
+          "readSeconds": 3.0692,
+          "slackSeconds": 0.9308,
+          "overflow": false,
+          "neededFrames": 93
+        },
+        "7.5": {
+          "readSeconds": 2.7,
+          "slackSeconds": 1.3,
+          "overflow": false,
+          "neededFrames": 81
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "어라, 문제가 좀 엉뚱한데? 살짝 비틀어서 보자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 65,
+        "typingSpanFrames": 66,
+        "tailFrames": 54,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V02",
+      "cutId": "V02_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "풀었다! 이 짜릿함 때문에 다들 매달리는구나!",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 25,
+      "writtenAlphanumeric": 18,
+      "hangulBlocks": 18,
+      "spokenSyllables": 18,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.5727,
+          "slackSeconds": 1.4273,
+          "overflow": false,
+          "neededFrames": 108
+        },
+        "6.5": {
+          "readSeconds": 3.0692,
+          "slackSeconds": 1.9308,
+          "overflow": false,
+          "neededFrames": 93
+        },
+        "7.5": {
+          "readSeconds": 2.7,
+          "slackSeconds": 2.3,
+          "overflow": false,
+          "neededFrames": 81
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "풀었다! 이 짜릿함 때문에 다들 매달리는구나!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 60,
+        "typingSpanFrames": 61,
+        "tailFrames": 89,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V02",
+      "cutId": "V02_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "증명 하나에 평생을 거는 이유. 푸는 기쁨, 그리고 상금과 이름과 자리.",
+      "cutFrames": 180,
+      "cutSeconds": 6.0,
+      "printedGlyphs": 40,
+      "writtenAlphanumeric": 27,
+      "hangulBlocks": 27,
+      "spokenSyllables": 27,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.2091,
+          "slackSeconds": 0.7909,
+          "overflow": false,
+          "neededFrames": 157,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.1818,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.4818,
+            "subtitleMinusVoiceSeconds": -0.3485,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.4538,
+          "slackSeconds": 1.5462,
+          "overflow": false,
+          "neededFrames": 134,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.8462,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.1462,
+            "subtitleMinusVoiceSeconds": -0.0128,
+            "switchInsideVoicePause": true,
+            "assessment": "문장 쉼 안에서 전환"
+          }
+        },
+        "7.5": {
+          "readSeconds": 3.9,
+          "slackSeconds": 2.1,
+          "overflow": false,
+          "neededFrames": 117,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.6,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 1.9,
+            "subtitleMinusVoiceSeconds": 0.2333,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "증명 하나에 평생을 거는 이유.",
+          "푸는 기쁨, 그리고 상금과 이름과 자리."
+        ],
+        "pageStartFrames": [
+          0,
+          64
+        ],
+        "pageOneHoldFrames": 20,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 117,
+        "typingSpanFrames": 118,
+        "tailFrames": 62,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V03",
+      "cutId": "V03_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "답만 받아 적긴 싫어. 왜 맞는지 내가 찾아낼래!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 27,
+      "writtenAlphanumeric": 18,
+      "hangulBlocks": 18,
+      "spokenSyllables": 18,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.5727,
+          "slackSeconds": 0.4273,
+          "overflow": false,
+          "neededFrames": 108
+        },
+        "6.5": {
+          "readSeconds": 3.0692,
+          "slackSeconds": 0.9308,
+          "overflow": false,
+          "neededFrames": 93
+        },
+        "7.5": {
+          "readSeconds": 2.7,
+          "slackSeconds": 1.3,
+          "overflow": false,
+          "neededFrames": 81
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "답만 받아 적긴 싫어. 왜 맞는지 내가 찾아낼래!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 65,
+        "typingSpanFrames": 66,
+        "tailFrames": 54,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V04",
+      "cutId": "V04_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "됐다! 규칙이 딱 맞아떨어졌어!",
+      "cutFrames": 90,
+      "cutSeconds": 3.0,
+      "printedGlyphs": 17,
+      "writtenAlphanumeric": 12,
+      "hangulBlocks": 12,
+      "spokenSyllables": 12,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.4818,
+          "slackSeconds": 0.5182,
+          "overflow": false,
+          "neededFrames": 75
+        },
+        "6.5": {
+          "readSeconds": 2.1462,
+          "slackSeconds": 0.8538,
+          "overflow": false,
+          "neededFrames": 65
+        },
+        "7.5": {
+          "readSeconds": 1.9,
+          "slackSeconds": 1.1,
+          "overflow": false,
+          "neededFrames": 57
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "됐다! 규칙이 딱 맞아떨어졌어!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 40,
+        "typingSpanFrames": 41,
+        "tailFrames": 49,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V04",
+      "cutId": "V04_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "그런데 상금도 이름도 자리도, 가장 먼저 증명한 단 한 사람의 것이다.",
+      "cutFrames": 180,
+      "cutSeconds": 6.0,
+      "printedGlyphs": 39,
+      "writtenAlphanumeric": 27,
+      "hangulBlocks": 27,
+      "spokenSyllables": 27,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.9091,
+          "slackSeconds": 1.0909,
+          "overflow": false,
+          "neededFrames": 148,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.1818,
+            "boundaryPauseSeconds": 0,
+            "voiceSecondStartSeconds": 2.1818,
+            "subtitleMinusVoiceSeconds": -0.1152,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.1538,
+          "slackSeconds": 1.8462,
+          "overflow": false,
+          "neededFrames": 125,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.8462,
+            "boundaryPauseSeconds": 0,
+            "voiceSecondStartSeconds": 1.8462,
+            "subtitleMinusVoiceSeconds": 0.2205,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        },
+        "7.5": {
+          "readSeconds": 3.6,
+          "slackSeconds": 2.4,
+          "overflow": false,
+          "neededFrames": 108,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.6,
+            "boundaryPauseSeconds": 0,
+            "voiceSecondStartSeconds": 1.6,
+            "subtitleMinusVoiceSeconds": 0.4667,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "그런데 상금도 이름도 자리도,",
+          "가장 먼저 증명한 단 한 사람의 것이다."
+        ],
+        "pageStartFrames": [
+          0,
+          62
+        ],
+        "pageOneHoldFrames": 20,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 115,
+        "typingSpanFrames": 116,
+        "tailFrames": 64,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V04",
+      "cutId": "V04_C03",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "두 번째는 기억되지 않는다. 수학은 늘 그런 경주였다.",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 30,
+      "writtenAlphanumeric": 21,
+      "hangulBlocks": 21,
+      "spokenSyllables": 21,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.1182,
+          "slackSeconds": -0.1182,
+          "overflow": true,
+          "neededFrames": 124
+        },
+        "6.5": {
+          "readSeconds": 3.5308,
+          "slackSeconds": 0.4692,
+          "overflow": false,
+          "neededFrames": 106
+        },
+        "7.5": {
+          "readSeconds": 3.1,
+          "slackSeconds": 0.9,
+          "overflow": false,
+          "neededFrames": 93
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "두 번째는 기억되지 않는다. 수학은 늘 그런 경주였다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 73,
+        "typingSpanFrames": 74,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V05",
+      "cutId": "V05_C01",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "그리고 그 경주에서, 이번엔 AI가 1등을 했다.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 27,
+      "writtenAlphanumeric": 19,
+      "hangulBlocks": 16,
+      "spokenSyllables": 21,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.8182,
+          "slackSeconds": 1.1818,
+          "overflow": false,
+          "neededFrames": 115
+        },
+        "6.5": {
+          "readSeconds": 3.2308,
+          "slackSeconds": 1.7692,
+          "overflow": false,
+          "neededFrames": 97
+        },
+        "7.5": {
+          "readSeconds": 2.8,
+          "slackSeconds": 2.2,
+          "overflow": false,
+          "neededFrames": 84
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "그리고 그 경주에서, 이번엔 AI가 1등을 했다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 65,
+        "typingSpanFrames": 66,
+        "tailFrames": 84,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V05",
+      "cutId": "V05_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "X가 쫓던 건 정말 수학이었을까. 아니면 1등이었을까.",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 30,
+      "writtenAlphanumeric": 22,
+      "hangulBlocks": 20,
+      "spokenSyllables": 23,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.4818,
+          "slackSeconds": -0.4818,
+          "overflow": true,
+          "neededFrames": 135
+        },
+        "6.5": {
+          "readSeconds": 3.8385,
+          "slackSeconds": 0.1615,
+          "overflow": false,
+          "neededFrames": 116
+        },
+        "7.5": {
+          "readSeconds": 3.3667,
+          "slackSeconds": 0.6333,
+          "overflow": false,
+          "neededFrames": 101
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "X가 쫓던 건 정말 수학이었을까. 아니면 1등이었을까."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 73,
+        "typingSpanFrames": 74,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V05",
+      "cutId": "V05_C03",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "에이, 모르겠다! 일단 가 보자!",
+      "cutFrames": 90,
+      "cutSeconds": 3.0,
+      "printedGlyphs": 18,
+      "writtenAlphanumeric": 11,
+      "hangulBlocks": 11,
+      "spokenSyllables": 11,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.3,
+          "slackSeconds": 0.7,
+          "overflow": false,
+          "neededFrames": 69
+        },
+        "6.5": {
+          "readSeconds": 1.9923,
+          "slackSeconds": 1.0077,
+          "overflow": false,
+          "neededFrames": 60
+        },
+        "7.5": {
+          "readSeconds": 1.7667,
+          "slackSeconds": 1.2333,
+          "overflow": false,
+          "neededFrames": 53
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "에이, 모르겠다! 일단 가 보자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 43,
+        "typingSpanFrames": 44,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V05",
+      "cutId": "V05_C04",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "기계가 더 잘한다면, 우리는 그걸 막아야 할까?",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 26,
+      "writtenAlphanumeric": 18,
+      "hangulBlocks": 18,
+      "spokenSyllables": 18,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.2727,
+          "slackSeconds": 0.7273,
+          "overflow": false,
+          "neededFrames": 99
+        },
+        "6.5": {
+          "readSeconds": 2.7692,
+          "slackSeconds": 1.2308,
+          "overflow": false,
+          "neededFrames": 84
+        },
+        "7.5": {
+          "readSeconds": 2.4,
+          "slackSeconds": 1.6,
+          "overflow": false,
+          "neededFrames": 72
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "기계가 더 잘한다면, 우리는 그걸 막아야 할까?"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 63,
+        "typingSpanFrames": 64,
+        "tailFrames": 56,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V05",
+      "cutId": "V05_C05",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "섬에 가 보면 알겠지. 상자는 두 개야!",
+      "cutFrames": 105,
+      "cutSeconds": 3.5,
+      "printedGlyphs": 22,
+      "writtenAlphanumeric": 14,
+      "hangulBlocks": 14,
+      "spokenSyllables": 14,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.8455,
+          "slackSeconds": 0.6545,
+          "overflow": false,
+          "neededFrames": 86
+        },
+        "6.5": {
+          "readSeconds": 2.4538,
+          "slackSeconds": 1.0462,
+          "overflow": false,
+          "neededFrames": 74
+        },
+        "7.5": {
+          "readSeconds": 2.1667,
+          "slackSeconds": 1.3333,
+          "overflow": false,
+          "neededFrames": 65
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "섬에 가 보면 알겠지. 상자는 두 개야!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 53,
+        "typingSpanFrames": 54,
+        "tailFrames": 51,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V06",
+      "cutId": "V06_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "왜 이쪽으로 기울었지? 규칙부터 찾아보자!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 23,
+      "writtenAlphanumeric": 17,
+      "hangulBlocks": 17,
+      "spokenSyllables": 17,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.3909,
+          "slackSeconds": 0.6091,
+          "overflow": false,
+          "neededFrames": 102
+        },
+        "6.5": {
+          "readSeconds": 2.9154,
+          "slackSeconds": 1.0846,
+          "overflow": false,
+          "neededFrames": 88
+        },
+        "7.5": {
+          "readSeconds": 2.5667,
+          "slackSeconds": 1.4333,
+          "overflow": false,
+          "neededFrames": 77
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "왜 이쪽으로 기울었지? 규칙부터 찾아보자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 55,
+        "typingSpanFrames": 56,
+        "tailFrames": 64,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V07",
+      "cutId": "V07_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "찾았다! 석비가 반쯤 깨어났어!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 17,
+      "writtenAlphanumeric": 12,
+      "hangulBlocks": 12,
+      "spokenSyllables": 12,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.4818,
+          "slackSeconds": 1.5182,
+          "overflow": false,
+          "neededFrames": 75
+        },
+        "6.5": {
+          "readSeconds": 2.1462,
+          "slackSeconds": 1.8538,
+          "overflow": false,
+          "neededFrames": 65
+        },
+        "7.5": {
+          "readSeconds": 1.9,
+          "slackSeconds": 2.1,
+          "overflow": false,
+          "neededFrames": 57
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "찾았다! 석비가 반쯤 깨어났어!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 40,
+        "typingSpanFrames": 41,
+        "tailFrames": 79,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V07",
+      "cutId": "V07_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "사과는 떨어지는데, 달은 왜 안 떨어질까. 뉴턴의 그 물음이 땅과 하늘을 한 법칙으로 묶었다.",
+      "cutFrames": 180,
+      "cutSeconds": 6.0,
+      "printedGlyphs": 52,
+      "writtenAlphanumeric": 36,
+      "hangulBlocks": 36,
+      "spokenSyllables": 36,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 6.8455,
+          "slackSeconds": -0.8455,
+          "overflow": true,
+          "neededFrames": 206,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.9091,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.2091,
+            "subtitleMinusVoiceSeconds": -1.0758,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 5.8385,
+          "slackSeconds": 0.1615,
+          "overflow": false,
+          "neededFrames": 176,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.4615,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.7615,
+            "subtitleMinusVoiceSeconds": -0.6282,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 5.1,
+          "slackSeconds": 0.9,
+          "overflow": false,
+          "neededFrames": 153,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.1333,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.4333,
+            "subtitleMinusVoiceSeconds": -0.3,
+            "switchInsideVoicePause": true,
+            "assessment": "문장 쉼 안에서 전환"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "사과는 떨어지는데, 달은 왜 안 떨어질까.",
+          "뉴턴의 그 물음이 땅과 하늘을 한 법칙으로 묶었다."
+        ],
+        "pageStartFrames": [
+          0,
+          64
+        ],
+        "pageOneHoldFrames": 5,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 132,
+        "typingSpanFrames": 133,
+        "tailFrames": 47,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V08",
+      "cutId": "V08_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "방향부터 정하면 전부 이을 수 있어!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 20,
+      "writtenAlphanumeric": 14,
+      "hangulBlocks": 14,
+      "spokenSyllables": 14,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.5455,
+          "slackSeconds": 1.4545,
+          "overflow": false,
+          "neededFrames": 77
+        },
+        "6.5": {
+          "readSeconds": 2.1538,
+          "slackSeconds": 1.8462,
+          "overflow": false,
+          "neededFrames": 65
+        },
+        "7.5": {
+          "readSeconds": 1.8667,
+          "slackSeconds": 2.1333,
+          "overflow": false,
+          "neededFrames": 56
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "방향부터 정하면 전부 이을 수 있어!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 48,
+        "typingSpanFrames": 49,
+        "tailFrames": 71,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V09",
+      "cutId": "V09_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "다 이었다! 방향을 정하니까 길이 보여!",
+      "cutFrames": 105,
+      "cutSeconds": 3.5,
+      "printedGlyphs": 22,
+      "writtenAlphanumeric": 15,
+      "hangulBlocks": 15,
+      "spokenSyllables": 15,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.0273,
+          "slackSeconds": 0.4727,
+          "overflow": false,
+          "neededFrames": 91
+        },
+        "6.5": {
+          "readSeconds": 2.6077,
+          "slackSeconds": 0.8923,
+          "overflow": false,
+          "neededFrames": 79
+        },
+        "7.5": {
+          "readSeconds": 2.3,
+          "slackSeconds": 1.2,
+          "overflow": false,
+          "neededFrames": 69
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "다 이었다! 방향을 정하니까 길이 보여!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 53,
+        "typingSpanFrames": 54,
+        "tailFrames": 51,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V09",
+      "cutId": "V09_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "빛과 나란히 달리면 세상은 어떻게 보일까. 열여섯 살 아인슈타인의 물음.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 40,
+      "writtenAlphanumeric": 29,
+      "hangulBlocks": 29,
+      "spokenSyllables": 29,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.5727,
+          "slackSeconds": -0.5727,
+          "overflow": true,
+          "neededFrames": 168,
+          "pageSync": {
+            "voiceFirstEndSeconds": 3.0909,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.3909,
+            "subtitleMinusVoiceSeconds": -1.2576,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.7615,
+          "slackSeconds": 0.2385,
+          "overflow": false,
+          "neededFrames": 143,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.6154,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.9154,
+            "subtitleMinusVoiceSeconds": -0.7821,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 4.1667,
+          "slackSeconds": 0.8333,
+          "overflow": false,
+          "neededFrames": 125,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.2667,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.5667,
+            "subtitleMinusVoiceSeconds": -0.4333,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "빛과 나란히 달리면 세상은 어떻게 보일까.",
+          "열여섯 살 아인슈타인의 물음."
+        ],
+        "pageStartFrames": [
+          0,
+          64
+        ],
+        "pageOneHoldFrames": 5,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 102,
+        "typingSpanFrames": 103,
+        "tailFrames": 47,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V09",
+      "cutId": "V09_C03",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "계산보다 물음이 먼저 길을 열었다.",
+      "cutFrames": 105,
+      "cutSeconds": 3.5,
+      "printedGlyphs": 19,
+      "writtenAlphanumeric": 14,
+      "hangulBlocks": 14,
+      "spokenSyllables": 14,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.5455,
+          "slackSeconds": 0.9545,
+          "overflow": false,
+          "neededFrames": 77
+        },
+        "6.5": {
+          "readSeconds": 2.1538,
+          "slackSeconds": 1.3462,
+          "overflow": false,
+          "neededFrames": 65
+        },
+        "7.5": {
+          "readSeconds": 1.8667,
+          "slackSeconds": 1.6333,
+          "overflow": false,
+          "neededFrames": 56
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "계산보다 물음이 먼저 길을 열었다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 45,
+        "typingSpanFrames": 46,
+        "tailFrames": 59,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V09",
+      "cutId": "V09_C04",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "막을 필요는 없다. 증명은 맡기고, 우리는 무엇을 물을지 고르면 된다.",
+      "cutFrames": 165,
+      "cutSeconds": 5.5,
+      "printedGlyphs": 39,
+      "writtenAlphanumeric": 27,
+      "hangulBlocks": 27,
+      "spokenSyllables": 27,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.2091,
+          "slackSeconds": 0.2909,
+          "overflow": false,
+          "neededFrames": 157,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.2727,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 1.5727,
+            "subtitleMinusVoiceSeconds": -0.0061,
+            "switchInsideVoicePause": true,
+            "assessment": "문장 쉼 안에서 전환"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.4538,
+          "slackSeconds": 1.0462,
+          "overflow": false,
+          "neededFrames": 134,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.0769,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 1.3769,
+            "subtitleMinusVoiceSeconds": 0.1897,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        },
+        "7.5": {
+          "readSeconds": 3.9,
+          "slackSeconds": 1.6,
+          "overflow": false,
+          "neededFrames": 117,
+          "pageSync": {
+            "voiceFirstEndSeconds": 0.9333,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 1.2333,
+            "subtitleMinusVoiceSeconds": 0.3333,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "막을 필요는 없다.",
+          "증명은 맡기고, 우리는 무엇을 물을지 고르면 된다."
+        ],
+        "pageStartFrames": [
+          0,
+          47
+        ],
+        "pageOneHoldFrames": 20,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 115,
+        "typingSpanFrames": 116,
+        "tailFrames": 49,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V10",
+      "cutId": "V10_C01",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "증명은 맡기고, 묻는 사람이 되면 된다.",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 22,
+      "writtenAlphanumeric": 15,
+      "hangulBlocks": 15,
+      "spokenSyllables": 15,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.7273,
+          "slackSeconds": 1.2727,
+          "overflow": false,
+          "neededFrames": 82
+        },
+        "6.5": {
+          "readSeconds": 2.3077,
+          "slackSeconds": 1.6923,
+          "overflow": false,
+          "neededFrames": 70
+        },
+        "7.5": {
+          "readSeconds": 2.0,
+          "slackSeconds": 2.0,
+          "overflow": false,
+          "neededFrames": 60
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "증명은 맡기고, 묻는 사람이 되면 된다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 53,
+        "typingSpanFrames": 54,
+        "tailFrames": 66,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V10",
+      "cutId": "V10_C02",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "으, 추워! 웬 얼음성이야? 바닥까지 꽁꽁 얼었잖아!",
+      "cutFrames": 135,
+      "cutSeconds": 4.5,
+      "printedGlyphs": 29,
+      "writtenAlphanumeric": 19,
+      "hangulBlocks": 19,
+      "spokenSyllables": 19,
+      "sentencePauseCount": 2,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.0545,
+          "slackSeconds": 0.4455,
+          "overflow": false,
+          "neededFrames": 122
+        },
+        "6.5": {
+          "readSeconds": 3.5231,
+          "slackSeconds": 0.9769,
+          "overflow": false,
+          "neededFrames": 106
+        },
+        "7.5": {
+          "readSeconds": 3.1333,
+          "slackSeconds": 1.3667,
+          "overflow": false,
+          "neededFrames": 94
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "으, 추워! 웬 얼음성이야? 바닥까지 꽁꽁 얼었잖아!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 70,
+        "typingSpanFrames": 71,
+        "tailFrames": 64,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V10",
+      "cutId": "V10_C03",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "교과서는 늘 물음 하나로 시작했다. 그리고 곧 그 물음을 잊었다.",
+      "cutFrames": 135,
+      "cutSeconds": 4.5,
+      "printedGlyphs": 36,
+      "writtenAlphanumeric": 25,
+      "hangulBlocks": 25,
+      "spokenSyllables": 25,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.8455,
+          "slackSeconds": -0.3455,
+          "overflow": true,
+          "neededFrames": 146
+        },
+        "6.5": {
+          "readSeconds": 4.1462,
+          "slackSeconds": 0.3538,
+          "overflow": false,
+          "neededFrames": 125
+        },
+        "7.5": {
+          "readSeconds": 3.6333,
+          "slackSeconds": 0.8667,
+          "overflow": false,
+          "neededFrames": 109
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "교과서는 늘 물음 하나로 시작했다. 그리고 곧 그 물음을 잊었다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 88,
+        "typingSpanFrames": 89,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V10",
+      "cutId": "V10_C04",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "불쑥 나타나는 정의와 정리. 어디서도 본 적 없는 문제들.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 32,
+      "writtenAlphanumeric": 22,
+      "hangulBlocks": 22,
+      "spokenSyllables": 22,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.3,
+          "slackSeconds": 0.7,
+          "overflow": false,
+          "neededFrames": 129
+        },
+        "6.5": {
+          "readSeconds": 3.6846,
+          "slackSeconds": 1.3154,
+          "overflow": false,
+          "neededFrames": 111
+        },
+        "7.5": {
+          "readSeconds": 3.2333,
+          "slackSeconds": 1.7667,
+          "overflow": false,
+          "neededFrames": 97
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "불쑥 나타나는 정의와 정리. 어디서도 본 적 없는 문제들."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 78,
+        "typingSpanFrames": 79,
+        "tailFrames": 71,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V10",
+      "cutId": "V10_C05",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "이걸 대체 어디에 쓰는 거야? 얼음을 녹여서 확인해 보자!",
+      "cutFrames": 135,
+      "cutSeconds": 4.5,
+      "printedGlyphs": 32,
+      "writtenAlphanumeric": 22,
+      "hangulBlocks": 22,
+      "spokenSyllables": 22,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.3,
+          "slackSeconds": 0.2,
+          "overflow": false,
+          "neededFrames": 129
+        },
+        "6.5": {
+          "readSeconds": 3.6846,
+          "slackSeconds": 0.8154,
+          "overflow": false,
+          "neededFrames": 111
+        },
+        "7.5": {
+          "readSeconds": 3.2333,
+          "slackSeconds": 1.2667,
+          "overflow": false,
+          "neededFrames": 97
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "이걸 대체 어디에 쓰는 거야? 얼음을 녹여서 확인해 보자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 78,
+        "typingSpanFrames": 79,
+        "tailFrames": 56,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V11",
+      "cutId": "V11_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "영하가 뭔지 말로는 어렵지. 온도계로 느껴 보자!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 27,
+      "writtenAlphanumeric": 19,
+      "hangulBlocks": 19,
+      "spokenSyllables": 19,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.7545,
+          "slackSeconds": 0.2455,
+          "overflow": false,
+          "neededFrames": 113
+        },
+        "6.5": {
+          "readSeconds": 3.2231,
+          "slackSeconds": 0.7769,
+          "overflow": false,
+          "neededFrames": 97
+        },
+        "7.5": {
+          "readSeconds": 2.8333,
+          "slackSeconds": 1.1667,
+          "overflow": false,
+          "neededFrames": 85
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "영하가 뭔지 말로는 어렵지. 온도계로 느껴 보자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 65,
+        "typingSpanFrames": 66,
+        "tailFrames": 54,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V12",
+      "cutId": "V12_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "얼음 글씨가 녹으니까 그림이 보여! 이제 알겠어!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 27,
+      "writtenAlphanumeric": 19,
+      "hangulBlocks": 19,
+      "spokenSyllables": 19,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.7545,
+          "slackSeconds": 0.2455,
+          "overflow": false,
+          "neededFrames": 113
+        },
+        "6.5": {
+          "readSeconds": 3.2231,
+          "slackSeconds": 0.7769,
+          "overflow": false,
+          "neededFrames": 97
+        },
+        "7.5": {
+          "readSeconds": 2.8333,
+          "slackSeconds": 1.1667,
+          "overflow": false,
+          "neededFrames": 85
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "얼음 글씨가 녹으니까 그림이 보여! 이제 알겠어!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 65,
+        "typingSpanFrames": 66,
+        "tailFrames": 54,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V12",
+      "cutId": "V12_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "아인슈타인이 중력을 설명한 기하학은, 60년 전에 이미 있었다.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 35,
+      "writtenAlphanumeric": 26,
+      "hangulBlocks": 24,
+      "spokenSyllables": 26,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.7273,
+          "slackSeconds": 0.2727,
+          "overflow": false,
+          "neededFrames": 142
+        },
+        "6.5": {
+          "readSeconds": 4.0,
+          "slackSeconds": 1.0,
+          "overflow": false,
+          "neededFrames": 120
+        },
+        "7.5": {
+          "readSeconds": 3.4667,
+          "slackSeconds": 1.5333,
+          "overflow": false,
+          "neededFrames": 104
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "아인슈타인이 중력을 설명한 기하학은, 60년 전에 이미 있었다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 85,
+        "typingSpanFrames": 86,
+        "tailFrames": 64,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V12",
+      "cutId": "V12_C03",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "둘을 이어 준 건 친구 그로스만이었다. 수학은 이어 줄 사람을 60년이나 기다렸다.",
+      "cutFrames": 165,
+      "cutSeconds": 5.5,
+      "printedGlyphs": 46,
+      "writtenAlphanumeric": 33,
+      "hangulBlocks": 31,
+      "spokenSyllables": 33,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 6.3,
+          "slackSeconds": -0.8,
+          "overflow": true,
+          "neededFrames": 189,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.7273,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.0273,
+            "subtitleMinusVoiceSeconds": -1.0606,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 5.3769,
+          "slackSeconds": 0.1231,
+          "overflow": false,
+          "neededFrames": 162,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.3077,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.6077,
+            "subtitleMinusVoiceSeconds": -0.641,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 4.7,
+          "slackSeconds": 0.8,
+          "overflow": false,
+          "neededFrames": 141,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.0,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.3,
+            "subtitleMinusVoiceSeconds": -0.3333,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "둘을 이어 준 건 친구 그로스만이었다.",
+          "수학은 이어 줄 사람을 60년이나 기다렸다."
+        ],
+        "pageStartFrames": [
+          0,
+          59
+        ],
+        "pageOneHoldFrames": 5,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 117,
+        "typingSpanFrames": 118,
+        "tailFrames": 47,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V13",
+      "cutId": "V13_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "숫자 약속을 지키면서, 어두운 칸 없이 다 밝혀 보자!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 30,
+      "writtenAlphanumeric": 20,
+      "hangulBlocks": 20,
+      "spokenSyllables": 20,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.6364,
+          "slackSeconds": 0.3636,
+          "overflow": false,
+          "neededFrames": 110
+        },
+        "6.5": {
+          "readSeconds": 3.0769,
+          "slackSeconds": 0.9231,
+          "overflow": false,
+          "neededFrames": 93
+        },
+        "7.5": {
+          "readSeconds": 2.6667,
+          "slackSeconds": 1.3333,
+          "overflow": false,
+          "neededFrames": 80
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "숫자 약속을 지키면서, 어두운 칸 없이 다 밝혀 보자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 73,
+        "typingSpanFrames": 74,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V14",
+      "cutId": "V14_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "모든 칸에 빛이 닿았어! 봐, 조명 세 개가—",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 25,
+      "writtenAlphanumeric": 15,
+      "hangulBlocks": 15,
+      "spokenSyllables": 15,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.0273,
+          "slackSeconds": 0.9727,
+          "overflow": false,
+          "neededFrames": 91
+        },
+        "6.5": {
+          "readSeconds": 2.6077,
+          "slackSeconds": 1.3923,
+          "overflow": false,
+          "neededFrames": 79
+        },
+        "7.5": {
+          "readSeconds": 2.3,
+          "slackSeconds": 1.7,
+          "overflow": false,
+          "neededFrames": 69
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "모든 칸에 빛이 닿았어! 봐, 조명 세 개가—"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 60,
+        "typingSpanFrames": 61,
+        "tailFrames": 59,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V14",
+      "cutId": "V14_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "이 수학은 무엇을 풀까. 이 증명은 어디에 쓰일까. 그 다리는 아직 비어 있다.",
+      "cutFrames": 165,
+      "cutSeconds": 5.5,
+      "printedGlyphs": 44,
+      "writtenAlphanumeric": 29,
+      "hangulBlocks": 29,
+      "spokenSyllables": 29,
+      "sentencePauseCount": 2,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.8727,
+          "slackSeconds": -0.3727,
+          "overflow": true,
+          "neededFrames": 177,
+          "pageSync": {
+            "voiceFirstEndSeconds": 3.7545,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 4.0545,
+            "subtitleMinusVoiceSeconds": -1.3212,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 5.0615,
+          "slackSeconds": 0.4385,
+          "overflow": false,
+          "neededFrames": 152,
+          "pageSync": {
+            "voiceFirstEndSeconds": 3.2231,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.5231,
+            "subtitleMinusVoiceSeconds": -0.7897,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 4.4667,
+          "slackSeconds": 1.0333,
+          "overflow": false,
+          "neededFrames": 134,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.8333,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.1333,
+            "subtitleMinusVoiceSeconds": -0.4,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "이 수학은 무엇을 풀까. 이 증명은 어디에 쓰일까.",
+          "그 다리는 아직 비어 있다."
+        ],
+        "pageStartFrames": [
+          0,
+          82
+        ],
+        "pageOneHoldFrames": 10,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 117,
+        "typingSpanFrames": 118,
+        "tailFrames": 47,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V14",
+      "cutId": "V14_C03",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "기록이 없으니 AI도 배우기 어렵다. 그래서 더욱 우리가 할 일이다.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 38,
+      "writtenAlphanumeric": 27,
+      "hangulBlocks": 25,
+      "spokenSyllables": 29,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.5727,
+          "slackSeconds": -0.5727,
+          "overflow": true,
+          "neededFrames": 168,
+          "pageSync": {
+            "voiceFirstEndSeconds": 3.0909,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.3909,
+            "subtitleMinusVoiceSeconds": -1.3242,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.7615,
+          "slackSeconds": 0.2385,
+          "overflow": false,
+          "neededFrames": 143,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.6154,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.9154,
+            "subtitleMinusVoiceSeconds": -0.8487,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 4.1667,
+          "slackSeconds": 0.8333,
+          "overflow": false,
+          "neededFrames": 125,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.2667,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.5667,
+            "subtitleMinusVoiceSeconds": -0.5,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "기록이 없으니 AI도 배우기 어렵다.",
+          "그래서 더욱 우리가 할 일이다."
+        ],
+        "pageStartFrames": [
+          0,
+          62
+        ],
+        "pageOneHoldFrames": 10,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 102,
+        "typingSpanFrames": 103,
+        "tailFrames": 47,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V15",
+      "cutId": "V15_C01",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "수학을 현실과 잇는 일. 세 번째 조각을 들고 마지막 성당 앞에 섰다.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 39,
+      "writtenAlphanumeric": 26,
+      "hangulBlocks": 26,
+      "spokenSyllables": 26,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.0273,
+          "slackSeconds": -0.0273,
+          "overflow": true,
+          "neededFrames": 151,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.6364,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 1.9364,
+            "subtitleMinusVoiceSeconds": -0.5697,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.3,
+          "slackSeconds": 0.7,
+          "overflow": false,
+          "neededFrames": 129,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.3846,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 1.6846,
+            "subtitleMinusVoiceSeconds": -0.3179,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 3.7667,
+          "slackSeconds": 1.2333,
+          "overflow": false,
+          "neededFrames": 113,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.2,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 1.5,
+            "subtitleMinusVoiceSeconds": -0.1333,
+            "switchInsideVoicePause": true,
+            "assessment": "문장 쉼 안에서 전환"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "수학을 현실과 잇는 일.",
+          "세 번째 조각을 들고 마지막 성당 앞에 섰다."
+        ],
+        "pageStartFrames": [
+          0,
+          41
+        ],
+        "pageOneHoldFrames": 7,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 101,
+        "typingSpanFrames": 102,
+        "tailFrames": 48,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V15",
+      "cutId": "V15_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "이곳의 시계는 최초의 증명, 단 한 사람의 이름에서 멈춰 있다.",
+      "cutFrames": 180,
+      "cutSeconds": 6.0,
+      "printedGlyphs": 35,
+      "writtenAlphanumeric": 24,
+      "hangulBlocks": 24,
+      "spokenSyllables": 24,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.3636,
+          "slackSeconds": 1.6364,
+          "overflow": false,
+          "neededFrames": 131
+        },
+        "6.5": {
+          "readSeconds": 3.6923,
+          "slackSeconds": 2.3077,
+          "overflow": false,
+          "neededFrames": 111
+        },
+        "7.5": {
+          "readSeconds": 3.2,
+          "slackSeconds": 2.8,
+          "overflow": false,
+          "neededFrames": 96
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "이곳의 시계는 최초의 증명, 단 한 사람의 이름에서 멈춰 있다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 85,
+        "typingSpanFrames": 86,
+        "tailFrames": 94,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V15",
+      "cutId": "V15_C03",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "시계가 거기서 멈추면 안 돼. 다시 돌려 보자!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 26,
+      "writtenAlphanumeric": 17,
+      "hangulBlocks": 17,
+      "spokenSyllables": 17,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.3909,
+          "slackSeconds": 0.6091,
+          "overflow": false,
+          "neededFrames": 102
+        },
+        "6.5": {
+          "readSeconds": 2.9154,
+          "slackSeconds": 1.0846,
+          "overflow": false,
+          "neededFrames": 88
+        },
+        "7.5": {
+          "readSeconds": 2.5667,
+          "slackSeconds": 1.4333,
+          "overflow": false,
+          "neededFrames": 77
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "시계가 거기서 멈추면 안 돼. 다시 돌려 보자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 63,
+        "typingSpanFrames": 64,
+        "tailFrames": 56,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V16",
+      "cutId": "V16_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "1등이 정해지자마자 시계가 멈췄나 봐. 다시 돌리자!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 29,
+      "writtenAlphanumeric": 21,
+      "hangulBlocks": 20,
+      "spokenSyllables": 21,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.1182,
+          "slackSeconds": -0.1182,
+          "overflow": true,
+          "neededFrames": 124
+        },
+        "6.5": {
+          "readSeconds": 3.5308,
+          "slackSeconds": 0.4692,
+          "overflow": false,
+          "neededFrames": 106
+        },
+        "7.5": {
+          "readSeconds": 3.1,
+          "slackSeconds": 0.9,
+          "overflow": false,
+          "neededFrames": 93
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "1등이 정해지자마자 시계가 멈췄나 봐. 다시 돌리자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 70,
+        "typingSpanFrames": 71,
+        "tailFrames": 49,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V17",
+      "cutId": "V17_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "시계가 움직이니까 빨간 버튼이 올라왔어! 3초만 꾹 버티면 다리랑 바람이 켜질 거야!",
+      "cutFrames": 165,
+      "cutSeconds": 5.5,
+      "printedGlyphs": 47,
+      "writtenAlphanumeric": 34,
+      "hangulBlocks": 33,
+      "spokenSyllables": 34,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 6.4818,
+          "slackSeconds": -0.9818,
+          "overflow": true,
+          "neededFrames": 195
+        },
+        "6.5": {
+          "readSeconds": 5.5308,
+          "slackSeconds": -0.0308,
+          "overflow": true,
+          "neededFrames": 166
+        },
+        "7.5": {
+          "readSeconds": 4.8333,
+          "slackSeconds": 0.6667,
+          "overflow": false,
+          "neededFrames": 145
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "시계가 움직이니까 빨간 버튼이 올라왔어! 3초만 꾹 버티면 다리랑 바람이 켜질 거야!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 115,
+        "typingSpanFrames": 116,
+        "tailFrames": 49,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V17",
+      "cutId": "V17_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "수학은 증명 한 줄이 전부가 아니었다. 앞엔 물음이, 뒤엔 현실이 있었다.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 41,
+      "writtenAlphanumeric": 28,
+      "hangulBlocks": 28,
+      "spokenSyllables": 28,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.3909,
+          "slackSeconds": -0.3909,
+          "overflow": true,
+          "neededFrames": 162,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.7273,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.0273,
+            "subtitleMinusVoiceSeconds": -1.1606,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.6077,
+          "slackSeconds": 0.3923,
+          "overflow": false,
+          "neededFrames": 139,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.3077,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.6077,
+            "subtitleMinusVoiceSeconds": -0.741,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 4.0333,
+          "slackSeconds": 0.9667,
+          "overflow": false,
+          "neededFrames": 121,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.0,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.3,
+            "subtitleMinusVoiceSeconds": -0.4333,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "수학은 증명 한 줄이 전부가 아니었다.",
+          "앞엔 물음이, 뒤엔 현실이 있었다."
+        ],
+        "pageStartFrames": [
+          0,
+          56
+        ],
+        "pageOneHoldFrames": 2,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 101,
+        "typingSpanFrames": 102,
+        "tailFrames": 48,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V17",
+      "cutId": "V17_C03",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "어? 저 마지막 칸은 뭐지?",
+      "cutFrames": 90,
+      "cutSeconds": 3.0,
+      "printedGlyphs": 15,
+      "writtenAlphanumeric": 9,
+      "hangulBlocks": 9,
+      "spokenSyllables": 9,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 1.9364,
+          "slackSeconds": 1.0636,
+          "overflow": false,
+          "neededFrames": 59
+        },
+        "6.5": {
+          "readSeconds": 1.6846,
+          "slackSeconds": 1.3154,
+          "overflow": false,
+          "neededFrames": 51
+        },
+        "7.5": {
+          "readSeconds": 1.5,
+          "slackSeconds": 1.5,
+          "overflow": false,
+          "neededFrames": 45
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "어? 저 마지막 칸은 뭐지?"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 35,
+        "typingSpanFrames": 36,
+        "tailFrames": 54,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V18",
+      "cutId": "V18_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "구슬 다섯 개, 그중 파란빛의 몫은? 직접 골라 보자!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 30,
+      "writtenAlphanumeric": 19,
+      "hangulBlocks": 19,
+      "spokenSyllables": 19,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.7545,
+          "slackSeconds": 0.2455,
+          "overflow": false,
+          "neededFrames": 113
+        },
+        "6.5": {
+          "readSeconds": 3.2231,
+          "slackSeconds": 0.7769,
+          "overflow": false,
+          "neededFrames": 97
+        },
+        "7.5": {
+          "readSeconds": 2.8333,
+          "slackSeconds": 1.1667,
+          "overflow": false,
+          "neededFrames": 85
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "구슬 다섯 개, 그중 파란빛의 몫은? 직접 골라 보자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 73,
+        "typingSpanFrames": 74,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V19",
+      "cutId": "V19_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "다섯 빛의 약속도 풀었다! 분필 길이 거의 이어졌어!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 29,
+      "writtenAlphanumeric": 20,
+      "hangulBlocks": 20,
+      "spokenSyllables": 20,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.9364,
+          "slackSeconds": 0.0636,
+          "overflow": false,
+          "neededFrames": 119
+        },
+        "6.5": {
+          "readSeconds": 3.3769,
+          "slackSeconds": 0.6231,
+          "overflow": false,
+          "neededFrames": 102
+        },
+        "7.5": {
+          "readSeconds": 2.9667,
+          "slackSeconds": 1.0333,
+          "overflow": false,
+          "neededFrames": 89
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "다섯 빛의 약속도 풀었다! 분필 길이 거의 이어졌어!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 70,
+        "typingSpanFrames": 71,
+        "tailFrames": 49,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V19",
+      "cutId": "V19_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "AI는 기록이 쌓인 곳에서 강하다. 증명의 앞과 뒤는 아직 텅 비어 있다.",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 41,
+      "writtenAlphanumeric": 28,
+      "hangulBlocks": 26,
+      "spokenSyllables": 30,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.7545,
+          "slackSeconds": -0.7545,
+          "overflow": true,
+          "neededFrames": 173,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.9091,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.2091,
+            "subtitleMinusVoiceSeconds": -1.5091,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.9154,
+          "slackSeconds": 0.0846,
+          "overflow": false,
+          "neededFrames": 148,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.4615,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.7615,
+            "subtitleMinusVoiceSeconds": -1.0615,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 4.3,
+          "slackSeconds": 0.7,
+          "overflow": false,
+          "neededFrames": 129,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.1333,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.4333,
+            "subtitleMinusVoiceSeconds": -0.7333,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "AI는 기록이 쌓인 곳에서 강하다.",
+          "증명의 앞과 뒤는 아직 텅 비어 있다."
+        ],
+        "pageStartFrames": [
+          0,
+          51
+        ],
+        "pageOneHoldFrames": 2,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 101,
+        "typingSpanFrames": 102,
+        "tailFrames": 48,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V19",
+      "cutId": "V19_C03",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "그 첫 기록을 쓰는 일, 새 가치를 만드는 일. 거기가 우리의 새 자리다.",
+      "cutFrames": 165,
+      "cutSeconds": 5.5,
+      "printedGlyphs": 41,
+      "writtenAlphanumeric": 26,
+      "hangulBlocks": 26,
+      "spokenSyllables": 26,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.0273,
+          "slackSeconds": 0.4727,
+          "overflow": false,
+          "neededFrames": 151,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.9091,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.2091,
+            "subtitleMinusVoiceSeconds": -0.4091,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 4.3,
+          "slackSeconds": 1.2,
+          "overflow": false,
+          "neededFrames": 129,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.4615,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.7615,
+            "subtitleMinusVoiceSeconds": 0.0385,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        },
+        "7.5": {
+          "readSeconds": 3.7667,
+          "slackSeconds": 1.7333,
+          "overflow": false,
+          "neededFrames": 113,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.1333,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.4333,
+            "subtitleMinusVoiceSeconds": 0.3667,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-03b §3.4 예정값, 녹이기 3f",
+        "pages": [
+          "그 첫 기록을 쓰는 일, 새 가치를 만드는 일.",
+          "거기가 우리의 새 자리다."
+        ],
+        "pageStartFrames": [
+          0,
+          84
+        ],
+        "pageOneHoldFrames": 17,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 117,
+        "typingSpanFrames": 118,
+        "tailFrames": 47,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V19",
+      "cutId": "V19_C04",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "마지막 바람이 분다. 옛 시상대의 파수꾼을 만나러 갈 시간이다.",
+      "cutFrames": 135,
+      "cutSeconds": 4.5,
+      "printedGlyphs": 35,
+      "writtenAlphanumeric": 25,
+      "hangulBlocks": 25,
+      "spokenSyllables": 25,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.8455,
+          "slackSeconds": -0.3455,
+          "overflow": true,
+          "neededFrames": 146
+        },
+        "6.5": {
+          "readSeconds": 4.1462,
+          "slackSeconds": 0.3538,
+          "overflow": false,
+          "neededFrames": 125
+        },
+        "7.5": {
+          "readSeconds": 3.6333,
+          "slackSeconds": 0.8667,
+          "overflow": false,
+          "neededFrames": 109
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "마지막 바람이 분다. 옛 시상대의 파수꾼을 만나러 갈 시간이다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 85,
+        "typingSpanFrames": 86,
+        "tailFrames": 49,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V20",
+      "cutId": "V20_C01",
+      "lineIndex": 0,
+      "speaker": "boss",
+      "style": "bubble_boss",
+      "text": "이곳엔 최초의 증명만 새겨진다! 기계 따위는 믿을 수 없다!",
+      "cutFrames": 135,
+      "cutSeconds": 4.5,
+      "printedGlyphs": 33,
+      "writtenAlphanumeric": 23,
+      "hangulBlocks": 23,
+      "spokenSyllables": 23,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.4818,
+          "slackSeconds": 0.0182,
+          "overflow": false,
+          "neededFrames": 135
+        },
+        "6.5": {
+          "readSeconds": 3.8385,
+          "slackSeconds": 0.6615,
+          "overflow": false,
+          "neededFrames": 116
+        },
+        "7.5": {
+          "readSeconds": 3.3667,
+          "slackSeconds": 1.1333,
+          "overflow": false,
+          "neededFrames": 101
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "이곳엔 최초의 증명만 새겨진다! 기계 따위는 믿을 수 없다!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 80,
+        "typingSpanFrames": 81,
+        "tailFrames": 54,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V20",
+      "cutId": "V20_C02",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "그래서 확인하는 거야. 사람 증명도 검토하다 틀린 게 나왔잖아!",
+      "cutFrames": 135,
+      "cutSeconds": 4.5,
+      "printedGlyphs": 35,
+      "writtenAlphanumeric": 25,
+      "hangulBlocks": 25,
+      "spokenSyllables": 25,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.8455,
+          "slackSeconds": -0.3455,
+          "overflow": true,
+          "neededFrames": 146
+        },
+        "6.5": {
+          "readSeconds": 4.1462,
+          "slackSeconds": 0.3538,
+          "overflow": false,
+          "neededFrames": 125
+        },
+        "7.5": {
+          "readSeconds": 3.6333,
+          "slackSeconds": 0.8667,
+          "overflow": false,
+          "neededFrames": 109
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "그래서 확인하는 거야. 사람 증명도 검토하다 틀린 게 나왔잖아!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 85,
+        "typingSpanFrames": 86,
+        "tailFrames": 49,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V20",
+      "cutId": "V20_C03",
+      "lineIndex": 0,
+      "speaker": "boss",
+      "style": "bubble_boss",
+      "text": "기계의 증명은 사람이 읽을 수조차 없다!",
+      "cutFrames": 105,
+      "cutSeconds": 3.5,
+      "printedGlyphs": 22,
+      "writtenAlphanumeric": 16,
+      "hangulBlocks": 16,
+      "spokenSyllables": 16,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.9091,
+          "slackSeconds": 0.5909,
+          "overflow": false,
+          "neededFrames": 88
+        },
+        "6.5": {
+          "readSeconds": 2.4615,
+          "slackSeconds": 1.0385,
+          "overflow": false,
+          "neededFrames": 74
+        },
+        "7.5": {
+          "readSeconds": 2.1333,
+          "slackSeconds": 1.3667,
+          "overflow": false,
+          "neededFrames": 64
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "기계의 증명은 사람이 읽을 수조차 없다!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 53,
+        "typingSpanFrames": 54,
+        "tailFrames": 51,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V20",
+      "cutId": "V20_C04",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "사람 증명은 다 읽혔어? ‘자명하다’ 뒤엔 빈칸투성이였잖아. 그래서 풀어 줄 사람이 필요해!",
+      "cutFrames": 180,
+      "cutSeconds": 6.0,
+      "printedGlyphs": 51,
+      "writtenAlphanumeric": 35,
+      "hangulBlocks": 35,
+      "spokenSyllables": 35,
+      "sentencePauseCount": 2,
+      "rates": {
+        "5.5": {
+          "readSeconds": 6.9636,
+          "slackSeconds": -0.9636,
+          "overflow": true,
+          "neededFrames": 209
+        },
+        "6.5": {
+          "readSeconds": 5.9846,
+          "slackSeconds": 0.0154,
+          "overflow": false,
+          "neededFrames": 180
+        },
+        "7.5": {
+          "readSeconds": 5.2667,
+          "slackSeconds": 0.7333,
+          "overflow": false,
+          "neededFrames": 158
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "사람 증명은 다 읽혔어? ‘자명하다’ 뒤엔 빈칸투성이였잖아. 그래서 풀어 줄 사람이 필요해!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 125,
+        "typingSpanFrames": 126,
+        "tailFrames": 54,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V20",
+      "cutId": "V20_C05",
+      "lineIndex": 0,
+      "speaker": "boss",
+      "style": "bubble_boss",
+      "text": "기계가 한 증명에 무슨 의미가 있단 말이냐!",
+      "cutFrames": 105,
+      "cutSeconds": 3.5,
+      "printedGlyphs": 24,
+      "writtenAlphanumeric": 17,
+      "hangulBlocks": 17,
+      "spokenSyllables": 17,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.0909,
+          "slackSeconds": 0.4091,
+          "overflow": false,
+          "neededFrames": 93
+        },
+        "6.5": {
+          "readSeconds": 2.6154,
+          "slackSeconds": 0.8846,
+          "overflow": false,
+          "neededFrames": 79
+        },
+        "7.5": {
+          "readSeconds": 2.2667,
+          "slackSeconds": 1.2333,
+          "overflow": false,
+          "neededFrames": 68
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "기계가 한 증명에 무슨 의미가 있단 말이냐!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 58,
+        "typingSpanFrames": 59,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V20",
+      "cutId": "V20_C06",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "4색 정리 때도 다들 그랬어. 지금은 그 컴퓨터 증명을 다 받아들이잖아!",
+      "cutFrames": 150,
+      "cutSeconds": 5.0,
+      "printedGlyphs": 40,
+      "writtenAlphanumeric": 28,
+      "hangulBlocks": 27,
+      "spokenSyllables": 28,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 5.3909,
+          "slackSeconds": -0.3909,
+          "overflow": true,
+          "neededFrames": 162
+        },
+        "6.5": {
+          "readSeconds": 4.6077,
+          "slackSeconds": 0.3923,
+          "overflow": false,
+          "neededFrames": 139
+        },
+        "7.5": {
+          "readSeconds": 4.0333,
+          "slackSeconds": 0.9667,
+          "overflow": false,
+          "neededFrames": 121
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "4색 정리 때도 다들 그랬어. 지금은 그 컴퓨터 증명을 다 받아들이잖아!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 98,
+        "typingSpanFrames": 99,
+        "tailFrames": 51,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V20",
+      "cutId": "V20_C07",
+      "lineIndex": 0,
+      "speaker": "boss",
+      "style": "bubble_boss",
+      "text": "닥쳐라! 기록은 이미 새겨졌다!",
+      "cutFrames": 105,
+      "cutSeconds": 3.5,
+      "printedGlyphs": 17,
+      "writtenAlphanumeric": 12,
+      "hangulBlocks": 12,
+      "spokenSyllables": 12,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.4818,
+          "slackSeconds": 1.0182,
+          "overflow": false,
+          "neededFrames": 75
+        },
+        "6.5": {
+          "readSeconds": 2.1462,
+          "slackSeconds": 1.3538,
+          "overflow": false,
+          "neededFrames": 65
+        },
+        "7.5": {
+          "readSeconds": 1.9,
+          "slackSeconds": 1.6,
+          "overflow": false,
+          "neededFrames": 57
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "닥쳐라! 기록은 이미 새겨졌다!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 40,
+        "typingSpanFrames": 41,
+        "tailFrames": 64,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V20",
+      "cutId": "V20_C08",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "그럼 직접 보여 줄게! 지금까지 모은 빛으로!",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 25,
+      "writtenAlphanumeric": 17,
+      "hangulBlocks": 17,
+      "spokenSyllables": 17,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.3909,
+          "slackSeconds": 0.6091,
+          "overflow": false,
+          "neededFrames": 102
+        },
+        "6.5": {
+          "readSeconds": 2.9154,
+          "slackSeconds": 1.0846,
+          "overflow": false,
+          "neededFrames": 88
+        },
+        "7.5": {
+          "readSeconds": 2.5667,
+          "slackSeconds": 1.4333,
+          "overflow": false,
+          "neededFrames": 77
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "그럼 직접 보여 줄게! 지금까지 모은 빛으로!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 60,
+        "typingSpanFrames": 61,
+        "tailFrames": 59,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V21",
+      "cutId": "V21_C01",
+      "lineIndex": 0,
+      "speaker": "boss",
+      "style": "bubble_boss",
+      "text": "아… 최초가 아니면 잊힐까 봐, 두려웠던 거구나.",
+      "cutFrames": 120,
+      "cutSeconds": 4.0,
+      "printedGlyphs": 27,
+      "writtenAlphanumeric": 18,
+      "hangulBlocks": 18,
+      "spokenSyllables": 18,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 3.2727,
+          "slackSeconds": 0.7273,
+          "overflow": false,
+          "neededFrames": 99
+        },
+        "6.5": {
+          "readSeconds": 2.7692,
+          "slackSeconds": 1.2308,
+          "overflow": false,
+          "neededFrames": 84
+        },
+        "7.5": {
+          "readSeconds": 2.4,
+          "slackSeconds": 1.6,
+          "overflow": false,
+          "neededFrames": 72
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "아… 최초가 아니면 잊힐까 봐, 두려웠던 거구나."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 65,
+        "typingSpanFrames": 66,
+        "tailFrames": 54,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V21",
+      "cutId": "V21_C02",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "혼자 서는 시상대가 무너지자, 닫혀 있던 창들이 한꺼번에 열렸다.",
+      "cutFrames": 135,
+      "cutSeconds": 4.5,
+      "printedGlyphs": 36,
+      "writtenAlphanumeric": 26,
+      "hangulBlocks": 26,
+      "spokenSyllables": 26,
+      "sentencePauseCount": 0,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.7273,
+          "slackSeconds": -0.2273,
+          "overflow": true,
+          "neededFrames": 142
+        },
+        "6.5": {
+          "readSeconds": 4.0,
+          "slackSeconds": 0.5,
+          "overflow": false,
+          "neededFrames": 120
+        },
+        "7.5": {
+          "readSeconds": 3.4667,
+          "slackSeconds": 1.0333,
+          "overflow": false,
+          "neededFrames": 104
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "혼자 서는 시상대가 무너지자, 닫혀 있던 창들이 한꺼번에 열렸다."
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 88,
+        "typingSpanFrames": 89,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V21",
+      "cutId": "V21_C03",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "X가 그어 온 선들이 하나로 이어졌다. 혼자 달리는 경주가 아니라, 이어달리기였다.",
+      "cutFrames": 165,
+      "cutSeconds": 5.5,
+      "printedGlyphs": 46,
+      "writtenAlphanumeric": 33,
+      "hangulBlocks": 32,
+      "spokenSyllables": 34,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 6.4818,
+          "slackSeconds": -0.9818,
+          "overflow": true,
+          "neededFrames": 195,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.9091,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.2091,
+            "subtitleMinusVoiceSeconds": -1.2091,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 5.5308,
+          "slackSeconds": -0.0308,
+          "overflow": true,
+          "neededFrames": 166,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.4615,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.7615,
+            "subtitleMinusVoiceSeconds": -0.7615,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 4.8333,
+          "slackSeconds": 0.6667,
+          "overflow": false,
+          "neededFrames": 145,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.1333,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.4333,
+            "subtitleMinusVoiceSeconds": -0.4333,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-02b-r7 보고 실측 프레임표",
+        "pages": [
+          "X가 그어 온 선들이 하나로 이어졌다.",
+          "혼자 달리는 경주가 아니라, 이어달리기였다."
+        ],
+        "pageStartFrames": [
+          0,
+          60
+        ],
+        "pageOneHoldFrames": 6,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 118,
+        "typingSpanFrames": 119,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V21",
+      "cutId": "V21_C04",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "그리고 끝까지 어둡던 마지막 칸. 수학을 재미있게, 눈에 보이게, 왜 필요한지 쉽게 풀어 전하는 일.",
+      "cutFrames": 195,
+      "cutSeconds": 6.5,
+      "printedGlyphs": 56,
+      "writtenAlphanumeric": 38,
+      "hangulBlocks": 38,
+      "spokenSyllables": 38,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 7.2091,
+          "slackSeconds": -0.7091,
+          "overflow": true,
+          "neededFrames": 217,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.3636,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.6636,
+            "subtitleMinusVoiceSeconds": -0.7303,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 6.1462,
+          "slackSeconds": 0.3538,
+          "overflow": false,
+          "neededFrames": 185,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.0,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.3,
+            "subtitleMinusVoiceSeconds": -0.3667,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 5.3667,
+          "slackSeconds": 1.1333,
+          "overflow": false,
+          "neededFrames": 161,
+          "pageSync": {
+            "voiceFirstEndSeconds": 1.7333,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.0333,
+            "subtitleMinusVoiceSeconds": -0.1,
+            "switchInsideVoicePause": true,
+            "assessment": "문장 쉼 안에서 전환"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-02b-r7 보고 실측 프레임표",
+        "pages": [
+          "그리고 끝까지 어둡던 마지막 칸.",
+          "수학을 재미있게, 눈에 보이게, 왜 필요한지 쉽게 풀어 전하는 일."
+        ],
+        "pageStartFrames": [
+          0,
+          58
+        ],
+        "pageOneHoldFrames": 11,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 148,
+        "typingSpanFrames": 149,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V21",
+      "cutId": "V21_C05",
+      "lineIndex": 0,
+      "speaker": "narration",
+      "style": "subtitle_monologue",
+      "text": "사람들이 이해할 때 수학은 세상을 바꾼다. 이제 모든 수학자가 함께 해야 할 일이다.",
+      "cutFrames": 180,
+      "cutSeconds": 6.0,
+      "printedGlyphs": 47,
+      "writtenAlphanumeric": 33,
+      "hangulBlocks": 33,
+      "spokenSyllables": 33,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 6.3,
+          "slackSeconds": -0.3,
+          "overflow": true,
+          "neededFrames": 189,
+          "pageSync": {
+            "voiceFirstEndSeconds": 3.0909,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 3.3909,
+            "subtitleMinusVoiceSeconds": -0.7909,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "6.5": {
+          "readSeconds": 5.3769,
+          "slackSeconds": 0.6231,
+          "overflow": false,
+          "neededFrames": 162,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.6154,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.9154,
+            "subtitleMinusVoiceSeconds": -0.3154,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 먼저"
+          }
+        },
+        "7.5": {
+          "readSeconds": 4.7,
+          "slackSeconds": 1.3,
+          "overflow": false,
+          "neededFrames": 141,
+          "pageSync": {
+            "voiceFirstEndSeconds": 2.2667,
+            "boundaryPauseSeconds": 0.3,
+            "voiceSecondStartSeconds": 2.5667,
+            "subtitleMinusVoiceSeconds": 0.0333,
+            "switchInsideVoicePause": false,
+            "assessment": "자막이 발화 재개보다 늦음"
+          }
+        }
+      },
+      "subtitle": {
+        "source": "V-02b-r7 보고 실측 프레임표",
+        "pages": [
+          "사람들이 이해할 때 수학은 세상을 바꾼다.",
+          "이제 모든 수학자가 함께 해야 할 일이다."
+        ],
+        "pageStartFrames": [
+          0,
+          78
+        ],
+        "pageOneHoldFrames": 19,
+        "pageFadeFrames": 3,
+        "lastGlyphFrame": 133,
+        "typingSpanFrames": 134,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V21",
+      "cutId": "V21_C06",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "1등이 아니어도 괜찮아. 이번엔 네가 전할 차례야. 바통 받아!",
+      "cutFrames": 135,
+      "cutSeconds": 4.5,
+      "printedGlyphs": 35,
+      "writtenAlphanumeric": 24,
+      "hangulBlocks": 23,
+      "spokenSyllables": 24,
+      "sentencePauseCount": 2,
+      "rates": {
+        "5.5": {
+          "readSeconds": 4.9636,
+          "slackSeconds": -0.4636,
+          "overflow": true,
+          "neededFrames": 149
+        },
+        "6.5": {
+          "readSeconds": 4.2923,
+          "slackSeconds": 0.2077,
+          "overflow": false,
+          "neededFrames": 129
+        },
+        "7.5": {
+          "readSeconds": 3.8,
+          "slackSeconds": 0.7,
+          "overflow": false,
+          "neededFrames": 114
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "1등이 아니어도 괜찮아. 이번엔 네가 전할 차례야. 바통 받아!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 85,
+        "typingSpanFrames": 86,
+        "tailFrames": 49,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V22",
+      "cutId": "V22_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "몸풀기 끝! 미리보기 없이 간다!",
+      "cutFrames": 90,
+      "cutSeconds": 3.0,
+      "printedGlyphs": 18,
+      "writtenAlphanumeric": 12,
+      "hangulBlocks": 12,
+      "spokenSyllables": 12,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.4818,
+          "slackSeconds": 0.5182,
+          "overflow": false,
+          "neededFrames": 75
+        },
+        "6.5": {
+          "readSeconds": 2.1462,
+          "slackSeconds": 0.8538,
+          "overflow": false,
+          "neededFrames": 65
+        },
+        "7.5": {
+          "readSeconds": 1.9,
+          "slackSeconds": 1.1,
+          "overflow": false,
+          "neededFrames": 57
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "몸풀기 끝! 미리보기 없이 간다!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 43,
+        "typingSpanFrames": 44,
+        "tailFrames": 46,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V23",
+      "cutId": "V23_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "몸풀기 끝! 섬 전체를 잇자!",
+      "cutFrames": 90,
+      "cutSeconds": 3.0,
+      "printedGlyphs": 16,
+      "writtenAlphanumeric": 10,
+      "hangulBlocks": 10,
+      "spokenSyllables": 10,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.1182,
+          "slackSeconds": 0.8818,
+          "overflow": false,
+          "neededFrames": 64
+        },
+        "6.5": {
+          "readSeconds": 1.8385,
+          "slackSeconds": 1.1615,
+          "overflow": false,
+          "neededFrames": 56
+        },
+        "7.5": {
+          "readSeconds": 1.6333,
+          "slackSeconds": 1.3667,
+          "overflow": false,
+          "neededFrames": 49
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "몸풀기 끝! 섬 전체를 잇자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 38,
+        "typingSpanFrames": 39,
+        "tailFrames": 51,
+        "tailMinimumMet": true
+      }
+    },
+    {
+      "sceneId": "V24",
+      "cutId": "V24_C01",
+      "lineIndex": 0,
+      "speaker": "char_x",
+      "style": "bubble_casual",
+      "text": "몸풀기 끝! 진짜 조명을 켜자!",
+      "cutFrames": 90,
+      "cutSeconds": 3.0,
+      "printedGlyphs": 17,
+      "writtenAlphanumeric": 11,
+      "hangulBlocks": 11,
+      "spokenSyllables": 11,
+      "sentencePauseCount": 1,
+      "rates": {
+        "5.5": {
+          "readSeconds": 2.3,
+          "slackSeconds": 0.7,
+          "overflow": false,
+          "neededFrames": 69
+        },
+        "6.5": {
+          "readSeconds": 1.9923,
+          "slackSeconds": 1.0077,
+          "overflow": false,
+          "neededFrames": 60
+        },
+        "7.5": {
+          "readSeconds": 1.7667,
+          "slackSeconds": 1.2333,
+          "overflow": false,
+          "neededFrames": 53
+        }
+      },
+      "subtitle": {
+        "source": "V5 타자 규칙 계산",
+        "pages": [
+          "몸풀기 끝! 진짜 조명을 켜자!"
+        ],
+        "pageStartFrames": [
+          0
+        ],
+        "pageOneHoldFrames": 0,
+        "pageFadeFrames": 0,
+        "lastGlyphFrame": 40,
+        "typingSpanFrames": 41,
+        "tailFrames": 49,
+        "tailMinimumMet": true
+      }
+    }
+  ]
+}

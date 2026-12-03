@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "id": "G-02d",
+  "title": "보스 부하+3단계·열쇠 잠김+쓰기 연출·네 맵 퀴즈 캡처 (cp21-r1)",
+  "area": "game",
+  "owner": {
+    "role": "design",
+    "session": "미니게임 작업 인수인계",
+    "machine": "executor",
+    "sessionId": "local_719cad52-4d94-407e-8a14-de8374e4a4ae"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "baseline": {
+    "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+    "checkpoint": "cp20-r2"
+  },
+  "spec": "docs/specs/G-02d_BOSS_KEYS_QUIZCAPTURE.md",
+  "sources": [
+    "G-02 피드백 7·9·11",
+    "D-05 사용자 선택(boss a+b, horrorQuiz 캡처 보고 A, keys C)"
+  ],
+  "paths": {
+    "write": [
+      "game/boss/model.mjs",
+      "game/boss/runtime.mjs",
+      "game/boss/renderer.mjs",
+      "game/boss/style.css",
+      "game/world/src/**",
+      "game/world/tests/boss.test.mjs",
+      "game/world/tests/gyaru-path.test.mjs",
+      "game/world/tests/hearts-guides.test.mjs",
+      "game/world/tests/hearts-world.test.mjs",
+      "game/world/tests/horror.test.mjs",
+      "game/world/tests/ice.test.mjs",
+      "game/world/tests/island.test.mjs",
+      "game/world/tests/g02d-boss.test.mjs",
+      "game/world/tests/g02d-keys.test.mjs",
+      "game/browser-tests/g02d-*.mjs",
+      "game/art/**",
+      "game/checkpoints/cp21-r1/**",
+      "game/checkpoints/index.json",
+      "game/dev/index.html",
+      "game/server.mjs",
+      "docs/evidence/cp21-r1/**",
+      "docs/CP21_VERIFICATION.md",
+      "docs/specs/G-02d_BOSS_KEYS_QUIZCAPTURE.report.md"
+    ],
+    "read": [
+      "game/**",
+      "docs/specs/**",
+      "docs/evidence/cp20-r1/**",
+      "docs/evidence/cp20-r2/**"
+    ],
+    "protectExceptions": [
+      "game/checkpoints/cp21-r1/**",
+      "game/checkpoints/index.json"
+    ],
+    "protect": [
+      "game/checkpoints/cp20-r2/**",
+      "game/checkpoints/cp20-r1/**",
+      "game/checkpoints/cp19-r1/**",
+      "game/checkpoints/cp18-r1/**",
+      "game/world/tests/quiz-theme.test.mjs",
+      "game/package.json",
+      "game/package-lock.json",
+      "video/**",
+      "story_handoff_cp15/**",
+      "docs/planning/**"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "max",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": [
+      "max-effort"
+    ]
+  },
+  "dispatch": {
+    "name": "G-02d-r1",
+    "text": "작업 ID G-02d. docs/specs/G-02d_BOSS_KEYS_QUIZCAPTURE.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\n같은 시간에 영상 작업(V-02·V-03)이 video/ 아래에서 돌고 있으니 video/는 건드리지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다."
+  },
+  "design": {
+    "keep": [
+      "G-02b 하트 규칙",
+      "G-02c 손맛",
+      "A-11 소리 연결",
+      "보스 승리→V21 계약"
+    ]
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "unverified": [
+    "공포 퀴즈 화면 “이상하다”의 원인(이번 캡처로 확인)",
+    "처음 하는 사람의 보스전 체감 시간"
+  ],
+  "next": "사용자 cp21-r1 플레이 확인 + 공포 퀴즈 방향 결정",
+  "log": [
+    {
+      "at": "2026-12-03",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “남아있는 것들도 작업을 시작해줘” → D-05 선택 구현 명세. 병렬 허용(영상 작업과 경로 겹침 없음). G-02c는 사용자 확인 대기(reviewed)지만 cp20-r2에 이미 들어 있어 기준으로 씀. 새 테스트 파일명은 g02d-boss·g02d-keys로 고정"
+    },
+    {
+      "at": "2026-12-03",
+      "to": "approved",
+      "by": "Master",
+      "note": "C05 live-process(V-03-r1 등) FAIL은 사용자 병렬 허용으로 진행. game/ 쓰기, 영상 작업은 video/·docs/evidence/V-0x만"
+    },
+    {
+      "at": "2026-12-03",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "G-02d-r1 검수 pass-notes"
+    }
+  ],
+  "rev": 1,
+  "updated": "2026-12-03",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "game-change",
+      "new-checkpoint",
+      "max-effort"
+    ],
+    "status": "verified",
+    "quote": "남아있는 것들도 작업을 시작해줘",
+    "at": "2026-12-03T15:07:37.477Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "G-02d",
+      "repo": "main",
+      "baseline": {
+        "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+        "checkpoint": "cp20-r2"
+      },
+      "specPath": "docs/specs/G-02d_BOSS_KEYS_QUIZCAPTURE.md",
+      "specSha256": "53677182340baa82b4c05dce93f52955abf36b9ae25b25d86395f053bd1c7def",
+      "dispatchText": "작업 ID G-02d. docs/specs/G-02d_BOSS_KEYS_QUIZCAPTURE.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라.\n같은 시간에 영상 작업(V-02·V-03)이 video/ 아래에서 돌고 있으니 video/는 건드리지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다.",
+      "dispatchTextSha256": "6372e29742c21c4e18406d87b1dcf33b78768faa69e005daef9bf1ce3de95b3a",
+      "write": [
+        "game/boss/model.mjs",
+        "game/boss/runtime.mjs",
+        "game/boss/renderer.mjs",
+        "game/boss/style.css",
+        "game/world/src/**",
+        "game/world/tests/boss.test.mjs",
+        "game/world/tests/gyaru-path.test.mjs",
+        "game/world/tests/hearts-guides.test.mjs",
+        "game/world/tests/hearts-world.test.mjs",
+        "game/world/tests/horror.test.mjs",
+        "game/world/tests/ice.test.mjs",
+        "game/world/tests/island.test.mjs",
+        "game/world/tests/g02d-boss.test.mjs",
+        "game/world/tests/g02d-keys.test.mjs",
+        "game/browser-tests/g02d-*.mjs",
+        "game/art/**",
+        "game/checkpoints/cp21-r1/**",
+        "game/checkpoints/index.json",
+        "game/dev/index.html",
+        "game/server.mjs",
+        "docs/evidence/cp21-r1/**",
+        "docs/CP21_VERIFICATION.md",
+        "docs/specs/G-02d_BOSS_KEYS_QUIZCAPTURE.report.md"
+      ],
+      "protect": [
+        "game/checkpoints/cp20-r2/**",
+        "game/checkpoints/cp20-r1/**",
+        "game/checkpoints/cp19-r1/**",
+        "game/checkpoints/cp18-r1/**",
+        "game/world/tests/quiz-theme.test.mjs",
+        "game/package.json",
+        "game/package-lock.json",
+        "video/**",
+        "story_handoff_cp15/**",
+        "docs/planning/**"
+      ],
+      "protectExceptions": [
+        "game/checkpoints/cp21-r1/**",
+        "game/checkpoints/index.json"
+      ],
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": [
+        "max-effort"
+      ]
+    },
+    "scopeSha256": "d358e864489db9e45bd77277b0eb1d229e19834ec7726a5235233dd36aa148c8",
+    "legacy": null,
+    "choices": "D-05 decision: boss a+b, horrorQuiz 캡처 보고 A, keys C"
+  },
+  "runs": [
+    {
+      "name": "G-02d-r1",
+      "repo": "main",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-12-03T15:45:31.161Z",
+      "evidence": ".codex-runs/G-02d-r1.md"
+    }
+  ],
+  "review": {
+    "verdict": "pass-notes",
+    "at": "2026-12-03",
+    "by": "Claude design (Master)",
+    "run": "G-02d-r1",
+    "artifact": "game/checkpoints/cp21-r1/",
+    "evidence": "docs/evidence/cp21-r1/compare/index.html",
+    "notes": "보스 3단계·부하·보호막·바닥 꺼짐·연속 공격 화면 확인, 봇 70.2초 하트 2 남김. 열쇠 8회 E→퍼즐 306–621ms. 회귀 184/186(기준 실패 2건 동일). 남은 점: 3단계 진홍 기운이 약함, 자물쇠 표시 글자가 작음, 초보자 체감 미검증. 퀴즈 캡처: 공포는 배경은 월드와 이어지나 밝은 흰 카드와 주황 강조가 튐",
+    "keepChecked": true
+  }
+}

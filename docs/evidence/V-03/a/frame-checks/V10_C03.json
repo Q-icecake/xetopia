@@ -1,0 +1,84 @@
+{
+  "id": "V10_C03",
+  "cutId": "V10_C03",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V10_C03.png",
+  "rawSha256": "7067870cc07374406f8b3bd03ed9c7411fb31af4000186e07ff05e96c7f56b44",
+  "rawSize": [
+    1585,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V10_C03.png",
+  "sha256": "351729c4fe8fb2eb76a899ea7f1f8490374ad234be94eac5e5b0402046e2ebec",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    168.595,
+    145.457,
+    160.5
+  ],
+  "meanRGB": [
+    164.341,
+    147.518,
+    174.92
+  ],
+  "baseRGB": [
+    236.0,
+    234.0,
+    230.0
+  ],
+  "shadeRGB": [
+    142.0,
+    136.0,
+    166.0
+  ],
+  "deltaEToBase": 0.253336,
+  "deltaEToShade": 0.048439,
+  "paletteInBounds": true,
+  "gradeGamma": [
+    [
+      1.13157,
+      0.89185,
+      0.73991
+    ]
+  ],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 0,
+  "rawBlueCyanOutside": 782,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    1430534
+  ],
+  "blueCyanRegions": [],
+  "x": {
+    "bodyPixels": 112989,
+    "ringPixels": 69019,
+    "bodyMeanOKLab": [
+      0.737954,
+      0.045219,
+      0.121224
+    ],
+    "ringMeanOKLab": [
+      0.601021,
+      0.019794,
+      -0.024851
+    ],
+    "deltaE_OK": 0.201829,
+    "signedDeltaL": 0.136933,
+    "absDeltaL": 0.136933,
+    "bodyBoundsPx": [
+      145,
+      535,
+      483,
+      988
+    ],
+    "heightFraction": 0.3775
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "backgroundShade": 0.32
+  }
+}

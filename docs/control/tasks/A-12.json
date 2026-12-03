@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "A-12",
+  "title": "영상 25편 소리 준비: 큐 시트·배경음 분석·효과음 후보·목소리 자리",
+  "area": "audio",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "baseline": {
+    "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+    "checkpoint": "cp21-r3"
+  },
+  "spec": "docs/specs/A-12_FILM_SOUND_PREP.md",
+  "sources": [
+    "A-11 게임 소리 연결",
+    "V-02e 셀 방향"
+  ],
+  "paths": {
+    "write": [
+      "docs/evidence/A-12/**",
+      "docs/specs/A-12_FILM_SOUND_PREP.report.md"
+    ],
+    "read": [
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "game/audio/**",
+      "video/public/audio/**",
+      "video/out/film-v5/candidates/V-02/**",
+      "docs/specs/**",
+      "docs/evidence/V-02/**",
+      ".agents/skills/**",
+      "docs/setup/SKILL_REGISTRY.md"
+    ],
+    "protect": [
+      "video/**",
+      "game/**",
+      "docs/planning/**",
+      "docs/setup/**",
+      "AGENTS.md",
+      "story_handoff_cp15/**"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "A-12-r1",
+    "text": "작업 ID A-12 (영상 소리 준비). docs/specs/A-12_FILM_SOUND_PREP.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 준비만 한다: 음원 내려받기, TTS·목소리 생성, 외부 목소리 서비스 호출은 하지 않는다.\n같은 시간에 V-02-r9가 video/에서 돌고 있으니 video/와 game/에는 아무것도 쓰지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 docs/evidence/A-12/와 보고서 한 파일뿐이다."
+  },
+  "design": {
+    "keep": [
+      "V5 대사·길이",
+      "게임 배경음 연결"
+    ]
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "unverified": [
+    "셀 렌더 후 효과음 프레임 재조정",
+    "TTS 방식"
+  ],
+  "next": "셀 렌더 뒤 효과음 프레임 재조정, TTS 방식 결정 뒤 목소리 자리 확정",
+  "log": [
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “일단 준비를 시작하고”. 준비 전용, TTS 생성·다운로드 없음. V-02-r9와 병렬(C05 live-process 허용)"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "A-12-r1 pass-notes. 78컷·77줄 V5 일치, 효과음 193건 중 175 보유 음원, 빈 곳 18건 CC0 후보 8. 6.5음절/초에서 2줄 1프레임 초과(V17_C01, V21_C03). A-12.json을 A-13 스크립트가 잘못 덮어써 재생성함"
+    }
+  ],
+  "rev": 1,
+  "updated": "2026-12-04",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "audio-plan"
+    ],
+    "status": "verified",
+    "quote": "일단 준비를 시작하고",
+    "at": "2026-12-03T20:43:01.040Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "A-12",
+      "repo": "main",
+      "baseline": {
+        "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+        "checkpoint": "cp21-r3"
+      },
+      "specPath": "docs/specs/A-12_FILM_SOUND_PREP.md",
+      "specSha256": "edf84ef5fdc8572b8868636259f67acbabcf95014f81231c51327743bd5c368a",
+      "dispatchText": "작업 ID A-12 (영상 소리 준비). docs/specs/A-12_FILM_SOUND_PREP.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 준비만 한다: 음원 내려받기, TTS·목소리 생성, 외부 목소리 서비스 호출은 하지 않는다.\n같은 시간에 V-02-r9가 video/에서 돌고 있으니 video/와 game/에는 아무것도 쓰지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 docs/evidence/A-12/와 보고서 한 파일뿐이다.",
+      "dispatchTextSha256": "06b93e08b048a96afa49b81ce672b5faa36b6e400a26a7e5465535b302e4f892",
+      "write": [
+        "docs/evidence/A-12/**",
+        "docs/specs/A-12_FILM_SOUND_PREP.report.md"
+      ],
+      "protect": [
+        "video/**",
+        "game/**",
+        "docs/planning/**",
+        "docs/setup/**",
+        "AGENTS.md",
+        "story_handoff_cp15/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "a7d4b91222549a7fe873494f623e87fa541ba5708d9118c71ceabbf9135d1569",
+    "legacy": null
+  }
+}

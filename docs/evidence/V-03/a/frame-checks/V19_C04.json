@@ -1,0 +1,65 @@
+{
+  "id": "V19_C04",
+  "cutId": "V19_C04",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V19_C04-r2.png",
+  "rawSha256": "04a85a00646a9d32d4fcba8ccfb6414369d8740fd0e3fabf81bcdd7417451492",
+  "rawSize": [
+    1586,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V19_C04.png",
+  "sha256": "029d793421eb97336eda3c1bbbe9ee96d82ca3b619456770687178d883097a4b",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    73.201,
+    33.27,
+    66.358
+  ],
+  "meanRGB": [
+    67.704,
+    29.314,
+    66.358
+  ],
+  "baseRGB": [
+    74.0,
+    32.0,
+    72.0
+  ],
+  "shadeRGB": [
+    30.0,
+    14.0,
+    30.0
+  ],
+  "deltaEToBase": 0.018076,
+  "deltaEToShade": 0.116019,
+  "mean8bitRGB": [
+    68,
+    29,
+    66
+  ],
+  "paletteInBounds": true,
+  "gradeGamma": [
+    [
+      1.07173,
+      1.06751,
+      1.00262
+    ]
+  ],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 0,
+  "rawBlueCyanOutside": 10,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    21
+  ],
+  "blueCyanRegions": [],
+  "x": null,
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none"
+  }
+}

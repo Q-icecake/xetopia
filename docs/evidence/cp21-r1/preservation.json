@@ -1,0 +1,161 @@
+{
+  "baseline": "3ef5c4669710192219985e29feb143a9fc98ffba",
+  "previousManifest": "a4ddcada36066381c5a1ac7697f785cafe78f5384a9513add8c7c7e763dfe3e3",
+  "oldCheckpoints": 25,
+  "oldCheckpointPayloads": 995,
+  "packages": {
+    "game/browser-tests/package-lock.json": "b96de541d3f58938733e2d02826d10ad1c61b55b257a346b311d42f593ba593b",
+    "game/browser-tests/package.json": "3ca248ca5a39a57b4096b60224d5442245cdb1415f3df27debcb94250363bb07",
+    "game/package.json": "a9ddcd7b5b304623e4d529944220a71193ea8b2aaf20789818447afba888b20a",
+    "game/world/package-lock.json": "d10dfcdc241d5a64e842711eb58c6342a9b9aa7056512eaf46c934065d6481aa",
+    "game/world/package.json": "c8fade52d6742743940d7f682ef231d196e0fa0bf73d2804169436270f4a8f53"
+  },
+  "control": {
+    "files": 74,
+    "window": "패키징 직후부터 최종 검사까지",
+    "changesObserved": [],
+    "before": "f1c84fe349101fdbd3fe2cdc271d227e62433cb0518c7a7bf90c59c72488660e",
+    "after": "f1c84fe349101fdbd3fe2cdc271d227e62433cb0518c7a7bf90c59c72488660e"
+  },
+  "filesChecked": 1811,
+  "changes": {
+    "game/boss/model.mjs": {
+      "before": "4f73183f34d3874ef592e84ec463f11da81733bde29060a47918a58a0838de4c",
+      "after": "c2a945947293409d79dd6c745630b5003408a021b1e6b7556330c7f2840b2e64"
+    },
+    "game/boss/renderer.mjs": {
+      "before": "cf3c9978a0b9551657e0951d5c3dbe018d8eafb2f56c9968f8b07abc6e7272dc",
+      "after": "2cf9d3079ad03910636335d7d231e31fabbb39c01b651dd9dcbe0fb50c032c86"
+    },
+    "game/boss/runtime.mjs": {
+      "before": "484f2dc6c1a9d33b4ea55ec68b5b7c658eb1c3370180d5c97e40a33a783f5549",
+      "after": "51b55177e2aae606ae65c2b8435ecc7892aa7b0de4b96cd6c09413982dcab432"
+    },
+    "game/browser-tests/g02d-battle.mjs": {
+      "before": null,
+      "after": "a7dcf857c987d8c8dfd4e40fedf6684d397821d567174a2ba84d588e3094a67a"
+    },
+    "game/browser-tests/g02d-bot.mjs": {
+      "before": null,
+      "after": "0aa941f99f262edc6324094da9a5d4088447dc1d6c69bc89026e2a95d84b5569"
+    },
+    "game/browser-tests/g02d-campaign.mjs": {
+      "before": null,
+      "after": "0ab930f5a4ea668272a473ae7fb8955bd3e83d2acbd561c537096d97963a4904"
+    },
+    "game/browser-tests/g02d-evidence.mjs": {
+      "before": null,
+      "after": "b090e44b0a1872928922e42f898381466257ab6bb95d33e6f7025607827a7c76"
+    },
+    "game/browser-tests/g02d-lock-input.mjs": {
+      "before": null,
+      "after": "6cf48cbdca7e0a716b9bf1e6f16de2f8b677d816e10b6e7dd7bb39f9a9bc4847"
+    },
+    "game/browser-tests/g02d-observe.mjs": {
+      "before": null,
+      "after": "9fbcec0f543ca90155fb64ee7cb583010ac6bede11bf1db18e8301e2475638e2"
+    },
+    "game/checkpoints/index.json": {
+      "before": "27add5d0d3a11c696795fc11d4ac81eb1fad010498c137c0c2fa4b2ee7f6da27",
+      "after": "fccddaedae0d660395569ec682d7f54d85efcb46e6da326220676fce4d21cf79"
+    },
+    "game/dev/index.html": {
+      "before": "cfea24523c3369641911cb555d073da1686d9f834260ab6e914c926610397ab6",
+      "after": "286eb0ee10d74f849490097d342663053a51fb88ef608f6d1f00e4dca84ed416"
+    },
+    "game/server.mjs": {
+      "before": "48c8888f0695097a23978c18f41d9d795025016f8b409d24786c49690ea9635f",
+      "after": "6e362a6460226ad255071761df22f2d42d194b4b9bec86d5f03e741dfef98999"
+    },
+    "game/world/src/key-display.ts": {
+      "before": null,
+      "after": "03ef41579d340d52b64d166a01dfd8bf672e117d1db08047e0552e048bace28f"
+    },
+    "game/world/src/key-locks.ts": {
+      "before": null,
+      "after": "6ad1f489fdd2008141e60672f97fa251c6a3bb992886d1364a89c84827d6e3e9"
+    },
+    "game/world/src/story-main.ts": {
+      "before": "5e7e9aa21678bdd3c47a715e1d56dcdf1172cf9ce88fa3ab9c0433baa237e2a1",
+      "after": "1bcce9ea68061afcf2ebbb79fcc386534eeb93437dd1f46066294661bf92b527"
+    },
+    "game/world/src/story.css": {
+      "before": "3666efd1762d622dc0948f50a77bcd5cdbda67f0169236adbce6f6448c69937f",
+      "after": "9fd7486ff552b69cf165cfd1b0a54bf3f93c33aa480ab6bf6e1dec4251b46981"
+    },
+    "game/world/tests/boss.test.mjs": {
+      "before": "e8e9702563b5df729c7e8a004f543f17d65fd47afcb2ebb907586b4bc8692766",
+      "after": "a9341a6807cd2fe5a5fd4705ac3e6abd472c429395b036e01ed1710cb91df796"
+    },
+    "game/world/tests/g02d-boss.test.mjs": {
+      "before": null,
+      "after": "ffc8466412e888240347cf82c1faff6b28c9f82ab5e13d81d7f5c36794cd80a9"
+    },
+    "game/world/tests/g02d-keys.test.mjs": {
+      "before": null,
+      "after": "bc955494011b408bf14ed469bdaf74c073c404d4c9ef4b263b10af74fe45fddb"
+    }
+  },
+  "forbiddenChanges": [],
+  "groups": {
+    "game/checkpoints/": {
+      "files": 1020,
+      "before": "cb963e580b0559fa50b15b7c3fd7f462ee81ebb98d318228bbd6a93b38902807",
+      "after": "cb963e580b0559fa50b15b7c3fd7f462ee81ebb98d318228bbd6a93b38902807"
+    },
+    "game/world/dist/": {
+      "files": 98,
+      "before": "1df35a770858f0cd8011be2a98bc1324abc2df56420984307c787bd26937f6a0",
+      "after": "1df35a770858f0cd8011be2a98bc1324abc2df56420984307c787bd26937f6a0"
+    },
+    "game/minigames/": {
+      "files": 55,
+      "before": "7e9626aa9f18ef7a4835adfb342d41158cc3ddeaa125735db348f3001ab4a1f6",
+      "after": "7e9626aa9f18ef7a4835adfb342d41158cc3ddeaa125735db348f3001ab4a1f6"
+    },
+    "game/audio/": {
+      "files": 86,
+      "before": "e9a83a55be47d69445093ffc1214f487e0fd76ad3e6aea393c6225043f8a4150",
+      "after": "e9a83a55be47d69445093ffc1214f487e0fd76ad3e6aea393c6225043f8a4150"
+    },
+    "game/art/": {
+      "files": 29,
+      "before": "8a159299f98930b7e80ac8025e6b3300722f7c0a0ab3f8b1ba2c5708a2ee5ed8",
+      "after": "8a159299f98930b7e80ac8025e6b3300722f7c0a0ab3f8b1ba2c5708a2ee5ed8"
+    },
+    "game/reference/": {
+      "files": 2,
+      "before": "1756d8011e834edf2d24a282a3a4da9ba192a4c9d267f4139f50520ac9afc41f",
+      "after": "1756d8011e834edf2d24a282a3a4da9ba192a4c9d267f4139f50520ac9afc41f"
+    },
+    "1차수집/": {
+      "files": 15,
+      "before": "278bdfb1f4dddcb3ad2aecc07694e99ca8e6cd5a4ffc271c327b0dae973d0e5a",
+      "after": "278bdfb1f4dddcb3ad2aecc07694e99ca8e6cd5a4ffc271c327b0dae973d0e5a"
+    },
+    "보충자료/": {
+      "files": 1,
+      "before": "c786a1f44728d0ada926887051b0fcafe796b4adbb2d09aec50eab6b30cf3d13",
+      "after": "c786a1f44728d0ada926887051b0fcafe796b4adbb2d09aec50eab6b30cf3d13"
+    },
+    "xetopia_sudoku_starter/": {
+      "files": 15,
+      "before": "363105812439bcbba91faca1a1b85b5978f051882bf238397ea3bc18d54054a2",
+      "after": "363105812439bcbba91faca1a1b85b5978f051882bf238397ea3bc18d54054a2"
+    },
+    "story_handoff_cp15/": {
+      "files": 61,
+      "before": "ad2ee1f2ef4133a4383cc25c65f628a1d1897f357108be425a5f32f77c84de7d",
+      "after": "ad2ee1f2ef4133a4383cc25c65f628a1d1897f357108be425a5f32f77c84de7d"
+    },
+    "docs/planning/": {
+      "files": 25,
+      "before": "5cd3e8721a279f17a6145d698d1fb71ec25dc58285c729f8fe120b370a5940c6",
+      "after": "5cd3e8721a279f17a6145d698d1fb71ec25dc58285c729f8fe120b370a5940c6"
+    }
+  },
+  "buildFiles": 24,
+  "externalAudio": 86,
+  "excluded": "video/ (별도 작업 중, 읽기 및 쓰기 제외)",
+  "newManifest": "5fc81023559536454addb7705eed54f290362e93e3b59d7cb44b822a760ce629"
+}

@@ -1,0 +1,434 @@
+[
+  {
+    "order": 1,
+    "take": "V01_C01",
+    "toolOutputFile": "exec-f9bd6f79-234d-4229-93b8-a913a4ad775a.png",
+    "rawSha256": "0bbc4845bc16376038294ea68a27ce22f11b5ceea53eda5fcad8f299abcfb533"
+  },
+  {
+    "order": 2,
+    "take": "V02_C01",
+    "toolOutputFile": "exec-eab05f44-8e9f-4f45-a656-1c0d5b3df80a.png",
+    "rawSha256": "e0f3e569956d4c0418e93f27018016cfd71458e7037cfb09b5e99c61d135ddbc"
+  },
+  {
+    "order": 3,
+    "take": "V02_C02",
+    "toolOutputFile": "exec-1bd34a75-6a6e-4775-a08e-32b150614646.png",
+    "rawSha256": "9103872e0df31025425ff6d9f1a2bf59bccb475705e03e858b40af95270d7100"
+  },
+  {
+    "order": 4,
+    "take": "V03_C01",
+    "toolOutputFile": "exec-5a76d7d7-d582-4e2e-8306-1d846f0bcc91.png",
+    "rawSha256": "58cd4a8d9d8195506542a2438361b7991419550cd5d29716fffc686d68b44107"
+  },
+  {
+    "order": 5,
+    "take": "V04_C01",
+    "toolOutputFile": "exec-692dfb6c-9963-4ebb-a770-011b75260b37.png",
+    "rawSha256": "670a19363688b577cc43d7c161ab17be98cb9675eb1c54acddbd0b9487e76161"
+  },
+  {
+    "order": 6,
+    "take": "V04_C02",
+    "toolOutputFile": "exec-4e2173ff-3301-43a7-834d-27886001b566.png",
+    "rawSha256": "1129c0607e58f2d21038b0ab9fe8abe47ac07e772d218af5dc0b17a22f69f212"
+  },
+  {
+    "order": 7,
+    "take": "V04_C02-start",
+    "toolOutputFile": "exec-3accd7a3-c637-462e-96ee-d56305e06739.png",
+    "rawSha256": "106e7cc3527bafe371aac460fc81e31c94c1171fa618a4f5c1770f7be1b991c0"
+  },
+  {
+    "order": 8,
+    "take": "V04_C03",
+    "toolOutputFile": "exec-323cea86-10d0-4ce1-8004-ecb9b87de33b.png",
+    "rawSha256": "99d2c6a5d101f8492258574d9f7082f10168a8a268f82db4aa800f4eff083bd4"
+  },
+  {
+    "order": 9,
+    "take": "V05_C01",
+    "toolOutputFile": "exec-52aa0f1c-4f09-4dda-8b43-c7107a44352c.png",
+    "rawSha256": "deac1996b7a509c0702c2e7a6238ec968b0fd4775a965cf8ef6eed9f78707e19"
+  },
+  {
+    "order": 10,
+    "take": "V05_C02",
+    "toolOutputFile": "exec-b660f2cf-3ccf-4a05-8158-91bdb6503a00.png",
+    "rawSha256": "1b664f0c4ae157bd82ae254a0d5cb462d26c5acaa5cdd68f32444d78dd5086f2"
+  },
+  {
+    "order": 11,
+    "take": "V05_C03",
+    "toolOutputFile": "exec-d25fe2a8-26dd-408d-ae0b-0ee362340968.png",
+    "rawSha256": "cb7a0476cb5f3478c1cf902eb746ec2baba38129375fc7f9d0315ce791965270"
+  },
+  {
+    "order": 12,
+    "take": "V05_C04",
+    "toolOutputFile": "exec-4d0039eb-8d92-44ca-8249-0cdd6ae201e5.png",
+    "rawSha256": "39bf575c2a77a3769a37eb66b965e0f642bfe9f625016c84fc38714f989e4a31"
+  },
+  {
+    "order": 13,
+    "take": "V05_C05",
+    "toolOutputFile": "exec-a940da0b-42d4-4c0d-8507-8ec1646ffd14.png",
+    "rawSha256": "4264146f806014e81e6a6fe84a69ede80eaaf6aa9f95094125b1af043311890f"
+  },
+  {
+    "order": 14,
+    "take": "V06_C01",
+    "toolOutputFile": "exec-a4ae2bed-4fbb-4f4c-be05-6f36c8cb6b19.png",
+    "rawSha256": "26e6b2deff22cb31bf664191aefa1fb4c53011d5bcb11368a2f393731961a230"
+  },
+  {
+    "order": 15,
+    "take": "V07_C01-emerald",
+    "toolOutputFile": "exec-dea376ac-a55b-4adc-9fdc-1aea657edee1.png",
+    "rawSha256": "56385aae4a5ee879544ecefed13cfec78215891c3275095808ed9f5940aa8b0c"
+  },
+  {
+    "order": 16,
+    "take": "V07_C01-teal",
+    "toolOutputFile": "exec-a33ec0c0-05db-42ed-a1bf-bcdbab35dc40.png",
+    "rawSha256": "7ee59fd68357a69190f39b916c3706dfee3de68c0463020558c1fc4af33d127e"
+  },
+  {
+    "order": 17,
+    "take": "V07_C02",
+    "toolOutputFile": "exec-e3997717-734d-4dba-aac7-060c04f30303.png",
+    "rawSha256": "5692376efa3e46cb04e6446d7a8b4ae5532a4db229544c2ec0b1600fe8528fb2"
+  },
+  {
+    "order": 18,
+    "take": "V08_C01",
+    "toolOutputFile": "exec-bfd144b3-1a6b-4899-b29d-5a5a1fe58959.png",
+    "rawSha256": "973bf98edfee6b39a4fec8144392d6d962de063bd6ecd6a39b926f6b7886bb41"
+  },
+  {
+    "order": 19,
+    "take": "V09_C01-emerald",
+    "toolOutputFile": "exec-2ed95f2f-5a2d-4281-bffd-127004932725.png",
+    "rawSha256": "9bed40a52fea819724c5a7011f760544fa3b099c66808e9065741c1947d8b92a"
+  },
+  {
+    "order": 20,
+    "take": "V09_C01-teal",
+    "toolOutputFile": "exec-8d0b23f4-2913-4d1c-a0b4-77b401963a53.png",
+    "rawSha256": "15ad10a2a5c4d29a50a7d0e3bc13250906644a91f2c67ed8e5daf9c39cf51d12"
+  },
+  {
+    "order": 21,
+    "take": "V09_C02",
+    "toolOutputFile": "exec-cf67294d-1af7-4b21-85b6-2886a41088fd.png",
+    "rawSha256": "2858874894933866d4c3d9199b5589c0166e6c228857bc1a20dad5cdd7527378"
+  },
+  {
+    "order": 22,
+    "take": "V09_C03",
+    "toolOutputFile": "exec-c348b41c-769b-4c03-8159-a08104dc7d81.png",
+    "rawSha256": "39dc70b783f7c2428bc063d8e853549f09a12da845451dd7fecea329af4154d8"
+  },
+  {
+    "order": 23,
+    "take": "V09_C04",
+    "toolOutputFile": "exec-31bf7900-5cb9-4faa-bf27-5c0a836cd345.png",
+    "rawSha256": "4fe40d36b7c7cfc9b5f4ed0889e40401edb32c5ee801277d019f3140d2dcf0c3"
+  },
+  {
+    "order": 24,
+    "take": "V09_C04-start",
+    "toolOutputFile": "exec-6835bd27-5696-470b-ab20-442aaeedb13e.png",
+    "rawSha256": "0bd53a41ad7f73cad2c38c3c954e0f51754bd81178fb842d1b5bca20de908fd3"
+  },
+  {
+    "order": 25,
+    "take": "V10_C01",
+    "toolOutputFile": "exec-68bf5013-6fcc-4f66-add9-f1b9091263a8.png",
+    "rawSha256": "5145fe1b5221943bfa828eda24037d71ce4c264d09121cdbc44912c5943e35c5"
+  },
+  {
+    "order": 26,
+    "take": "V10_C02",
+    "toolOutputFile": "exec-d5ab440a-106d-4310-acbd-ea41f14d3ddb.png",
+    "rawSha256": "f19df8592af677624aa47eea56ecfc1b80112121dec7c75efea645774c2f1b4b"
+  },
+  {
+    "order": 27,
+    "take": "V10_C03",
+    "toolOutputFile": "exec-3b0e74ca-c14c-44be-950d-b71877220a84.png",
+    "rawSha256": "7067870cc07374406f8b3bd03ed9c7411fb31af4000186e07ff05e96c7f56b44"
+  },
+  {
+    "order": 28,
+    "take": "V10_C04",
+    "toolOutputFile": "exec-5e2d0435-617e-430f-8e67-e86a773f4505.png",
+    "rawSha256": "cacb7ede14c8e998397e3235691b538a037b77875965beb1db002ac5c7491fbe"
+  },
+  {
+    "order": 29,
+    "take": "V10_C05",
+    "toolOutputFile": "exec-6a2b33b8-99e1-4515-b410-2b46a696718f.png",
+    "rawSha256": "abc17aa8ea1b963f5429a6f0c07f1906372487e42f3cbe338c6064a198a2ae6f"
+  },
+  {
+    "order": 30,
+    "take": "V11_C01",
+    "toolOutputFile": "exec-09339d2a-d024-4b69-bc1e-c6ec17116ff4.png",
+    "rawSha256": "5a7f575cd26077223da1eebf54479d89951bfe5f88f1a35fc778e9500f2870d0"
+  },
+  {
+    "order": 31,
+    "take": "V12_C01",
+    "toolOutputFile": "exec-0c5127f4-83fa-4f03-bd8d-70bb0f3ff231.png",
+    "rawSha256": "c46cabcffeb2cccd3697f7bd98725f6e71a0c97e2f30494edb9062d058bffb13"
+  },
+  {
+    "order": 32,
+    "take": "V12_C02",
+    "toolOutputFile": "exec-1037d315-a2c0-40be-819f-f3f1ee4efda9.png",
+    "rawSha256": "e172537f57f9b53f16c364190aebe6a5f230371cee0a97ace62b06a6f98f3530"
+  },
+  {
+    "order": 33,
+    "take": "V12_C03",
+    "toolOutputFile": "exec-5669f4b5-898c-47dc-a22b-d47971c4337a.png",
+    "rawSha256": "438ddca3ed9f03a2438bef8281036da05530525c99f4d8150c3011c53a70d21d"
+  },
+  {
+    "order": 34,
+    "take": "V12_C03-start",
+    "toolOutputFile": "exec-db6907c2-de37-487a-9191-feab5835b262.png",
+    "rawSha256": "73e9a3fd772be9868a4851f9252fc89b5586fc654ebeee2af1b0d2cf1ab58af9"
+  },
+  {
+    "order": 35,
+    "take": "V13_C01",
+    "toolOutputFile": "exec-cf090eba-92e2-4fd5-b0ad-580b69383408.png",
+    "rawSha256": "9f14c727be90142fb0db35cab11d86a0caba64b24d548a357f135f30947888bf"
+  },
+  {
+    "order": 36,
+    "take": "V14_C01",
+    "toolOutputFile": "exec-99762581-5d7c-49cc-9233-094d7fe33b09.png",
+    "rawSha256": "5f5b9b5bd757edcabb6587f770460698ae87708ea90ed78d367a2b1a20e2df89"
+  },
+  {
+    "order": 37,
+    "take": "V14_C02",
+    "toolOutputFile": "exec-c244ca25-dd8b-4fb0-851b-9f085b830fed.png",
+    "rawSha256": "317fb818889be782a71e57b977625e73218c22895606bdcb41cdc3e1a744e295"
+  },
+  {
+    "order": 38,
+    "take": "V14_C02-start",
+    "toolOutputFile": "exec-cee01d5d-5895-423e-aa56-4f8750266d98.png",
+    "rawSha256": "ab29ecd531de7ace7a44a48f10a7f0775421ddd6704376052bd8d23092d74d6f"
+  },
+  {
+    "order": 39,
+    "take": "V14_C03",
+    "toolOutputFile": "exec-c8d8b704-4080-491d-a264-5110cdcbb928.png",
+    "rawSha256": "52440bea7a70e1af362643267d59293f2e387fe44cddb232de40a3bee142ce22"
+  },
+  {
+    "order": 40,
+    "take": "V15_C01-emerald",
+    "toolOutputFile": "exec-596a7e86-39cd-40d2-8e46-08597e02b75d.png",
+    "rawSha256": "ae27e820c3521ec7cf3f8ab2dd86c90f422edc0e7dc3fe8a28ee547668f25441"
+  },
+  {
+    "order": 41,
+    "take": "V15_C01-teal",
+    "toolOutputFile": "exec-7502ceb0-31e0-4ed9-b765-6811210173e4.png",
+    "rawSha256": "0ea36d94e8c1697f61cb78345f0f5b761d8be79dc486406e971f40bcf9ddc21b"
+  },
+  {
+    "order": 42,
+    "take": "V15_C02",
+    "toolOutputFile": "exec-955b86ad-6eee-49d3-8254-bd5922ac9a71.png",
+    "rawSha256": "b0c5ae764e23bc8cfeeec8913a70e88c81dd91281b90ac91caab46a1cff7285c"
+  },
+  {
+    "order": 43,
+    "take": "V15_C03",
+    "toolOutputFile": "exec-3f30f62c-af63-4915-9d27-fdb4023871fa.png",
+    "rawSha256": "5b4a4d81c1fbd8c33d5e6b272940e0100d2f78fc29a8c71e08f29289fb8e1d4e"
+  },
+  {
+    "order": 44,
+    "take": "V16_C01",
+    "toolOutputFile": "exec-2d560b9a-490e-41fc-ac83-e172b503a1dc.png",
+    "rawSha256": "5f416695a7e94899249b9a0891488e1cb039865cb449887e8952539d391683bb"
+  },
+  {
+    "order": 45,
+    "take": "V17_C01",
+    "toolOutputFile": "exec-47164f9e-3f89-49d1-b093-3cb4b5543eb7.png",
+    "rawSha256": "97f183a7b4deb61660a0f4dd2c295e8a899749efc302b3a7a36586214e324295"
+  },
+  {
+    "order": 46,
+    "take": "V17_C02",
+    "toolOutputFile": "exec-d0167f62-1b98-4b70-86e1-4e5c7f6027ab.png",
+    "rawSha256": "3654a3ef0c9093dfc2a3b3edac379188e9aea3590798133ea6cff633ba3b7c5e"
+  },
+  {
+    "order": 47,
+    "take": "V17_C02-start",
+    "toolOutputFile": "exec-54a422ae-952c-4772-a8c2-4b2f0f6b9494.png",
+    "rawSha256": "510edcda471b6077068d42144dcf3aff51d820539bcc124eef8865b56b16a9db"
+  },
+  {
+    "order": 48,
+    "take": "V17_C03",
+    "toolOutputFile": "exec-0ae1a30e-a774-4635-a81b-97fb6b6d3bcb.png",
+    "rawSha256": "45d2a301eac561b94246e8a475956e6bca512aafd20c97b555a59d201240c29e"
+  },
+  {
+    "order": 49,
+    "take": "V18_C01",
+    "toolOutputFile": "exec-fa83a257-16c2-4bf4-b54b-6b478336e686.png",
+    "rawSha256": "0698b6f171132d99c9d4d83de8bc6d46d7f8f5a74a9c51906fe9fa7da490dee2"
+  },
+  {
+    "order": 50,
+    "take": "V19_C01",
+    "toolOutputFile": "exec-baae5d78-7768-49b9-a84c-cecea89599b1.png",
+    "rawSha256": "3d5f91d446284e88cd4832223fb384a1e6fa38a4ed5dcb9b6c1fbdfd198d5856"
+  },
+  {
+    "order": 51,
+    "take": "V19_C02",
+    "toolOutputFile": "exec-d6398b52-b1ad-438e-8b84-c0131798c27c.png",
+    "rawSha256": "6fe1d9daa7c7577147a2fb3b3f794d5a81e668b42ebc12a16feb9bea482acba9"
+  },
+  {
+    "order": 52,
+    "take": "V19_C03",
+    "toolOutputFile": "exec-1af4db8f-5a97-4277-ac29-f7e7b0d54fe5.png",
+    "rawSha256": "186a666e572d7904010a41e49dfdf36dda0b5c466411f0a86b065e5bfe320aad"
+  },
+  {
+    "order": 53,
+    "take": "V19_C04",
+    "toolOutputFile": "exec-61c50e91-2459-4611-ac3a-c42d474e97fc.png",
+    "rawSha256": "951d0f164562626962ac0ae0fe169d4def906ea5d783c4a7ca9b0fe273b0fa9d"
+  },
+  {
+    "order": 54,
+    "take": "V22_C01",
+    "toolOutputFile": "exec-9e66e12e-6e27-4eca-9434-43928321e5ba.png",
+    "rawSha256": "8d2bdd74b86f678706ab21333881b7f25182285619984e3aac1fa13e13bb1c97"
+  },
+  {
+    "order": 55,
+    "take": "V22_C01-start",
+    "toolOutputFile": "exec-2606a869-cd13-45b1-9b83-aa5bba76db26.png",
+    "rawSha256": "7bac20cf5b86ffcb0272409d5f4d7538429114a25d536f7f9fa8a0ed0fc7305b"
+  },
+  {
+    "order": 56,
+    "take": "V23_C01",
+    "toolOutputFile": "exec-f53aa269-1e3e-4f58-9c2e-496c6172a7a6.png",
+    "rawSha256": "9a864b6f1b81ee9c3ee6dd5d923a5475cafa1568f65d60609bedbbae290018ae"
+  },
+  {
+    "order": 57,
+    "take": "V23_C01-start",
+    "toolOutputFile": "exec-faabc5a5-b5ae-4bc5-8906-032587d61a48.png",
+    "rawSha256": "1e8ac3634475731eb3071ff54642cf932cbe963949f4517c19d1f35f3b39244a"
+  },
+  {
+    "order": 58,
+    "take": "V24_C01",
+    "toolOutputFile": "exec-d4ef77dd-a95e-42ba-ab22-961e5d641d41.png",
+    "rawSha256": "b62d05f4072f8285709cad77f32da1c4d7994749e675b6e45144f2f00eb7cca2"
+  },
+  {
+    "order": 59,
+    "take": "V24_C01-start",
+    "toolOutputFile": "exec-28c0a5a6-a4fa-40de-954c-c11e1a19bbd6.png",
+    "rawSha256": "cec8d02bd05db8dfbd596dfd110246e79e500dd7736aacce82c0e89289de1f05"
+  },
+  {
+    "order": 60,
+    "take": "V04_C02-r2",
+    "toolOutputFile": "exec-28e56f25-e7fe-4e09-930a-6cdb6c1000f7.png",
+    "rawSha256": "b25909e284b27e47d735197839d4a63636c6a6d0e832f18108e91e099c515eb9"
+  },
+  {
+    "order": 61,
+    "take": "V08_C01-r2",
+    "toolOutputFile": "exec-7c337277-f46b-4d2b-abc2-9a6d273a6808.png",
+    "rawSha256": "d9b7023d1e27cfc350ae00caf4e3f0a526eab00b1d7a86d9a5578502996ddd66"
+  },
+  {
+    "order": 62,
+    "take": "V09_C02-r2",
+    "toolOutputFile": "exec-0d820420-0fb2-4904-bbe7-9dcacefd9139.png",
+    "rawSha256": "c5a44c7206186eda98f57f88c443ea233d6096e2a816fbf83a3960fcb8a45468"
+  },
+  {
+    "order": 63,
+    "take": "V10_C04-r2",
+    "toolOutputFile": "exec-77ff85fb-682a-409b-b4e1-545c596e4e39.png",
+    "rawSha256": "73a95005ed058694f595b56f4380b868a6cb08d4f95a341b625fa62a723a00ab"
+  },
+  {
+    "order": 64,
+    "take": "V14_C01-r2",
+    "toolOutputFile": "exec-2466c394-a2bf-4748-b414-8ff7793921dc.png",
+    "rawSha256": "c209b0c4a1e659e0fdbda75e7111527717403c101158495ead5648b3c94a5e38"
+  },
+  {
+    "order": 65,
+    "take": "V14_C02-start-r2",
+    "toolOutputFile": "exec-d5929912-d4c9-4051-91bd-65d4a26e149a.png",
+    "rawSha256": "4f3b5c7b14d1542b72a108c42d1a32874ab9cdad83e109d2c0e0d42541fe67be"
+  },
+  {
+    "order": 66,
+    "take": "V15_C02-r2",
+    "toolOutputFile": "exec-9fef8f4d-3c54-4640-a008-8a39be81a7ea.png",
+    "rawSha256": "d59515f4212ef8b873346d1948c01f2265a4aadfa7164cc5511ec3f34f1e68b7"
+  },
+  {
+    "order": 67,
+    "take": "V16_C01-r2",
+    "toolOutputFile": "exec-1c214b78-42dd-47e4-adf7-b00103ff228c.png",
+    "rawSha256": "32a40be749f2ed5a1c0cd254fd279fdb3a5ee3e036bef0941c92be5b0c5e4617"
+  },
+  {
+    "order": 68,
+    "take": "V17_C02-start-r2",
+    "toolOutputFile": "exec-21d29703-63ed-4b15-9385-61a437eb502a.png",
+    "rawSha256": "4dbd86246b4aeb736da355c2ad91d050d0e722156295058d350a11d11fa6ae0d"
+  },
+  {
+    "order": 69,
+    "take": "V19_C02-r2",
+    "toolOutputFile": "exec-ab96df8f-a7ed-4276-8870-829ba04e645b.png",
+    "rawSha256": "fe60323aa5628e1e0253c7f36beaae330d1446702d3cc9e9a3119780268a75a8"
+  },
+  {
+    "order": 70,
+    "take": "V19_C03-r2",
+    "toolOutputFile": "exec-21db622c-6d8e-462c-82d8-aa3c97a5783e.png",
+    "rawSha256": "7cde8197737d9a11f1d29a2310081993f114627de1ee9ce54e3e43680c3ee2f4"
+  },
+  {
+    "order": 71,
+    "take": "V19_C04-r2",
+    "toolOutputFile": "exec-f79ef5a1-da4d-4776-9b1e-b79020c00bd9.png",
+    "rawSha256": "04a85a00646a9d32d4fcba8ccfb6414369d8740fd0e3fabf81bcdd7417451492"
+  },
+  {
+    "order": 72,
+    "take": "V24_C01-start-r2",
+    "toolOutputFile": "exec-64ae01bf-d8d1-42a9-b747-a812479a0f97.png",
+    "rawSha256": "fb069e1759c023ced696d4045cac6b80b42d778a7e605b494c08e926751c4d7f"
+  }
+]

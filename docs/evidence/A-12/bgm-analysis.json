@@ -1,0 +1,1477 @@
+{
+  "fps": 30,
+  "scope": "M01–M07 7개 슬롯, 고유 6곡. 음원 9개 소스 인코딩과 일반·루프 8개 편집판의 OGG/MP3 전수. ZIP·readme는 음원 측정에서 제외.",
+  "methods": {
+    "measured": "ffprobe로 파일 컨테이너 길이·형식, ffmpeg 전체 디코드 ebur128=peak=true의 최종 통합 LUFS와 dBTP(0.1 단위), -progress의 마지막 out_time_us로 디코드 길이. 실제 바이트 SHA-256.",
+    "estimated": "FFmpeg mono 11025 Hz PCM → 4096점 Hann FFT, hop 110. 1~4박 온셋 자기상관 가중합으로 템포 후보, 크로마와 Krumhansl-Kessler 장·단조 프로파일 상관으로 전곡 조성 후보. 상관은 확률이 아니다. 4박 가정하에 마디 위상은 온셋 평균으로 추정. 원본과 일반 가공판은 동일 속도, 음악 루프판은 원본 0초에서 시작한다.",
+    "editing": "마디 목록·8마디 이음은 후보. 스펙트럼 차이와 박자만 계산했다. 화성 해결·마디의 첫 박·클릭·마지막 여운은 두 구간을 겹쳐 실제 청취 후 확정한다.",
+    "usage": "편별 순재생 시간. 서로 다른 곡의 교차 페이드는 양쪽에 산입. 같은 곡 B15의 2f 겹침은 한 번만 센다. 별도 편은 독립 시청으로 산정."
+  },
+  "tracks": [
+    {
+      "id": "B09",
+      "title": "Sci-fi Puzzle In-Game 1",
+      "analysisSource": "video/public/audio/game-20261112/bgm/B09/original/sci-fi_puzzle_in-game_1_bpm138_0.ogg",
+      "originalMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/bgm/B09/original/sci-fi_puzzle_in-game_1_bpm138.mp3",
+          "sha256": "d843eb01d486152a07b5b3aff3cd891401bcc71b77f00104d4db65c938de4139",
+          "containerSeconds": 139.130431,
+          "decodedSeconds": 139.130431,
+          "integratedLUFS": -12.1,
+          "truePeakDBTP": -1,
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        {
+          "path": "video/public/audio/game-20261112/bgm/B09/original/sci-fi_puzzle_in-game_1_bpm138_0.ogg",
+          "sha256": "992309b4bd48bfc797506d08cd3c60fe62adf6608b2c34c2e62ca20acf630df6",
+          "containerSeconds": 139.130431,
+          "decodedSeconds": 139.130431,
+          "integratedLUFS": -12.1,
+          "truePeakDBTP": -1,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "processedMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/processed/ogg/B09.ogg",
+          "sha256": "0f7fc3044c8522e993fad98f2e64f4d45b66a090be004d9b44014e4995807890",
+          "containerSeconds": 139.130431,
+          "decodedSeconds": 139.130431,
+          "integratedLUFS": -24,
+          "truePeakDBTP": -12.5,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "ogg",
+          "gameCopy": false,
+          "appliedGainDB": -11.9,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 80
+        },
+        {
+          "path": "video/public/audio/game-20261112/processed/mp3/B09.mp3",
+          "sha256": "6948e8060392d491346a068835ec65ec71f24849905552504866d92c6e6691ec",
+          "containerSeconds": 139.130431,
+          "decodedSeconds": 139.130431,
+          "integratedLUFS": -24,
+          "truePeakDBTP": -12.6,
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "mp3",
+          "gameCopy": false,
+          "appliedGainDB": -11.9,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 80
+        },
+        {
+          "path": "video/public/audio/game-20261112/processed/ogg/B09_loop.ogg",
+          "sha256": "c4c312e73aa58b9925c24423f91d2c79380a712cd66d11c626bd38001bc427ec",
+          "containerSeconds": 132.173923,
+          "decodedSeconds": 132.173923,
+          "integratedLUFS": -23.9,
+          "truePeakDBTP": -12.2,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "loop",
+          "format": "ogg",
+          "gameCopy": true,
+          "appliedGainDB": -11.9,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 77
+        },
+        {
+          "path": "video/public/audio/game-20261112/processed/mp3/B09_loop.mp3",
+          "sha256": "2432215f8454411fb6b6bb3753f073f3de1e68eabd36720aa27c40a06c4a9833",
+          "containerSeconds": 132.173923,
+          "decodedSeconds": 132.173923,
+          "integratedLUFS": -23.9,
+          "truePeakDBTP": -12.4,
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "loop",
+          "format": "mp3",
+          "gameCopy": true,
+          "appliedGainDB": -11.9,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 77
+        }
+      ],
+      "estimates": {
+        "bpm": 138,
+        "bpmBasis": "원본 파일명과 매니페스트 마디 길이",
+        "tempoAlternatives": [
+          {
+            "bpm": 69.1,
+            "correlation": 0.5365
+          },
+          {
+            "bpm": 138.2,
+            "correlation": 0.36776
+          },
+          {
+            "bpm": 91.9,
+            "correlation": 0.21767
+          },
+          {
+            "bpm": 102.5,
+            "correlation": -0.00849
+          }
+        ],
+        "keyCandidates": [
+          {
+            "key": "E 장조",
+            "correlation": 0.7651
+          },
+          {
+            "key": "A 장조",
+            "correlation": 0.72644
+          },
+          {
+            "key": "E 단조",
+            "correlation": 0.59534
+          }
+        ],
+        "meterAssumption": "4/4 가정",
+        "downbeatCandidateSeconds": 0,
+        "barBoundaryCandidatesSeconds": [
+          0,
+          1.73913,
+          3.47826,
+          5.21739,
+          6.95652,
+          8.69565,
+          10.43478,
+          12.17391,
+          13.91304,
+          15.65217,
+          17.3913,
+          19.13043,
+          20.86957,
+          22.6087,
+          24.34783,
+          26.08696,
+          27.82609,
+          29.56522,
+          31.30435,
+          33.04348,
+          34.78261,
+          36.52174,
+          38.26087,
+          40,
+          41.73913,
+          43.47826,
+          45.21739,
+          46.95652,
+          48.69565,
+          50.43478,
+          52.17391,
+          53.91304,
+          55.65217,
+          57.3913,
+          59.13043,
+          60.86957,
+          62.6087,
+          64.34783,
+          66.08696,
+          67.82609,
+          69.56522,
+          71.30435,
+          73.04348,
+          74.78261,
+          76.52174,
+          78.26087,
+          80,
+          81.73913,
+          83.47826,
+          85.21739,
+          86.95652,
+          88.69565,
+          90.43478,
+          92.17391,
+          93.91304,
+          95.65217,
+          97.3913,
+          99.13043,
+          100.86957,
+          102.6087,
+          104.34783,
+          106.08696,
+          107.82609,
+          109.56522,
+          111.30435,
+          113.04348,
+          114.78261,
+          116.52174,
+          118.26087,
+          120,
+          121.73913,
+          123.47826,
+          125.21739,
+          126.95652,
+          128.69565,
+          130.43478,
+          132.17391,
+          133.91304,
+          135.65217,
+          137.3913
+        ],
+        "joinProposal": {
+          "returnToSeconds": 38.26087,
+          "leaveAtSeconds": 52.17391,
+          "crossfadeSeconds": 0.067,
+          "metric": 0.12283,
+          "method": "전후 150 ms 주파수대별 로그 에너지 차가 작은 8마디 경계 쌍"
+        },
+        "priorManifestTempoAlternatives": [],
+        "gridConfidence": "음원명에 명시, 4박 마디 수와 길이 일치"
+      },
+      "existingLoop": {
+        "status": "BUILT_NUMERIC_REVIEW",
+        "start": 0,
+        "end": 132.173923,
+        "crossfadeMs": 50,
+        "description": "tail postroll crossfades into head at beginning; preserves exact interval sample count"
+      },
+      "usage": [
+        {
+          "sceneId": "V00",
+          "neededFrames": 705,
+          "neededSeconds": 23.5,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              108.673923,
+              132.173923
+            ]
+          ]
+        },
+        {
+          "sceneId": "V02",
+          "neededFrames": 330,
+          "neededSeconds": 11,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              11
+            ]
+          ]
+        },
+        {
+          "sceneId": "V04",
+          "neededFrames": 390,
+          "neededSeconds": 13,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              13
+            ]
+          ]
+        },
+        {
+          "sceneId": "V05",
+          "neededFrames": 372,
+          "neededSeconds": 12.4,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              12.4
+            ]
+          ]
+        }
+      ],
+      "totalFilmSeconds": 59.9,
+      "repeatCount": 0,
+      "preferredJoin": "게임 loop 판의 끝 → 0초. 기존 가공 매니페스트의 내장 교차 구간 이용"
+    },
+    {
+      "id": "B06",
+      "title": "Jungle Simple Style 1",
+      "analysisSource": "video/public/audio/game-20261112/bgm/B06/original/junglesimplesyle1_0.ogg",
+      "originalMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/bgm/B06/original/junglesimplesyle1_0.ogg",
+          "sha256": "8d47d402759a2b25877e3b38aa7fde73b2f67f873bc605f2c49b7826d474b521",
+          "containerSeconds": 162.845125,
+          "decodedSeconds": 162.845125,
+          "integratedLUFS": -34.3,
+          "truePeakDBTP": -19.4,
+          "codec_name": "vorbis",
+          "sample_rate": "16000",
+          "channels": 2
+        }
+      ],
+      "processedMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/processed/ogg/B06.ogg",
+          "sha256": "3d5d7d13a2180f230dd0bbb318a20b3f744102b5361e33dc529bb5a8b91990c9",
+          "containerSeconds": 162.845147,
+          "decodedSeconds": 162.845147,
+          "integratedLUFS": -26.1,
+          "truePeakDBTP": -11.3,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "ogg",
+          "gameCopy": true,
+          "appliedGainDB": 8.3,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 52
+        },
+        {
+          "path": "video/public/audio/game-20261112/processed/mp3/B06.mp3",
+          "sha256": "198cda604a457f10c737dbcc8641fdb29823e8ae5950738ba46cf85f281a5724",
+          "containerSeconds": 162.845147,
+          "decodedSeconds": 162.845147,
+          "integratedLUFS": -26.1,
+          "truePeakDBTP": -11,
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "mp3",
+          "gameCopy": true,
+          "appliedGainDB": 8.3,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 52
+        }
+      ],
+      "estimates": {
+        "bpm": 77.1,
+        "bpmBasis": "온셋 자기상관 최댓값, 절반·두 배 박 해석 가능",
+        "tempoAlternatives": [
+          {
+            "bpm": 77.1,
+            "correlation": 0.10033
+          },
+          {
+            "bpm": 85.1,
+            "correlation": 0.0991
+          },
+          {
+            "bpm": 114.2,
+            "correlation": 0.06674
+          },
+          {
+            "bpm": 154.2,
+            "correlation": 0.00529
+          }
+        ],
+        "keyCandidates": [
+          {
+            "key": "A♭ 장조",
+            "correlation": 0.84474
+          },
+          {
+            "key": "E♭ 장조",
+            "correlation": 0.71752
+          },
+          {
+            "key": "C♯ 장조",
+            "correlation": 0.63383
+          }
+        ],
+        "meterAssumption": "4/4 가정",
+        "downbeatCandidateSeconds": 1.03,
+        "barBoundaryCandidatesSeconds": [
+          1.03,
+          4.14284,
+          7.25568,
+          10.36852,
+          13.48136,
+          16.5942,
+          19.70704,
+          22.81988,
+          25.93272,
+          29.04556,
+          32.1584,
+          35.27125,
+          38.38409,
+          41.49693,
+          44.60977,
+          47.72261,
+          50.83545,
+          53.94829,
+          57.06113,
+          60.17397,
+          63.28681,
+          66.39965,
+          69.51249,
+          72.62533,
+          75.73817,
+          78.85101,
+          81.96385,
+          85.07669,
+          88.18953,
+          91.30237,
+          94.41521,
+          97.52805,
+          100.64089,
+          103.75374,
+          106.86658,
+          109.97942,
+          113.09226,
+          116.2051,
+          119.31794,
+          122.43078,
+          125.54362,
+          128.65646,
+          131.7693,
+          134.88214,
+          137.99498,
+          141.10782,
+          144.22066,
+          147.3335,
+          150.44634,
+          153.55918,
+          156.67202,
+          159.78486
+        ],
+        "joinProposal": {
+          "returnToSeconds": 131.7693,
+          "leaveAtSeconds": 156.67202,
+          "crossfadeSeconds": 0.067,
+          "metric": 0.20462,
+          "method": "전후 150 ms 주파수대별 로그 에너지 차가 작은 8마디 경계 쌍"
+        },
+        "priorManifestTempoAlternatives": [
+          148.25,
+          141.25,
+          108.25
+        ],
+        "gridConfidence": "낮음 · 후보 템포와 청취 대조 필요"
+      },
+      "existingLoop": {
+        "status": "TODO(design)",
+        "start": null,
+        "end": null,
+        "crossfadeMs": null,
+        "description": "박자 상관 최고 0.211로 약하고 긴 끝 페이드가 있음. 약 3.056초(-50 dB) 끝 무음을 빼는 것만으로 자연스러운 구간을 보장하지 못해 루프 보류. 일반본 길이 보존. 16kHz 원본의 8kHz 초과 대역은 복구되지 않음."
+      },
+      "usage": [
+        {
+          "sceneId": "V05",
+          "neededFrames": 237,
+          "neededSeconds": 7.9,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              7.9
+            ]
+          ]
+        },
+        {
+          "sceneId": "V07",
+          "neededFrames": 300,
+          "neededSeconds": 10,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "sceneId": "V09",
+          "neededFrames": 525,
+          "neededSeconds": 17.5,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              17.5
+            ]
+          ]
+        },
+        {
+          "sceneId": "V10",
+          "neededFrames": 132,
+          "neededSeconds": 4.4,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              4.4
+            ]
+          ]
+        }
+      ],
+      "totalFilmSeconds": 39.8,
+      "repeatCount": 0,
+      "preferredJoin": "각 영상 길이가 게임판 1회보다 짧다. 강제 반복 없음. joinProposal은 더 긴 사용을 위한 청취 후보."
+    },
+    {
+      "id": "B02",
+      "title": "Steller Dreams",
+      "analysisSource": "video/public/audio/game-20261112/bgm/B02/original/steller_dreams.flac",
+      "originalMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/bgm/B02/original/steller_dreams.flac",
+          "sha256": "dc8a1f0e494b84b6b2124ed66201dfc353b4121c234473db43b6fa7df43f8d88",
+          "containerSeconds": 153.6,
+          "decodedSeconds": 153.6,
+          "integratedLUFS": -25.8,
+          "truePeakDBTP": -11.7,
+          "codec_name": "flac",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "processedMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/processed/ogg/B02.ogg",
+          "sha256": "9bebd8f3f1d6a97e10db6b345f4e7b07e1b4432e910462f926f5481b99cc1d62",
+          "containerSeconds": 153.6,
+          "decodedSeconds": 153.6,
+          "integratedLUFS": -24,
+          "truePeakDBTP": -9.7,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "ogg",
+          "gameCopy": true,
+          "appliedGainDB": 1.8,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 84
+        },
+        {
+          "path": "video/public/audio/game-20261112/processed/mp3/B02.mp3",
+          "sha256": "45adf058535a74ef9afbbb09ad8f9303beb25effc76d96608580950fcdffdeff",
+          "containerSeconds": 153.6,
+          "decodedSeconds": 153.6,
+          "integratedLUFS": -24,
+          "truePeakDBTP": -9.9,
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "mp3",
+          "gameCopy": true,
+          "appliedGainDB": 1.8,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 84
+        }
+      ],
+      "estimates": {
+        "bpm": 130.7,
+        "bpmBasis": "온셋 자기상관 최댓값, 절반·두 배 박 해석 가능",
+        "tempoAlternatives": [
+          {
+            "bpm": 130.7,
+            "correlation": 0.12553
+          },
+          {
+            "bpm": 65.4,
+            "correlation": 0.0373
+          },
+          {
+            "bpm": 63.5,
+            "correlation": 0.03601
+          },
+          {
+            "bpm": 88.5,
+            "correlation": 0.0156
+          }
+        ],
+        "keyCandidates": [
+          {
+            "key": "F♯ 단조",
+            "correlation": 0.77723
+          },
+          {
+            "key": "A 장조",
+            "correlation": 0.7125
+          },
+          {
+            "key": "E 장조",
+            "correlation": 0.66811
+          }
+        ],
+        "meterAssumption": "4/4 가정",
+        "downbeatCandidateSeconds": 0.41,
+        "barBoundaryCandidatesSeconds": [
+          0.41,
+          2.24627,
+          4.08253,
+          5.9188,
+          7.75507,
+          9.59133,
+          11.4276,
+          13.26386,
+          15.10013,
+          16.9364,
+          18.77266,
+          20.60893,
+          22.4452,
+          24.28146,
+          26.11773,
+          27.95399,
+          29.79026,
+          31.62653,
+          33.46279,
+          35.29906,
+          37.13533,
+          38.97159,
+          40.80786,
+          42.64412,
+          44.48039,
+          46.31666,
+          48.15292,
+          49.98919,
+          51.82546,
+          53.66172,
+          55.49799,
+          57.33425,
+          59.17052,
+          61.00679,
+          62.84305,
+          64.67932,
+          66.51559,
+          68.35185,
+          70.18812,
+          72.02438,
+          73.86065,
+          75.69692,
+          77.53318,
+          79.36945,
+          81.20572,
+          83.04198,
+          84.87825,
+          86.71451,
+          88.55078,
+          90.38705,
+          92.22331,
+          94.05958,
+          95.89585,
+          97.73211,
+          99.56838,
+          101.40464,
+          103.24091,
+          105.07718,
+          106.91344,
+          108.74971,
+          110.58598,
+          112.42224,
+          114.25851,
+          116.09477,
+          117.93104,
+          119.76731,
+          121.60357,
+          123.43984,
+          125.27611,
+          127.11237,
+          128.94864,
+          130.7849,
+          132.62117,
+          134.45744,
+          136.2937,
+          138.12997,
+          139.96624,
+          141.8025,
+          143.63877,
+          145.47503,
+          147.3113,
+          149.14757,
+          150.98383,
+          152.8201
+        ],
+        "joinProposal": {
+          "returnToSeconds": 73.86065,
+          "leaveAtSeconds": 88.55078,
+          "crossfadeSeconds": 0.067,
+          "metric": 0.42737,
+          "method": "전후 150 ms 주파수대별 로그 에너지 차가 작은 8마디 경계 쌍"
+        },
+        "priorManifestTempoAlternatives": [
+          74.75,
+          152,
+          63
+        ],
+        "gridConfidence": "낮음 · 후보 템포와 청취 대조 필요"
+      },
+      "existingLoop": {
+        "status": "TODO(design)",
+        "start": null,
+        "end": null,
+        "crossfadeMs": null,
+        "description": "앞뒤 페이드와 박자 후보가 여러 개(74.75/152/63 BPM). 반복되는 프레이즈의 시작·끝을 수치만으로 확정하기 어려워 일반본만 제공."
+      },
+      "usage": [
+        {
+          "sceneId": "V10",
+          "neededFrames": 567,
+          "neededSeconds": 18.9,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              18.9
+            ]
+          ]
+        },
+        {
+          "sceneId": "V12",
+          "neededFrames": 435,
+          "neededSeconds": 14.5,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              14.5
+            ]
+          ]
+        },
+        {
+          "sceneId": "V14",
+          "neededFrames": 435,
+          "neededSeconds": 14.5,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              14.5
+            ]
+          ]
+        },
+        {
+          "sceneId": "V15",
+          "neededFrames": 87,
+          "neededSeconds": 2.9,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              2.9
+            ]
+          ]
+        },
+        {
+          "sceneId": "V21",
+          "neededFrames": 930,
+          "neededSeconds": 31,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              31
+            ]
+          ]
+        }
+      ],
+      "totalFilmSeconds": 81.8,
+      "repeatCount": 0,
+      "preferredJoin": "각 영상 길이가 게임판 1회보다 짧다. 강제 반복 없음. joinProposal은 더 긴 사용을 위한 청취 후보."
+    },
+    {
+      "id": "B04",
+      "title": "Forest Whisper Theme",
+      "analysisSource": "video/public/audio/game-20261112/bgm/B04/extracted/Forest Whisper Theme/Forest Whisper.wav",
+      "originalMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/bgm/B04/extracted/Forest Whisper Theme/Forest Whisper.ogg",
+          "sha256": "995d13d3bb050066c607730a9f637cc7c38f0678512efab89b9e0322a803c283",
+          "containerSeconds": 82.285714,
+          "decodedSeconds": 82.285714,
+          "integratedLUFS": -29.8,
+          "truePeakDBTP": -15.8,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        {
+          "path": "video/public/audio/game-20261112/bgm/B04/extracted/Forest Whisper Theme/Forest Whisper.wav",
+          "sha256": "cd834fafd028bb882500c49e7e766d50f9de337d644951bfdc4e68b09b91fadf",
+          "containerSeconds": 82.285714,
+          "decodedSeconds": 82.285714,
+          "integratedLUFS": -29.8,
+          "truePeakDBTP": -15.9,
+          "codec_name": "pcm_s16le",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "processedMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/processed/ogg/B04.ogg",
+          "sha256": "909002ffc2959812dfa32799b82a36379b2f75c65008269c273e5f8c8fc6ba2f",
+          "containerSeconds": 82.285714,
+          "decodedSeconds": 82.285714,
+          "integratedLUFS": -24,
+          "truePeakDBTP": -10.1,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "ogg",
+          "gameCopy": true,
+          "appliedGainDB": 5.8,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 24
+        },
+        {
+          "path": "video/public/audio/game-20261112/processed/mp3/B04.mp3",
+          "sha256": "257389b2b2fb4606d02346633b1b99df848434d3ac0a14efb8cf122f04eb5c80",
+          "containerSeconds": 82.285714,
+          "decodedSeconds": 82.285714,
+          "integratedLUFS": -24,
+          "truePeakDBTP": -10.1,
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "mp3",
+          "gameCopy": true,
+          "appliedGainDB": 5.8,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 24
+        }
+      ],
+      "estimates": {
+        "bpm": 69.9,
+        "bpmBasis": "온셋 자기상관 최댓값, 절반·두 배 박 해석 가능",
+        "tempoAlternatives": [
+          {
+            "bpm": 69.9,
+            "correlation": 0.4152
+          },
+          {
+            "bpm": 139.9,
+            "correlation": 0.3747
+          },
+          {
+            "bpm": 93.2,
+            "correlation": 0.21693
+          },
+          {
+            "bpm": 79.6,
+            "correlation": -0.0417
+          }
+        ],
+        "keyCandidates": [
+          {
+            "key": "D 단조",
+            "correlation": 0.78157
+          },
+          {
+            "key": "A 단조",
+            "correlation": 0.75355
+          },
+          {
+            "key": "C 장조",
+            "correlation": 0.67016
+          }
+        ],
+        "meterAssumption": "4/4 가정",
+        "downbeatCandidateSeconds": 3.3,
+        "barBoundaryCandidatesSeconds": [
+          3.3,
+          6.73348,
+          10.16695,
+          13.60043,
+          17.03391,
+          20.46738,
+          23.90086,
+          27.33433,
+          30.76781,
+          34.20129,
+          37.63476,
+          41.06824,
+          44.50172,
+          47.93519,
+          51.36867,
+          54.80215,
+          58.23562,
+          61.6691,
+          65.10258,
+          68.53605,
+          71.96953,
+          75.403,
+          78.83648,
+          82.26996
+        ],
+        "joinProposal": {
+          "returnToSeconds": 51.36867,
+          "leaveAtSeconds": 78.83648,
+          "crossfadeSeconds": 0.067,
+          "metric": 0.43806,
+          "method": "전후 150 ms 주파수대별 로그 에너지 차가 작은 8마디 경계 쌍"
+        },
+        "priorManifestTempoAlternatives": [
+          138,
+          108.25,
+          83
+        ],
+        "gridConfidence": "보통 · 절반·두 배 단위 및 첫 강박 청취 필요"
+      },
+      "existingLoop": {
+        "status": "TODO(design)",
+        "start": null,
+        "end": null,
+        "crossfadeMs": null,
+        "description": "박자 후보 138/108.25/83 BPM이 경합하며 확정 BPM·마디 위상 자료가 없음. 화성 연결 확인 후 루프 구간 지정 필요."
+      },
+      "usage": [
+        {
+          "sceneId": "V15",
+          "neededFrames": 387,
+          "neededSeconds": 12.9,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              12.9
+            ]
+          ]
+        },
+        {
+          "sceneId": "V17",
+          "neededFrames": 405,
+          "neededSeconds": 13.5,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              13.5
+            ]
+          ]
+        },
+        {
+          "sceneId": "V19",
+          "neededFrames": 435,
+          "neededSeconds": 14.5,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              14.5
+            ]
+          ]
+        }
+      ],
+      "totalFilmSeconds": 40.9,
+      "repeatCount": 0,
+      "preferredJoin": "각 영상 길이가 게임판 1회보다 짧다. 강제 반복 없음. joinProposal은 더 긴 사용을 위한 청취 후보."
+    },
+    {
+      "id": "B08",
+      "title": "Magic Puzzle In-Game 1",
+      "analysisSource": "video/public/audio/game-20261112/bgm/B08/original/magic_puzzle_in-game_1_bpm110_0.ogg",
+      "originalMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/bgm/B08/original/magic_puzzle_in-game_1_bpm110.mp3",
+          "sha256": "a091cb5a9653fdc9322729f0b6ac02f5baad68876c834c2328a9d439bb234192",
+          "containerSeconds": 122.181814,
+          "decodedSeconds": 122.181814,
+          "integratedLUFS": -11.5,
+          "truePeakDBTP": -1,
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 2
+        },
+        {
+          "path": "video/public/audio/game-20261112/bgm/B08/original/magic_puzzle_in-game_1_bpm110_0.ogg",
+          "sha256": "f94f4a6f895f22669dd5ced4061f932e1b5335e40e36d1e94fe7cfc222a4c2b8",
+          "containerSeconds": 122.181814,
+          "decodedSeconds": 122.181814,
+          "integratedLUFS": -11.5,
+          "truePeakDBTP": -1,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "processedMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/processed/ogg/B08.ogg",
+          "sha256": "73166898df6db26423e8d4ded91ba23b6f10aa7b0f7877667d0252c3706d3b15",
+          "containerSeconds": 122.181814,
+          "decodedSeconds": 122.181814,
+          "integratedLUFS": -27,
+          "truePeakDBTP": -16.4,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "ogg",
+          "gameCopy": false,
+          "appliedGainDB": -15.5,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 56
+        },
+        {
+          "path": "video/public/audio/game-20261112/processed/mp3/B08.mp3",
+          "sha256": "84643a40696748e1dd1da99e392b2a70a9b81930f82cff4c91b4ef217eae3b01",
+          "containerSeconds": 122.181814,
+          "decodedSeconds": 122.181814,
+          "integratedLUFS": -27,
+          "truePeakDBTP": -16.5,
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "mp3",
+          "gameCopy": false,
+          "appliedGainDB": -15.5,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 56
+        },
+        {
+          "path": "video/public/audio/game-20261112/processed/ogg/B08_loop.ogg",
+          "sha256": "dd4143315b474efbdac7538393e601d59bad9e8542a88db358d56a84f6942ad2",
+          "containerSeconds": 113.454535,
+          "decodedSeconds": 113.454535,
+          "integratedLUFS": -27,
+          "truePeakDBTP": -16.4,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "loop",
+          "format": "ogg",
+          "gameCopy": true,
+          "appliedGainDB": -15.5,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 52
+        },
+        {
+          "path": "video/public/audio/game-20261112/processed/mp3/B08_loop.mp3",
+          "sha256": "cde1c414d5f20b86b6861385cb2885a038f254c611d4760b833e7fff2326a9fe",
+          "containerSeconds": 113.454535,
+          "decodedSeconds": 113.454535,
+          "integratedLUFS": -27,
+          "truePeakDBTP": -16.5,
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "loop",
+          "format": "mp3",
+          "gameCopy": true,
+          "appliedGainDB": -15.5,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 52
+        }
+      ],
+      "estimates": {
+        "bpm": 110,
+        "bpmBasis": "원본 파일명과 매니페스트 마디 길이",
+        "tempoAlternatives": [
+          {
+            "bpm": 110,
+            "correlation": 0.69343
+          },
+          {
+            "bpm": 73.3,
+            "correlation": 0.34348
+          },
+          {
+            "bpm": 168.6,
+            "correlation": -0.06695
+          },
+          {
+            "bpm": 146.7,
+            "correlation": -0.07188
+          }
+        ],
+        "keyCandidates": [
+          {
+            "key": "B 단조",
+            "correlation": 0.77313
+          },
+          {
+            "key": "E 장조",
+            "correlation": 0.66446
+          },
+          {
+            "key": "A 장조",
+            "correlation": 0.65831
+          }
+        ],
+        "meterAssumption": "4/4 가정",
+        "downbeatCandidateSeconds": 0,
+        "barBoundaryCandidatesSeconds": [
+          0,
+          2.18182,
+          4.36364,
+          6.54545,
+          8.72727,
+          10.90909,
+          13.09091,
+          15.27273,
+          17.45455,
+          19.63636,
+          21.81818,
+          24,
+          26.18182,
+          28.36364,
+          30.54545,
+          32.72727,
+          34.90909,
+          37.09091,
+          39.27273,
+          41.45455,
+          43.63636,
+          45.81818,
+          48,
+          50.18182,
+          52.36364,
+          54.54545,
+          56.72727,
+          58.90909,
+          61.09091,
+          63.27273,
+          65.45455,
+          67.63636,
+          69.81818,
+          72,
+          74.18182,
+          76.36364,
+          78.54545,
+          80.72727,
+          82.90909,
+          85.09091,
+          87.27273,
+          89.45455,
+          91.63636,
+          93.81818,
+          96,
+          98.18182,
+          100.36364,
+          102.54545,
+          104.72727,
+          106.90909,
+          109.09091,
+          111.27273,
+          113.45455,
+          115.63636,
+          117.81818,
+          120,
+          122.18182
+        ],
+        "joinProposal": {
+          "returnToSeconds": 15.27273,
+          "leaveAtSeconds": 32.72727,
+          "crossfadeSeconds": 0.067,
+          "metric": 0.14893,
+          "method": "전후 150 ms 주파수대별 로그 에너지 차가 작은 8마디 경계 쌍"
+        },
+        "priorManifestTempoAlternatives": [],
+        "gridConfidence": "음원명에 명시, 4박 마디 수와 길이 일치"
+      },
+      "existingLoop": {
+        "status": "BUILT_NUMERIC_REVIEW",
+        "start": 0,
+        "end": 113.454535,
+        "crossfadeMs": 20,
+        "description": "tail postroll crossfades into head at beginning; preserves exact interval sample count"
+      },
+      "usage": [
+        {
+          "sceneId": "V01",
+          "neededFrames": 120,
+          "neededSeconds": 4,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "sceneId": "V03",
+          "neededFrames": 120,
+          "neededSeconds": 4,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "sceneId": "V06",
+          "neededFrames": 120,
+          "neededSeconds": 4,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "sceneId": "V08",
+          "neededFrames": 120,
+          "neededSeconds": 4,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "sceneId": "V11",
+          "neededFrames": 120,
+          "neededSeconds": 4,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "sceneId": "V13",
+          "neededFrames": 120,
+          "neededSeconds": 4,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "sceneId": "V16",
+          "neededFrames": 120,
+          "neededSeconds": 4,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "sceneId": "V18",
+          "neededFrames": 120,
+          "neededSeconds": 4,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "sceneId": "V22",
+          "neededFrames": 90,
+          "neededSeconds": 3,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "sceneId": "V23",
+          "neededFrames": 90,
+          "neededSeconds": 3,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "sceneId": "V24",
+          "neededFrames": 90,
+          "neededSeconds": 3,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              3
+            ]
+          ]
+        }
+      ],
+      "totalFilmSeconds": 41,
+      "repeatCount": 0,
+      "preferredJoin": "게임 loop 판의 끝 → 0초. 기존 가공 매니페스트의 내장 교차 구간 이용"
+    },
+    {
+      "id": "B15",
+      "title": "Boss Stage Synth Track",
+      "analysisSource": "video/public/audio/game-20261112/bgm/B15/original/fight_0.ogg",
+      "originalMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/bgm/B15/original/fight_0.ogg",
+          "sha256": "f7375c61eeb62fbf6d53d54ea1d1c33158d85e20de03c7432bfa066e8edfcd62",
+          "containerSeconds": 31.286531,
+          "decodedSeconds": 31.286531,
+          "integratedLUFS": -18.6,
+          "truePeakDBTP": -7.1,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "processedMeasurements": [
+        {
+          "path": "video/public/audio/game-20261112/processed/ogg/B15.ogg",
+          "sha256": "ddff8e54f13e10916f2ed3166e9f9bb9d6cface77d75f1764521ac2eb1c47ec0",
+          "containerSeconds": 31.286531,
+          "decodedSeconds": 31.286531,
+          "integratedLUFS": -24.1,
+          "truePeakDBTP": -12.4,
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "ogg",
+          "gameCopy": true,
+          "appliedGainDB": -5.4,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 9
+        },
+        {
+          "path": "video/public/audio/game-20261112/processed/mp3/B15.mp3",
+          "sha256": "c2779ebdea0bffd13cdaf884c0e3b8f3262a69a4c47e178a0f130b9e5ab60348",
+          "containerSeconds": 31.286531,
+          "decodedSeconds": 31.286531,
+          "integratedLUFS": -24,
+          "truePeakDBTP": -12.4,
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 2,
+          "variant": "normal",
+          "format": "mp3",
+          "gameCopy": true,
+          "appliedGainDB": -5.4,
+          "gridReference": "원본과 동일 템포. 실제 파일 끝보다 앞선 barBoundaryCandidatesSeconds만 적용",
+          "gridCandidateCount": 9
+        }
+      ],
+      "estimates": {
+        "bpm": 66.7,
+        "bpmBasis": "온셋 자기상관 최댓값, 절반·두 배 박 해석 가능",
+        "tempoAlternatives": [
+          {
+            "bpm": 66.7,
+            "correlation": 0.13754
+          },
+          {
+            "bpm": 97,
+            "correlation": 0.11841
+          },
+          {
+            "bpm": 62.2,
+            "correlation": 0.09743
+          },
+          {
+            "bpm": 132.7,
+            "correlation": 0.05222
+          }
+        ],
+        "keyCandidates": [
+          {
+            "key": "A 단조",
+            "correlation": 0.67966
+          },
+          {
+            "key": "A 장조",
+            "correlation": 0.67803
+          },
+          {
+            "key": "E 장조",
+            "correlation": 0.46537
+          }
+        ],
+        "meterAssumption": "4/4 가정",
+        "downbeatCandidateSeconds": 0.83,
+        "barBoundaryCandidatesSeconds": [
+          0.83,
+          4.4282,
+          8.0264,
+          11.6246,
+          15.2228,
+          18.821,
+          22.41921,
+          26.01741,
+          29.61561
+        ],
+        "joinProposal": {
+          "returnToSeconds": 0.83,
+          "leaveAtSeconds": 29.61561,
+          "crossfadeSeconds": 0.067,
+          "metric": 0.46002,
+          "method": "전후 150 ms 주파수대별 로그 에너지 차가 작은 8마디 경계 쌍"
+        },
+        "priorManifestTempoAlternatives": [
+          66.5,
+          99.25,
+          132
+        ],
+        "gridConfidence": "낮음 · 후보 템포와 청취 대조 필요"
+      },
+      "existingLoop": {
+        "status": "TODO(design)",
+        "start": null,
+        "end": null,
+        "crossfadeMs": null,
+        "description": "끝 0.5초가 처음보다 약 25 dB 작고 66.5/99.25 BPM 후보가 경합. 페이드 이전 프레이즈 종결점의 설계·청취 확인 필요."
+      },
+      "usage": [
+        {
+          "sceneId": "V19",
+          "neededFrames": 135,
+          "neededSeconds": 4.5,
+          "internalRepeats": 0,
+          "sourceRangesSeconds": [
+            [
+              0,
+              4.5
+            ]
+          ]
+        },
+        {
+          "sceneId": "V20",
+          "neededFrames": 1035,
+          "neededSeconds": 34.5,
+          "internalRepeats": 1,
+          "sourceRangesSeconds": [
+            [
+              4.5,
+              29.63333333
+            ],
+            [
+              0.79666667,
+              10.23
+            ]
+          ]
+        }
+      ],
+      "totalFilmSeconds": 39,
+      "repeatCount": 1,
+      "preferredJoin": "V19_C04부터 V20까지 39초. 8마디 이음 후보를 V20에서 한 번 사용. 좌표는 cue-sheet.json의 두 B15 클립."
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "docs/control/config.json": {
+    "sha256": "a926d986962e6a35ea4ff020478c43314e1009861a0d87511bdf81ccbd8e32a8",
+    "bytes": 1396,
+    "mtimeNs": 1795132486920171700,
+    "masterMtime": "2026-11-19T23:54:46.920Z",
+    "masterSize": 1396
+  },
+  "docs/control/LESSONS.md": {
+    "sha256": "583a0a408336276a302a18719db423bc0e2e20b667b765fc9942c74f2ebed262",
+    "bytes": 7690,
+    "mtimeNs": 1795141902432604700,
+    "masterMtime": "2026-11-20T02:31:42.433Z",
+    "masterSize": 7690
+  },
+  "docs/control/MIGRATION_PROMPTS.md": {
+    "sha256": "f67bbd87ada87dc9add998e2b9d2d44b0fcf2906f40b159c9df0e1ef705509af",
+    "bytes": 5380,
+    "mtimeNs": 1795186569612556100,
+    "masterMtime": "2026-11-20T14:56:09.613Z",
+    "masterSize": 5380
+  },
+  "docs/control/out/audit/analysis.json": {
+    "sha256": "45721aea11db1efe02abbf9116652a99c1279ce938fa189f1bb22c4dfba0e960",
+    "bytes": 2271815,
+    "mtimeNs": 1795141477672569600,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/analysis.md": {
+    "sha256": "bf9255db36adf775944be08c6c051be67998df988b1721b8c09efae908800d3b",
+    "bytes": 22205,
+    "mtimeNs": 1795141522136093900,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/inventory-files.ndjson": {
+    "sha256": "05bca4f8f1b26d5bb481fd445b68b28157845234ec6a5f63185a36786dbf6813",
+    "bytes": 17274381,
+    "mtimeNs": 1795139794431538600,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/inventory.json": {
+    "sha256": "7802d56bfa3171284395248b7e491e21a5b7f7fe79e6aeb21a6f2f889ef42306",
+    "bytes": 1609874,
+    "mtimeNs": 1795139794441543400,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/scripts/assemble.mjs": {
+    "sha256": "2105e5bff1fbba239143324472c5f1e2131053a3b14b7d351d7745c910c9346e",
+    "bytes": 15791,
+    "mtimeNs": 1795141417381011300,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/scripts/catalog.mjs": {
+    "sha256": "c093b7e7be9ff1d0862082c71d7ee7ae5a14f2b95476b43898b19487db0b94d6",
+    "bytes": 16703,
+    "mtimeNs": 1795140981846621900,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/scripts/inventory.mjs": {
+    "sha256": "6834f215103b51fda85b4b985558b948233b6d59f2566df6dfca55e7281958b9",
+    "bytes": 3186,
+    "mtimeNs": 1795140102067105400,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/scripts/policy.mjs": {
+    "sha256": "9d85496e9460fbed5dc98f8848779cd46c40ac28de86d0d757e1c8a96912fd44",
+    "bytes": 15751,
+    "mtimeNs": 1795140261942057500,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/scripts/report.mjs": {
+    "sha256": "ff73d280555d00a76e631c6d5776c872a569221191d1b7c4bacba48d2228d58d",
+    "bytes": 21476,
+    "mtimeNs": 1795141511793949400,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/scripts/security.mjs": {
+    "sha256": "991dcd019ecbcb7e674dff379d6fede0aea92cb2981f22ddf678c84206efd51f",
+    "bytes": 3760,
+    "mtimeNs": 1795140702770999500,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/scripts/source.mjs": {
+    "sha256": "dd893434774d2dbfc2222c510edf5fb8a1a8b4cdf8eb9a6c80a766c4770deba2",
+    "bytes": 14461,
+    "mtimeNs": 1795140703577299800,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/audit/scripts/verify.mjs": {
+    "sha256": "a17acac4d9ff0dcd3d24a16ed33ba0d6b9a79e88d8d88ddb4dee1f09e1008414",
+    "bytes": 4782,
+    "mtimeNs": 1795141459426031800,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-A-11.json": {
+    "sha256": "5f6f092a422484e2faa75a5d8671a64cab6e91239b952c6533bda8797459ecdc",
+    "bytes": 272965,
+    "mtimeNs": 1795252776682405100,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-D-06.json": {
+    "sha256": "685bcbd1028abcd48796eac7b94c29409802ad05d725b7a7d37dc5718c19fde7",
+    "bytes": 26279,
+    "mtimeNs": 1796057797055839500,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-01.json": {
+    "sha256": "ee265b21b9ad6c669e2e5894de5243dd2c8b1129e3ebe2216dd849f33c64a9e0",
+    "bytes": 22292,
+    "mtimeNs": 1795169333428531200,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-02.json": {
+    "sha256": "ad51907c3b899eabe3551d6187bbf7122cc6a49d9e21e9e078db20fc61dfdf34",
+    "bytes": 23095,
+    "mtimeNs": 1795185133041984800,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-03.json": {
+    "sha256": "79fa7d9b8bc34885582ebbcf011af08b2cf43e8579e9655e3762a308992bbd2d",
+    "bytes": 75632,
+    "mtimeNs": 1795138053527263400,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-05.json": {
+    "sha256": "f28317d574507a26549f2664f33c3160d7db2a7dc693bf13694e018559f1169a",
+    "bytes": 22292,
+    "mtimeNs": 1795169337077618900,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-07a.json": {
+    "sha256": "b29219dbf900ce3cb0abeae40712cd40cdbfa76ffd44cca5963d7cfd29636a9d",
+    "bytes": 1714432,
+    "mtimeNs": 1795138641668656000,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-07b.json": {
+    "sha256": "83478d7bafddefe20cabe783fa22a0e91b6aeb6cb5163d04d15cb631989d7f26",
+    "bytes": 1714239,
+    "mtimeNs": 1795139894577210100,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-08a.json": {
+    "sha256": "af1162f06df8c3cf3c8f8a0214db3d4cefda1b413ba22185e8dfe5a2588cff0e",
+    "bytes": 21841,
+    "mtimeNs": 1795138143461009600,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-08b.json": {
+    "sha256": "af0bd03d82141193e5e9f50c20ec9e7aeb8ab5b01c13392aa0934b4c2641bb18",
+    "bytes": 22086,
+    "mtimeNs": 1795138214751696200,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-09.json": {
+    "sha256": "7cb570b83617281715af5720341916174f83c0916ffe2626d4de0576a893a106",
+    "bytes": 23578,
+    "mtimeNs": 1795184295825265100,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-10.json": {
+    "sha256": "e622a14f8570ed13c0c63008300fe5e912130e2f7a37217e9638b54de628b085",
+    "bytes": 67373,
+    "mtimeNs": 1795185135494744500,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-E-12.json": {
+    "sha256": "4ce79338f1deb473a5cca35d70c6ee519b9044456b1069264a61a6b3cdfd316c",
+    "bytes": 374312,
+    "mtimeNs": 1795190738916766800,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-G-02b.json": {
+    "sha256": "9aff86d7b1c5718d331e74967444a966dd1677bcdb5fd8be77877670e06ef639",
+    "bytes": 1761611,
+    "mtimeNs": 1795198059098373500,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-G-02c.json": {
+    "sha256": "6c2b537ca84f4f8ca54446ecddf3538f72596402d2fe80fd8da7b52b2b6d87c4",
+    "bytes": 1840644,
+    "mtimeNs": 1795200948689908200,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-G-02d.json": {
+    "sha256": "70fe7c3d555f9201575519c8013dbd79882fe3b8f29e72710a8dbce77429d274",
+    "bytes": 1829186,
+    "mtimeNs": 1796310550055761600,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-G-03.json": {
+    "sha256": "d38a3ca7ab325f2f8da2de97488f284ce8ae8630a7eaee633bc1073a1c0d4bd7",
+    "bytes": 28257,
+    "mtimeNs": 1795132540226998200,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-I-01.json": {
+    "sha256": "0600b8f750421773c060e995b4670a37b5aae81efb48e75a0257c8d9f74cacc4",
+    "bytes": 104666,
+    "mtimeNs": 1795196091635474300,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-V-01.json": {
+    "sha256": "eec8946459a9103b00ab75369cd5b5d52e9503343bcae42f28fe02e83487877b",
+    "bytes": 1926314,
+    "mtimeNs": 1796226042700942100,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-V-02.json": {
+    "sha256": "5fc4c5468e7af337f75b1823f2f7cca32e0d9ad36b74c03cd56e6f61cf2172d4",
+    "bytes": 625106,
+    "mtimeNs": 1796310596110475800,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/check-V-03.json": {
+    "sha256": "56ad39f11ae268bb988ac512fa6900b44b3f9e905118ce5844ab1798bced6897",
+    "bytes": 383022,
+    "mtimeNs": 1796309174491376900,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/out/STATUS.md": {
+    "sha256": "29aa2b87527332768209e46252f10d55c68213c157111809e820028f30cf5757",
+    "bytes": 3970,
+    "mtimeNs": 1796223223431738300,
+    "masterMtime": null,
+    "masterSize": null
+  },
+  "docs/control/README.md": {
+    "sha256": "16f3b4f4d0cdcc38768ea0c92293d2c39678a2d097729a2a0d374dff6c431355",
+    "bytes": 9137,
+    "mtimeNs": 1795216603350340200,
+    "masterMtime": "2026-11-20T23:16:43.350Z",
+    "masterSize": 9137
+  },
+  "docs/control/run-resolutions.json": {
+    "sha256": "91458109132e679bfb7a6c47c7da792ccaa42def0aff6f2e711cd0166d5148f0",
+    "bytes": 2862,
+    "mtimeNs": 1795130587243065900,
+    "masterMtime": "2026-11-19T23:23:07.243Z",
+    "masterSize": 2862
+  },
+  "docs/control/tasks/A-11.json": {
+    "sha256": "d3e7495fd578e96cf8210a317d75123d9ba26812f364c99cad4975629ce35678",
+    "bytes": 21688,
+    "mtimeNs": 1795261200128307800,
+    "masterMtime": "2026-11-21T11:40:00.128Z",
+    "masterSize": 21688
+  },
+  "docs/control/tasks/D-01.json": {
+    "sha256": "c1f0cf76b4efae5b676b8c0991ab57d1a35d615ddbfedc8d7299e569c0d55100",
+    "bytes": 1596,
+    "mtimeNs": 1795261244164045300,
+    "masterMtime": "2026-11-21T11:40:44.164Z",
+    "masterSize": 1596
+  },
+  "docs/control/tasks/D-02.json": {
+    "sha256": "345011e09bb4f7490a827f748ac528346d0f560bcb8d7f7b0bc6d228b4a30e61",
+    "bytes": 51734,
+    "mtimeNs": 1795262107347995100,
+    "masterMtime": "2026-11-21T11:55:07.348Z",
+    "masterSize": 51734
+  },
+  "docs/control/tasks/D-03.json": {
+    "sha256": "84375589c63b414b87774d2f28ce75b0265fda9f042130eed3bcd516ca2b5044",
+    "bytes": 1673,
+    "mtimeNs": 1795130814704558000,
+    "masterMtime": "2026-11-19T23:26:54.705Z",
+    "masterSize": 1673
+  },
+  "docs/control/tasks/D-04.json": {
+    "sha256": "38ffda8aa19f30842f78b7f1f2ea196a4c3364bd7e796851c4a04f4ab054f945",
+    "bytes": 8306,
+    "mtimeNs": 1795261200129307600,
+    "masterMtime": "2026-11-21T11:40:00.129Z",
+    "masterSize": 8306
+  },
+  "docs/control/tasks/D-05.json": {
+    "sha256": "fe0e7c936ec26f6ef6ed9d678cca498f127b992480cbd78ff0d8d627fb2bbe5f",
+    "bytes": 2595,
+    "mtimeNs": 1795261200123766500,
+    "masterMtime": "2026-11-21T11:40:00.124Z",
+    "masterSize": 2595
+  },
+  "docs/control/tasks/D-06.json": {
+    "sha256": "e991ac13057df4cad23cf6b5a9b84b2126d0231aff20f2ef2e48a082c6a400d8",
+    "bytes": 3269,
+    "mtimeNs": 1796057794467228400,
+    "masterMtime": "2026-11-30T16:56:34.467Z",
+    "masterSize": 3269
+  },
+  "docs/control/tasks/D-07.json": {
+    "sha256": "41f5818221c12a0aa817ae28eb68a5fe3745c4a1dbea6cdfedb5f25af445f56b",
+    "bytes": 1809,
+    "mtimeNs": 1796226358696774400,
+    "masterMtime": "2026-12-02T15:45:58.697Z",
+    "masterSize": 1809
+  },
+  "docs/control/tasks/E-00.json": {
+    "sha256": "9d83c4f3bfd3eeca1162783b71a074e34f6c47a679e730453a3c36675deb59e5",
+    "bytes": 2457,
+    "mtimeNs": 1795130814706556200,
+    "masterMtime": "2026-11-19T23:26:54.707Z",
+    "masterSize": 2457
+  },
+  "docs/control/tasks/E-01.json": {
+    "sha256": "e734a534b1c8929d5ef225a077c76fd4c1d45ab6f04797030384831cacd00012",
+    "bytes": 27187,
+    "mtimeNs": 1795186445421879700,
+    "masterMtime": "2026-11-20T14:54:05.422Z",
+    "masterSize": 27187
+  },
+  "docs/control/tasks/E-02.json": {
+    "sha256": "ce19c8b72d431ef2cc1e92a5d5bacb04cf1f436718949e1d3c4148ce8afb6571",
+    "bytes": 3651,
+    "mtimeNs": 1795169325745241900,
+    "masterMtime": "2026-11-20T10:08:45.745Z",
+    "masterSize": 3651
+  },
+  "docs/control/tasks/E-03.json": {
+    "sha256": "7d8a09dd24c2e62a7fd0f3f33622f37a12877cafdb80fe6440049af1f1e5c1e3",
+    "bytes": 12264,
+    "mtimeNs": 1795156284987023500,
+    "masterMtime": "2026-11-20T06:31:24.987Z",
+    "masterSize": 12264
+  },
+  "docs/control/tasks/E-04.json": {
+    "sha256": "7215503bccfd55701546094b5b2b7c62a2d300e59518c4e217edb89de4927964",
+    "bytes": 7071,
+    "mtimeNs": 1795160158721841500,
+    "masterMtime": "2026-11-20T07:35:58.722Z",
+    "masterSize": 7071
+  },
+  "docs/control/tasks/E-05.json": {
+    "sha256": "fda8e14d7cc4e13986eec41fe82f64ee3e8b743dde17f40a5c262ad1fc17ebe5",
+    "bytes": 2536,
+    "mtimeNs": 1795169325746241200,
+    "masterMtime": "2026-11-20T10:08:45.746Z",
+    "masterSize": 2536
+  },
+  "docs/control/tasks/E-06.json": {
+    "sha256": "3b9469a9863f87f9c5b12c1a0ebec1a0765d3f923779554ea22b669ded61790f",
+    "bytes": 5330,
+    "mtimeNs": 1795188472634554000,
+    "masterMtime": "2026-11-20T15:27:52.635Z",
+    "masterSize": 5330
+  },
+  "docs/control/tasks/E-07.json": {
+    "sha256": "c78a23e9570ae43a495140ced4d3116e979c0402a147e71e9fda82f79a576bdc",
+    "bytes": 2220,
+    "mtimeNs": 1795156284991024400,
+    "masterMtime": "2026-11-20T06:31:24.991Z",
+    "masterSize": 2220
+  },
+  "docs/control/tasks/E-07a.json": {
+    "sha256": "08ed8e359523fde341c30de7eb69582e5af8e98010b3e222117145759d34c2ce",
+    "bytes": 6663,
+    "mtimeNs": 1795156284988027500,
+    "masterMtime": "2026-11-20T06:31:24.988Z",
+    "masterSize": 6663
+  },
+  "docs/control/tasks/E-07b.json": {
+    "sha256": "2e8d1700b72da87a50925bcc36d8468a8598d5e300966e1f2702f1322a302796",
+    "bytes": 7059,
+    "mtimeNs": 1795156284989024600,
+    "masterMtime": "2026-11-20T06:31:24.989Z",
+    "masterSize": 7059
+  },
+  "docs/control/tasks/E-08.json": {
+    "sha256": "3a7ed789e182eff94ee16c7edc900a00e92fa8b35c90fdb4ca147056c13e696c",
+    "bytes": 3112,
+    "mtimeNs": 1795138365039463900,
+    "masterMtime": "2026-11-20T01:32:45.039Z",
+    "masterSize": 3112
+  },
+  "docs/control/tasks/E-08a.json": {
+    "sha256": "c9b36be6efef27fcda12a374f1d6a13bfe8171beb715ca6bc40cb41f0d27f0c5",
+    "bytes": 3766,
+    "mtimeNs": 1795138365037462500,
+    "masterMtime": "2026-11-20T01:32:45.037Z",
+    "masterSize": 3766
+  },
+  "docs/control/tasks/E-08b.json": {
+    "sha256": "ef982151693cfbac73e906f502eb20e377d278c1c354e2e2c4d60a812af44610",
+    "bytes": 3774,
+    "mtimeNs": 1795138365038461600,
+    "masterMtime": "2026-11-20T01:32:45.038Z",
+    "masterSize": 3774
+  },
+  "docs/control/tasks/E-09.json": {
+    "sha256": "33f55817617a7dd841271393d1fa9d03b8b36f915a72c666bd4491db217ad5de",
+    "bytes": 6751,
+    "mtimeNs": 1795186445421879700,
+    "masterMtime": "2026-11-20T14:54:05.422Z",
+    "masterSize": 6751
+  },
+  "docs/control/tasks/E-10.json": {
+    "sha256": "ba92b6ff95cfd5b419f94bd2692f70821cbcb1976bb693ff77339c374dc8c7f8",
+    "bytes": 13050,
+    "mtimeNs": 1795186445422878100,
+    "masterMtime": "2026-11-20T14:54:05.423Z",
+    "masterSize": 13050
+  },
+  "docs/control/tasks/E-11.json": {
+    "sha256": "bba8dec83ec22d09d45e966bd44e3fffa57bd91aee8b6b43551c38537d4d4818",
+    "bytes": 2006,
+    "mtimeNs": 1795186569712738100,
+    "masterMtime": "2026-11-20T14:56:09.713Z",
+    "masterSize": 2006
+  },
+  "docs/control/tasks/E-12.json": {
+    "sha256": "173e2cc4429cda332548373f8d1c2a65155e90cdbb04fb6919e8df94dbdccc75",
+    "bytes": 9811,
+    "mtimeNs": 1795191231701153400,
+    "masterMtime": "2026-11-20T16:13:51.701Z",
+    "masterSize": 9811
+  },
+  "docs/control/tasks/E-13.json": {
+    "sha256": "389ef92563f3645949e30bc0b9fd3ee3927946b6403d2b432349b76ebcd2359e",
+    "bytes": 3136,
+    "mtimeNs": 1795273331997418100,
+    "masterMtime": "2026-11-21T15:02:11.997Z",
+    "masterSize": 3136
+  },
+  "docs/control/tasks/G-02.json": {
+    "sha256": "68054b851e1b378b1c07a8895f12664e66a0472fff6d6bb44b3c4a0c0be1f5cd",
+    "bytes": 3486,
+    "mtimeNs": 1795195094960106000,
+    "masterMtime": "2026-11-20T17:18:14.960Z",
+    "masterSize": 3486
+  },
+  "docs/control/tasks/G-02b.json": {
+    "sha256": "1c54d2b3d1e9fff4c38f6288a3593312b284e475eae4b31b4ed5da96c6a1306b",
+    "bytes": 15562,
+    "mtimeNs": 1795261200126306400,
+    "masterMtime": "2026-11-21T11:40:00.126Z",
+    "masterSize": 15562
+  },
+  "docs/control/tasks/G-02c.json": {
+    "sha256": "7c65a4d89434422c65d8738e20d0350ce0faacbe24ecf4e0efb50be3d5a3462e",
+    "bytes": 22130,
+    "mtimeNs": 1795261200127306900,
+    "masterMtime": "2026-11-21T11:40:00.127Z",
+    "masterSize": 22130
+  },
+  "docs/control/tasks/G-02d.json": {
+    "sha256": "0a3db80188fcd97fca09e792f3ea4389ed7981e18006d8c6618d4cd1442e8c36",
+    "bytes": 6954,
+    "mtimeNs": 1796310558353468700,
+    "masterMtime": "2026-12-03T15:07:37.480Z",
+    "masterSize": 6716
+  },
+  "docs/control/tasks/G-03.json": {
+    "sha256": "d3cceafbc9b4c23048839e9767ce2947deede666460cde2489bb66c956f47c91",
+    "bytes": 5411,
+    "mtimeNs": 1795188708929472800,
+    "masterMtime": "2026-11-20T15:31:48.929Z",
+    "masterSize": 5411
+  },
+  "docs/control/tasks/I-01.json": {
+    "sha256": "99b5d3991ab502e79f779ed60b6e4a30d60373d6aa05f5fa3b2aee5fa19ac370",
+    "bytes": 15735,
+    "mtimeNs": 1795261200125307300,
+    "masterMtime": "2026-11-21T11:40:00.125Z",
+    "masterSize": 15735
+  },
+  "docs/control/tasks/V-01.json": {
+    "sha256": "62e843852d9560ff20f803c5471b6494324886501143e1d0f2399eb72235dd18",
+    "bytes": 8553,
+    "mtimeNs": 1796226358696774400,
+    "masterMtime": "2026-12-02T15:45:58.697Z",
+    "masterSize": 8553
+  },
+  "docs/control/tasks/V-02.json": {
+    "sha256": "40515a3cf7f641cfaecccaefdce5c861153abca17379b09f630af92939ba79fd",
+    "bytes": 15363,
+    "mtimeNs": 1796310603058772000,
+    "masterMtime": "2026-12-03T14:58:13.333Z",
+    "masterSize": 14420
+  },
+  "docs/control/tasks/V-03.json": {
+    "sha256": "ce204ef3acb02172c03b257d45d318da4f6ad63898a981ff8c40d4037aa24d88",
+    "bytes": 5976,
+    "mtimeNs": 1796309893333641600,
+    "masterMtime": "2026-12-03T14:58:13.334Z",
+    "masterSize": 5976
+  }
+}

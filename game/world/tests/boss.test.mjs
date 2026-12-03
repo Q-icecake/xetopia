@@ -6,17 +6,16 @@ test('boss reset, damage, invulnerability, cooldown and repeated-failure help pr
 test('one swing damages at most once and only during recovery; new swings require cooldown',()=>{
   const g=new BossGame();g.start();g.p.x=690;g.attack();for(let i=0;i<29;i++)g.step(1/120);assert.equal(g.b.hp,30);g.enter('recover');g.p.cool=0;g.attack();for(let i=0;i<29;i++)g.step(1/120);assert.equal(g.b.hp,29);g.attack();g.step(1/120);assert.equal(g.b.hp,29);for(let i=0;i<12;i++)g.step(1/120);g.attack();g.step(1/120);assert.equal(g.b.hp,28);
 });
+import {bossInput} from '../../browser-tests/g02d-bot.mjs';
 function fight(useMath=false){
  const g=new BossGame();g.start();let hits=0,lastHP=30,minX=760,maxX=0;
  for(let i=0;i<120*160&&g.state==='playing';i++){
   g.keys.clear();minX=Math.min(minX,g.b.x);maxX=Math.max(maxX,g.b.x);
-  const avoiding=g.pattern==='spikes'&&(g.phase==='warn'||g.phase==='attack'&&g.timer>.35);
-  const near=g.b.x-64;
-  const candidates=Array.from({length:42},(_,j)=>40+j*20).filter(x=>g.zones.every(z=>Math.abs(x+15-z)>65));
-  const target=avoiding?candidates.sort((a,b)=>Math.abs(a-near)-Math.abs(b-near))[0]:near;
-  if(g.p.x<target-2)g.keys.add('KeyD');else if(g.p.x>target+2)g.keys.add('KeyA');else if(g.phase==='recover'&&g.p.face<0)g.keys.add('KeyD');
-  if(g.phase==='warn'&&g.pattern==='wave'&&g.timer<.35&&g.p.y>=422)g.jump();
-  if(g.phase==='recover'&&g.p.face>0){if(useMath&&g.light===2)g.fire();g.attack();}
+  const input=bossInput(g);
+  if(input.walk)g.keys.add(input.walk>0?'KeyD':'KeyA');
+  if(input.jump)g.jump();
+  if(useMath&&input.shoot)g.fire();
+  if(input.swing)g.attack();
   g.step(1/120);if(g.b.hp!==lastHP){hits++;lastHP=g.b.hp;}
  }
  return {g,hits,minX,maxX};

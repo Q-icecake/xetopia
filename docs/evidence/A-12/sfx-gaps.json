@@ -1,0 +1,1580 @@
+{
+  "scope": "다운로드 명단은 S ID 41개. 게임 assets.json의 40개는 B 6 + S 34. 가공 52개 파일명은 음악 포함 편집판 기준이며 OGG/MP3로 총 104개 파일. 전수 대조.",
+  "counts": {
+    "sourceSfx": 41,
+    "processedVariants": 52,
+    "encodedFiles": 104,
+    "gapTypes": 4,
+    "gapEvents": 18,
+    "candidateCount": 8
+  },
+  "sources": "DOWNLOAD_MANIFEST.json과 개별 .source.json, PROCESSED_MANIFEST.json, game/audio/assets.json, events.mjs",
+  "candidateEvidence": {
+    "provider": "SFXMint",
+    "queries": [
+      {
+        "query": "chalk writing",
+        "requestId": "638510e8-4b8a-48fa-a194-0f72cb88a579",
+        "directHits": 1,
+        "closest": 0
+      },
+      {
+        "query": "paper rustle",
+        "requestId": "b68cbac7-9340-4f03-ba4a-dcf5204e2055",
+        "directHits": 5,
+        "closest": 0
+      },
+      {
+        "query": "chalk snap",
+        "requestId": "62ed279b-b075-47b4-815f-b553925fb947",
+        "directHits": 0,
+        "closest": 5
+      },
+      {
+        "query": "ice slide",
+        "requestId": "f077e216-7574-4234-8a16-a23dbdd8fab5",
+        "directHits": 1,
+        "closest": 0
+      },
+      {
+        "query": "chalkboard",
+        "requestId": "30947f8f-475e-417f-b77c-6804b8d2d760",
+        "directHits": 3,
+        "closest": 0
+      },
+      {
+        "query": "page turn",
+        "requestId": "89acd0c7-ee3b-486e-987b-84d92df47d51",
+        "directHits": 8,
+        "closest": 0
+      },
+      {
+        "query": "twig snap",
+        "requestId": "90bd216b-6dff-41f7-acc6-f85f3cd2a0d0",
+        "directHits": 8,
+        "closest": 0
+      },
+      {
+        "query": "ice skating",
+        "requestId": "0a502682-4aab-417f-a4d5-42429cba768b",
+        "directHits": 0,
+        "closest": 8
+      },
+      {
+        "query": "ice scrape",
+        "requestId": "2f641bd2-f9be-45a0-9bc5-48093eb1eaec",
+        "directHits": 0,
+        "closest": 8
+      },
+      {
+        "query": "ski",
+        "requestId": "3d80dadb-50e3-411d-8c14-b286109a31eb",
+        "directHits": 8,
+        "closest": 0
+      },
+      {
+        "query": "pencil writing",
+        "requestId": "ad2c9b34-9c2b-4c0a-8ef8-177f159edd79",
+        "directHits": 8,
+        "closest": 0
+      }
+    ],
+    "detailLookups": 8,
+    "authorPolicy": "개별 작가 필드 미제공은 unknown. 배포처는 SFXMint.",
+    "listenStatus": "메타데이터 조회. 미리듣기 링크만 기록. 파일 취득·청취 없음."
+  },
+  "gaps": [
+    {
+      "id": "chalk",
+      "label": "분필 획·칠판 마찰",
+      "reason": "보유 S02는 점음, S60은 무거운 상자 마찰이라 가는 연속 획이 비어 있다.",
+      "events": [
+        {
+          "eventId": "V00_C01-E01",
+          "sceneFrame": 8,
+          "action": "칠판에 x의 첫 획"
+        },
+        {
+          "eventId": "V00_C04-E02",
+          "sceneFrame": 527,
+          "action": "칠판의 획이 차고 지워짐"
+        },
+        {
+          "eventId": "V03_C01-E01",
+          "sceneFrame": 6,
+          "action": "격자 첫 줄"
+        },
+        {
+          "eventId": "V04_C03-E02",
+          "sceneFrame": 313,
+          "action": "아치 너머 길 그리기"
+        },
+        {
+          "eventId": "V14_C02-E03",
+          "sceneFrame": 215,
+          "action": "도입 그림까지 선을 이음"
+        },
+        {
+          "eventId": "V14_C03-E03",
+          "sceneFrame": 359,
+          "action": "빈 서랍에 첫 줄"
+        },
+        {
+          "eventId": "V19_C03-E04",
+          "sceneFrame": 357,
+          "action": "첫 기록의 획"
+        },
+        {
+          "eventId": "V21_C03-E01",
+          "sceneFrame": 287,
+          "action": "분필 선이 트랙을 앞질러 그림"
+        },
+        {
+          "eventId": "V21_C04-E02",
+          "sceneFrame": 486,
+          "action": "X의 선 그림"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "SFXMINT/classroom-ambience-02",
+          "slug": "classroom-ambience-02",
+          "title": "Chalkboard Classroom Ambience 02",
+          "author": "unknown",
+          "publisher": "SFXMint",
+          "license": "CC0-1.0",
+          "durationMs": 6614,
+          "previewMP3": "https://sfxmint.com/dl/classroom-ambience-02.mp3?src=mcp",
+          "sourcePage": "https://sfxmint.com/sounds/classroom-ambience-02",
+          "originalWAV": "https://sfxmint.com/dl/classroom-ambience-02.wav?src=mcp",
+          "fit": "교실의 분필 획. 방 잔음과 획 끝을 검수",
+          "downloaded": false
+        },
+        {
+          "id": "SFXMINT/pencil-writing-02",
+          "slug": "pencil-writing-02",
+          "title": "Quick Scratch Pencil Writing 02",
+          "author": "unknown",
+          "publisher": "SFXMint",
+          "license": "CC0-1.0",
+          "durationMs": 1192,
+          "previewMP3": "https://sfxmint.com/dl/pencil-writing-02.mp3?src=mcp",
+          "sourcePage": "https://sfxmint.com/sounds/pencil-writing-02",
+          "originalWAV": "https://sfxmint.com/dl/pencil-writing-02.wav?src=mcp",
+          "fit": "짧은 마찰 대안. 종이·흑연 질감 차이를 검수",
+          "downloaded": false
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "label": "종이 넘김·펼침",
+      "reason": "S47은 공기 가름, S87은 충격이라 종이 섬유의 팔랑거림이 비어 있다.",
+      "events": [
+        {
+          "eventId": "V00_C04-E01",
+          "sceneFrame": 470,
+          "action": "노트가 쌓이며 계절이 넘어감"
+        },
+        {
+          "eventId": "V00_C05-E02",
+          "sceneFrame": 630,
+          "action": "흩어지는 낱장"
+        },
+        {
+          "eventId": "V00_C05-E04",
+          "sceneFrame": 689,
+          "action": "마지막 종이가 내려앉음"
+        },
+        {
+          "eventId": "V00_C12-E01",
+          "sceneFrame": 1543,
+          "action": "첫 종이가 소용돌이에 빨려듦"
+        },
+        {
+          "eventId": "V20_C03-E02",
+          "sceneFrame": 307,
+          "action": "종이가 펼쳐짐"
+        },
+        {
+          "eventId": "V22_C01-E01",
+          "sceneFrame": 12,
+          "action": "연습 격자 접힘"
+        },
+        {
+          "eventId": "V22_C01-E02",
+          "sceneFrame": 32,
+          "action": "실전 격자 펼침"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "SFXMINT/paper-fabric-page-turn-03",
+          "slug": "paper-fabric-page-turn-03",
+          "title": "Multiple Flipping Page Turning 03",
+          "author": "unknown",
+          "publisher": "SFXMint",
+          "license": "CC0-1.0",
+          "durationMs": 2000,
+          "previewMP3": "https://sfxmint.com/dl/paper-fabric-page-turn-03.mp3?src=mcp",
+          "sourcePage": "https://sfxmint.com/sounds/paper-fabric-page-turn-03",
+          "originalWAV": "https://sfxmint.com/dl/paper-fabric-page-turn-03.wav?src=mcp",
+          "fit": "여러 장이 팔랑거리며 펼쳐지는 동작",
+          "downloaded": false
+        },
+        {
+          "id": "SFXMINT/newspaper-03",
+          "slug": "newspaper-03",
+          "title": "Breakfast Page Newspaper 03",
+          "author": "unknown",
+          "publisher": "SFXMint",
+          "license": "CC0-1.0",
+          "durationMs": 1188,
+          "previewMP3": "https://sfxmint.com/dl/newspaper-03.mp3?src=mcp",
+          "sourcePage": "https://sfxmint.com/sounds/newspaper-03",
+          "originalWAV": "https://sfxmint.com/dl/newspaper-03.wav?src=mcp",
+          "fit": "한 장이 넘어가는 작은 동작. 얇은 종이 질감",
+          "downloaded": false
+        }
+      ]
+    },
+    {
+      "id": "snap",
+      "label": "몽당분필의 마른 파절",
+      "reason": "S20은 주먹 충격, S30은 빛 파편에 배정. 부러지는 짧고 메마른 소리가 필요하다.",
+      "events": [
+        {
+          "eventId": "V00_C10-E02",
+          "sceneFrame": 1315,
+          "action": "바닥에서 몽당분필이 부러짐"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "SFXMINT/growth-23e6cb2a9dba5bd6a3f705dd-retry",
+          "slug": "growth-23e6cb2a9dba5bd6a3f705dd-retry",
+          "title": "Small Dry Twig Snap",
+          "author": "unknown",
+          "publisher": "SFXMint",
+          "license": "CC0-1.0",
+          "durationMs": 800,
+          "previewMP3": "https://sfxmint.com/dl/growth-23e6cb2a9dba5bd6a3f705dd-retry.mp3?src=mcp",
+          "sourcePage": "https://sfxmint.com/sounds/small-dry-twig-snap",
+          "originalWAV": "https://sfxmint.com/dl/growth-23e6cb2a9dba5bd6a3f705dd-retry.wav?src=mcp",
+          "fit": "가는 나뭇가지 한 번 꺾임. 분필 파절의 대역",
+          "downloaded": false
+        },
+        {
+          "id": "SFXMINT/wood-snap-06",
+          "slug": "wood-snap-06",
+          "title": "Small Twig Wood Snap 06",
+          "author": "unknown",
+          "publisher": "SFXMint",
+          "license": "CC0-1.0",
+          "durationMs": 421,
+          "previewMP3": "https://sfxmint.com/dl/wood-snap-06.mp3?src=mcp",
+          "sourcePage": "https://sfxmint.com/sounds/wood-snap-06",
+          "originalWAV": "https://sfxmint.com/dl/wood-snap-06.wav?src=mcp",
+          "fit": "마른 나뭇가지가 끊기는 대안. 발소리 혼입 검수",
+          "downloaded": false
+        }
+      ]
+    },
+    {
+      "id": "ice",
+      "label": "얼음 위 옆미끄럼",
+      "reason": "게임 ice:slide는 무음. S39는 바람, S47은 휙 소리여서 얼음 표면의 짧은 마찰이 비어 있다.",
+      "events": [
+        {
+          "eventId": "V10_C02-E01",
+          "sceneFrame": 159,
+          "action": "X가 얼음 위로 옆미끄럼"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "SFXMINT/growth-12486c90be38f7406f27ffd3-part-1-v2",
+          "slug": "growth-12486c90be38f7406f27ffd3-part-1-v2",
+          "title": "Ski on Snow",
+          "author": "unknown",
+          "publisher": "SFXMint",
+          "license": "CC0-1.0",
+          "durationMs": 2500,
+          "previewMP3": "https://sfxmint.com/dl/growth-12486c90be38f7406f27ffd3-part-1-v2.mp3?src=mcp",
+          "sourcePage": "https://sfxmint.com/sounds/ski-on-snow",
+          "originalWAV": "https://sfxmint.com/dl/growth-12486c90be38f7406f27ffd3-part-1-v2.wav?src=mcp",
+          "fit": "단단한 눈 위의 짧은 활주. 얼음 마찰 대안",
+          "downloaded": false
+        },
+        {
+          "id": "SFXMINT/ski-stop-02",
+          "slug": "ski-stop-02",
+          "title": "Sideways Ski Stop 02",
+          "author": "unknown",
+          "publisher": "SFXMint",
+          "license": "CC0-1.0",
+          "durationMs": 2500,
+          "previewMP3": "https://sfxmint.com/dl/ski-stop-02.mp3?src=mcp",
+          "sourcePage": "https://sfxmint.com/sounds/ski-stop-02",
+          "originalWAV": "https://sfxmint.com/dl/ski-stop-02.wav?src=mcp",
+          "fit": "옆으로 밀렸다 멈추는 질감. 눈 마찰과 길이 검수",
+          "downloaded": false
+        }
+      ]
+    }
+  ],
+  "heldInventory": [
+    {
+      "id": "S02",
+      "title": "Subtle Interface Hover Tick 15",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S02/original/ui-hover-15.mp3",
+      "sidecar": "video/public/audio/game-20261112/sfx/S02/original/ui-hover-15.mp3.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S02.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "47c7b67e2752aeae9e91db6d16550956c1f48cfe9ceb82520e02331c5cdad2da"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S02.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "f85919219928800acf8057fd31d3fb07320574889c6ccfac6a69fef92900cda7"
+        }
+      ],
+      "usedAt": [
+        "V00_C01-E02",
+        "V00_C07-E01",
+        "V00_C07-E02",
+        "V02_C02-E03",
+        "V02_C02-E04",
+        "V03_C01-E02",
+        "V04_C02-E02",
+        "V06_C01-E01",
+        "V10_C01-E02",
+        "V14_C03-E01",
+        "V19_C02-E01",
+        "V19_C04-E02",
+        "V19_C04-E03",
+        "V20_C02-E02",
+        "V20_C02-E03",
+        "V21_C04-E03",
+        "V21_C06-E02",
+        "V24_C01-E01"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S03",
+      "title": "Short Menu Selection Blip 12",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S03/original/ui-menu-12.mp3",
+      "sidecar": "video/public/audio/game-20261112/sfx/S03/original/ui-menu-12.mp3.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S03.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "901e9088c29602548baf1c6e4d487d3ebc5fc7f694b81f4a2c1a008b1fcc5847"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S03.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "5e0ffd32b341329d741fbeea0cbb41fe3040d471df3ba84662216d1d0b2e123a"
+        }
+      ],
+      "usedAt": [
+        "V00_C02-E04",
+        "V04_C01-E02",
+        "V04_C02-E05",
+        "V04_C03-E01",
+        "V17_C02-E02",
+        "V17_C02-E03",
+        "V17_C02-E04"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S04",
+      "title": "Gentle Interface Pop 57",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S04/original/ui-pop-57.mp3",
+      "sidecar": "video/public/audio/game-20261112/sfx/S04/original/ui-pop-57.mp3.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S04.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "8689be9a09aba2da4487df9e149b4df6a8d20d20e05ea38d8d42a96846100667"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S04.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "b2457a060fea8d0f95f11ca9febba51bf9adeab9f2ae6fc87b978135c253ddd2"
+        }
+      ],
+      "usedAt": [
+        "V00_C15-E02",
+        "V07_C02-E03",
+        "V17_C03-E01"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S09",
+      "title": "Warm Gentle Success Chime 68 (No Reverb)",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S09/original/feedback-success-68.mp3",
+      "sidecar": "video/public/audio/game-20261112/sfx/S09/original/feedback-success-68.mp3.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S09.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "d86302b51d46986385ce43d236349a488687e6d0c75843f1b68391e69603f918"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S09.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "4d887ca7a94b61131a1c4fa07111bdcbb324bd5c03994f904e75c39e29db96e8"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S80",
+      "title": "Falling Cartoon Bloop 03",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S80/original/cartoon-bloop-03.mp3",
+      "sidecar": "video/public/audio/game-20261112/sfx/S80/original/cartoon-bloop-03.mp3.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S80.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "44ac0c9606e2c95db34349e073e9bb6869174112825aa9a779a097a56c16deb1"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S80.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "7957f45ed96e583c47771b72ee3edbc1abce9404b5e50cbaa1ddda46b15e7353"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S10",
+      "title": "Ascending Arpeggio Level Up Fanfare 71",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S10/original/feedback-level-up-71.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S10/original/feedback-level-up-71.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S10.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "504db99d0ae45ca4a782abebbcf83206676b6aed3a8c4dff60ae6a7f6114ded4"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S10.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "179da25dee7ba9a2aeb906be4e170c1aab11ee4aae58ac1b3bb8b86aad752326"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S14",
+      "title": "Short UI Error 05 (No Reverb)",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S14/original/short-ui-error-05.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S14/original/short-ui-error-05.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S14.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "88d9d42f00af77d5cf009478eae79c1076b77a3d53da2ed0b26572753aca4aaa"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S14.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "2b9a3a4edb82ae0a6d2311587a969e693b91878e16f59d93ea5b96a4b3be967e"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S15",
+      "title": "Muted Thud-Like Error Buzz 62",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S15/original/feedback-error-62.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S15/original/feedback-error-62.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S15.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "d9869962156f11d4e4921c3ae299098432bc6ff2884f1f092776d0954a3d572c"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S15.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "187d9b1adc1bd8f3907c0f83078072547defe22f9897212cb51d0b6f5b57cac8"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S16",
+      "title": "Slow 8-Bit Game Over Jingle 65",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S16/original/retro-game-game-over-65.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S16/original/retro-game-game-over-65.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S16.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "e3244245af4d9fea4ed7182811fe39e86bc9b94e1f0907f7e9b442c6d383d418"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S16.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "2bddfe58cc623d1eece0ab4026d7eee176f98b656946264ed93e47914f5ac44b"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S20",
+      "title": "Cracking Punch Impact 67",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S20/original/impact-punch-67.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S20/original/impact-punch-67.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S20.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "a67ee59f08e2a3ad5469ce66f5d73af4a2fe96b4245d3b431b7182e94dafcc12"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S20.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "21408141f1ed1039243c7cab22411a2ab8e7218cc99eb7be3128108ae497b6d7"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S22",
+      "title": "Quick Door Opening 50",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S22/original/door-open-50.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S22/original/door-open-50.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S22.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "adc64c6c5116dbae9ea7f8ca1eb250f782c894eb38980342cd538c0e9904411f"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S22.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "0713a3d937a883d7d1455a1cef086d3c17f24060e2037157b514552fa06f6db3"
+        }
+      ],
+      "usedAt": [
+        "V01_C01-E01"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S27",
+      "title": "Healing Warm Magic Spell Cast 17",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S27/original/magic-scifi-spell-17.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S27/original/magic-scifi-spell-17.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S27.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "0af837204005e5b18760737d7321b7b63daa547708920821d28e339a7f0eb58c"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S27.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "9a52fdf5ce2dc939b887a4ba5153550d3154173852b2e8cfe12ad0edba270242"
+        }
+      ],
+      "usedAt": [
+        "V07_C01-E01",
+        "V09_C01-E02",
+        "V12_C01-E01",
+        "V14_C02-E01",
+        "V21_C02-E03"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S28",
+      "title": "Flying Bolt Magic Projectile 01",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S28/original/magic-projectile-01.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S28/original/magic-projectile-01.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S28.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "3b8d4d6651184fb2524ec62c69656b4cb108d881516f8e1f5309be94e5c809f5"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S28.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "927a07bff3ebecc1b8c6e0b2b394ad897255cc5df15c84e60e8992c84f510afd"
+        }
+      ],
+      "usedAt": [
+        "V00_C13-E02",
+        "V00_C15-E01",
+        "V02_C01-E01",
+        "V07_C02-E04",
+        "V09_C01-E01",
+        "V09_C03-E01",
+        "V09_C03-E02",
+        "V14_C01-E02",
+        "V17_C01-E01",
+        "V17_C02-E05",
+        "V19_C01-E01",
+        "V20_C07-E01",
+        "V21_C05-E01",
+        "V23_C01-E02"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S30",
+      "title": "Crystalline Magic Sparkle",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S30/original/owner-2026-09-22-short-magic-sparkle.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S30/original/owner-2026-09-22-short-magic-sparkle.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S30.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "abe77defe1ab642362a09d40512b0169837e3ae8a6ee0ef45cd28ee5033d65ac"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S30.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "f0c5b042666e2909e5406871cba8a8d34a24a452e09587ac30f4dfa49f58e537"
+        }
+      ],
+      "usedAt": [
+        "V00_C02-E02",
+        "V00_C07-E03",
+        "V00_C08-E03",
+        "V00_C10-E03",
+        "V00_C15-E03",
+        "V00_C16-E05",
+        "V02_C01-E02",
+        "V03_C01-E03",
+        "V04_C01-E03",
+        "V05_C01-E03",
+        "V05_C04-E01",
+        "V09_C03-E03",
+        "V09_C04-E05",
+        "V10_C03-E01",
+        "V10_C05-E01",
+        "V12_C02-E01",
+        "V12_C03-E03",
+        "V14_C01-E01",
+        "V14_C03-E02",
+        "V15_C01-E01",
+        "V15_C01-E02",
+        "V15_C01-E03",
+        "V15_C03-E02",
+        "V20_C08-E02",
+        "V20_C08-E03",
+        "V21_C01-E02",
+        "V21_C04-E01",
+        "V21_C06-E01"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S32",
+      "title": "Opening Whoosh Magic Portal 32",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S32/original/magic-scifi-portal-32.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S32/original/magic-scifi-portal-32.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S32.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "3d86a08b3d87402c68b378aa2b92c1327f5242df5ea5ee943af3fafc7cba4474"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S32.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "166f4580555298b1926d0c61d2a00f20dd1f1fb9d2dc14985024acd9ea641461"
+        }
+      ],
+      "usedAt": [
+        "V00_C12-E02"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S33",
+      "title": "Single Warm Kalimba Note 71",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S33/original/instrument-kalimba-71.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S33/original/instrument-kalimba-71.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S33.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "91b6c4e01483c57d19d0f50cc41c8f3436a12c607ea0e94cb8131f9d7f62dc56"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S33.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "0aa5b4390c8a853738790185b87847a67569057a5efdd3572332ea76041fba69"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S35",
+      "title": "Deep Meditative Singing Bowl 68",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S35/original/instrument-singing-bowl-68.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S35/original/instrument-singing-bowl-68.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S35.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "35e73912bbf3d00d180f888c3e6ce49dffd1b9bc51e4baf6456a540b603d1d33"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S35.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "7ae30b2da64ad28a1a55bf51cada3d68b63794ac1236a2172d775ccde1a33869"
+        }
+      ],
+      "usedAt": [
+        "V15_C02-E01",
+        "V19_C04-E04",
+        "V20_C05-E02"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S36",
+      "title": "Deep Church-Style Single Bell Strike 63",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S36/original/instrument-bell-63.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S36/original/instrument-bell-63.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S36.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "12e26ed89ee625f40edfad2dbe0c8f4f520466474233436cf26c7fa087fd6f94"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S36.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "542c387806836641e44eb13f7a904c1c48764829e94137c40da808bdf4c53ea0"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S38",
+      "title": "Windy Leafy Forest Ambience 38",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S38/original/ambience-forest-38.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S38/original/ambience-forest-38.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S38.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "fb8b7c318a803e5b326489e0de06a3a171dbeec8c6f1d6caf0e0eea30f66301e"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S38.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "62e3188a6e9ac9d8a7751540fc3563ad72517093ce63267c2dffa5f0dbf6248b"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S38_loop.ogg",
+          "variant": "loop",
+          "format": "ogg",
+          "sha256": "c8beaf6668147df6e944513417002740f7aab92e4b0d960ceed1812077eb3e20"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S38_loop.mp3",
+          "variant": "loop",
+          "format": "mp3",
+          "sha256": "b4ba8fbccebebef00b67202b0ca56fa9ae9add55a38a535b0d4c9e68bbcfce19"
+        }
+      ],
+      "usedAt": [
+        "V05_C03 환경",
+        "V05_C04 환경",
+        "V05_C05 환경",
+        "V07_C01 환경",
+        "V07_C02 환경",
+        "V09_C01 환경",
+        "V09_C02 환경",
+        "V09_C03 환경",
+        "V09_C04 환경",
+        "V10_C01 환경",
+        "V10_C02 환경"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S39",
+      "title": "Soft Breeze Wind Ambience 34",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S39/original/ambience-wind-34.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S39/original/ambience-wind-34.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S39.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "e5ca10e7227a087a2513b409781044e641cf4e125ff7a35c16ad5e8acea8154b"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S39.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "bdf903b418cb8aac11ea98a11e5a75d4e680d3256971dc2b38a07dfa2b365bc1"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S39_loop.ogg",
+          "variant": "loop",
+          "format": "ogg",
+          "sha256": "5fc7cb52987ff4fc34bd5a66f71632614a5a203d7b4234a78b279ac41b3738bd"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S39_loop.mp3",
+          "variant": "loop",
+          "format": "mp3",
+          "sha256": "29c5ecd24291774f065e2539df63c875349ed9946131d5a958e5901622e18e2f"
+        }
+      ],
+      "usedAt": [
+        "V10_C01 환경",
+        "V10_C02 환경",
+        "V10_C03 환경",
+        "V10_C04 환경",
+        "V10_C05 환경",
+        "V12_C01 환경",
+        "V12_C02 환경",
+        "V12_C03 환경",
+        "V14_C01 환경",
+        "V14_C02 환경",
+        "V14_C03 환경",
+        "V15_C01 환경"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S43",
+      "title": "Body Takeoff — Cloth and Air Movement",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S43/original/growth-2984449924d4e9e7ac74529f-part-1-v1.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S43/original/growth-2984449924d4e9e7ac74529f-part-1-v1.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S43.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "ee0d0f10cfcdcb6493b9fb0f59361279026ce287b5fb470ca6ceb65496fc4953"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S43.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "6f33060b2771afd79a4df1a238e4e1034802d81943d245ee022e59244ae6e665"
+        }
+      ],
+      "usedAt": [
+        "V00_C16-E01",
+        "V00_C16-E03",
+        "V04_C02-E03",
+        "V05_C03-E02",
+        "V05_C05-E01",
+        "V07_C01-E02",
+        "V12_C01-E03",
+        "V15_C02-E02",
+        "V15_C03-E01",
+        "V17_C01-E04",
+        "V19_C01-E02",
+        "V20_C01-E01",
+        "V20_C05-E01",
+        "V20_C08-E01",
+        "V22_C01-E03"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S44",
+      "title": "Small Animal Hop Landing",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S44/original/growth-7ed712b5b40d3ad7570637ce-part-1-v1.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S44/original/growth-7ed712b5b40d3ad7570637ce-part-1-v1.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S44.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "8ff0f4bb18c6e8574564756559bf1b104950d2a0e5551ae2cda201db7e7b0c28"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S44.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "75636d40f782a9d3ac36053949e12de40f12effab7afd6d372eb00e8168c3e20"
+        }
+      ],
+      "usedAt": [
+        "V00_C14-E01",
+        "V00_C16-E02",
+        "V00_C16-E04",
+        "V01_C01-E05",
+        "V02_C01-E04",
+        "V04_C02-E04",
+        "V05_C01-E01",
+        "V05_C02-E02",
+        "V05_C03-E03",
+        "V05_C05-E02",
+        "V07_C02-E01",
+        "V09_C04-E06",
+        "V10_C01-E01",
+        "V16_C01-E01",
+        "V16_C01-E02"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S47",
+      "title": "Quick Airy Interface Swipe Whoosh 46",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S47/original/ui-swipe-46.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S47/original/ui-swipe-46.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S47.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "ab74c42ab8a4498fc500eabcb5d00e660b50d4970f103936ae789b556ee4af26"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S47.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "d9cdbf02fa9da04c54092f9c8a26a28812b7dd1375eb6e4f275d2aa12c8ea227"
+        }
+      ],
+      "usedAt": [
+        "V00_C02-E03",
+        "V00_C03-E01",
+        "V00_C08-E02",
+        "V00_C10-E01",
+        "V00_C13-E01",
+        "V01_C01-E03",
+        "V01_C01-E04",
+        "V02_C01-E03",
+        "V04_C01-E01",
+        "V04_C02-E01",
+        "V05_C03-E01",
+        "V09_C02-E01",
+        "V10_C02-E02",
+        "V10_C02-E03",
+        "V12_C03-E01",
+        "V17_C02-E01",
+        "V19_C04-E01",
+        "V20_C02-E01",
+        "V20_C03-E01",
+        "V20_C07-E02",
+        "V21_C03-E02",
+        "V23_C01-E01"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S54",
+      "title": "Ground Stomp Earth Spell 08",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S54/original/earth-spell-08.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S54/original/earth-spell-08.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S54.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "d295f75e64aa907dd619719e847b6fe47f31033d35bf6b6890eeb65c7f118fef"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S54.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "d674573ea18d6f24c3a4e9165d3c341b87c0e5e4d508c07782aa55b746f26d09"
+        }
+      ],
+      "usedAt": [
+        "V09_C04-E01",
+        "V09_C04-E02",
+        "V09_C04-E03",
+        "V09_C04-E04",
+        "V21_C02-E01"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S55",
+      "title": "Stone Spike Earth Spell 07",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S55/original/earth-spell-07.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S55/original/earth-spell-07.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S55.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "c8b0f0530fcf6346957011da97e388e705c410f42f3a6444e502e99f9d07e6c8"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S55.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "f46381364011bf4aa7422ab6cb5d181ce38f47b3f898fc30927962e8f0a9a8b5"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S58",
+      "title": "Arrow Shield Block 01",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S58/original/shield-block-01.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S58/original/shield-block-01.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S58.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "09c19d5d4698e19abaf7c30275f6967615a29a6cdfb98347d0f8164f0035f9fc"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S58.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "edd48b4793a46289e7f18d7a4dc3c751a4830b5a0eef603025698da837a2d8e6"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S60",
+      "title": "Stone Scrape Wooden Crate Drag 06",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S60/original/wooden-crate-drag-06.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S60/original/wooden-crate-drag-06.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S60.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "4c691279175e4328e79a2fb48a61a4d2e33df1dd18582ca9fd9c9ebb69ca3d48"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S60.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "6a2b8c3cf58552f92098066219ff79a973a4483625e5bea3ce63f95d89fecfc5"
+        }
+      ],
+      "usedAt": [
+        "V12_C03-E02",
+        "V14_C03-E04",
+        "V17_C01-E02",
+        "V21_C02-E02"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S61",
+      "title": "Distant Bell Toll 03",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S61/original/bell-toll-03.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S61/original/bell-toll-03.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S61.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "47f85a59e5f3ed03a2059ec251d9f1590da8d861a80a30de46e2a864d2520851"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S61.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "56893c52b23b722d715add97cf9f0c9e9bf6458bb38843301ae9f1ebe97f7d95"
+        }
+      ],
+      "usedAt": [
+        "V15_C02 환경",
+        "V17_C02 환경",
+        "V19_C02 환경"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S63",
+      "title": "Neon City Night Ambience 08",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S63/original/city-night-ambience-08.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S63/original/city-night-ambience-08.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S63.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "99796cd2c977ca3c6f9326e6a58bddda60f66552d4046ea706e20492278a568b"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S63.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "c286f06cc17bb61a04668d78d745ad6ae0442f9dac4c0c38b9e11a5ad7e900a2"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S63_loop.ogg",
+          "variant": "loop",
+          "format": "ogg",
+          "sha256": "a1dc3573c99e8178e1e1c1487e0ee0f5319d2bf1b657bcdbbcaa565f4f4b59b5"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S63_loop.mp3",
+          "variant": "loop",
+          "format": "mp3",
+          "sha256": "5e80007f08f7437b5769bcfa2facc72c6912bc7ad0ec95590b51b7b049afa326"
+        }
+      ],
+      "usedAt": [
+        "V02_C01 환경",
+        "V02_C02 환경",
+        "V04_C01 환경",
+        "V04_C02 환경",
+        "V04_C03 환경",
+        "V05_C01 환경",
+        "V05_C02 환경",
+        "V05_C03 환경",
+        "V05_C04 환경"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S86",
+      "title": "Wobbly Cartoon Bloop 05",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S86/original/cartoon-bloop-05.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S86/original/cartoon-bloop-05.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S86.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "ae2caf93f50cf22972756bbe4fa8bd3cd8c4e09348790f0a4cf84368a9d45982"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S86.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "495fb801457bfaaa2dec4de4d2df7ec4ffec50afe924ae9a48110f5808123a31"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S90",
+      "title": "Critical Hitmarker 10",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S90/original/hitmarker-10.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S90/original/hitmarker-10.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S90.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "ff8c9d70668fe1fb97040a966e401624e6069a97b03c10f877ce8c39e98df248"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S90.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "a8ca7cf98984ce25467caa03d0ab4a2c0128aeae1f8887e2a7915f9297670558"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S99",
+      "title": "Glass Reverse Swell 08",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S99/original/reverse-swell-08.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S99/original/reverse-swell-08.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S99.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "a2007254d1cfde3c0f50620763c548286f100d64600002acd5d44fd2dc173725"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S99.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "90ff71d2e87ab8abb806ae0182d7d0485ff46f0baf94608b47c8bba33d09ace7"
+        }
+      ],
+      "usedAt": [
+        "V05_C01-E02",
+        "V05_C02-E01",
+        "V10_C04-E01",
+        "V14_C02-E02",
+        "V20_C01-E02",
+        "V21_C01-E01",
+        "V24_C01-E02"
+      ],
+      "gameSelection": true
+    },
+    {
+      "id": "S101",
+      "title": "Sparkling Gem Collect 03",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S101/original/gem-collect-03.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S101/original/gem-collect-03.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S101.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "8216000b62851e3961b19b3f9ec70151f2b47cbce91bbbb367d3db9f626a5e05"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S101.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "2f85cfe7ac144f616e4b783c8f2eb3eb7b5779d293e667a6ccb0a782105a335b"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S105",
+      "title": "Small Bright Gong Hit 46",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S105/original/instrument-gong-46.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S105/original/instrument-gong-46.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S105.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "8159cfc1699f90c2a1b61cc85ae29aeab4b19c81448b877005e2acf3fdfc054e"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S105.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "8dedd7f1485a321958ef856c9baf47b1761342c89db2cc2a45fcef2b06a6c586"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": true
+    },
+    {
+      "id": "S06",
+      "title": "Tiny Cartoon Pop 26",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S06/original/cartoon-pop-26.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S06/original/cartoon-pop-26.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S06.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "fdef32cfd67eb29ddb65c93f7d38cb6a444a6e6a30d9ce29597758911b3fb084"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S06.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "840ab1afe6c83b90c62053cd60ccf3dfaf4d9a9944b6167a462891ac7db22342"
+        }
+      ],
+      "usedAt": [
+        "V00_C02-E01",
+        "V00_C08-E01",
+        "V00_C14-E02",
+        "V01_C01-E02",
+        "V02_C02-E01",
+        "V04_C01-E04",
+        "V07_C02-E02",
+        "V09_C01-E03",
+        "V12_C01-E02",
+        "V17_C01-E03",
+        "V19_C03-E01",
+        "V19_C03-E02",
+        "V19_C03-E03",
+        "V20_C06-E01",
+        "V20_C06-E02",
+        "V20_C06-E03",
+        "V20_C06-E04",
+        "V21_C05-E02",
+        "V21_C05-E03",
+        "V21_C05-E04"
+      ],
+      "gameSelection": false
+    },
+    {
+      "id": "S19",
+      "title": "Fast Sword Slash With Metal Ring 11",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S19/original/impact-sword-11.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S19/original/impact-sword-11.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S19.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "a18c3bc0232e8968f7c4a350109281e0514072533443f926a05cf4b129b90630"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S19.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "e4f097ec67490eaa0a0f25b0d3b93474d34550b91a535db1766d2009a3c4d5c1"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": false
+    },
+    {
+      "id": "S23",
+      "title": "Double-Chime 8-Bit Coin Pickup 52 (No Reverb)",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S23/original/retro-game-coin-52.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S23/original/retro-game-coin-52.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S23.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "807b85d5549be1195bc680691b6ac813e0b4071eb7cf57f8a6921dfb751ffe29"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S23.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "c429a97b768bf7aa1866b6effbd935466792a90933bf4a6bb34b4ec5ad6194a5"
+        }
+      ],
+      "usedAt": [
+        "V02_C02-E02"
+      ],
+      "gameSelection": false
+    },
+    {
+      "id": "S26",
+      "title": "Glimmering Achievement Unlock 81",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S26/original/feedback-achievement-81.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S26/original/feedback-achievement-81.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S26.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "c03f3c2c4e3134eff82482753f58c03818c16f7ef530c327e14e3dd2ffacf506"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S26.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "c183b0db12d6af71a4dca9457bb1536ab0b770a8d5a21e8264757ea4fc21b66a"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": false
+    },
+    {
+      "id": "S45",
+      "title": "Small Monster Hop Landing",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S45/original/growth-afc563917f534598ab053321-part-1-v1.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S45/original/growth-afc563917f534598ab053321-part-1-v1.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S45.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "efe694d88e3a205a551da34a01db3f1fb9578b734bc274f414c34ed213e2353a"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S45.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "6b978408861a1308a6dfb97cb7e87fe93313ac9979a593af5df9b618867b9e76"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": false
+    },
+    {
+      "id": "S87",
+      "title": "Soft Body Heavy Thud",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S87/original/growth-8a240c2d666bd9242d41a6c3-retry.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S87/original/growth-8a240c2d666bd9242d41a6c3-retry.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S87.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "4356ce40cd7fbb9e131b5af4b519de3e4656c3d9e5246514519611a3eea7e6ab"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S87.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "96ab80bb16627903f740bb35334899f3e7864a0466aa6e6e61f13662283257ac"
+        }
+      ],
+      "usedAt": [
+        "V00_C05-E01",
+        "V00_C05-E03",
+        "V20_C03-E03",
+        "V20_C04-E01",
+        "V20_C04-E02",
+        "V20_C04-E03"
+      ],
+      "gameSelection": false
+    },
+    {
+      "id": "S104",
+      "title": "Double Tile Merge Pop Chime 16",
+      "author": "SFXMint (생성·합성 음원)",
+      "license": "CC0-1.0",
+      "originalPath": "video/public/audio/game-20261112/sfx/S104/original/feedback-merge-16.wav",
+      "sidecar": "video/public/audio/game-20261112/sfx/S104/original/feedback-merge-16.wav.source.json",
+      "processed": [
+        {
+          "file": "video/public/audio/game-20261112/processed/ogg/S104.ogg",
+          "variant": "normal",
+          "format": "ogg",
+          "sha256": "9b01a5b3aa77c54e7914a8447e3b2c88e375e707ed248502e01d624e7aa981d2"
+        },
+        {
+          "file": "video/public/audio/game-20261112/processed/mp3/S104.mp3",
+          "variant": "normal",
+          "format": "mp3",
+          "sha256": "b5505ac204601f7399b8b7a6088529bc20b447ca803f4d64c2a71e878e4359c5"
+        }
+      ],
+      "usedAt": [],
+      "gameSelection": false
+    }
+  ]
+}

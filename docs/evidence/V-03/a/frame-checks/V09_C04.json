@@ -1,0 +1,222 @@
+{
+  "id": "V09_C04",
+  "cutId": "V09_C04",
+  "rawPath": "video/public/art/film-v5/V03D/raw/V09_C04.png",
+  "rawSha256": "4fe40d36b7c7cfc9b5f4ed0889e40401edb32c5ee801277d019f3140d2dcf0c3",
+  "rawSize": [
+    1586,
+    992
+  ],
+  "path": "video/public/art/film-v5/V03D/originals/V09_C04.png",
+  "sha256": "8a92e5b2e50eb5721a9366a58c2339093be5ff53a940013a85e22690e8a86a97",
+  "size": [
+    1920,
+    1200
+  ],
+  "rawMeanRGB": [
+    81.54,
+    79.743,
+    51.031
+  ],
+  "meanRGB": [
+    45.556,
+    93.546,
+    55.023
+  ],
+  "baseRGB": [
+    60.0,
+    122.0,
+    78.0
+  ],
+  "shadeRGB": [
+    30.0,
+    63.0,
+    38.0
+  ],
+  "deltaEToBase": 0.091315,
+  "deltaEToShade": 0.103425,
+  "paletteInBounds": true,
+  "gradeGamma": [
+    [
+      1.76794,
+      0.85176,
+      0.90627
+    ]
+  ],
+  "finalExposure": 1.0,
+  "blueCyanTotal": 18975,
+  "rawBlueCyanOutside": 27631,
+  "blueCyanOutside": 0,
+  "paletteSpillCorrectedPerPass": [
+    221008
+  ],
+  "blueCyanRegions": [
+    {
+      "role": "AI 빛 · 돌 틈 1",
+      "polygon": [
+        [
+          137,
+          485
+        ],
+        [
+          175,
+          485
+        ],
+        [
+          173,
+          588
+        ],
+        [
+          139,
+          588
+        ]
+      ],
+      "blueCyanPixels": 3600
+    },
+    {
+      "role": "AI 빛 · 돌 틈 2",
+      "polygon": [
+        [
+          291,
+          485
+        ],
+        [
+          329,
+          485
+        ],
+        [
+          327,
+          588
+        ],
+        [
+          293,
+          588
+        ]
+      ],
+      "blueCyanPixels": 4811
+    },
+    {
+      "role": "AI 빛 · 돌 틈 3",
+      "polygon": [
+        [
+          438,
+          485
+        ],
+        [
+          476,
+          485
+        ],
+        [
+          474,
+          588
+        ],
+        [
+          440,
+          588
+        ]
+      ],
+      "blueCyanPixels": 3511
+    },
+    {
+      "role": "AI 빛 · 돌 틈 4",
+      "polygon": [
+        [
+          587,
+          485
+        ],
+        [
+          625,
+          485
+        ],
+        [
+          623,
+          588
+        ],
+        [
+          589,
+          588
+        ]
+      ],
+      "blueCyanPixels": 2006
+    },
+    {
+      "role": "AI 빛 · 돌 틈 5",
+      "polygon": [
+        [
+          743,
+          485
+        ],
+        [
+          781,
+          485
+        ],
+        [
+          779,
+          588
+        ],
+        [
+          745,
+          588
+        ]
+      ],
+      "blueCyanPixels": 2689
+    },
+    {
+      "role": "AI 빛 · 돌 틈 6",
+      "polygon": [
+        [
+          899,
+          485
+        ],
+        [
+          938,
+          485
+        ],
+        [
+          935,
+          588
+        ],
+        [
+          901,
+          588
+        ]
+      ],
+      "blueCyanPixels": 2358
+    }
+  ],
+  "x": {
+    "bodyPixels": 84263,
+    "ringPixels": 60948,
+    "bodyMeanOKLab": [
+      0.730552,
+      0.051159,
+      0.13641
+    ],
+    "ringMeanOKLab": [
+      0.518641,
+      -0.055677,
+      0.049303
+    ],
+    "deltaE_OK": 0.2528,
+    "signedDeltaL": 0.211911,
+    "absDeltaL": 0.211911,
+    "bodyBoundsPx": [
+      1032,
+      225,
+      1345,
+      601
+    ],
+    "heightFraction": 0.31333333333333335
+  },
+  "visualReview": {
+    "band": "clear",
+    "readableText": "none",
+    "humanFigure": "none",
+    "cropPermille": [
+      70,
+      140,
+      930,
+      1000
+    ]
+  }
+}

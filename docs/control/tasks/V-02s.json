@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "id": "V-02s",
+  "title": "스타일 시험: V00_C02를 셀·분필 선화·픽셀 세 스타일로",
+  "area": "video",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "baseline": {
+    "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+    "checkpoint": "cp20-r2"
+  },
+  "spec": "docs/specs/V-02d_STYLE_TEST.md",
+  "sources": [
+    "github.com/Vincentwei1021/mg-styles-15 @96dbd78 (MIT)",
+    "Master 평가: 본편 전환 비권장, 기법·평가표 차용 권장"
+  ],
+  "paths": {
+    "write": [
+      "video/src/film/v5/candidates/V02S/**",
+      "video/public/art/film-v5/V02D/style-test/**",
+      "video/out/film-v5/candidates/V-02/s1/**",
+      "video/out/film-v5/candidates/V-02/s2/**",
+      "docs/evidence/V-02/s1/**",
+      "docs/evidence/V-02/s2/**",
+      "docs/specs/V-02d_STYLE_TEST.report.md"
+    ],
+    "read": [
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "video/src/**",
+      "video/node_modules/@remotion/**",
+      "video/public/art/film-v5/**",
+      "video/out/film-v5/candidates/V-02/b6/**",
+      "docs/evidence/V-02/**",
+      "game/art/**",
+      ".agents/skills/**",
+      "docs/setup/SKILL_REGISTRY.md"
+    ],
+    "protect": [
+      "video/src/Root.tsx",
+      "video/src/film/v5/candidates/V01/**",
+      "video/src/film/v5/candidates/V02/**",
+      "video/src/film/v5/candidates/V02P/**",
+      "video/src/film/v5/candidates/V03/**",
+      "video/src/film/v5/worlds/**",
+      "video/src/kit/**",
+      "video/out/film-v5/candidates/V-02/b6/**",
+      "video/out/film-v5/candidates/V-02/p1/**",
+      "video/out/film-v5/candidates/V-02/p2/**",
+      "video/package.json",
+      "video/package-lock.json",
+      "game/**",
+      "docs/planning/**",
+      "story_handoff_cp15/**"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "ultra",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": [
+      "ultra"
+    ]
+  },
+  "dispatch": {
+    "name": "V-02s-r1",
+    "text": "작업 ID V-02s (스타일 시험). docs/specs/V-02d_STYLE_TEST.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 0절의 Remotion 스킬을 가장 먼저 읽는다.\n같은 시간에 V-02-r8(video/src/film/v5/candidates/V02P, Root.tsx)과 G-02e-r2(game/)가 돌고 있으니 그 경로와 video/src/Root.tsx는 건드리지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다. 외부 저장소를 내려받지 않는다."
+  },
+  "design": {
+    "keep": [
+      "X 정체성",
+      "자막 규격"
+    ]
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "unverified": [
+    "사용자 스타일 선호"
+  ],
+  "next": "사용자 스타일 선택(A/B/C와 함께)",
+  "log": [
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “스타일 시험도”. 탐색 전용, 본편 방향 불변. Root.tsx 대신 별도 진입점. C05 live-process는 병렬 허용"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "V-02s-r1 검수 pass-notes(s2 최종). 움직이는 시간 b6 41% / S1 48% / S2 58% / S3 48%. S1은 D 배경 유지+X를 셀 윤곽으로, S2는 빈 칠판의 분필 한 줄(배경 세계 사라짐), S3는 게임 같은 픽셀. 사용자 선택 대기"
+    }
+  ],
+  "rev": 1,
+  "updated": "2026-12-04",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "video-candidate",
+      "image-gen",
+      "cost-ultra"
+    ],
+    "status": "verified",
+    "quote": "스타일 시험도",
+    "at": "2026-12-03T19:18:03.417Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "V-02s",
+      "repo": "main",
+      "baseline": {
+        "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+        "checkpoint": "cp20-r2"
+      },
+      "specPath": "docs/specs/V-02d_STYLE_TEST.md",
+      "specSha256": "ff6289846e92d76480505bc8449d68cca1e07261eb920db68a90be5f77383a22",
+      "dispatchText": "작업 ID V-02s (스타일 시험). docs/specs/V-02d_STYLE_TEST.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 0절의 Remotion 스킬을 가장 먼저 읽는다.\n같은 시간에 V-02-r8(video/src/film/v5/candidates/V02P, Root.tsx)과 G-02e-r2(game/)가 돌고 있으니 그 경로와 video/src/Root.tsx는 건드리지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다. 외부 저장소를 내려받지 않는다.",
+      "dispatchTextSha256": "beb0205ff16f49682b8a3c4db4ccae97ffc198b794cc8da85e8b93eb17633b1f",
+      "write": [
+        "video/src/film/v5/candidates/V02S/**",
+        "video/public/art/film-v5/V02D/style-test/**",
+        "video/out/film-v5/candidates/V-02/s1/**",
+        "video/out/film-v5/candidates/V-02/s2/**",
+        "docs/evidence/V-02/s1/**",
+        "docs/evidence/V-02/s2/**",
+        "docs/specs/V-02d_STYLE_TEST.report.md"
+      ],
+      "protect": [
+        "video/src/Root.tsx",
+        "video/src/film/v5/candidates/V01/**",
+        "video/src/film/v5/candidates/V02/**",
+        "video/src/film/v5/candidates/V02P/**",
+        "video/src/film/v5/candidates/V03/**",
+        "video/src/film/v5/worlds/**",
+        "video/src/kit/**",
+        "video/out/film-v5/candidates/V-02/b6/**",
+        "video/out/film-v5/candidates/V-02/p1/**",
+        "video/out/film-v5/candidates/V-02/p2/**",
+        "video/package.json",
+        "video/package-lock.json",
+        "game/**",
+        "docs/planning/**",
+        "story_handoff_cp15/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "ultra",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": [
+        "ultra"
+      ]
+    },
+    "scopeSha256": "736a3c69e55fdda7d1a7fa42501a0c56cc899ee1b51be42e31d37aa8fbec8bfd",
+    "legacy": null,
+    "ultraBasis": "D-06"
+  }
+}

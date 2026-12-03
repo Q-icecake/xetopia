@@ -1,0 +1,16 @@
+{
+  "zipSha256": "cd03b01211d18dc0e1a780c00c15b31fd9645dab442760140572b6ab60f25142",
+  "extractedFiles": 112,
+  "webFiles": 110,
+  "executablePathEnvironment": "",
+  "preferredPort": 5173,
+  "selectedPort": 5174,
+  "stdout": [
+    "XETOPIA · 인터넷 창에서 게임을 엽니다.",
+    "http://127.0.0.1:5174/",
+    "창이 열리지 않으면 위 주소를 인터넷 창에 입력해 주세요.",
+    "이 창을 닫으면 게임이 꺼집니다."
+  ],
+  "range": "bytes 4-31/29860228",
+  "stopped": true
+}

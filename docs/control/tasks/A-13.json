@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "A-13",
+  "title": "AutoDL 한국어 TTS 시험 키트와 블라인드 듣기 페이지",
+  "area": "audio",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "baseline": {
+    "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+    "checkpoint": "cp21-r3"
+  },
+  "spec": "docs/specs/A-13_TTS_AUTODL_KIT.md",
+  "sources": [
+    "docs/research/TTS_KOREAN_20261204.html"
+  ],
+  "paths": {
+    "write": [
+      "tools/tts-autodl/**",
+      "docs/evidence/A-13/**",
+      "docs/specs/A-13_TTS_AUTODL_KIT.report.md"
+    ],
+    "read": [
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "docs/research/**",
+      "docs/evidence/A-12/**",
+      ".agents/skills/**"
+    ],
+    "protect": [
+      "video/**",
+      "game/**",
+      "docs/planning/**",
+      "docs/setup/**",
+      "AGENTS.md",
+      "story_handoff_cp15/**",
+      "docs/evidence/A-12/**"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "A-13-r1",
+    "text": "작업 ID A-13 (AutoDL TTS 시험 키트). docs/specs/A-13_TTS_AUTODL_KIT.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 키트만 만든다: 이 PC에 패키지·모델을 설치하거나 내려받지 않고, 목소리를 생성하지 않으며, AutoDL에 접속하지 않는다. 공식 저장소 문서는 읽기만 한다.\n같은 시간에 V-02-r9가 video/에서 돌고 있으니 video/와 game/에는 쓰지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 7절의 허용 경로뿐이다."
+  },
+  "design": {
+    "keep": [
+      "V5 대사·길이",
+      "게임 배경음 연결"
+    ]
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "unverified": [
+    "실제 GPU 실행",
+    "목소리 선택"
+  ],
+  "next": "사용자 AutoDL 4090에서 setup.sh·run_all.py → out.zip → prepare_listening.py → 블라인드 듣기",
+  "log": [
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “AutoDL 먼저”. 키트 전용, 로컬 설치·생성·접속 없음. V-02-r9와 병렬(C05 허용)"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "A-13-r1 pass-notes. 키트 ZIP 19KB, 3모델×84=252테이크, Qwen VoiceDesign·CustomVoice(Sohee)·CosyVoice3(VoiceDesign 참조만), 전부 Apache-2.0. 이탈: check-A-13.json을 docs/control/out에 씀(검사 도구 기본 출력, 영향 없음). GPU 실행 미검증"
+    }
+  ],
+  "rev": 1,
+  "updated": "2026-12-04",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "audio-plan",
+      "tts-test-kit"
+    ],
+    "status": "verified",
+    "quote": "AutoDL 먼저",
+    "at": "2026-12-03T20:43:01.237Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "A-13",
+      "repo": "main",
+      "baseline": {
+        "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
+        "checkpoint": "cp21-r3"
+      },
+      "specPath": "docs/specs/A-13_TTS_AUTODL_KIT.md",
+      "specSha256": "c1c113257a533bee562816caf84b7c11fb2b8dd3b76b288a185bc821c0b6dcce",
+      "dispatchText": "작업 ID A-13 (AutoDL TTS 시험 키트). docs/specs/A-13_TTS_AUTODL_KIT.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 키트만 만든다: 이 PC에 패키지·모델을 설치하거나 내려받지 않고, 목소리를 생성하지 않으며, AutoDL에 접속하지 않는다. 공식 저장소 문서는 읽기만 한다.\n같은 시간에 V-02-r9가 video/에서 돌고 있으니 video/와 game/에는 쓰지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 7절의 허용 경로뿐이다.",
+      "dispatchTextSha256": "eb9f8925f8bb6216a1eca76035b53147549d2ecde570ff862d2ac43e8a2c865f",
+      "write": [
+        "tools/tts-autodl/**",
+        "docs/evidence/A-13/**",
+        "docs/specs/A-13_TTS_AUTODL_KIT.report.md"
+      ],
+      "protect": [
+        "video/**",
+        "game/**",
+        "docs/planning/**",
+        "docs/setup/**",
+        "AGENTS.md",
+        "story_handoff_cp15/**",
+        "docs/evidence/A-12/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "85a8063850330221a11337011bffe7d9b9693e8c412eae3ddb55e66968d7490f",
+    "legacy": null
+  }
+}

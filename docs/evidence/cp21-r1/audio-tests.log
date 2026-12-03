@@ -1,0 +1,43 @@
+﻿✔ all 46 selected events and 80 encoded files match the shipped catalog (463.0756ms)
+✔ the game serves both sound formats, runtime and real checkpoint on loopback (355.2021ms)
+✔ cached impacts start synchronously and duplicate signals do not double the sound (5.7825ms)
+✔ success tail survives puzzle close, ducks the BGM and releases in 400 ms (1.7736ms)
+✔ warning fades on the attack clock and cancelled pending sounds never start (1.0976ms)
+✔ an unavailable optional model observer cannot change physics (9.0024ms)
+✔ heart:lost follows the native source start for early, overdue and expired anchors (7.4956ms)
+✔ heart:gained follows the native source start for early, overdue and expired anchors (4.8194ms)
+✔ a guide check and a solved world return can publish HP before their feedback listener runs (0.6935ms)
+✔ closed and unrelated attempts cannot supply an anchor; a gain without success keeps 150 ms (0.7129ms)
+✔ an asynchronously decoded anchor starts its clock at native start; a late follower never backdates sound (0.9277ms)
+✔ queued guide feedback is cancelled on map teardown; failed sources leave no anchor (1.3217ms)
+✔ empty and repeated choices and a practice mistake play P03 without another S86 (12.2539ms)
+✔ no eager context/assets; unlock drops old SFX and keeps only latest music per bus (10.9763ms)
+✔ prepared loop files loop natively, without wall-clock restart (2.8593ms)
+✔ B02/B04/B06/B15 play to end then wait exactly 1.5 seconds (1.8013ms)
+✔ S61 waits 8–25 seconds initially and after full natural tail; never loops (0.6903ms)
+✔ same music keeps position, transfers scene ownership; transition fades over 0.8 seconds (0.9772ms)
+✔ audio position and gap countdown freeze during pause, with independent pause reasons (0.8298ms)
+✔ stopScene cancels queued, active and interval work, preserving another scene (1.2815ms)
+✔ same-sound aliases share cooldown and voice limit, even during asynchronous fetch (0.9744ms)
+✔ zero-argument input API rejects correctness, cells and option objects (0.6625ms)
+✔ unsupported OGG uses MP3; OGG decode failure falls back and all failures stay contained (1.3076ms)
+✔ preload only requested scene IDs, deduplicates sound IDs, bounds decoded cache (0.5326ms)
+✔ cache pressure between boss attempts keeps the native impact start synchronous (0.4887ms)
+✔ late SFX load cannot play after scene close or pause/resume (1.5251ms)
+✔ out-of-order music loads honor latest request and cancelled scenes (0.7554ms)
+✔ same pending background request does not create duplicate voices (0.4458ms)
+✔ bus routing starts at 0 dB, UI obeys SFX; master mute preserves volume (0.4761ms)
+✔ lifecycle unlock keys/click/touch; blur + hidden do not clear external manual pause (0.8954ms)
+✔ interval pause, crossfade pause and dispose leave no scheduled work (1.5205ms)
+✔ missing Web Audio is silent and nonfatal (0.4276ms)
+✔ catalog policy covers all prescribed mode families (0.1706ms)
+✔ rapid A to B to A transition reuses fading A without duplicate sound or restart (0.4605ms)
+✔ pending background decode resumes after pause and cannot survive disposed scene (0.6102ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 982.2594
