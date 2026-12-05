@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "I-04",
+  "title": "두 번째 배포 꾸러미 v0.2.0 (cp22-r2, 셀 영상 25편)",
+  "area": "release",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "approved",
+  "repo": "main",
+  "after": [],
+  "rev": 1,
+  "baseline": {
+    "commit": "64e5c7741819e9d9ec4b34833e4a00aab20849ed",
+    "checkpoint": "cp22-r2"
+  },
+  "output": {
+    "release": "v0.2.0"
+  },
+  "spec": "docs/specs/I-04_RELEASE_V020.md",
+  "paths": {
+    "write": [
+      "tools/release/**",
+      "release/v0.2.0/**",
+      ".github/workflows/pages.yml",
+      "docs/evidence/I-04/**",
+      "docs/specs/I-04_RELEASE_V020.report.md"
+    ],
+    "read": [
+      "tools/**",
+      "release/**",
+      "game/checkpoints/cp21-r3/**",
+      "game/checkpoints/cp22-r2/**",
+      "game/audio/**",
+      "game/server.mjs",
+      "docs/**",
+      ".github/**"
+    ],
+    "protect": [
+      "release/v0.1.0/**",
+      "game/**",
+      "docs/evidence/R-01/**",
+      "docs/control/**",
+      "story_handoff_cp15/**",
+      "video/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "tools/control/**"
+    ],
+    "protectExceptions": []
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "I-04-r1",
+    "text": "작업 ID I-04. docs/specs/I-04_RELEASE_V020.md를 읽고(R-01 명세·보고서와 tools/release가 기준) 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. release/v0.1.0은 한 바이트도 바꾸지 않는다. 퍼즐 답·배치·초기 상태 값은 어디에도 찍지 않고 game/minigames/data와 .env는 출력하지 않는다.\ngit add·commit·push·tag, GitHub Release 만들기, 외부 업로드는 하지 않는다(Master가 한다). 쓰기는 명세 4절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다."
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-05",
+  "log": [
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 요청: GitHub 올리기와 release 갱신. Codex는 꾸러미만, 커밋·push·Release는 Master"
+    }
+  ],
+  "next": "I-04-r1 → Master 점검 → 커밋·push·GitHub Release",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "release",
+      "external-upload"
+    ],
+    "status": "verified",
+    "quote": "좋아, 끝나면 github에 올려줘. 그리고 release도 갱신해줘.",
+    "at": "2026-12-05T00:40:09.782Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "I-04",
+      "repo": "main",
+      "baseline": {
+        "commit": "64e5c7741819e9d9ec4b34833e4a00aab20849ed",
+        "checkpoint": "cp22-r2"
+      },
+      "specPath": "docs/specs/I-04_RELEASE_V020.md",
+      "specSha256": "354ac8992552c07d4f81024a86ed101869125d4f49eea1e2f20151793108c3d3",
+      "dispatchText": "작업 ID I-04. docs/specs/I-04_RELEASE_V020.md를 읽고(R-01 명세·보고서와 tools/release가 기준) 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. release/v0.1.0은 한 바이트도 바꾸지 않는다. 퍼즐 답·배치·초기 상태 값은 어디에도 찍지 않고 game/minigames/data와 .env는 출력하지 않는다.\ngit add·commit·push·tag, GitHub Release 만들기, 외부 업로드는 하지 않는다(Master가 한다). 쓰기는 명세 4절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다.",
+      "dispatchTextSha256": "063dd9f9fad24987b5f1bac6a845daef1a41a53c9b31bddb9551cce517ce2d68",
+      "write": [
+        "tools/release/**",
+        "release/v0.2.0/**",
+        ".github/workflows/pages.yml",
+        "docs/evidence/I-04/**",
+        "docs/specs/I-04_RELEASE_V020.report.md"
+      ],
+      "protect": [
+        "release/v0.1.0/**",
+        "game/**",
+        "docs/evidence/R-01/**",
+        "docs/control/**",
+        "story_handoff_cp15/**",
+        "video/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "tools/control/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "f3aaf176048af230ddf91a743460160dbe92dc44f5cdfb9e03f955a6ff437160",
+    "legacy": null
+  }
+}

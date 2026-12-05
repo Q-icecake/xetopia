@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "id": "I-03",
+  "title": "셀 영상 25편 게임 연결 · r2: 연습→실전 영상 동안 가이드 시간 멈추기 (cp22-r2)",
+  "area": "integration",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "rev": 5,
+  "baseline": {
+    "commit": "64e5c7741819e9d9ec4b34833e4a00aab20849ed",
+    "checkpoint": "cp21-r3"
+  },
+  "output": {
+    "checkpoint": "cp22-r2"
+  },
+  "spec": "docs/specs/I-03b_GUIDE_CLOCK_HOLD.md",
+  "paths": {
+    "write": [
+      "game/minigames/guide-host.mjs",
+      "game/world/src/story-main.ts",
+      "game/world/src/film-director.ts",
+      "game/world/src/film-player.ts",
+      "game/verification/guide-clock-hold.test.mjs",
+      "game/verification/film-results.test.mjs",
+      "game/verification/film-server.test.mjs",
+      "game/world/tests/film-player.test.mjs",
+      "game/browser-tests/film-cel-campaign.mjs",
+      "game/browser-tests/film-cel-policy.mjs",
+      "game/browser-tests/film-cel-practice.mjs",
+      "game/browser-tests/film-local.mjs",
+      "game/browser-tests/film-result-fixture.mjs",
+      "game/checkpoints/cp22-r2/**",
+      "game/checkpoints/index.json",
+      "game/server.mjs",
+      "docs/evidence/cp22-r2/**",
+      "docs/specs/I-03b_GUIDE_CLOCK_HOLD.report.md"
+    ],
+    "read": [
+      "game/**",
+      "docs/**"
+    ],
+    "protect": [
+      "game/checkpoints/cp0*/**",
+      "game/checkpoints/cp1*/**",
+      "game/checkpoints/cp20*/**",
+      "game/checkpoints/cp21*/**",
+      "game/checkpoints/cp22-r1/**",
+      "game/minigames/data/**",
+      "game/minigames/guide-contract.mjs",
+      "game/boss/**",
+      "game/world/src/campaign.ts",
+      "game/world/src/bridge.ts",
+      "game/world/src/guidance.ts",
+      "game/world/src/gyaru-model.ts",
+      "game/world/src/horror-model.ts",
+      "game/world/src/ice-model.ts",
+      "game/world/src/island-model.ts",
+      "game/world/src/terrace-model.ts",
+      "game/media/film/**",
+      "game/world/dist/**",
+      "story_handoff_cp15/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "video/**",
+      "release/**",
+      ".github/**",
+      "tools/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "docs/evidence/cp22-r1/**"
+    ],
+    "protectExceptions": [
+      "game/checkpoints/cp22-r2/**",
+      "game/checkpoints/index.json"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "I-03-r3",
+    "text": "작업 ID I-03 (r3: 가이드 시간 멈추기, r2는 3절 1항에서 중단). docs/specs/I-03b_GUIDE_CLOCK_HOLD.md를 읽고(I-03 명세·보고서와 cp22-r1이 기준) 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 3절 1항은 고친 명세대로 회귀 검사만 대상이다(cp22-r1 integrity.py는 대상 아님). 보고서 첫머리에 r2 중단을 한 줄로 남기고 r3 결과로 갱신한다. 퍼즐·판정·힌트 규칙·문제 데이터·조작은 바꾸지 않는다. 퍼즐 답·배치·초기 상태 값과 브라우저 드라이버의 고정 입력·좌표는 도구 출력·로그·보고서 어디에도 찍지 않고, game/minigames/data는 출력하지 않는다. .env를 읽지 않는다.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 5절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다."
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-05",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "game-code",
+      "checkpoint"
+    ],
+    "status": "verified",
+    "quote": "고쳐 줘",
+    "at": "2026-12-05T00:19:01.416Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "I-03",
+      "repo": "main",
+      "baseline": {
+        "commit": "64e5c7741819e9d9ec4b34833e4a00aab20849ed",
+        "checkpoint": "cp21-r3"
+      },
+      "specPath": "docs/specs/I-03b_GUIDE_CLOCK_HOLD.md",
+      "specSha256": "0d457dd14ac8200e662d61d2c39810aafff1704193e8d3389e8f0f23af91b525",
+      "dispatchText": "작업 ID I-03 (r3: 가이드 시간 멈추기, r2는 3절 1항에서 중단). docs/specs/I-03b_GUIDE_CLOCK_HOLD.md를 읽고(I-03 명세·보고서와 cp22-r1이 기준) 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 3절 1항은 고친 명세대로 회귀 검사만 대상이다(cp22-r1 integrity.py는 대상 아님). 보고서 첫머리에 r2 중단을 한 줄로 남기고 r3 결과로 갱신한다. 퍼즐·판정·힌트 규칙·문제 데이터·조작은 바꾸지 않는다. 퍼즐 답·배치·초기 상태 값과 브라우저 드라이버의 고정 입력·좌표는 도구 출력·로그·보고서 어디에도 찍지 않고, game/minigames/data는 출력하지 않는다. .env를 읽지 않는다.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 5절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다.",
+      "dispatchTextSha256": "66b171254160327fe27899708e07fb2e2e50cf5c3ec437ac56d9fb38ee60dbcc",
+      "write": [
+        "game/minigames/guide-host.mjs",
+        "game/world/src/story-main.ts",
+        "game/world/src/film-director.ts",
+        "game/world/src/film-player.ts",
+        "game/verification/guide-clock-hold.test.mjs",
+        "game/verification/film-results.test.mjs",
+        "game/verification/film-server.test.mjs",
+        "game/world/tests/film-player.test.mjs",
+        "game/browser-tests/film-cel-campaign.mjs",
+        "game/browser-tests/film-cel-policy.mjs",
+        "game/browser-tests/film-cel-practice.mjs",
+        "game/browser-tests/film-local.mjs",
+        "game/browser-tests/film-result-fixture.mjs",
+        "game/checkpoints/cp22-r2/**",
+        "game/checkpoints/index.json",
+        "game/server.mjs",
+        "docs/evidence/cp22-r2/**",
+        "docs/specs/I-03b_GUIDE_CLOCK_HOLD.report.md"
+      ],
+      "protect": [
+        "game/checkpoints/cp0*/**",
+        "game/checkpoints/cp1*/**",
+        "game/checkpoints/cp20*/**",
+        "game/checkpoints/cp21*/**",
+        "game/checkpoints/cp22-r1/**",
+        "game/minigames/data/**",
+        "game/minigames/guide-contract.mjs",
+        "game/boss/**",
+        "game/world/src/campaign.ts",
+        "game/world/src/bridge.ts",
+        "game/world/src/guidance.ts",
+        "game/world/src/gyaru-model.ts",
+        "game/world/src/horror-model.ts",
+        "game/world/src/ice-model.ts",
+        "game/world/src/island-model.ts",
+        "game/world/src/terrace-model.ts",
+        "game/media/film/**",
+        "game/world/dist/**",
+        "story_handoff_cp15/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "video/**",
+        "release/**",
+        ".github/**",
+        "tools/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "docs/evidence/cp22-r1/**"
+      ],
+      "protectExceptions": [
+        "game/checkpoints/cp22-r2/**",
+        "game/checkpoints/index.json"
+      ],
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "fde74ec08843f83b2df6b28209eab7d88766875e8784098d1bfed70245cb4391",
+    "legacy": null,
+    "history": [
+      {
+        "quote": "영상이 너가 검토해서 문제가 없으면 게임에 넣어줘. 미리 명세를 쓰자. 밤동안에는 너가 알아서 다해줘.",
+        "at": "2026-12-04T17:08:15.897Z",
+        "scopeSha256": "42cdaf179055da89540162fecaf565c9d8d9fb6731359358ffbfdad100f1a1eb",
+        "note": "r1 승인"
+      },
+      {
+        "quote": "고쳐 줘",
+        "at": "2026-12-05T00:13:50.900Z",
+        "scopeSha256": "a7d879b8902c6282f2e5b88442f06316d06212be8c448c9eaf41809ec0fe03c7",
+        "note": "r1 승인"
+      }
+    ],
+    "note": "Master 질문 “연습→실전 영상 동안 가이드 기록 시간이 늘어나는 걸 고칠까요?”에 대한 답"
+  },
+  "log": [
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "V-03 22편 c5c 점검 통과 → 사용자 “영상이 … 문제가 없으면 게임에 넣어줘” 조건 충족. G1만, cp22-r1"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "Master 점검: 코드 diff(재생 요청만, 판정·모델·미니게임 무변경), 회귀 185/187(실패 2건은 cp21-r3부터 있던 quiz-theme 해시), 영상 결과 89/89, 브라우저에서 V00 소리 재생·첫 시청 Esc 차단·종료 뒤 월드 확인. 남은 것: V22–V24 재생 중 가이드 challengeMs 누적(기록용 시간), 실행 기록의 퍼즐 출력 166곳 가림"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “고쳐 줘” → r2: guide-host 시계 전달 + 영상 중 멈추는 시계, cp22-r2"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "r2는 cp22-r1 납품 보존 스크립트를 회귀 검사로 보고 중단. Master: 그 스크립트는 r1 기록이라 대상 아님으로 명세 3절 1항 명확화 + 검사 소스 출력 가림 규칙 추가 → r3"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r3 점검: guide-host 한 줄(options.clock), 영상 중 challengeMs 0ms, 시계 4/4·결과 88/88·cp22-r2 48/48, 회귀 185/187(기존 2건). 실행 기록 퍼즐 출력 80곳 가림"
+    }
+  ],
+  "next": "I-04 배포 꾸러미 → 커밋·push",
+  "runs": [
+    {
+      "name": "I-03-r1",
+      "repo": "main",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-12-04T18:05:20.249Z",
+      "evidence": ".codex-runs/I-03-r1.md, docs/specs/I-03_FILMS_IN_GAME.report.md, docs/CP22_VERIFICATION.md"
+    },
+    {
+      "name": "I-03-r2",
+      "repo": "main",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-12-05T00:20:38.384Z",
+      "evidence": ".codex-runs/I-03-r2.md, docs/specs/I-03b_GUIDE_CLOCK_HOLD.report.md (3절 1항 중단, 코드 변경 0)"
+    },
+    {
+      "name": "I-03-r3",
+      "repo": "main",
+      "runStatus": "EXECUTED",
+      "observedAt": "2026-12-05T00:38:42.172Z",
+      "evidence": ".codex-runs/I-03-r3.md, docs/specs/I-03b_GUIDE_CLOCK_HOLD.report.md"
+    }
+  ]
+}
