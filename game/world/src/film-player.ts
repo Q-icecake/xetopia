@@ -1,48 +1,43 @@
-type FilmState = 'idle' | 'waiting' | 'playing' | 'ended' | 'skipped' | 'failed';
-type StorageAccess = () => Pick<Storage, 'getItem' | 'setItem'>;
-const seenKey = 'xetopia.film.V00.seen';
+import {filmFile, nextFilm} from './film-catalog.ts';
+import type {FilmView} from './film-director.ts';
 
-// This object owns only presentation state. It has no reference to a game model.
-export class Opening {
-  private storage: StorageAccess;
-  private state: FilmState = 'idle';
-  private seenBefore = false;
-  private reason: string | null = null;
-
-  constructor(storage: StorageAccess) { this.storage = storage; }
-  get active() { return this.state === 'waiting' || this.state === 'playing'; }
-  inspect() {
-    return {state: this.state, seenBefore: this.seenBefore,
-      skipAllowed: this.active && this.seenBefore, reason: this.reason};
-  }
-  start() {
-    if (this.state !== 'idle') return;
-    try { this.seenBefore = this.storage().getItem(seenKey) === '1'; } catch { /* first view */ }
-    this.state = 'waiting';
-  }
-  playing() { if (this.active) this.state = 'playing'; }
-  waiting() { if (this.active) this.state = 'waiting'; }
-  finish(state: 'ended' | 'skipped' | 'failed', reason: string) {
-    if (!this.active || (state === 'skipped' && !this.seenBefore)) return false;
-    if (state === 'ended') {
-      try { this.storage().setItem(seenKey, '1'); } catch { /* storage is optional */ }
-    }
-    this.state = state;
-    this.reason = reason;
-    return true;
+// The outgoing frame can fade above a newly opened native puzzle dialog while input
+// and the game clock are already back. The frame exists only in display memory.
+function dissolve(video: HTMLVideoElement, canvas: HTMLCanvasElement) {
+  if (video.readyState < 2 || !video.videoWidth || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const still = document.createElement('canvas');
+  still.className = 'film-dissolve';
+  still.popover = 'manual';
+  still.setAttribute('aria-hidden','true');
+  still.width = video.videoWidth;
+  still.height = video.videoHeight;
+  const rect = canvas.getBoundingClientRect();
+  Object.assign(still.style,{left:rect.left+'px',top:rect.top+'px',width:rect.width+'px',height:rect.height+'px'});
+  const ctx = still.getContext('2d');
+  if (!ctx) return;
+  try {
+    ctx.drawImage(video,0,0);
+    document.body.append(still);
+    still.showPopover?.();
+    const fade = still.animate([{opacity:1},{opacity:0}],{duration:280,fill:'forwards'});
+    fade.onfinish = () => still.remove();
+  } catch {
+    still.remove(); // A lost display surface must still release the game.
   }
 }
 
-export function showOpening(opening: Opening, canvas: HTMLCanvasElement, returned: () => void) {
-  const layer = document.querySelector<HTMLElement>('#opening')!;
+export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned: () => void) {
+  const layer = document.querySelector<HTMLDialogElement>('#opening')!;
   const viewport = layer.parentElement!;
   const video = layer.querySelector('video')!;
   const play = layer.querySelector<HTMLButtonElement>('[data-film-play]')!;
   const skip = layer.querySelector<HTMLButtonElement>('[data-film-skip]')!;
   const events = new AbortController();
   const options = {signal: events.signal};
+  const url = filmFile(opening.id);
+  const preloaded = video.src === url && !video.error;
   let pendingGesture = false;
-  let firstFrame = false;
+  let firstFrame = preloaded && video.readyState >= 2;
   let advanced = false;
   let lastTime = 0;
   let startupRemaining = 2000;
@@ -51,8 +46,8 @@ export function showOpening(opening: Opening, canvas: HTMLCanvasElement, returne
   let attempt = 0;
 
   function align() {
-    const box = canvas.getBoundingClientRect(), parent = viewport.getBoundingClientRect();
-    Object.assign(layer.style, {left: (box.left - parent.left) + 'px', top: (box.top - parent.top) + 'px',
+    const box = canvas.getBoundingClientRect();
+    Object.assign(layer.style, {left: box.left + 'px', top: box.top + 'px',
       width: box.width + 'px', height: box.height + 'px'});
   }
   const size = new ResizeObserver(align);
@@ -69,6 +64,8 @@ export function showOpening(opening: Opening, canvas: HTMLCanvasElement, returne
     events.abort();
     size.disconnect();
     video.pause();
+    if (reveal && opening.inspect().state !== 'failed') dissolve(video, canvas);
+    layer.close();
     layer.hidden = true;
     if (reveal) {
       viewport.classList.replace('showing-opening', 'revealing-opening');
@@ -76,7 +73,12 @@ export function showOpening(opening: Opening, canvas: HTMLCanvasElement, returne
     } else viewport.classList.remove('showing-opening');
   }
   function finish(state: 'ended' | 'skipped' | 'failed', reason: string) {
-    if (opening.finish(state, reason)) { close(true); returned(); }
+    if (!opening.finish(state, reason)) return;
+    close(true);
+    const next = nextFilm(opening.id);
+    if (next) video.src = filmFile(next);
+    else { video.removeAttribute('src'); video.load(); }
+    returned();
   }
   function watch() {
     stopWatch();
@@ -142,6 +144,7 @@ export function showOpening(opening: Opening, canvas: HTMLCanvasElement, returne
   video.addEventListener('ended', () => finish('ended', 'ended'), options);
   video.addEventListener('error', () => finish('failed', 'media-error'), options);
   skip.addEventListener('click', () => finish('skipped', 'button'), options);
+  layer.addEventListener('cancel', e => { e.preventDefault(); finish('skipped','escape'); }, options);
   play.addEventListener('click', () => {
     pendingGesture = false;
     advanced = false;
@@ -159,17 +162,29 @@ export function showOpening(opening: Opening, canvas: HTMLCanvasElement, returne
       e.preventDefault();
       e.stopImmediatePropagation();
       if (!e.repeat) finish('skipped', 'escape');
-    } else if (['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code)) e.preventDefault();
+    } else {
+      e.stopImmediatePropagation();
+      e.preventDefault();
+    }
   }, {...options, capture: true});
   document.addEventListener('visibilitychange', visibility, options);
   window.addEventListener('pagehide', () => close(false), options);
   size.observe(canvas);
   size.observe(viewport);
+  window.addEventListener('scroll', align, {...options,capture:true});
+  window.addEventListener('resize', align, options);
   align();
+  viewport.classList.remove('revealing-opening');
+  viewport.classList.add('showing-opening');
+  layer.dataset.film = opening.id;
+  layer.setAttribute('aria-label',opening.id === 'V00' ? '오프닝' : '장면 영상');
+  play.textContent = opening.id === 'V00' ? '▶ 오프닝 보기' : '▶ 영상 보기';
+  play.hidden = true;
   layer.hidden = false;
+  layer.showModal();
   skip.hidden = !opening.inspect().skipAllowed;
   layer.focus({preventScroll: true});
-  video.src = new URL('../../media/film/V00.mp4', import.meta.url).href;
+  if (!preloaded) video.src = url;
   watch();
   void startPlayback();
 }

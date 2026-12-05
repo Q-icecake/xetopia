@@ -66,5 +66,5 @@ server.on('error', error => {
 });
 server.listen(port, '127.0.0.1', () => {
   const address = 'http://127.0.0.1:' + server.address().port;
-  console.log(`Xetopia 전체 게임: ${address}/checkpoints/cp21-r3/\n세 퍼즐 바로 점검: ${address}/checkpoints/cp21-r3/puzzles.html\n점검본 목록: ${address}/dev/\n스도쿠 단독: ${address}/\n종료: Ctrl+C`);
+  console.log(`Xetopia 전체 게임: ${address}/checkpoints/cp22-r2/\n세 퍼즐 바로 점검: ${address}/checkpoints/cp22-r2/puzzles.html\n점검본 목록: ${address}/dev/\n스도쿠 단독: ${address}/\n종료: Ctrl+C`);
 });

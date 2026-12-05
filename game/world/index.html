@@ -19,11 +19,11 @@ body.story #puzzle-container .choice-heading .heart-pips{
   <main id="viewport" aria-label="갸루 메인 스토리 플레이 공간">
     <div id="canvas-host"></div>
     <canvas id="heart-fx" width="64" height="48" aria-hidden="true"></canvas>
-    <section id="opening" aria-label="오프닝" tabindex="-1" hidden>
-      <video muted playsinline preload="auto" disablepictureinpicture aria-label="오프닝 영상"></video>
+    <dialog id="opening" aria-label="오프닝" tabindex="-1" hidden>
+      <video playsinline preload="auto" disablepictureinpicture aria-label="장면 영상"></video>
       <button type="button" data-film-play hidden>▶ 오프닝 보기</button>
       <button type="button" data-film-skip hidden>건너뛰기</button>
-    </section>
+    </dialog>
     <header class="world-hud"><div class="world-name"><span>XETOPIA · CHAPTER 01</span><h1>갸루 · 빛을 잃은 거리</h1></div><div id="inventory"></div><div class="hp" aria-label="체력"><span>X</span><div id="hearts"></div><output id="heart-reason"></output></div><button type="button" id="pause" aria-label="일시정지">Ⅱ</button></header>
     <div class="world-objective"><span class="objective-dot"></span><p id="objective">장치에서 모서리의 비밀을 풀어 보세요.</p></div>
     <div id="heart-warning" hidden></div><div id="heart-marker" hidden>!</div>

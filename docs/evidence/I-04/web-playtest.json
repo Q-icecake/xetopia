@@ -1,0 +1,95 @@
+{
+  "mode": "web",
+  "mount": "/xetopia/",
+  "errors": [],
+  "badResponses": [],
+  "external": [],
+  "opened": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "touch": false,
+      "currentTime": 1.011342,
+      "pcNotice": false
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "touch": true,
+      "currentTime": 1.006272,
+      "pcNotice": false
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "touch": true,
+      "currentTime": 1.009355,
+      "pcNotice": false
+    }
+  ],
+  "browser": "158.0.4370.45",
+  "openingAudio": {
+    "playButton": true,
+    "firstEscapeKeptOpening": true,
+    "unmuted": true,
+    "decodedAudio": true
+  },
+  "firstChest": {
+    "film": "V01",
+    "played": true,
+    "puzzleOpened": true,
+    "escapeSkipped": true,
+    "buttonSkipped": true
+  },
+  "moviePathsVerified": 25,
+  "reloadAndBack": true,
+  "passed": true,
+  "requests": [
+    "/xetopia/",
+    "/xetopia/assets/V00-CLLIOz0u.mp4",
+    "/xetopia/assets/V01-CWtijuew.mp4",
+    "/xetopia/assets/V02-BPM6lgAW.mp4",
+    "/xetopia/assets/game-CsRsmLu-.css",
+    "/xetopia/assets/game-YTz2Z0Y0.js",
+    "/xetopia/assets/guide-feedback-CrhYZwlv.js",
+    "/xetopia/assets/guide-feedback-yUcOvBhk.css",
+    "/xetopia/assets/gyaru-atlas-v1-CC3N3-L0.png",
+    "/xetopia/assets/gyaru-backdrop-CQYmd7UE.webp",
+    "/xetopia/assets/gyaru-background-v1-DcU4sslS.png",
+    "/xetopia/assets/island-atlas-v1-D0HYV0Al.png",
+    "/xetopia/assets/island-background-v1-B0JVj2C-.png",
+    "/xetopia/assets/phaser-D8At0iQG.js",
+    "/xetopia/assets/puzzles-BBvT3yvK.css",
+    "/xetopia/assets/puzzles-BsOq7ZyK.js",
+    "/xetopia/assets/rolldown-runtime-XKyaHtl9.js",
+    "/xetopia/audio/events.mjs",
+    "/xetopia/audio/ogg/B08_loop.ogg",
+    "/xetopia/audio/ogg/B09_loop.ogg",
+    "/xetopia/audio/ogg/S03.ogg",
+    "/xetopia/audio/ogg/S04.ogg",
+    "/xetopia/audio/ogg/S09.ogg",
+    "/xetopia/audio/ogg/S101.ogg",
+    "/xetopia/audio/ogg/S14.ogg",
+    "/xetopia/audio/ogg/S16.ogg",
+    "/xetopia/audio/ogg/S20.ogg",
+    "/xetopia/audio/ogg/S22.ogg",
+    "/xetopia/audio/ogg/S27.ogg",
+    "/xetopia/audio/ogg/S30.ogg",
+    "/xetopia/audio/ogg/S33.ogg",
+    "/xetopia/audio/ogg/S43.ogg",
+    "/xetopia/audio/ogg/S44.ogg",
+    "/xetopia/audio/ogg/S47.ogg",
+    "/xetopia/audio/ogg/S60.ogg",
+    "/xetopia/audio/ogg/S63_loop.ogg",
+    "/xetopia/audio/ogg/S80.ogg",
+    "/xetopia/audio/ogg/S86.ogg",
+    "/xetopia/audio/runtime.mjs",
+    "/xetopia/puzzles.html"
+  ]
+}

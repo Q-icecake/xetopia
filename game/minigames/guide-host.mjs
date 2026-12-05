@@ -13,7 +13,7 @@ const pages={sudoku:sudokuPage,grid:gridPage,akari:akariPage};
 export function mountGuide(kind,container,options,onComplete){
  const context={stageId:options.stageId,slotId:options.slotId,attemptId:options.attemptId};
  const hearts=options.hearts;let info=hearts?.read(),locked=false,change='',reasonTimer,hintTimer;
- const session=createGuideSession(kind,context,options.snapshot,onComplete,undefined,wrong);
+ const session=createGuideSession(kind,context,options.snapshot,onComplete,options.clock,wrong);
  const auto=guideReturnTimer(session);
  const dialog=document.createElement('dialog');dialog.className='xeto-guide-dialog';dialog.dataset.guide=kind;
  dialog.setAttribute('aria-label',GUIDES[kind].title+' 길잡이');

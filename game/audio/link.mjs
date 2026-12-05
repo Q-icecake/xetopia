@@ -72,7 +72,7 @@ export function puzzleSound(attemptId) {
   };
 }
 
-let muted = false;
+let muted = false, filmPaused = false;
 try { muted = globalThis.sessionStorage?.getItem('xetopia.audio.muted') === '1'; } catch {}
 function syncMute() {
   use(r => r.mute('master',muted));
@@ -87,7 +87,7 @@ function toggle() {
   syncMute();
 }
 export function muteKey(e) {
-  if (e.code !== 'KeyM' || e.repeat || e.ctrlKey || e.altKey || e.metaKey || e.isComposing) return;
+  if (filmPaused || e.code !== 'KeyM' || e.repeat || e.ctrlKey || e.altKey || e.metaKey || e.isComposing) return;
   e.preventDefault(); toggle();
 }
 export function muteButton(panel) {
@@ -100,6 +100,10 @@ export function pauseGame() { play('W13'); use(r => { void r.pause('game'); }); 
 export function resumeGame() { use(r => { void r.resume('game').then(active => { if (active) void r.play('W13',worldScene()); }); }); }
 export function frameBlur() { use(r => { void r.pause('blur'); }); }
 export function frameFocus() { use(r => { void r.resume('blur'); }); }
+export function holdFilm(hold) {
+  filmPaused = hold;
+  use(r => { void (hold ? r.pause('film') : r.resume('film')); });
+}
 export function activate() { use(r => { void r.unlock(); }); }
 export function disposeAudio() {
   if (disposed) return;

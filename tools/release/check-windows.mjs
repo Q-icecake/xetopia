@@ -7,9 +7,11 @@ import { spawn, execFileSync } from 'node:child_process';
 import { once } from 'node:events';
 import { files } from './zip.mjs';
 
-const root = resolve(import.meta.dirname, '../..'), dist = join(root, 'release/v0.1.0');
-const evidence = join(root, 'docs/evidence/R-01'), unpacked = join(evidence, 'unpacked');
-const windows = join(dist, 'windows'), zipName = 'XETOPIA-v0.1.0-Windows.zip';
+const tag = process.argv[2] ?? 'v0.1.0';
+assert(['v0.1.0', 'v0.2.0'].includes(tag));
+const root = resolve(import.meta.dirname, '../..'), dist = join(root, 'release', tag);
+const evidence = join(root, 'docs/evidence', tag === 'v0.2.0' ? 'I-04' : 'R-01'), unpacked = join(evidence, 'unpacked');
+const windows = join(dist, 'windows'), zipName = `XETOPIA-${tag}-Windows.zip`;
 const listing = files(windows);
 // 탐색기에서 새 폴더로 실제 압축 해제한 파일 전체를 원본 트리와 대조한다.
 assert.deepEqual(files(unpacked), listing);
@@ -50,13 +52,14 @@ try {
   result.stdout = printed.trim().split(/\r?\n/);
   const entry = await fetch(address);
   assert.equal(entry.status, 200);
-  assert((await entry.text()).includes('갸루의 두 상자'));
+  assert(Buffer.from(await entry.arrayBuffer()).equals(readFileSync(join(dist, 'web/index.html'))));
   const movie = webFiles.find(name => name.endsWith('.mp4'));
   const range = await fetch(address + movie, { headers: { Range: 'bytes=4-31' } });
   assert.equal(range.status, 206);
   assert(Buffer.from(await range.arrayBuffer()).equals(readFileSync(join(dist, 'web', movie)).subarray(4, 32)));
   result.range = range.headers.get('content-range');
-  execFileSync(process.execPath, [join(import.meta.dirname, 'playtest.mjs'), address], { cwd: root, stdio: 'inherit' });
+  const args = tag === 'v0.2.0' ? [tag, address] : [address];
+  execFileSync(process.execPath, [join(import.meta.dirname, 'playtest.mjs'), ...args], { cwd: root, stdio: 'inherit' });
 } finally {
   if (proc && proc.exitCode === null && proc.pid) { proc.kill(); await exit; }
   if (blocker.listening) await new Promise(ok => blocker.close(ok));

@@ -1,0 +1,6 @@
+{
+  "main": "launcher.cjs",
+  "output": "..\\..\\release\\v0.2.0\\windows\\XETOPIA 시작.exe",
+  "disableExperimentalSEAWarning": true,
+  "execArgvExtension": "none"
+}

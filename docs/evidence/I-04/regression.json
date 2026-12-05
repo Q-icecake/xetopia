@@ -1,0 +1,16 @@
+{
+    "exitCode":  1,
+    "summary":  [
+                    "ℹ tests 187",
+                    "ℹ suites 0",
+                    "ℹ pass 185",
+                    "ℹ fail 2",
+                    "ℹ cancelled 0",
+                    "ℹ skipped 0",
+                    "ℹ todo 0",
+                    "ℹ duration_ms 3623.4287"
+                ],
+    "failureFiles":  [
+                         "quiz-theme.test.mjs"
+                     ]
+}

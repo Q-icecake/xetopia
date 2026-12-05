@@ -1,0 +1,19 @@
+{
+  "manifest": 48,
+  "identical": 45,
+  "transformed": [
+    "assets/guide-feedback-CrhYZwlv.js",
+    "index.html",
+    "puzzles.html"
+  ],
+  "identicalExtras": 86,
+  "webFiles": 134,
+  "largest": {
+    "path": "assets/V00-CLLIOz0u.mp4",
+    "bytes": 10202761
+  },
+  "maxBytesAllowed": 50000000,
+  "bytes": 97217122,
+  "guideImages": 3,
+  "startGuideLines": 5
+}

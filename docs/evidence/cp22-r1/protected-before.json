@@ -1,0 +1,31 @@
+{
+  "earlierCheckpoints": {
+    "files": 1097,
+    "sha256": "7d6ca4b73bc214949c6723a01b73ce35ce1834f647fb54b587452450d99201d8"
+  },
+  "previousFilm": {
+    "files": 2,
+    "sha256": "ac86a6be2aa3bd8f320299b8738abdefa357a8f684de985e76189ca2aa6617f4"
+  },
+  "previousFilmSHA256": "f1a4680b1d17c622487acce5f38bf8e49b8a2989b1ff6784877829e3c200e825",
+  "worldDist": {
+    "files": 98,
+    "sha256": "9aea3ecf95d071fef60b022404a45ab4a29f81c95d52a6e84b3d57e509ab753d"
+  },
+  "rulesAndBoss": {
+    "files": 14,
+    "sha256": "2764ada0e23c5329b0d61e0d04aa750d0ab4148d7c89608b3a4a9630348caf72"
+  },
+  "puzzles": {
+    "files": 64,
+    "sha256": "f8fdb8d0f88f470713720ed9af985c79ec05fb9ac42ebf6a3831c685b6046873"
+  },
+  "story": {
+    "files": 62,
+    "sha256": "9fa2e202ee2f61941976f6cbaf643bb4e52988c1a36d1e5e7635a99d5a781dbd"
+  },
+  "packages": {
+    "files": 5,
+    "sha256": "8f85b03bd26a2b6988aa624a4cd04268b10a7699225b8765f309cd3731509861"
+  }
+}

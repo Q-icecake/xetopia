@@ -1,0 +1,8 @@
+{
+  "suite": "paired",
+  "command": [
+    "node",
+    "game/browser-tests/film-guide-comparison.mjs"
+  ],
+  "exit": 0
+}

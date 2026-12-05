@@ -1,0 +1,8 @@
+{
+  "suite": "campaign",
+  "command": [
+    "node",
+    "game/browser-tests/film-cel-campaign.mjs"
+  ],
+  "exit": 0
+}

@@ -1,0 +1,32 @@
+{
+  "guideHost": "30b3ba9db56ea896cf63a3d4eedb3cb695b530340d97cc3ab3932a7fb56e0db0",
+  "guideContract": "34333c226489d35d529aa391b580496e11769298dc272f72ef2fc5e35fee3acb",
+  "otherPuzzleFiles": {
+    "files": 63,
+    "sha256": "acd49c54a3f5183f3f4335baed823327c16559dc11507bd6c4ce6936b04f83af"
+  },
+  "rulesAndBoss": {
+    "files": 14,
+    "sha256": "2764ada0e23c5329b0d61e0d04aa750d0ab4148d7c89608b3a4a9630348caf72"
+  },
+  "films": {
+    "files": 28,
+    "sha256": "4a8e6ecdb5861672ad2c0a2acb38552094b57e748f4653da3cc501591fb7da91"
+  },
+  "checkpoints": {
+    "files": 1146,
+    "sha256": "1361dd9fedff72f303c18d9c84a5de936b92e594057d8684141fd489425dc4d0"
+  },
+  "r1Evidence": {
+    "files": 82,
+    "sha256": "3f18c5fa9f061738e7eb046af3e634ad86a108cd386a169b6f394bb57359b136"
+  },
+  "worldDist": {
+    "files": 98,
+    "sha256": "9aea3ecf95d071fef60b022404a45ab4a29f81c95d52a6e84b3d57e509ab753d"
+  },
+  "packages": {
+    "files": 5,
+    "sha256": "8f85b03bd26a2b6988aa624a4cd04268b10a7699225b8765f309cd3731509861"
+  }
+}

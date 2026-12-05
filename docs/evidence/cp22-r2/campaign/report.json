@@ -1,0 +1,256 @@
+{
+  "status": "passed",
+  "checkpoint": true,
+  "browser": "158.0.4370.45",
+  "films": [
+    {
+      "id": "V00",
+      "outcome": "ended",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V01",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true,
+      "sameMusicSource": true
+    },
+    {
+      "id": "V02",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V03",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V22",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true,
+      "guideTimingDeltaMs": 0,
+      "resumedMs": 186,
+      "resumedWallMs": 185
+    },
+    {
+      "id": "V04",
+      "outcome": "ended",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V05",
+      "outcome": "ended",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V06",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V07",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V08",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V23",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true,
+      "guideTimingDeltaMs": 0,
+      "resumedMs": 193,
+      "resumedWallMs": 193
+    },
+    {
+      "id": "V09",
+      "outcome": "ended",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V10",
+      "outcome": "ended",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V11",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V12",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V13",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V24",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true,
+      "guideTimingDeltaMs": 0,
+      "resumedMs": 185,
+      "resumedWallMs": 185
+    },
+    {
+      "id": "V14",
+      "outcome": "ended",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V15",
+      "outcome": "ended",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V16",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V17",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V18",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V19",
+      "outcome": "skipped",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V20",
+      "outcome": "ended",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V21",
+      "outcome": "ended",
+      "canvasAligned": true,
+      "mediaDecoded": true,
+      "worldFrozen": true,
+      "audioHoldReleased": true,
+      "resultsUnchanged": true
+    }
+  ],
+  "negatives": [
+    "sudoku reopen",
+    "sudoku hint",
+    "sudoku wrong",
+    "grid reopen",
+    "grid hint",
+    "grid wrong",
+    "akari reopen",
+    "akari hint",
+    "akari wrong",
+    "boss defeat and retry"
+  ],
+  "newGameRequired": true,
+  "pageErrors": 0
+}

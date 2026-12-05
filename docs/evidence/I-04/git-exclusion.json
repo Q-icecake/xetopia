@@ -1,0 +1,10 @@
+{
+  "indexVersion": 2,
+  "indexEntries": 2917,
+  "indexChecksumVerified": true,
+  "trackedInRelease020": 0,
+  "localIgnoreRules": [
+    "/windows/",
+    "/XETOPIA-v0.2.0-Windows.zip"
+  ]
+}
