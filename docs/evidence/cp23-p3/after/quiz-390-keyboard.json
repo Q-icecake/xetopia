@@ -1,0 +1,61 @@
+{
+  "edition": "after",
+  "flow": "quiz",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mode": "keyboard",
+  "errors": 0,
+  "external": 0,
+  "entry": "고정본 전용 바로가기",
+  "entryOpacity": 0.55,
+  "emptySubmit": "rgb(241, 228, 238)",
+  "initialFocus": "장난감",
+  "noPreselection": true,
+  "emptyFeedback": true,
+  "emptyButtonDrift": 0,
+  "selectionCheck": false,
+  "selectedSubmit": "rgb(130, 51, 105)",
+  "selectedColor": "rgb(248, 204, 229)",
+  "quizRing": {
+    "visible": true,
+    "style": "dashed",
+    "offset": 3
+  },
+  "wrongButtonDrift": 0,
+  "wrongMark": true,
+  "wrongShown": true,
+  "wrongHeartDelta": -1,
+  "wrongFrames": {
+    "seen": 108,
+    "checked": 0
+  },
+  "hintButtonDrift": 0,
+  "repeatHeartDelta": 0,
+  "correctStyle": {
+    "color": "rgb(196, 249, 217)",
+    "check": true
+  },
+  "correctShown": true,
+  "nextPlaceholder": true,
+  "resultHeld": true,
+  "nextSize": {
+    "widthRatio": 0.5499722633136095,
+    "height": 50,
+    "centerOffset": 0.0078125
+  },
+  "focusNext": true,
+  "solvedHeartDelta": 1,
+  "campaignValidated": true,
+  "firstTry": {
+    "firstAction": "장난감",
+    "firstInputMs": 400,
+    "firstTarget": "장난감",
+    "discoveryMs": 400,
+    "unresponsiveClicks": 0,
+    "afterError": "장난감",
+    "help": true,
+    "phases": []
+  }
+}

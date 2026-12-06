@@ -26,7 +26,7 @@ import fixtures from '../../data/puzzles.proposed.json';
 import { mountSudokuGuide,validateSudokuGuide as validateSudokuCourse } from '../../minigames/guide-host.mjs';
 import { heartGlyphs, mountChoice, GYARU_RIDDLE, validateChoiceResult } from '../../minigames/choice.mjs';
 import { SudokuBridge, type Mount, type PuzzleHandle } from './bridge.ts';
-import { GyaruModel } from './gyaru-model.ts';
+import { GYARU, GyaruModel } from './gyaru-model.ts';
 import { GyaruScene } from './gyaru-scene.ts';
 import { IslandModel } from './island-model.ts';
 import { IslandScene } from './island-scene.ts';
@@ -43,6 +43,7 @@ import '../../boss/style.css';
 const $=<T extends HTMLElement=HTMLElement>(s:string)=>document.querySelector<T>(s)!;
 const campaign=new Campaign(),held=new Set<string>(),abort=new AbortController();
 const reviewStage=new URLSearchParams(location.search).get('inspectStage');
+const firstActionPreview=location.pathname==='/checkpoints/cp23-p3/'&&new URLSearchParams(location.search).get('firstAction')==='gyaru';
 const segmentReview=reviewStage==='island'||reviewStage==='ice'||reviewStage==='horror';
 if(segmentReview)campaign.stage=reviewStage;
 const films=new FilmDirector();
@@ -56,7 +57,7 @@ function withGuideClock(mount: Mount): Mount {
 const mountMinigame = withGuideClock(mountSudokuGuide);
 const mountGrid = withGuideClock(mountGridGuide);
 const mountAkari = withGuideClock(mountAkariGuide);
-const opening=segmentReview ? null : films.request('V00');
+const opening=segmentReview||firstActionPreview ? null : films.request('V00');
 if(opening)$('#viewport').classList.add('showing-opening');
 let world:GyaruModel|IslandModel|IceModel|HorrorModel=campaign.current;
 let boss:ReturnType<typeof mountBoss>|null=null,storyNotice='';
@@ -331,7 +332,16 @@ game=new Phaser.Game({type:Phaser.CANVAS,width:1920,height:1200,parent:'canvas-h
   scale:{mode:Phaser.Scale.FIT,autoCenter:Phaser.Scale.CENTER_BOTH},scene:[world instanceof IslandModel?new IslandScene(world,tick):world instanceof IceModel?new IceScene(world,tick):world instanceof HorrorModel?new HorrorScene(world,tick):new GyaruScene(campaign.gyaru,tick)],
   callbacks:{postBoot(g){g.canvas.tabIndex=0;g.canvas.setAttribute('aria-label','갸루 맵. A D 이동, Space 점프, W S 사다리, F 스윙, E 상자 열기.');
     if(opening){audio.holdFilm(true);showFilm(opening,g.canvas,()=>{audio.holdFilm(false);audio.enterMap(world.stageId);returned();});}
-    else {audio.enterMap(world.stageId);g.canvas.focus();}}}});
+    else {audio.enterMap(world.stageId);g.canvas.focus();
+      if(firstActionPreview){
+        // Start the opt-in inspection at the keyed chest. The normal game owns the whole attempt.
+        const map=campaign.gyaru;
+        map.keys.key1=true;
+        map.player.x=GYARU.chest1.x-map.player.w/2;
+        map.player.y=GYARU.chest1.y-map.player.h;
+        openRiddle();
+      }
+    }}}});
 function destroy(){
   if(disposed)return;disposed=true;clearTimeout(reasonTimer);clearTimeout(restartTimer);clearTimeout(recapTimer);clear();choiceContext=null;
   if(choiceHandle){choiceSaved=choiceHandle.getSnapshot();choiceHandle.destroy();choiceHandle=null;campaign.gyaru.finishQuiz('riddle',false);}

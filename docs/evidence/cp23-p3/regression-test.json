@@ -1,0 +1,26 @@
+{
+  "suite": "regression",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "game/verification/session.test.mjs",
+    "game/verification/guide.test.mjs",
+    "game/verification/learning.test.mjs",
+    "game/verification/video-proof.test.mjs",
+    "game/verification/sudoku-challenge.test.mjs",
+    "game/world/tests/*.test.mjs"
+  ],
+  "exit": 1,
+  "counts": {
+    "tests": 187,
+    "pass": 185,
+    "fail": 2,
+    "skipped": 0
+  },
+  "failedAt": [
+    "quiz-theme.test.mjs:11",
+    "quiz-theme.test.mjs:21"
+  ],
+  "accepted": true
+}

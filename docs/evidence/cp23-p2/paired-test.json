@@ -1,0 +1,13 @@
+{
+  "suite": "paired",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "game/browser-tests/film-guide-comparison.mjs"
+  ],
+  "exit": 0,
+  "counts": {},
+  "failedAt": [],
+  "accepted": true
+}

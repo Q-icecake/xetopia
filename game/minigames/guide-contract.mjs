@@ -94,11 +94,11 @@ export function checkedWrongBoard(kind,previous,next){
  return key;
 }
 
-export function guideReturnTimer(session, schedule=setTimeout, cancel=clearTimeout){
+export function guideReturnTimer(session, schedule=setTimeout, cancel=clearTimeout, automatic=true){
  let timer=null;
  const stop=()=>{if(timer!==null)cancel(timer);timer=null;};
  return {refresh(){
-   if(!session.resultVisible||!session.solved){stop();return;}
+   if(!automatic||!session.resultVisible||!session.solved){stop();return;}
    if(timer===null)timer=schedule(()=>{timer=null;if(session.resultVisible&&session.solved)session.finish();},800);
  },stop};
 }

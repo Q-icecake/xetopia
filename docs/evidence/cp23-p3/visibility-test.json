@@ -1,0 +1,21 @@
+{
+  "suite": "visibility",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "game/browser-tests/film-visibility.mjs"
+  ],
+  "exit": 1,
+  "counts": {},
+  "failedAt": [],
+  "accepted": false,
+  "sites": [
+    "film-visibility.mjs:34",
+    "film-visibility.mjs:59"
+  ],
+  "diagnostics": [
+    "Timeout"
+  ],
+  "stage": []
+}

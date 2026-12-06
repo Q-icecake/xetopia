@@ -1,0 +1,29 @@
+{
+  "suite": "focus",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "game/browser-tests/film-focus.mjs"
+  ],
+  "exit": 1,
+  "counts": {},
+  "failedAt": [],
+  "accepted": false,
+  "sites": [
+    "film-focus.mjs:101",
+    "film-focus.mjs:110",
+    "film-focus.mjs:111",
+    "film-focus.mjs:115",
+    "film-focus.mjs:117",
+    "film-focus.mjs:177",
+    "film-focus.mjs:82",
+    "film-visibility.mjs:34"
+  ],
+  "diagnostics": [
+    "Timeout",
+    "ERR_",
+    "AssertionError"
+  ],
+  "stage": []
+}

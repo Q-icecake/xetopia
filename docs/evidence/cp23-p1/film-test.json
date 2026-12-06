@@ -1,0 +1,22 @@
+{
+  "suite": "film",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "--test",
+    "--test-reporter=tap",
+    "game/verification/guide-clock-hold.test.mjs",
+    "game/verification/film-server.test.mjs",
+    "game/verification/film-results.test.mjs"
+  ],
+  "exit": 0,
+  "counts": {
+    "tests": 93,
+    "pass": 93,
+    "fail": 0,
+    "skipped": 0
+  },
+  "failedAt": [],
+  "accepted": true
+}

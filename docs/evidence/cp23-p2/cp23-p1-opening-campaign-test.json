@@ -1,0 +1,23 @@
+{
+  "suite": "opening-campaign",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "game/browser-tests/film-campaign.mjs"
+  ],
+  "exit": 1,
+  "counts": {},
+  "failedAt": [],
+  "accepted": false,
+  "sites": [
+    "film-campaign.mjs:22",
+    "guide-campaign.mjs:56"
+  ],
+  "diagnostics": [
+    "Timeout",
+    "ERR_",
+    "AssertionError"
+  ],
+  "stage": []
+}

@@ -1,0 +1,32 @@
+{
+  "opening": {
+    "previousExit": 1,
+    "currentExit": 1,
+    "sameUnderlyingSites": true,
+    "sameErrorKinds": true
+  },
+  "visibility": {
+    "previousExit": 1,
+    "currentExit": 1,
+    "sameUnderlyingSites": true,
+    "sameErrorKinds": true
+  },
+  "focus": {
+    "previousExit": 1,
+    "currentExit": 1,
+    "sameUnderlyingSites": true,
+    "sameErrorKinds": true
+  },
+  "opening-campaign": {
+    "previousExit": 1,
+    "currentExit": 1,
+    "sameUnderlyingSites": true,
+    "sameErrorKinds": true
+  },
+  "reveal": {
+    "previousExit": 1,
+    "currentExit": 1,
+    "sameUnderlyingSites": true,
+    "sameErrorKinds": true
+  }
+}

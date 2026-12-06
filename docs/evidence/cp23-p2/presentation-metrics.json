@@ -1,0 +1,12 @@
+{
+  "crownPeriod": "1.2s",
+  "crownCycles": "3",
+  "hand": true,
+  "contrast": 11.512875071702947,
+  "opaque": true,
+  "heartArrivalErrorPx": 0,
+  "selectionSurvived": true,
+  "noteCrownRatio": 0.6705882352941176,
+  "noteArrivalErrorPx": 0.00003145679951185349,
+  "nextReserved": true
+}

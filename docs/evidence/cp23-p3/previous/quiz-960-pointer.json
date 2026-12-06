@@ -1,0 +1,44 @@
+{
+  "edition": "previous",
+  "flow": "quiz",
+  "viewport": {
+    "width": 960,
+    "height": 600
+  },
+  "mode": "pointer",
+  "errors": 0,
+  "external": 0,
+  "entry": "캠페인 첫 상자",
+  "emptySubmit": "rgb(255, 231, 245)",
+  "initialFocus": "장난감",
+  "noPreselection": true,
+  "emptyFeedback": true,
+  "emptyButtonDrift": 0,
+  "selectionCheck": true,
+  "wrongButtonDrift": 0,
+  "wrongShown": true,
+  "wrongHeartDelta": -1,
+  "hintButtonDrift": 0,
+  "repeatHeartDelta": 0,
+  "correctShown": true,
+  "nextPlaceholder": true,
+  "resultHeld": true,
+  "nextSize": {
+    "widthRatio": 0.5499928325688074,
+    "height": 50,
+    "centerOffset": 0
+  },
+  "focusNext": true,
+  "solvedHeartDelta": 1,
+  "campaignValidated": true,
+  "firstTry": {
+    "firstAction": "장난감",
+    "firstInputMs": 3793,
+    "firstTarget": "장난감",
+    "discoveryMs": 3793,
+    "unresponsiveClicks": 0,
+    "afterError": "장난감",
+    "help": true,
+    "phases": []
+  }
+}

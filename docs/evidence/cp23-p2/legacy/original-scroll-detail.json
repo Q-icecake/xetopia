@@ -1,0 +1,17 @@
+{
+  "status": "failed",
+  "checks": 0,
+  "views": 4,
+  "errors": 0,
+  "external": 0,
+  "reachableBottomViews": 3,
+  "lastView": {
+    "stage": "intro",
+    "viewport": 320,
+    "clippedCount": 2,
+    "horizontal": false,
+    "shellOverlap": false,
+    "shellScroll": false,
+    "scrollContainers": 0
+  }
+}

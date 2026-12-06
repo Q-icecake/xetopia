@@ -1,0 +1,18 @@
+{
+  "suite": "pilot",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "game/verification/first-action-pilot.test.mjs"
+  ],
+  "exit": 0,
+  "counts": {
+    "tests": 10,
+    "pass": 10,
+    "fail": 0,
+    "skipped": 0
+  },
+  "failedAt": [],
+  "accepted": true
+}

@@ -63,3 +63,55 @@ body.story[data-stage=island]{background:#234c49;color:#284e46}.story[data-stage
 .flying-key::after { content:''; position:absolute; right:0; top:3px; width:8px; height:5px; border-inline:3px solid currentColor; }
 @media(max-width:600px){.world-lock{padding:2px 3px;gap:2px}}
 
+
+/* First Gyaru chest. Every control remains active through the introductory cue. */
+dialog.story-quiz[data-stage][data-first-action] {
+  background-image:linear-gradient(#2110256b,#21102570),var(--quiz-backdrop);
+}
+dialog.story-quiz[data-first-action] .choice-layout { position:relative; }
+dialog.story-quiz[data-stage][data-first-action] .choice-content {margin-block:0}
+dialog.story-quiz[data-stage][data-first-action] form {display:flex;flex-direction:column}
+dialog.story-quiz[data-first-action] .choice-options label {position:relative}
+dialog.story-quiz[data-first-action] .choice-options {transition:opacity .3s,filter .3s}
+dialog.story-quiz[data-first-action=toy] .choice-options {opacity:.55;filter:saturate(.4)}
+dialog.story-quiz[data-stage][data-first-action] .choice-feedback {order:1;min-height:4.2em;margin-top:12px;gap:6px}
+dialog.story-quiz[data-stage][data-first-action] .choice-bubble {background:#fff1f7;color:#49293c;animation:none}
+dialog.story-quiz[data-stage][data-first-action] button:focus-visible,
+dialog.story-quiz[data-stage][data-first-action] .choice-options label:has(:focus-visible),
+dialog.xeto-guide-dialog[data-guide=akari] button:focus-visible {outline:3px dashed #71335e;outline-offset:3px;box-shadow:0 0 0 6px #fff4d5}
+dialog.story-quiz[data-stage][data-first-action] .choice-options input:focus-visible {outline:0}
+dialog.story-quiz[data-stage][data-first-action] .choice-options label:has(:checked):not(.correct) {background:#f8cce5;color:#44263b;border-color:#be4f91}
+dialog.story-quiz[data-stage][data-first-action] .choice-options input {accent-color:#a93579}
+dialog.story-quiz[data-stage][data-first-action] form:not(:has(input:checked)) button[type=submit] {background:#f1e4ee;color:#605362;border-color:#ab99aa;box-shadow:none}
+dialog.story-quiz[data-stage][data-first-action] form:has(input:checked) button[type=submit] {background:#823369;color:white;border-color:#6f2459}
+dialog.story-quiz[data-stage][data-first-action=result] .choice-options label.correct {background:#d7f5df;color:#143f2a;border-color:#34875b}
+dialog.story-quiz[data-stage][data-first-action=result] .choice-options label.correct::after {content:'✓';margin-inline-start:auto;font-weight:900}
+dialog.story-quiz[data-stage][data-first-action] label.choice-wrong {background:#542736;color:white;border-color:#ffbcc1}
+dialog.story-quiz[data-stage][data-first-action] label.choice-wrong::after {content:'✗';margin-inline-start:auto;font-weight:900}
+dialog.story-quiz[data-first-action] .king-toy {position:relative;animation:none}
+dialog.story-quiz[data-first-action=toy] .king-toy::after {content:'☞';position:absolute;left:82%;top:42%;font:900 2.3rem/1 sans-serif;color:#723659;rotate:-28deg}
+dialog.story-quiz[data-first-action=result] .choice-layout>footer {grid-column:1/-1;justify-content:center;margin:0}
+dialog.story-quiz[data-stage][data-first-action=result] [data-choice-act=next] {width:55%;min-height:50px;color:#49213e;background:#ffe2f4;border:2px solid #eab3d6;font-size:1.15rem}
+dialog.story-quiz[data-first-action=result] [data-choice-act=next]:disabled {opacity:.48}
+.choice-sound-trail,.choice-heart-trail {position:absolute;pointer-events:none;z-index:7;display:grid;place-items:center}
+.choice-sound-trail {width:var(--note-size);height:var(--note-size);background:#692b5a;color:white;border:3px solid #ffdaef;border-radius:50% 50% 50% 12%;font:bold calc(var(--note-size)*.65)/1 sans-serif;box-shadow:0 2px 14px #411330}
+.choice-heart-trail {font-size:2rem}
+@media(prefers-reduced-motion:no-preference){
+  dialog.story-quiz[data-first-action=toy] .king-toy {animation:first-crown 1.2s ease-in-out 3}
+  dialog.story-quiz[data-first-action=retry] .king-toy {animation:first-crown .6s ease-out 1}
+  dialog.story-quiz[data-first-action=retry] label.choice-wrong {animation:first-retry 320ms ease-out}
+  dialog.story-quiz[data-first-action] .first-reveal label:first-child::before {content:'✦';position:absolute;right:.4em;top:.1em;color:#fff0b4;animation:first-glint .65s ease-out both}
+  dialog.story-quiz[data-stage][data-first-action=result] label.correct {animation:first-arrival 1.2s ease-out both}
+}
+@keyframes first-crown {24% {translate:0 -9px;rotate:-5deg} 42% {translate:0 0;rotate:2deg} 58% {translate:0 -3px}}
+@keyframes first-retry {25%,75% {translate:-4px 0} 50% {translate:4px 0}}
+@media(prefers-reduced-motion:no-preference){dialog.story-quiz[data-first-action] .first-reveal{animation:first-reveal .3s ease-out both}}
+@keyframes first-reveal {from{opacity:.55;filter:saturate(.4)}to{opacity:1;filter:none}}
+@keyframes first-glint {0%,100% {opacity:0} 45% {opacity:1;scale:1.5}}
+@keyframes first-arrival {0%,62% {box-shadow:0 0 0 1px #93d6b0} 84%,100% {box-shadow:0 0 0 4px #bfffd9,0 0 20px #9affa8;background:#abffd0}}
+@media(max-width:650px){
+  dialog.story-quiz[data-stage][data-first-action] .choice-toy {padding:6px 12px;min-height:185px}
+  dialog.story-quiz[data-stage][data-first-action] .king-toy {height:82px!important;margin:3px auto}
+  dialog.story-quiz[data-stage][data-first-action] .king-toy span {font-size:53px}
+  dialog.story-quiz[data-stage][data-first-action] .choice-feedback {min-height:3em}
+}

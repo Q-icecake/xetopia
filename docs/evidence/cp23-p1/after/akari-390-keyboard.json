@@ -1,0 +1,47 @@
+{
+  "edition": "after",
+  "flow": "akari",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mode": "keyboard",
+  "errors": 0,
+  "external": 0,
+  "introCue": true,
+  "lightSpread": true,
+  "conflict": true,
+  "stripedRay": true,
+  "pairedShake": true,
+  "wallOver": true,
+  "wallDots": true,
+  "practiceBulb": true,
+  "challengeBulb": true,
+  "helpAtBoard": true,
+  "resultHeld": true,
+  "course": {
+    "guideMs": 17287.100000023842,
+    "practiceMs": 328,
+    "challengeMs": 2102.899999976158,
+    "hintsUsed": 2
+  },
+  "firstTry": {
+    "firstAction": "intro-go",
+    "firstInputMs": 724,
+    "firstTarget": null,
+    "discoveryMs": null,
+    "unresponsiveClicks": 0,
+    "afterError": "help",
+    "help": true,
+    "phases": [
+      "intro",
+      "goal",
+      "rule-light",
+      "rule-number",
+      "rule-conflict",
+      "practice",
+      "challenge",
+      "result"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "edition": "before",
+  "flow": "quiz",
+  "viewport": {
+    "width": 960,
+    "height": 600
+  },
+  "mode": "pointer",
+  "errors": 0,
+  "external": 0,
+  "entry": "캠페인 첫 상자",
+  "initialFocus": "보기",
+  "noPreselection": true,
+  "emptyFeedback": true,
+  "selectionCheck": false,
+  "wrongShown": true,
+  "wrongHeartDelta": -1,
+  "repeatHeartDelta": 0,
+  "correctShown": true,
+  "solvedHeartDelta": 1,
+  "campaignValidated": true,
+  "firstTry": {
+    "firstAction": "장난감",
+    "firstInputMs": 589,
+    "firstTarget": "장난감",
+    "discoveryMs": 589,
+    "unresponsiveClicks": 0,
+    "afterError": "장난감",
+    "help": true,
+    "phases": []
+  }
+}

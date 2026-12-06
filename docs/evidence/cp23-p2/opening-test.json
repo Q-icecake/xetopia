@@ -1,0 +1,37 @@
+{
+  "suite": "opening",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "game/browser-tests/film-opening.mjs"
+  ],
+  "exit": 1,
+  "counts": {},
+  "failedAt": [],
+  "accepted": false,
+  "sites": [
+    "film-opening.mjs:115",
+    "film-opening.mjs:13",
+    "film-opening.mjs:164",
+    "film-opening.mjs:165",
+    "film-opening.mjs:183",
+    "film-opening.mjs:184",
+    "film-opening.mjs:200",
+    "film-opening.mjs:201",
+    "film-opening.mjs:210",
+    "film-opening.mjs:211",
+    "film-opening.mjs:215",
+    "film-opening.mjs:216",
+    "film-opening.mjs:247",
+    "film-opening.mjs:248",
+    "film-opening.mjs:266",
+    "film-opening.mjs:69"
+  ],
+  "diagnostics": [
+    "Timeout",
+    "ERR_",
+    "AssertionError"
+  ],
+  "stage": []
+}

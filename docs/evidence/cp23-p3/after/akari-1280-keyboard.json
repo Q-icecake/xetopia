@@ -1,0 +1,91 @@
+{
+  "edition": "after",
+  "flow": "akari",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "mode": "keyboard",
+  "errors": 0,
+  "external": 0,
+  "introCue": true,
+  "introLitChange": true,
+  "lightSpread": true,
+  "wallOver": true,
+  "removalPrompt": true,
+  "wallDots": true,
+  "conflict": true,
+  "stripedRay": true,
+  "pairedShake": true,
+  "stripeFraction": 0.44396551724137934,
+  "practiceBulb": true,
+  "actionStyles": {
+    "primaryHeight": 50.5938,
+    "primaryBackground": "rgb(255, 224, 154)",
+    "secondaryBackground": "rgba(0, 0, 0, 0)",
+    "selectedBackground": "rgb(226, 243, 255)",
+    "selectedMark": true
+  },
+  "toolBrightness": [
+    {
+      "selected": 0.8748993512272425,
+      "idle": 0.04758356396543694,
+      "outlineOnly": true
+    },
+    {
+      "selected": 0.8748993512272425,
+      "idle": 0.04758356396543694,
+      "outlineOnly": true
+    }
+  ],
+  "focusRing": {
+    "style": "dashed",
+    "offset": 3
+  },
+  "challengeBulb": true,
+  "checkDrift": 0,
+  "boardFeedback": true,
+  "checkActions": 1,
+  "namedReason": true,
+  "helpDrift": 0,
+  "helpAtBoard": true,
+  "resultIlluminated": true,
+  "exits": {
+    "primary": 1,
+    "close": 1,
+    "topReturn": 0
+  },
+  "resultOrder": true,
+  "resultHeld": true,
+  "returnSize": {
+    "height": 50.59375,
+    "width": 380,
+    "focused": true
+  },
+  "course": {
+    "guideMs": 18469.30000001192,
+    "practiceMs": 278,
+    "challengeMs": 2511,
+    "hintsUsed": 2
+  },
+  "firstTry": {
+    "firstAction": "intro-go",
+    "firstInputMs": 757,
+    "firstTarget": null,
+    "discoveryMs": null,
+    "unresponsiveClicks": 0,
+    "afterError": "help",
+    "help": true,
+    "phases": [
+      "intro",
+      "goal",
+      "rule-light",
+      "rule-number",
+      "rule-conflict",
+      "practice",
+      "challenge",
+      "result"
+    ]
+  },
+  "frameHeightVariation": 0
+}

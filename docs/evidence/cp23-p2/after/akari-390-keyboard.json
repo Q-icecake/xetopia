@@ -1,0 +1,67 @@
+{
+  "edition": "after",
+  "flow": "akari",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mode": "keyboard",
+  "errors": 0,
+  "external": 0,
+  "introCue": true,
+  "lightSpread": true,
+  "wallOver": true,
+  "wallDots": true,
+  "conflict": true,
+  "stripedRay": true,
+  "pairedShake": true,
+  "stripeFraction": 0.4389555398729711,
+  "practiceBulb": true,
+  "actionStyles": {
+    "primaryHeight": 50.5938,
+    "primaryBackground": "rgb(255, 224, 154)",
+    "secondaryBackground": "rgba(0, 0, 0, 0)",
+    "selectedBackground": "rgb(226, 243, 255)",
+    "selectedMark": true
+  },
+  "focusRing": {
+    "style": "dashed",
+    "offset": 3
+  },
+  "challengeBulb": true,
+  "checkDrift": 0,
+  "boardFeedback": true,
+  "helpAtBoard": true,
+  "resultHeld": true,
+  "returnSize": {
+    "height": 50.59375,
+    "width": 247.6875,
+    "focused": true
+  },
+  "course": {
+    "guideMs": 17049.80000001192,
+    "practiceMs": 213.89999997615814,
+    "challengeMs": 2178.7000000178814,
+    "hintsUsed": 2
+  },
+  "firstTry": {
+    "firstAction": "intro-go",
+    "firstInputMs": 516,
+    "firstTarget": null,
+    "discoveryMs": null,
+    "unresponsiveClicks": 0,
+    "afterError": "help",
+    "help": true,
+    "phases": [
+      "intro",
+      "goal",
+      "rule-light",
+      "rule-number",
+      "rule-conflict",
+      "practice",
+      "challenge",
+      "result"
+    ]
+  },
+  "frameHeightVariation": 0
+}

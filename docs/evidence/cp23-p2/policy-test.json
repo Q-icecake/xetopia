@@ -1,0 +1,13 @@
+{
+  "suite": "policy",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "game/browser-tests/film-cel-policy.mjs"
+  ],
+  "exit": 0,
+  "counts": {},
+  "failedAt": [],
+  "accepted": true
+}

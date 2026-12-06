@@ -1,0 +1,14 @@
+{
+  "suite": "layout-ready",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "game/browser-tests/guide-layout.mjs",
+    "--rules-ready"
+  ],
+  "exit": 0,
+  "counts": {},
+  "failedAt": [],
+  "accepted": true
+}

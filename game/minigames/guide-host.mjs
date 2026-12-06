@@ -14,7 +14,13 @@ export function mountGuide(kind,container,options,onComplete){
  const context={stageId:options.stageId,slotId:options.slotId,attemptId:options.attemptId};
  const hearts=options.hearts;let info=hearts?.read(),locked=false,change='',reasonTimer,hintTimer;
  const session=createGuideSession(kind,context,options.snapshot,onComplete,options.clock,wrong);
- const auto=guideReturnTimer(session);
+ const manual=kind==='akari';
+ if(manual&&!document.querySelector('style[data-akari-focus]')){
+   const style=document.createElement('style');style.dataset.akariFocus='';
+   style.textContent='.preview-menu :is(button,a):focus-visible,dialog[data-guide=akari] .xeto-guide-bar button:focus-visible{outline:3px dashed #fff3b5;outline-offset:3px}dialog[data-guide=akari] [data-guide-return]{background:transparent;font-size:12px}';
+   document.head.append(style);
+ }
+ const auto=guideReturnTimer(session,undefined,undefined,!manual);
  const dialog=document.createElement('dialog');dialog.className='xeto-guide-dialog';dialog.dataset.guide=kind;
  dialog.setAttribute('aria-label',GUIDES[kind].title+' 길잡이');
  const bar=document.createElement('header');bar.className='xeto-guide-bar';
@@ -25,9 +31,13 @@ export function mountGuide(kind,container,options,onComplete){
  const back=document.createElement('button');back.type='button';back.dataset.guideReturn='';back.textContent='장치로 돌아가기';back.hidden=true;
  const close=document.createElement('button');close.type='button';close.dataset.guideClose='';close.textContent='닫기';
  const frame=document.createElement('iframe');frame.className='xeto-guide-frame';frame.title=GUIDES[kind].title+' 확정 가이드';
- const abort=new AbortController();let disposed=false;
+ const abort=new AbortController();let disposed=false,resultWasVisible=false;
+ const focusResult=()=>frame.contentDocument?.querySelector('[data-act=exit-result]')?.focus({preventScroll:true});
  const refresh=()=>{
-   back.hidden=!(session.solved&&session.resultVisible);
+   const resultVisible=session.solved&&session.resultVisible;
+   back.hidden=manual||!resultVisible;
+   if(manual&&resultVisible&&!resultWasVisible)focusResult();
+   resultWasVisible=resultVisible;
    status.hidden=!hearts||!session.challengeVisible;
    if(!status.hidden){
      const markup=heartRow(info,change);
@@ -47,6 +57,7 @@ export function mountGuide(kind,container,options,onComplete){
  // Only this iframe receives the portable API. Defensive copies prevent reference mutation.
  frame.__xetoGuideAPI={get widgetState(){return session.widget;},setWidgetState(next){if(!locked){session.update(next);refresh();}return Promise.resolve();}};
  frame.__xetoGuideEscape=finish;
+ if(manual)frame.__xetoAkariReturn=()=>{if(session.solved&&session.resultVisible)finish();};
  bar.append(title,status,back,close);dialog.append(bar,frame);container.append(dialog);
  close.addEventListener('click',finish,{signal:abort.signal});back.addEventListener('click',finish,{signal:abort.signal});
  dialog.addEventListener('cancel',e=>{e.preventDefault();finish();},{signal:abort.signal});
@@ -56,8 +67,8 @@ export function mountGuide(kind,container,options,onComplete){
  dialog.showModal();
  // Reuse the confirmed page shell byte for byte; replace only its portable storage adapter.
  frame.srcdoc=createGuideDocument(pages[kind],fragments[kind]);
- frame.addEventListener('load',()=>{refresh();frame.contentWindow?.focus();},{once:true,signal:abort.signal});
- return {getSnapshot:()=>session.snapshot(),destroy(){if(disposed)return;disposed=true;auto.stop();clearTimeout(reasonTimer);clearTimeout(hintTimer);session.destroy();abort.abort();delete frame.__xetoGuideAPI;delete frame.__xetoGuideEscape;dialog.close();dialog.remove();}};
+ frame.addEventListener('load',()=>{refresh();if(manual&&resultWasVisible)focusResult();else frame.contentWindow?.focus();},{once:true,signal:abort.signal});
+ return {getSnapshot:()=>session.snapshot(),destroy(){if(disposed)return;disposed=true;auto.stop();clearTimeout(reasonTimer);clearTimeout(hintTimer);session.destroy();abort.abort();delete frame.__xetoGuideAPI;delete frame.__xetoGuideEscape;delete frame.__xetoAkariReturn;dialog.close();dialog.remove();}};
 }
 export const mountSudokuGuide=(host,options,done)=>mountGuide('sudoku',host,options,done);
 export const mountGridGuide=(host,options,done)=>mountGuide('grid',host,options,done);

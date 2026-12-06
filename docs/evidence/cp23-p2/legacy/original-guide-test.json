@@ -1,0 +1,15 @@
+{
+  "suite": "guide",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "game/browser-tests/guide-browser.mjs"
+  ],
+  "exit": 1,
+  "counts": {},
+  "failedAt": [],
+  "accepted": false,
+  "diagnostics": [],
+  "stage": []
+}

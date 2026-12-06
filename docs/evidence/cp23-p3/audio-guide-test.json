@@ -1,0 +1,13 @@
+{
+  "suite": "audio-guide",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "game/browser-tests/audio-guides.mjs"
+  ],
+  "exit": 0,
+  "counts": {},
+  "failedAt": [],
+  "accepted": true
+}

@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "id": "G-04",
+  "title": "첫 행동 시범 · 두 번째(마지막) 집중 수정 (cp23-p3)",
+  "area": "game",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "accepted",
+  "repo": "main",
+  "after": [],
+  "rev": 4,
+  "baseline": {
+    "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
+    "checkpoint": "cp22-r2"
+  },
+  "output": {
+    "checkpoint": "cp23-p3"
+  },
+  "spec": "docs/specs/G-04c_FIRST_ACTION_FIX2.md",
+  "sources": [
+    "사용자 개선 묶음 XETOPIA_Improvement_Package_20261205 (ChatGPT 조사)"
+  ],
+  "paths": {
+    "write": [
+      "game/minigames/choice.mjs",
+      "game/minigames/guide-contract.mjs",
+      "game/minigames/guide-host.mjs",
+      "game/minigames/guides/akari/guide-fragment.html",
+      "game/minigames/guides/akari/run-latest.html",
+      "game/world/src/story-main.ts",
+      "game/world/src/story.css",
+      "game/world/src/style.css",
+      "game/world/index.html",
+      "game/styles.css",
+      "game/verification/first-action-pilot.test.mjs",
+      "game/browser-tests/first-action-*.mjs",
+      "game/checkpoints/cp23-p3/**",
+      "game/checkpoints/index.json",
+      "docs/evidence/cp23-p3/**",
+      "docs/specs/G-04c_FIRST_ACTION_FIX2.report.md"
+    ],
+    "read": [
+      "game/minigames/**",
+      "game/world/src/**",
+      "game/world/index.html",
+      "game/verification/**",
+      "game/browser-tests/**",
+      "game/checkpoints/cp22-r2/**",
+      "docs/specs/**",
+      "docs/design/**",
+      "docs/evidence/cp23-p1/**",
+      "docs/evidence/cp23-p2/**"
+    ],
+    "protect": [
+      "game/checkpoints/cp0*/**",
+      "game/checkpoints/cp1*/**",
+      "game/checkpoints/cp20*/**",
+      "game/checkpoints/cp21*/**",
+      "game/checkpoints/cp22*/**",
+      "game/minigames/data/**",
+      "game/minigames/guides/sudoku/**",
+      "game/minigames/guides/grid/**",
+      "game/minigames/guides/akari/akari-data.json",
+      "game/boss/**",
+      "game/world/src/campaign.ts",
+      "game/world/src/bridge.ts",
+      "game/world/src/guidance.ts",
+      "game/world/src/gyaru-model.ts",
+      "game/world/src/horror-model.ts",
+      "game/world/src/ice-model.ts",
+      "game/world/src/island-model.ts",
+      "game/world/src/terrace-model.ts",
+      "game/media/**",
+      "game/world/dist/**",
+      "story_handoff_cp15/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "video/**",
+      "release/**",
+      ".github/**",
+      "tools/**",
+      ".agents/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "game/checkpoints/cp23-p1/**",
+      "docs/evidence/cp23-p1/**",
+      "game/checkpoints/cp23-p2/**",
+      "docs/evidence/cp23-p2/**"
+    ],
+    "protectExceptions": [
+      "game/checkpoints/index.json",
+      "game/checkpoints/cp23-p3/**"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "G-04-r2",
+    "text": "작업 ID G-04 (두 번째·마지막 집중 수정). docs/specs/G-04c_FIRST_ACTION_FIX2.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. G-04·G-04b 명세와 G-04b 보고서(docs/specs/G-04b_FIRST_ACTION_FIX1.report.md)를 함께 읽는다. 결과는 새 고정본 cp23-p3이고 cp23-p1·cp23-p2는 건드리지 않는다. 퍼즐·판정·문제 데이터·힌트·하트 규칙은 바꾸지 않는다. 퍼즐 답·배치·초기 상태 값은 어디에도 보이거나 기록되지 않게 하고, 검사 소스·데이터를 읽을 때 숫자 배열·좌표·정답 문자열 줄은 출력 전에 값을 <값>으로 바꾼다. game/minigames/data와 akari-data.json은 출력하지 않는다. .env를 읽지 않는다.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 5절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다."
+  },
+  "acceptance": {
+    "required": true,
+    "quote": "본편에 넣기",
+    "at": "2026-12-07",
+    "session": null,
+    "run": null,
+    "artifact": "game/checkpoints/cp23-p3"
+  },
+  "updated": "2026-12-07",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "game-code",
+      "checkpoint"
+    ],
+    "status": "verified",
+    "quote": "V20·갸루 첫 퀴즈·아카리 안내의 시범 구현과 검수를 기존 DispatchDock/Codex 흐름으로 진행해 줘. 컷별 지시를 나에게 다시 요구하지 말고, 전체 시안과 전후 비교로 가져와 줘.",
+    "at": "2026-12-05T05:34:43.258Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "G-04",
+      "repo": "main",
+      "baseline": {
+        "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
+        "checkpoint": "cp22-r2"
+      },
+      "specPath": "docs/specs/G-04c_FIRST_ACTION_FIX2.md",
+      "specSha256": "8fac9c164277619c5578dc8fd5e398b656790a702cf37136cc54d7c0895c849d",
+      "dispatchText": "작업 ID G-04 (두 번째·마지막 집중 수정). docs/specs/G-04c_FIRST_ACTION_FIX2.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. G-04·G-04b 명세와 G-04b 보고서(docs/specs/G-04b_FIRST_ACTION_FIX1.report.md)를 함께 읽는다. 결과는 새 고정본 cp23-p3이고 cp23-p1·cp23-p2는 건드리지 않는다. 퍼즐·판정·문제 데이터·힌트·하트 규칙은 바꾸지 않는다. 퍼즐 답·배치·초기 상태 값은 어디에도 보이거나 기록되지 않게 하고, 검사 소스·데이터를 읽을 때 숫자 배열·좌표·정답 문자열 줄은 출력 전에 값을 <값>으로 바꾼다. game/minigames/data와 akari-data.json은 출력하지 않는다. .env를 읽지 않는다.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 5절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다.",
+      "dispatchTextSha256": "6eddc9e8b8e19836f21ec021a94147bcd45f10d5153a673945244a8631d307f9",
+      "write": [
+        "game/minigames/choice.mjs",
+        "game/minigames/guide-contract.mjs",
+        "game/minigames/guide-host.mjs",
+        "game/minigames/guides/akari/guide-fragment.html",
+        "game/minigames/guides/akari/run-latest.html",
+        "game/world/src/story-main.ts",
+        "game/world/src/story.css",
+        "game/world/src/style.css",
+        "game/world/index.html",
+        "game/styles.css",
+        "game/verification/first-action-pilot.test.mjs",
+        "game/browser-tests/first-action-*.mjs",
+        "game/checkpoints/cp23-p3/**",
+        "game/checkpoints/index.json",
+        "docs/evidence/cp23-p3/**",
+        "docs/specs/G-04c_FIRST_ACTION_FIX2.report.md"
+      ],
+      "protect": [
+        "game/checkpoints/cp0*/**",
+        "game/checkpoints/cp1*/**",
+        "game/checkpoints/cp20*/**",
+        "game/checkpoints/cp21*/**",
+        "game/checkpoints/cp22*/**",
+        "game/minigames/data/**",
+        "game/minigames/guides/sudoku/**",
+        "game/minigames/guides/grid/**",
+        "game/minigames/guides/akari/akari-data.json",
+        "game/boss/**",
+        "game/world/src/campaign.ts",
+        "game/world/src/bridge.ts",
+        "game/world/src/guidance.ts",
+        "game/world/src/gyaru-model.ts",
+        "game/world/src/horror-model.ts",
+        "game/world/src/ice-model.ts",
+        "game/world/src/island-model.ts",
+        "game/world/src/terrace-model.ts",
+        "game/media/**",
+        "game/world/dist/**",
+        "story_handoff_cp15/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "video/**",
+        "release/**",
+        ".github/**",
+        "tools/**",
+        ".agents/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "game/checkpoints/cp23-p1/**",
+        "docs/evidence/cp23-p1/**",
+        "game/checkpoints/cp23-p2/**",
+        "docs/evidence/cp23-p2/**"
+      ],
+      "protectExceptions": [
+        "game/checkpoints/index.json",
+        "game/checkpoints/cp23-p3/**"
+      ],
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "790dbc7946df929a38036755a4cc38c29fa0a9639da854c6c47cab400929dd5a",
+    "legacy": null,
+    "note": "G-04 승인 아래 최대 2회 집중 수정 중 두 번째(마지막). 시범 고정본 cp23-p3까지"
+  },
+  "log": [
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "개선 묶음 시범(게임 쪽). V-04(V20) 앞에 순차 실행"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "G-04-r1 검수: 주 행동 경쟁, 오답 결과가 대상 밖, 버튼 밀림·포커스 구분 → G-04b. V-04-r1 끝난 뒤 실행"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "G-04-r2 검수 통과(3묶음). 남은 것 3묶음 → G-04c 마지막. V-04-r2 끝난 뒤 실행"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "cp23-p3 통과. 수정 한도(2회) 사용 완료. 사용자 확인 전. 게임 본편 반영·커밋은 별도 승인"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "accepted",
+      "by": "user",
+      "quote": "본편에 넣기",
+      "note": "질문 “첫 행동 시범(cp23-p3)을 본편에 함께 넣을까요?”에 대한 답. 선택지 설명: 시범 수정을 커밋하고 그 위에 소리 적용(I-05)을 해 cp24-r1에 둘 다 들어간다. 전후 비교 compare-overview.jpg를 보낸 뒤"
+    }
+  ],
+  "next": "커밋 → I-05(cp24-r1) 본편 체크포인트에 함께 빌드",
+  "runs": [
+    {
+      "name": "G-04-r1",
+      "ended": "2026-12-05T12:16+08:00",
+      "result": "cp23-p1, Master 검수 + 새 검수자 → 수정 3묶음"
+    },
+    {
+      "name": "G-04-r2",
+      "ended": "2026-12-05T13:33+08:00",
+      "result": "cp23-p2, 3묶음 고침 확인. 새 검수자 2차 → 마지막 수정 3묶음"
+    },
+    {
+      "name": "G-04-r3",
+      "ended": "2026-12-05T14:2x+08:00",
+      "result": "cp23-p3 Master 검수 통과(3묶음). 시범 종료"
+    }
+  ]
+}

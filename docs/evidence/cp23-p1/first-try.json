@@ -1,0 +1,90 @@
+{
+  "method": "Edge 자동 입력. firstInputMs는 화면 진입 후 첫 입력까지, discoveryMs는 조작 대상이 나타난 뒤 해당 입력까지의 시간이다. 측정 대상은 드라이버의 대기와 입력이다.",
+  "unresponsiveClickDefinition": "첫 행동 영역의 클릭 뒤 230ms 안에 DOM 반응이 관측되지 않은 횟수. 도구가 지정한 경로만 포함한다.",
+  "runs": [
+    {
+      "edition": "before",
+      "flow": "quiz",
+      "firstAction": "장난감",
+      "firstInputMs": 589,
+      "firstTarget": "장난감",
+      "discoveryMs": 589,
+      "unresponsiveClicks": 0,
+      "afterError": "장난감",
+      "help": true,
+      "phases": [],
+      "transfer": "해당 단계 없음",
+      "course": null
+    },
+    {
+      "edition": "before",
+      "flow": "akari",
+      "firstAction": "intro-go",
+      "firstInputMs": 1003,
+      "firstTarget": "소개 전구·벽",
+      "discoveryMs": 126,
+      "unresponsiveClicks": 0,
+      "afterError": "help",
+      "help": true,
+      "phases": [
+        "intro",
+        "goal",
+        "rule-light",
+        "rule-number",
+        "rule-conflict",
+        "practice",
+        "challenge",
+        "result"
+      ],
+      "transfer": "연습과 실전에서 전구를 직접 놓고 검증 완료",
+      "course": {
+        "guideMs": 19289.30000001192,
+        "practiceMs": 751.1999999880791,
+        "challengeMs": 1726.9000000059605,
+        "hintsUsed": 2
+      }
+    },
+    {
+      "edition": "after",
+      "flow": "quiz",
+      "firstAction": "장난감",
+      "firstInputMs": 2073,
+      "firstTarget": "장난감",
+      "discoveryMs": 2073,
+      "unresponsiveClicks": 0,
+      "afterError": "장난감",
+      "help": true,
+      "phases": [],
+      "transfer": "해당 단계 없음",
+      "course": null
+    },
+    {
+      "edition": "after",
+      "flow": "akari",
+      "firstAction": "intro-go",
+      "firstInputMs": 954,
+      "firstTarget": "소개 전구·벽",
+      "discoveryMs": 162,
+      "unresponsiveClicks": 0,
+      "afterError": "help",
+      "help": true,
+      "phases": [
+        "intro",
+        "goal",
+        "rule-light",
+        "rule-number",
+        "rule-conflict",
+        "practice",
+        "challenge",
+        "result"
+      ],
+      "transfer": "연습과 실전에서 전구를 직접 놓고 검증 완료",
+      "course": {
+        "guideMs": 19265.5,
+        "practiceMs": 757.2000000178814,
+        "challengeMs": 2475.2999999821186,
+        "hintsUsed": 2
+      }
+    }
+  ]
+}

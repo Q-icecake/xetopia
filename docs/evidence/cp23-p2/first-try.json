@@ -1,0 +1,131 @@
+{
+  "method": "Edge 자동 입력. 발견 시간에는 드라이버 대기와 입력 시간이 포함된다.",
+  "runs": [
+    {
+      "checkpoint": "cp22-r2",
+      "flow": "quiz",
+      "firstAction": "장난감",
+      "firstInputMs": 1907,
+      "firstTarget": "장난감",
+      "discoveryMs": 1907,
+      "unresponsiveClicks": 0,
+      "afterError": "장난감",
+      "help": true,
+      "phases": [],
+      "timingAndHelp": null,
+      "practiceToChallenge": false
+    },
+    {
+      "checkpoint": "cp22-r2",
+      "flow": "akari",
+      "firstAction": "intro-go",
+      "firstInputMs": 2152,
+      "firstTarget": "소개 전구·벽",
+      "discoveryMs": 1394,
+      "unresponsiveClicks": 0,
+      "afterError": "help",
+      "help": true,
+      "phases": [
+        "intro",
+        "goal",
+        "rule-light",
+        "rule-number",
+        "rule-conflict",
+        "practice",
+        "challenge",
+        "result"
+      ],
+      "timingAndHelp": {
+        "guideMs": 49888.79999998212,
+        "practiceMs": 7975.600000023842,
+        "challengeMs": 18151.59999999404,
+        "hintsUsed": 2
+      },
+      "practiceToChallenge": true
+    },
+    {
+      "checkpoint": "cp23-p1",
+      "flow": "quiz",
+      "firstAction": "장난감",
+      "firstInputMs": 1996,
+      "firstTarget": "장난감",
+      "discoveryMs": 1996,
+      "unresponsiveClicks": 0,
+      "afterError": "장난감",
+      "help": true,
+      "phases": [],
+      "timingAndHelp": null,
+      "practiceToChallenge": false
+    },
+    {
+      "checkpoint": "cp23-p1",
+      "flow": "akari",
+      "firstAction": "intro-go",
+      "firstInputMs": 2205,
+      "firstTarget": "소개 전구·벽",
+      "discoveryMs": 1401,
+      "unresponsiveClicks": 0,
+      "afterError": "help",
+      "help": true,
+      "phases": [
+        "intro",
+        "goal",
+        "rule-light",
+        "rule-number",
+        "rule-conflict",
+        "practice",
+        "challenge",
+        "result"
+      ],
+      "timingAndHelp": {
+        "guideMs": 50204.40000000596,
+        "practiceMs": 8030.0999999940395,
+        "challengeMs": 20194.40000000596,
+        "hintsUsed": 2
+      },
+      "practiceToChallenge": true
+    },
+    {
+      "checkpoint": "cp23-p2",
+      "flow": "quiz",
+      "firstAction": "장난감",
+      "firstInputMs": 3755,
+      "firstTarget": "장난감",
+      "discoveryMs": 3755,
+      "unresponsiveClicks": 0,
+      "afterError": "장난감",
+      "help": true,
+      "phases": [],
+      "timingAndHelp": null,
+      "practiceToChallenge": false
+    },
+    {
+      "checkpoint": "cp23-p2",
+      "flow": "akari",
+      "firstAction": "intro-go",
+      "firstInputMs": 2202,
+      "firstTarget": "소개 전구·벽",
+      "discoveryMs": 1391,
+      "unresponsiveClicks": 0,
+      "afterError": "help",
+      "help": true,
+      "phases": [
+        "intro",
+        "goal",
+        "rule-light",
+        "rule-number",
+        "rule-conflict",
+        "practice",
+        "challenge",
+        "result"
+      ],
+      "timingAndHelp": {
+        "guideMs": 50312.5,
+        "practiceMs": 8019,
+        "challengeMs": 20373.30000001192,
+        "hintsUsed": 2
+      },
+      "practiceToChallenge": true
+    }
+  ]
+}

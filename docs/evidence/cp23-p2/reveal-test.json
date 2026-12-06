@@ -1,0 +1,21 @@
+{
+  "suite": "reveal",
+  "command": [
+    "node",
+    "--import",
+    "./game/browser-tests/first-action-regression.mjs",
+    "game/browser-tests/film-reveal.mjs"
+  ],
+  "exit": 1,
+  "counts": {},
+  "failedAt": [],
+  "accepted": false,
+  "sites": [
+    "film-reveal.mjs:240",
+    "film-reveal.mjs:41"
+  ],
+  "diagnostics": [
+    "Timeout"
+  ],
+  "stage": []
+}

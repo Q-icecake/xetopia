@@ -1,0 +1,31 @@
+{
+  "protectedGroupsMatched": 28,
+  "previousCheckpointsVerified": 32,
+  "buildFiles": 48,
+  "unchangedFilms": 25,
+  "manifestSha256": "f40d3a244c97570d10131728924b5ca968594cf8478c5f587f037b38e5a8d267",
+  "cp23p1AndP2EvidenceUnchanged": true,
+  "standaloneContainsExactFragmentOnce": true,
+  "sourceHashes": {
+    "game/minigames/guide-host.mjs": {
+      "before": "468d17fb3d16b07c9eef334f741989da0027d3a00cad32c0f32d0d64fd767c19",
+      "after": "4ca7fc0643ee012a4904a1c495c4cb596d1d61bee3cc676887b10a2d86b00da4"
+    },
+    "game/minigames/guides/akari/guide-fragment.html": {
+      "before": "80c29c6d9b28fbcf4ae601fc96faa24505577830ec35df17429ff84e9f40b4da",
+      "after": "b1bd45c674005d30e35736c1f25b51d8e94df47ec393a0658d127097d5e077ae"
+    },
+    "game/minigames/guides/akari/run-latest.html": {
+      "before": "0de94808912aeff8d34ad38ec0e9330e33fe0f068d21335f28bc378a22025e66",
+      "after": "10c77b1630739d2ff477d447ae0ea258fb5b4abea908c85b6076e53e3061cb3a"
+    },
+    "game/world/src/story-main.ts": {
+      "before": "9dc9852288758bce10b131b40d0ec54b473f7b5025ea96ee0bc790d07d337ebd",
+      "after": "e5b4cd79971e4c18ab7f49fcfd3d3defcf4ab85197d5ab00a129992a494318e9"
+    },
+    "game/world/src/story.css": {
+      "before": "3e2be6007fe6be6706b8283eefcf10489ac18221e85a82eeb3c6da1840baeef2",
+      "after": "99a13ca94f5ff47964d01192a6e65d0bb130af5f2ef664834441470191bf825c"
+    }
+  }
+}

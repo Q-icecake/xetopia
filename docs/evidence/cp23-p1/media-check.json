@@ -1,0 +1,42 @@
+{
+  "matchedStages": 23,
+  "sourceScreenshots": 46,
+  "videos": [
+    {
+      "edition": "before",
+      "flow": "quiz",
+      "seconds": 2.5,
+      "decoded": true,
+      "codec_name": "vp9",
+      "width": 960,
+      "height": 600
+    },
+    {
+      "edition": "before",
+      "flow": "akari",
+      "seconds": 19.833,
+      "decoded": true,
+      "codec_name": "vp9",
+      "width": 960,
+      "height": 600
+    },
+    {
+      "edition": "after",
+      "flow": "quiz",
+      "seconds": 5.5,
+      "decoded": true,
+      "codec_name": "vp9",
+      "width": 960,
+      "height": 600
+    },
+    {
+      "edition": "after",
+      "flow": "akari",
+      "seconds": 20.666,
+      "decoded": true,
+      "codec_name": "vp9",
+      "width": 960,
+      "height": 600
+    }
+  ]
+}

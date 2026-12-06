@@ -1,0 +1,19 @@
+{
+  "browser": "158.0.4370.45",
+  "checkpoint": true,
+  "autoplay": {
+    "browserRejected": true,
+    "firstEscapeBlocked": true,
+    "manualPlayback": true,
+    "unmutedAudioDecoded": true
+  },
+  "fileMissing": {
+    "released": true,
+    "noReward": true,
+    "seen": false
+  },
+  "mapDeath": {
+    "realRestart": true,
+    "additionalFilms": 0
+  }
+}

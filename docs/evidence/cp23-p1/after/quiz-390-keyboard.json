@@ -1,0 +1,34 @@
+{
+  "edition": "after",
+  "flow": "quiz",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mode": "keyboard",
+  "errors": 0,
+  "external": 0,
+  "entry": "고정본 전용 바로가기",
+  "initialFocus": "장난감",
+  "noPreselection": true,
+  "emptyFeedback": true,
+  "selectionCheck": true,
+  "wrongShown": true,
+  "wrongHeartDelta": -1,
+  "repeatHeartDelta": 0,
+  "correctShown": true,
+  "resultHeld": true,
+  "focusNext": true,
+  "solvedHeartDelta": 1,
+  "campaignValidated": true,
+  "firstTry": {
+    "firstAction": "장난감",
+    "firstInputMs": 430,
+    "firstTarget": "장난감",
+    "discoveryMs": 430,
+    "unresponsiveClicks": 0,
+    "afterError": "장난감",
+    "help": true,
+    "phases": []
+  }
+}

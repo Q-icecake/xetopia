@@ -1,0 +1,33 @@
+{
+  "browser": "158.0.4370.45",
+  "fixture": "existing guide UI mounted in memory test entry, production transition observer and player",
+  "rows": [
+    {
+      "kind": "sudoku",
+      "id": "V22",
+      "firstTransition": 1,
+      "reviewedPractice": true,
+      "returnedToChallenge": true,
+      "repeatFilms": 0,
+      "repeatedFromStart": true
+    },
+    {
+      "kind": "grid",
+      "id": "V23",
+      "firstTransition": 1,
+      "reviewedPractice": true,
+      "returnedToChallenge": true,
+      "repeatFilms": 0,
+      "repeatedFromStart": true
+    },
+    {
+      "kind": "akari",
+      "id": "V24",
+      "firstTransition": 1,
+      "reviewedPractice": true,
+      "returnedToChallenge": true,
+      "repeatFilms": 0,
+      "repeatedFromStart": true
+    }
+  ]
+}

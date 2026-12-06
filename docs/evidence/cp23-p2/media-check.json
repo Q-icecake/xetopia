@@ -1,0 +1,25 @@
+{
+  "fullyDecodedSeconds": {
+    "before/quiz.webm": 13.833,
+    "before/akari.webm": 18.0,
+    "before/akari-part-00.webm": 20.0,
+    "before/akari-part-01.webm": 20.0,
+    "before/akari-part-02.webm": 20.0,
+    "before/akari-part-03.webm": 10.5,
+    "previous/quiz.webm": 16.833,
+    "previous/akari.webm": 18.0,
+    "previous/akari-part-00.webm": 20.0,
+    "previous/akari-part-01.webm": 20.0,
+    "previous/akari-part-02.webm": 20.0,
+    "previous/akari-part-03.webm": 12.583,
+    "after/quiz.webm": 18.75,
+    "after/akari.webm": 18.0,
+    "after/akari-part-00.webm": 20.0,
+    "after/akari-part-01.webm": 20.0,
+    "after/akari-part-02.webm": 20.0,
+    "after/akari-part-03.webm": 13.583
+  },
+  "maxSecondsPerFile": 30,
+  "recordedInputDelayMs": 1250,
+  "akariSummary": "같은 속도로 재생한 단계 발췌. part 파일들은 전체 녹화."
+}

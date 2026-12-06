@@ -1,0 +1,10 @@
+{
+  "sameInBothSealedBundlesAndSource": true,
+  "sha256": {
+    "embeddedData": "369dcd8267262b1920a9ce9a0d4a1c8fcfd5ae4e6c1f8cbcb580fcebd6fc9bfb",
+    "validator": "4ef4e60e07e720639adef7e0fb7fe016e052eb6353d67e1f3293da01c4878c48",
+    "helpText": "d818b04bf63ad961e1c296c35b020c2644eb8698cca98dc3fde47ea7b2fe9797",
+    "helpArea": "54cad528a7e42b38475219d5fe1a1b31881cdce1a65867fa04ef71c4a5b73f5f",
+    "boardActions": "18aca27ce485e88734a73e83a575878543e34fd0ed8f9985ff1ec5ee735894aa"
+  }
+}

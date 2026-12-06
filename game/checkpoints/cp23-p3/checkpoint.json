@@ -1,0 +1,246 @@
+{
+  "id": "cp23-p3",
+  "createdAt": "2026-12-05T06:17:16.376Z",
+  "files": [
+    {
+      "path": "assets/boss-background-v1-A1nXhYQo.png",
+      "bytes": 2310002,
+      "sha256": "65124fad419bc8485fd641a900f1c192dbf1063f12b830aa313c9d19058f7028"
+    },
+    {
+      "path": "assets/game-DuOx9pub.css",
+      "bytes": 67687,
+      "sha256": "3c4deca90e66a90f3b8572002ee16815f8ae3601041fcf7f3e3c9607130d95a8"
+    },
+    {
+      "path": "assets/game-DWZmq1t_.js",
+      "bytes": 203415,
+      "sha256": "19efd3aa1735523cc9837b63c105c594758aa1628f87bebd2162c772e2f0196a"
+    },
+    {
+      "path": "assets/guide-feedback-Dua3fhYK.js",
+      "bytes": 3033951,
+      "sha256": "b9e5baba90be7ac0a7043056f26ecdb88071d1562530cea8a8764820e8a7a27c"
+    },
+    {
+      "path": "assets/guide-feedback-yUcOvBhk.css",
+      "bytes": 69125,
+      "sha256": "aee8366e2ae93fa260779d44899f33c0570e0060fda581cf5f795930a21d9c2d"
+    },
+    {
+      "path": "assets/gyaru-atlas-v1-CC3N3-L0.png",
+      "bytes": 1502583,
+      "sha256": "06b3898c348e6bfc4ff7a87995ea4afd8c582a690577bf87f2545d420caf87f3"
+    },
+    {
+      "path": "assets/gyaru-backdrop-CQYmd7UE.webp",
+      "bytes": 155328,
+      "sha256": "e8b026b1a972f8f92dace5748b227a77608b834f86609c27f50af8f00149a290"
+    },
+    {
+      "path": "assets/gyaru-background-v1-DcU4sslS.png",
+      "bytes": 3077227,
+      "sha256": "9fd11b51e2ef7016a867d9f009b0207cf96ac80a62378932f33048bc90591a0a"
+    },
+    {
+      "path": "assets/horror-atlas-v1-CdhtbkYV.png",
+      "bytes": 1124389,
+      "sha256": "531468a79a4a15b9ca408e76193abd51df11d479f450c064e1aec40b29ba8019"
+    },
+    {
+      "path": "assets/horror-backdrop-b-CqFP-1wH.webp",
+      "bytes": 63566,
+      "sha256": "917fb8a949faa3a80bfbc9abe55128816116f45ec1d5586edc50c622fa0b3b09"
+    },
+    {
+      "path": "assets/horror-background-v2-Dhjgjl10.png",
+      "bytes": 2223341,
+      "sha256": "6d441715be165d192431b57ac0a2251cc288335d1bbb627df6d57b536aac7ccb"
+    },
+    {
+      "path": "assets/ice-atlas-v1-Bkdm2bLY.png",
+      "bytes": 1239894,
+      "sha256": "0fbe29acf7e363d54cc99e03d39594a02017f0cb6bb09208ed313d8390684e06"
+    },
+    {
+      "path": "assets/ice-backdrop-CEYXvYPt.webp",
+      "bytes": 100728,
+      "sha256": "435415543ed78968675a7234c9c90f208dc37a7920dc56b724dd23a6625c12d8"
+    },
+    {
+      "path": "assets/ice-background-v1-B5WErWL8.png",
+      "bytes": 2263020,
+      "sha256": "17b43e1c2a7a69b1a741fadfc2742d3829b43934dda0de0070d9d132e185296d"
+    },
+    {
+      "path": "assets/island-atlas-v1-D0HYV0Al.png",
+      "bytes": 1050415,
+      "sha256": "49b2cba68f97e4931c6b6c8de82606f41517adb6f981690776c7dc4e8737855a"
+    },
+    {
+      "path": "assets/island-backdrop-B5B85aZq.webp",
+      "bytes": 134142,
+      "sha256": "adbd3d89e8356da5db10cbb514a33a3258f5e28bb7c6c83c77b182fa411bc48d"
+    },
+    {
+      "path": "assets/island-background-v1-B0JVj2C-.png",
+      "bytes": 2883609,
+      "sha256": "c6103064d8c1082563517b40dc283687078ee6e587f182c55a8ed886dcadf404"
+    },
+    {
+      "path": "assets/phaser-D8At0iQG.js",
+      "bytes": 1194425,
+      "sha256": "84be3a4bbc0dc194737d0e8808721f836f4508757b68804d9fa7b0519f50ce02"
+    },
+    {
+      "path": "assets/puzzles-BBvT3yvK.css",
+      "bytes": 672,
+      "sha256": "80c240740a511405dce45250a3f097456e95311a179fb64699bcde109ff6f4c7"
+    },
+    {
+      "path": "assets/puzzles-BLQ_CXxq.js",
+      "bytes": 1498,
+      "sha256": "4d6b4921fd565a042238854cf841509de55064a51c994168c0fefaaab97a4c08"
+    },
+    {
+      "path": "assets/rolldown-runtime-XKyaHtl9.js",
+      "bytes": 726,
+      "sha256": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7"
+    },
+    {
+      "path": "assets/V00-CLLIOz0u.mp4",
+      "bytes": 10202761,
+      "sha256": "73d56b463fbd5004911d9686cc50fb984985b2822024badc88d70f42c2ce9910"
+    },
+    {
+      "path": "assets/V01-CWtijuew.mp4",
+      "bytes": 417052,
+      "sha256": "fecc9d06df5c8aecd4cbf2dcf52915dfb2cc5cf580058da6b2a8af9fc0b9758d"
+    },
+    {
+      "path": "assets/V02-BPM6lgAW.mp4",
+      "bytes": 944092,
+      "sha256": "2f16466837d555b05f6749ab062c5af0bfe7046e5d3fa700d419e383481c7315"
+    },
+    {
+      "path": "assets/V03-DqWSXQcQ.mp4",
+      "bytes": 551033,
+      "sha256": "d336f5e66b6d32ad12de0f12c740da9bb2cac4dd0b1d1466fbd267a6aa7d48d5"
+    },
+    {
+      "path": "assets/V04-BHjHT-XL.mp4",
+      "bytes": 1223099,
+      "sha256": "7f265a99455ff7244b854f94a3759c93e24a94eb5c1c8c1dcb74b8362d6680a5"
+    },
+    {
+      "path": "assets/V05-CylA4ERN.mp4",
+      "bytes": 2861399,
+      "sha256": "647f8538826bfa6a3e88c2258281f3abbe8479671bc30272afe20b4d2dcbedd4"
+    },
+    {
+      "path": "assets/V06-BrsiUZ24.mp4",
+      "bytes": 405278,
+      "sha256": "549a78e55b16262b3206e4deacd3a0dd994f71afb4f13b0b11c96f4d8e9c07f6"
+    },
+    {
+      "path": "assets/V07-fqosIYhs.mp4",
+      "bytes": 1001005,
+      "sha256": "631cdc4e65438b7239f56c5b86cfccd98879846546612c109941e6babad50f84"
+    },
+    {
+      "path": "assets/V08-GfKDMS07.mp4",
+      "bytes": 358262,
+      "sha256": "9933646a49651b94a4332758adccab9ca23797a3491a2a2f75ea085d6553ae12"
+    },
+    {
+      "path": "assets/V09-COrEA6D4.mp4",
+      "bytes": 2118754,
+      "sha256": "3a5fa29e84d415bbae64b42fb7aa416cfb2ba49bb590a8f2d8f33aba138565a1"
+    },
+    {
+      "path": "assets/V10-XrBtfvIM.mp4",
+      "bytes": 2189951,
+      "sha256": "24d8be85399f0cba418f02c09e7f10f2092e317e62e6046d59560d7bc26b0408"
+    },
+    {
+      "path": "assets/V11-BuOzHcQQ.mp4",
+      "bytes": 367669,
+      "sha256": "aac88e9104d78d35c5afb49c3e118fcede881a5631be6d1b165c59ae9d22b7e9"
+    },
+    {
+      "path": "assets/V12-BfYRlS0u.mp4",
+      "bytes": 1632146,
+      "sha256": "4575e730dedc379b1e4632f9e2081c56d703467e7fb830b703c69ae654d32c6d"
+    },
+    {
+      "path": "assets/V13-BpM5tyym.mp4",
+      "bytes": 282508,
+      "sha256": "9d0bc0abc74afc1a8d58e559c0efb5e955184ca3079f455f7943780e263867fa"
+    },
+    {
+      "path": "assets/V14-ZzGJXc7M.mp4",
+      "bytes": 1190005,
+      "sha256": "fb901432201b16a5c1670996af12ed220630f2547e382a0493dd5ed81c42be57"
+    },
+    {
+      "path": "assets/V15-DtHJzvE8.mp4",
+      "bytes": 1670408,
+      "sha256": "74921df2998804dbac998fda6ed08264bdc8b429c93cd5d9eb6b1052387e0ffe"
+    },
+    {
+      "path": "assets/V16-B2H6NeOY.mp4",
+      "bytes": 388721,
+      "sha256": "e6806084a2d81f25044d68b4b9e208c1de58129ea81dbff937161dae1acab839"
+    },
+    {
+      "path": "assets/V17-B88rnY3c.mp4",
+      "bytes": 1197387,
+      "sha256": "ab04889f34d9777162784e7a88338db16a9ace19f22edcad57732ffa5659fe6a"
+    },
+    {
+      "path": "assets/V18-DSMhVjes.mp4",
+      "bytes": 365310,
+      "sha256": "44ae9807ed32e359929670fa9dd618fc76732b536fbe5d0ebb12d4fb7e9f2e76"
+    },
+    {
+      "path": "assets/V19-D03nSVZ5.mp4",
+      "bytes": 1759814,
+      "sha256": "b424aac43aac6b1d93073fe6c67389092697fc7275a467c62e31e7ddbb456137"
+    },
+    {
+      "path": "assets/V20-BReZ7v9p.mp4",
+      "bytes": 7982293,
+      "sha256": "4c2b83f3a40c32883bd08359c0b86416ee5094fd0e390f12d30e1ee5349c2df9"
+    },
+    {
+      "path": "assets/V21-cUB2KFpZ.mp4",
+      "bytes": 7068107,
+      "sha256": "a281872b60048058d41be7c7ede1514f2ef51ca684851e021058707ee9526912"
+    },
+    {
+      "path": "assets/V22-CiRywlk5.mp4",
+      "bytes": 400399,
+      "sha256": "bb00a7945a7889fd587624c45f914d170c86b5ebcefe067f290d910756d5155f"
+    },
+    {
+      "path": "assets/V23-Oqv2jk6V.mp4",
+      "bytes": 496622,
+      "sha256": "9e501794b907141f9b149de39d70c11a6d0c58eb18552b11478406887a3bb494"
+    },
+    {
+      "path": "assets/V24-fbJx48u9.mp4",
+      "bytes": 302450,
+      "sha256": "f7000fad24062a631ff558db425343dd6d0b6e91854f293896df9b51072fd175"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4073,
+      "sha256": "cfe580ef6115482be0cc69edde11943e63411cd454e877e73629ec906e8baeaa"
+    },
+    {
+      "path": "puzzles.html",
+      "bytes": 1207,
+      "sha256": "ccfdee7e77ca6769e3fb702c11230b6315d5aef696e6a4136835de68c277cfaa"
+    }
+  ]
+}

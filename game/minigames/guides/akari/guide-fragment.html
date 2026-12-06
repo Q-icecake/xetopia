@@ -246,7 +246,7 @@
 #xeto-ice-akari .ak-tools [aria-pressed=true]{background:#fff;color:#0c1b3a;box-shadow:0 0 0 3px var(--accent)}
 #xeto-ice-akari .ak-bulb-mini{display:inline-block;width:16px;height:16px;border-width:1px;box-shadow:none}
 #xeto-ice-akari .ak-bulb-mini::after{display:none}
-#xeto-ice-akari .ak-check{margin:0;padding:10px 12px;border-radius:9px;background:#4a1630e6;border:1px solid var(--bad);color:#ffe1e7;font-size:15px;line-height:1.5}
+#xeto-ice-akari .ak-check{margin:0;padding:4px 2px;color:#ffe1e7;font-size:15px;line-height:1.5}
 #xeto-ice-akari .ak-help{display:grid;gap:8px}
 #xeto-ice-akari .ak-help-body{padding:11px 13px;border-radius:9px;background:var(--panel);border:1px solid var(--panel-line);font-size:15px}
 #xeto-ice-akari .ak-help-body strong{display:block;color:var(--accent);margin-bottom:4px}
@@ -411,6 +411,56 @@
 @media(max-width:360px){#xeto-ice-akari .ak-mission{gap:5px;padding:4px 7px}#xeto-ice-akari .ak-final{font-size:12px;padding:2px 7px}#xeto-ice-akari .ak-stepname{font-size:12px}#xeto-ice-akari .ak-track{gap:3px !important}#xeto-ice-akari .ak-track li{width:9px;height:9px}#xeto-ice-akari .ak-track li[data-current=true]{width:13px;height:13px}}
 @media(prefers-reduced-motion:reduce){#xeto-ice-akari *,#xeto-ice-akari *::before,#xeto-ice-akari *::after{animation:none!important;transition:none!important}}
 #xeto-ice-akari[data-motion=off] *,#xeto-ice-akari[data-motion=off] *::before,#xeto-ice-akari[data-motion=off] *::after{animation:none!important;transition:none!important}
+
+#xeto-ice-akari .ak-crossing{position:absolute;z-index:1;pointer-events:none;background:repeating-linear-gradient(135deg,#aa183d 0 5px,#fff 5px 10px)}
+#xeto-ice-akari .ak-crossing.east,.ak-crossing.west{height:46%;top:27%}
+#xeto-ice-akari .ak-crossing.east{left:50%;right:-1px}
+#xeto-ice-akari .ak-crossing.west{left:-1px;right:50%}
+#xeto-ice-akari .ak-crossing.north,.ak-crossing.south{width:46%;left:27%}
+#xeto-ice-akari .ak-crossing.north{top:-1px;bottom:50%}
+#xeto-ice-akari .ak-crossing.south{top:50%;bottom:-1px}
+#xeto-ice-akari [data-conflict=true] .ak-bulb{z-index:2}
+#xeto-ice-akari[data-motion=on] .ak-cell[data-conflict=true] .ak-bulb{animation:ak-conflict-shake 360ms ease-out 2}
+@keyframes ak-conflict-shake{25%,75%{translate:-3px 0;outline:3px solid #b51e3c}50%{translate:3px 0;outline:3px solid white}}
+#xeto-ice-akari .ak-wall:has(.ak-wall-dots){flex-direction:column;gap:2px}
+#xeto-ice-akari .ak-wall-dots{font:800 clamp(9px,1.1vw,13px)/1 sans-serif;letter-spacing:0;color:#fff;white-space:nowrap}
+#xeto-ice-akari .ak-wall:has(.ak-wall-dots) .ak-count{display:none}
+#xeto-ice-akari .ak-stage-board>.ak-help-body{position:absolute;z-index:12;left:4px;right:4px;top:4px;max-width:100%;box-sizing:border-box;margin:0;border-color:var(--accent)}
+#xeto-ice-akari .ak-stage-board>.ak-help-body::before{content:'';position:absolute;left:clamp(10px,var(--anchor,50%),calc(100% - 16px));top:-6px;width:9px;height:9px;background:var(--panel);border-top:1px solid var(--accent);border-left:1px solid var(--accent);rotate:45deg}
+#xeto-ice-akari .ak-play .ak-stage-board{position:relative}
+#xeto-ice-akari .ak-stage-board>.ak-help-body[data-above]{top:auto;bottom:calc(100% - var(--board-height) + 4px)}
+#xeto-ice-akari .ak-stage-board>.ak-help-body[data-above]::before{top:auto;bottom:-6px;rotate:225deg}
+#xeto-ice-akari[data-phase=result] .ak-board{cursor:default}
+
+#xeto-ice-akari{height:100dvh;min-height:0;overflow:auto;scrollbar-gutter:stable}
+#xeto-ice-akari .ak-check-slot{min-height:2.8em}
+#xeto-ice-akari[data-phase=intro] .ak-final{background:transparent;color:var(--muted);font-weight:500}
+#xeto-ice-akari .ak-tools .ak-button[aria-pressed=false]{background:transparent;color:var(--ink);border-color:var(--panel-line)}
+#xeto-ice-akari .ak-tools .ak-button[aria-pressed=true]{background:#e2f3ff;color:#122845;box-shadow:inset 0 0 0 2px #6793bc}
+#xeto-ice-akari .ak-tools [aria-pressed=true]::after{content:'✓';font-weight:bold}
+#xeto-ice-akari .ak-button[data-secondary=true]{background:transparent;min-height:36px;padding:5px 12px;font-size:14px}
+#xeto-ice-akari .ak-primary{min-height:48px;background:#ffe09a;color:#32230b;border-color:#fff0cb}
+#xeto-ice-akari :is(button,summary,input,[data-intro-target]):focus-visible{outline:3px dashed #fff3b5;outline-offset:3px;z-index:4}
+#xeto-ice-akari .ak-cell:focus-visible{outline:3px dashed #194e85;outline-offset:2px}
+#xeto-ice-akari[data-phase=result] .ak-main>.ak-actions{width:100%;display:flex;gap:8px;align-items:center}
+#xeto-ice-akari[data-phase=result] .ak-main>.ak-actions:has([data-act=exit-result]){display:grid;grid-template-columns:repeat(2,max-content);justify-content:center}
+#xeto-ice-akari[data-phase=result] [data-act=exit-result]{grid-column:1/-1;min-width:min(50vw,380px)}
+#xeto-ice-akari[data-phase=result] .ak-play{grid-template-columns:auto}
+#xeto-ice-akari .ak-side-actions .ak-primary{grid-row:1}
+#xeto-ice-akari .ak-checked-now :is([data-dark=true],[data-status=under],[data-status=over],[data-conflict=true])::after{
+ content:'!';position:absolute;z-index:3;right:2px;top:2px;width:1.15em;height:1.15em;border-radius:50%;
+ background:#7d1932;color:white;font:800 max(12px,calc(var(--size)*.35))/1.15 sans-serif;text-align:center;
+ animation:ak-check-mark 1.5s steps(1,end) forwards;pointer-events:none
+}
+#xeto-ice-akari .ak-reason,#xeto-ice-akari .ak-remove{position:absolute;z-index:6;bottom:75%;left:0;padding:3px 5px;border-radius:4px;background:#74263a;color:white;font:700 12px/1.25 sans-serif;white-space:nowrap;pointer-events:none}
+#xeto-ice-akari .ak-row>:nth-last-child(-n+2)>.ak-reason{left:auto;right:0}
+#xeto-ice-akari .ak-reason{display:none}
+#xeto-ice-akari .ak-checked-now :is([data-show-reason],:hover,:focus-visible)>.ak-reason{display:block}
+#xeto-ice-akari .ak-checked-now :has(>.ak-reason):is([data-show-reason],:hover,:focus-visible){z-index:5}
+#xeto-ice-akari:is([data-phase=intro],[data-phase=rule-light]){--cell:#637c98;--lit-a:#fffde9;--lit-b:#ffe59a}
+#xeto-ice-akari[data-motion=on] .ak-meter[data-light-change] span:first-child b{display:inline-block;animation:ak-bump .5s ease-out}
+@keyframes ak-check-mark{to{visibility:hidden}}
+#xeto-ice-akari[data-motion=off] .ak-checked-now :is([data-dark=true],[data-status=under],[data-status=over],[data-conflict=true])::after{animation:ak-check-mark 1.5s steps(1,end) forwards!important}
 </style>
 <script>window.AKARI_DATA={"practice": {"puzzleId": "akari_main_v1", "board": [[".", ".", "#", ".", "."], [".", ".", "#", "#", 1], [".", 0, "#", ".", "."], [".", ".", ".", 0, "."], [2, ".", ".", ".", "."]], "oneSolution": [[0, 1], [0, 3], [2, 4], [3, 0], [4, 1]], "solutionCount": 1, "whiteCellCount": 17, "source": "reference/submitted/XETOPIA_아카리.html", "sourceSHA256": "8b0ae468c2659b06954d96721a988a015121ef32d087e314407838ee449548de"}, "challenge": {"puzzleId": "akari_challenge_v1", "board": [["#", "#", ".", 2, ".", "#"], [".", "#", ".", ".", ".", "."], [".", ".", ".", ".", 3, "."], [".", ".", ".", "#", ".", "#"], [".", ".", ".", ".", ".", 0], [0, 0, ".", ".", ".", "."]], "provenance": "CP14 provisional authored 6x6 board, seed1314; independent constraint solver verifies unique solution. Not team-final content.", "source": "reference/submitted/XETOPIA_아카리.html", "sourceSHA256": "8b0ae468c2659b06954d96721a988a015121ef32d087e314407838ee449548de"}};</script>
 <script>/* Pure Akari rules. solve() is for verification, never for learner hints. */
@@ -606,6 +656,28 @@ typeof module!=='undefined'&&module.exports?module.exports=AkariCore:window.Akar
 
  // ---------- board ----------
  // opts: bulbs, lit, marks, conflicts(Set), walls(Map key->status), interactive, fresh(Map key->delay ms), cue(Set), help(Set), dark(Set: highlighted unlit), mute(Set), counted(Map wallKey->{count,n}), pointer(key)
+ function conflictStripes(pairs){
+  const paths=new Map();
+  for(const [from,to] of pairs){
+   const [y,x]=from.split(',').map(Number),[yy,xx]=to.split(',').map(Number);
+   const dy=Math.sign(yy-y),dx=Math.sign(xx-x);
+   const forward=dy>0?'south':dy<0?'north':dx>0?'east':'west';
+   const back={south:'north',north:'south',east:'west',west:'east'}[forward];
+   for(let r=y,c=x;;r+=dy,c+=dx){
+    const key=r+','+c;
+    if(!paths.has(key))paths.set(key,new Set());
+    if(key!==from)paths.get(key).add(back);
+    if(key!==to)paths.get(key).add(forward);
+    if(r===yy&&c===xx)break;
+   }
+  }
+  return paths;
+ }
+ function wallDots(w){
+  if(!w||w.status==='ok')return '';
+  const dots='●'.repeat(Math.min(w.count,w.n))+'○'.repeat(Math.max(0,w.n-w.count))+'×'.repeat(Math.max(0,w.count-w.n));
+  return '<small class="ak-wall-dots" aria-hidden="true">'+dots+'</small>';
+ }
  function boardHTML(board,o={}){
   const R=board.length,C=board[0].length,bulbs=new Set(o.bulbs||[]),lit=o.lit||new Set(),marks=new Set(o.marks||[]),conf=o.conflicts||new Set(),walls=o.walls||new Map();
   let html='<div class="ak-board"'+(o.spot?' data-spotlight="true"':'')+' role="grid" aria-label="'+esc(o.label||'아카리 판')+'" style="--cols:'+C+';--rows:'+R+'">';
@@ -615,18 +687,20 @@ typeof module!=='undefined'&&module.exports?module.exports=AkariCore:window.Akar
     const b=bulbs.has(key),l=lit.has(key),m=marks.has(key),x=conf.has(key),d=o.fresh?.get(key),cue=o.cue?.has(key),hl=o.help?.has(key),dk=o.dark?.has(key),pt=o.pointer===key,mu=o.spot?!o.spot.has(key):o.mute?.has(key),arrow=o.arrows?.get(key),tag=o.tags?.get(key);
     const label=(r+1)+'행 '+(c+1)+'열, '+(b?'전구'+(x?', 다른 전구와 서로 비춤':''):l?'밝음':'어두운 칸')+(m?', 전구 없음 표시':'');
     const attrs=(o.target===key?'data-intro-target="true" data-hint="'+(o.hint||'눌러요')+'" tabindex="0" ':'')+'data-cell="'+key+'" data-lit="'+l+'" data-bulb="'+b+'" data-conflict="'+(b&&x)+'" data-mark="'+m+'"'+(d!==undefined?' data-new="true" style="--d:'+d+'ms"':'')+(cue?' data-cue="true"':'')+(hl?' data-help="true"':'')+(dk?' data-dark="true"':'')+(pt?' data-pointer="true"':'')+(mu?' data-mute="true"':'');
-    const inner=(!b&&o.offBulbs?.has(key)?'<i class="ak-bulb" data-off="true" aria-hidden="true"></i>':'')+(b?'<i class="ak-bulb" aria-hidden="true"></i>'+(x?'<b class="ak-alert" aria-hidden="true">!</b>':''):'')+(m?'<i class="ak-x" aria-hidden="true">×</i>':'')+(arrow&&!b?'<i class="ak-arrow" data-dir="'+arrow+'" aria-hidden="true"></i>':'')+(tag?'<i class="ak-tag" data-kind="'+tag.kind+'" aria-hidden="true">'+tag.text+'</i>':'');
+    const stripes=Array.from(o.paths?.get(key)||[],axis=>'<i class="ak-crossing '+axis+'" aria-hidden="true"></i>').join('');
+    const inner=(o.remove===key?'<i class="ak-remove">하나 빼기</i>':'')+stripes+(!b&&o.offBulbs?.has(key)?'<i class="ak-bulb" data-off="true" aria-hidden="true"></i>':'')+(b?'<i class="ak-bulb" aria-hidden="true"></i>'+(x?'<b class="ak-alert" aria-hidden="true">!</b>':''):'')+(m?'<i class="ak-x" aria-hidden="true">×</i>':'')+(arrow&&!b?'<i class="ak-arrow" data-dir="'+arrow+'" aria-hidden="true"></i>':'')+(tag?'<i class="ak-tag" data-kind="'+tag.kind+'" aria-hidden="true">'+tag.text+'</i>':'');
     html+=o.interactive?'<button type="button" role="gridcell" class="ak-cell" '+attrs+' aria-label="'+label+'" tabindex="-1">'+inner+'</button>':'<span role="gridcell" class="ak-cell" '+attrs+' aria-label="'+label+'">'+inner+'</span>';
    }else{
     const n=typeof v==='number'?v:null,st=walls.get(key),cnt=o.counted?.get(key),hl=o.help?.has(key),cue=o.cue?.has(key),mu=o.spot?!o.spot.has(key):false;
-    html+='<span role="gridcell" class="ak-wall"'+(o.target===key?' data-intro-target="true" data-hint="'+(o.hint||'눌러요')+'" tabindex="0"':'')+' data-wall="'+key+'"'+(n!==null?' data-n="'+n+'"':'')+(st?' data-status="'+st+'"':'')+(hl?' data-help="true"':'')+(cue?' data-cue="true"':'')+(mu?' data-mute="true"':'')+' aria-label="'+(r+1)+'행 '+(c+1)+'열, '+(n===null?'벽':'숫자벽 '+n+(st==='ok'?', 맞음':st==='over'?', 전구가 너무 많음':''))+'">'+(n!==null?'<b>'+n+'</b>':'')+(cnt?'<small class="ak-count" data-full="'+(cnt.count===cnt.n)+'" data-over="'+(cnt.count>cnt.n)+'">'+cnt.count+' / '+cnt.n+'</small>':'')+(st==='ok'&&n>0?'<i class="ak-ok" aria-hidden="true">✓</i>':'')+(st==='over'?'<i class="ak-over" aria-hidden="true">!</i>':'')+'</span>';
+    html+='<span role="gridcell" class="ak-wall"'+(o.target===key?' data-intro-target="true" data-hint="'+(o.hint||'눌러요')+'" tabindex="0"':'')+' data-wall="'+key+'"'+(n!==null?' data-n="'+n+'"':'')+(st?' data-status="'+st+'"':'')+(hl?' data-help="true"':'')+(cue?' data-cue="true"':'')+(mu?' data-mute="true"':'')+' aria-label="'+(r+1)+'행 '+(c+1)+'열, '+(n===null?'벽':'숫자벽 '+n+(st==='ok'?', 맞음':st==='over'?', 전구가 너무 많음':st==='under'?', 전구가 부족함':''))+'">'+(n!==null?'<b>'+n+'</b>':'')+(cnt?'<small class="ak-count" data-full="'+(cnt.count===cnt.n)+'" data-over="'+(cnt.count>cnt.n)+'">'+cnt.count+' / '+cnt.n+'</small>':'')+wallDots(o.wallFeedback?.get(key))+(st==='ok'&&n>0?'<i class="ak-ok" aria-hidden="true">✓</i>':'')+(st==='over'?'<i class="ak-over" aria-hidden="true">!</i>':'')+'</span>';
    }
   }html+='</div>';}
   return html+'</div>';
  }
  function liveView(k,extra={}){
   const b=boardFor(k),st=state.boards[k],r=Core.check(b,st.bulbs),lit=Core.litSet(b,st.bulbs),conf=Core.conflictKeys(b,st.bulbs),walls=new Map(Core.wallStatus(b,st.bulbs).map(w=>[w.key,w.status]));
-  return {b,st,r,lit,conf,walls,html:boardHTML(b,{bulbs:st.bulbs,marks:st.marks,lit,conflicts:conf,walls,interactive:true,fresh:flash?.board===k?flash.cells:null,...extra})};
+  const feedback=new Map(r.walls.map(w=>[w.key,w]));
+  return {b,st,r,lit,conf,walls,html:boardHTML(b,{paths:conflictStripes(r.conflicts),wallFeedback:feedback,bulbs:st.bulbs,marks:st.marks,lit,conflicts:conf,walls,interactive:true,fresh:flash?.board===k?flash.cells:null,...extra})};
  }
 
  // ---------- intro: short scenes the learner drives by clicking (no reading pauses) ----------
@@ -723,7 +797,7 @@ typeof module!=='undefined'&&module.exports?module.exports=AkariCore:window.Akar
  function meter(k){
   const {r}=liveView(k);const walls=Core.wallStatus(boardFor(k),state.boards[k].bulbs),left=walls.filter(w=>w.status!=='ok').length,named=state.phase==='rule-light';
   const item=(cls,label,val,of,extra='')=>'<span title="'+label+'" aria-label="'+label+' '+val+(of!==undefined?' / '+of:'')+'"'+extra+'><i class="ak-ico '+cls+'" aria-hidden="true"></i>'+(named?'<small>'+label+'</small>':'')+'<b>'+val+'</b>'+(of!==undefined?'<small>/'+of+'</small>':'')+'</span>';
-  return '<div class="ak-meter" role="status" aria-live="polite">'+item('ak-ico-lit','밝은 칸',r.litCount,r.whiteCount)+(walls.length?item('ak-ico-wall','남은 숫자벽',left,undefined,' data-done="'+(left===0)+'"'):'')+item('ak-ico-conf','서로 비춤',r.conflicts.length,undefined,' data-bad="'+(r.conflicts.length>0)+'"')+'</div>';
+  return '<div class="ak-meter"'+(named&&flash?.board===k?' data-light-change':'')+' role="status" aria-live="polite">'+item('ak-ico-lit','밝은 칸',r.litCount,r.whiteCount)+(walls.length?item('ak-ico-wall','남은 숫자벽',left,undefined,' data-done="'+(left===0)+'"'):'')+item('ak-ico-conf','서로 비춤',r.conflicts.length,undefined,' data-bad="'+(r.conflicts.length>0)+'"')+'</div>';
  }
  const HELP={
   practice:['모든 칸 밝히기 · 숫자 맞추기 · 서로 비추지 않기','숫자벽 주변부터! 0 옆엔 전구 없음','빛나는 숫자벽: 빈자리 = 필요한 전구 수. 어디일까요?'],
@@ -753,13 +827,16 @@ typeof module!=='undefined'&&module.exports?module.exports=AkariCore:window.Akar
   if(p==='intro')return '<div class="ak-intro-stage"><div class="ak-intro-host"></div><div class="ak-intro-meter" aria-hidden="true"></div></div>';
   if(p==='goal')return '<div class="ak-stage-board">'+boardHTML(INTRO.board,{label:'불이 꺼진 아카리 판',walls:new Map(),cue:null})+'</div>';
   if(p.startsWith('rule-')){
-   const k=STAGE_KEY[p],two=k==='number'?Core.wallStatus(RULE_BOARDS.number,state.boards.number.bulbs).find(w=>w.key==='1,1'):null,v=liveView(k,{cue:ruleCue(k),arrows:two&&two.status!=='ok'?new Map([['0,1','up'],['1,0','left'],['2,1','down'],['1,2','right']]):null,counted:k==='number'?new Map(Core.wallStatus(RULE_BOARDS.number,state.boards.number.bulbs).map(w=>[w.key,{count:w.count,n:w.n}])):null,label:'규칙 연습 판'});
+   const k=STAGE_KEY[p],two=k==='number'?Core.wallStatus(RULE_BOARDS.number,state.boards.number.bulbs).find(w=>w.key==='1,1'):null;
+   const over=k==='number'?Core.wallStatus(RULE_BOARDS.number,state.boards.number.bulbs).filter(w=>w.status==='over'):[]; 
+   const extra=over.length?state.boards.number.bulbs.slice().reverse().find(key=>over.some(w=>Core.neighbors(RULE_BOARDS.number,w.key).includes(key))):null;
+   const v=liveView(k,{remove:extra,cue:extra?null:ruleCue(k),arrows:!extra&&two&&two.status!=='ok'?new Map([['0,1','up'],['1,0','left'],['2,1','down'],['1,2','right']]):null,counted:k==='number'?new Map(Core.wallStatus(RULE_BOARDS.number,state.boards.number.bulbs).map(w=>[w.key,{count:w.count,n:w.n}])):null,label:'규칙 연습 판'});
    return '<div class="ak-stage-board ak-rule-board" data-rule="'+k+'">'+v.html+meter(k)+'</div>';
   }
   const k=STAGE_KEY[p],done=p==='result',h=done?null:helpArea(k);
   const dark=!done&&state.checked[k]?new Set(Core.check(boardFor(k),state.boards[k].bulbs).unlit):null;
   const v=liveView(k,{help:h,dark,interactive:!done,label:p==='practice'?'연습 판':'실전 판'});
-  return '<div class="ak-play"><div class="ak-stage-board">'+v.html+meter(k)+'</div>'+(done?'':'<aside class="ak-side">'+tools()+checkSummary(k)+helpBox(k)+'<div class="ak-actions ak-side-actions">'+actions()+'</div></aside>')+'</div>';
+  return '<div class="ak-play"><div class="ak-stage-board">'+v.html+meter(k)+'</div>'+(done?'':'<aside class="ak-side">'+tools()+helpBox(k)+'<div class="ak-actions ak-side-actions">'+actions()+'</div><div class="ak-check-slot">'+checkSummary(k)+'</div></aside>')+'</div>';
  }
  function ruleCue(k){
   if(k==='rule-light'||k==='light'){return state.boards.light.bulbs.length?null:new Set(['0,2']);}
@@ -775,20 +852,34 @@ typeof module!=='undefined'&&module.exports?module.exports=AkariCore:window.Akar
   if(p==='rule-number')return state.rulesDone[1]&&ruleSolved(state,'number')?primary('next','다음 규칙'):'';
   if(p==='rule-conflict')return state.conflictStep===3&&conflictValid(state)?primary('next',state.returnTo?'보던 곳으로':'연습해 보기'):'';
   if(p==='practice'){const solved=Core.check(MAIN.board,state.boards.practice.bulbs).solved;return (state.returnTo?secondary('return','실전으로 돌아가기'):'')+(solved?'':secondary('check','확인하기'))+(solved&&!state.returnTo?primary('next','실전으로'):'');}
-  if(p==='challenge'){const solved=state.challengeSolved;return secondary('practice-review','연습 다시 보기')+(solved?primary('finish','결과 보기'):secondary('check','확인하기'));}
-  if(p==='result')return secondary('practice-review','연습 다시 보기')+secondary('retry','실전 다시 풀기');
+  if(p==='challenge'){const solved=state.challengeSolved;return secondary('practice-review','연습 다시 보기')+(solved?primary('finish','결과 보기'):primary('check','확인하기'));}
+  if(p==='result')return primary('exit-result','돌아가기 ▶')+secondary('practice-review','연습 다시 보기')+secondary('retry','실전 다시 풀기');
   return '';
  }
+ function placeHelp(){
+  const body=root.querySelector('.ak-help-body'),board=root.querySelector('.ak-play .ak-board');
+  if(!body||!board)return;
+  // Anchor only to a cell the player touched in this phase. Opening help never picks a move.
+  const source=lastPhase===state.phase&&lastCell?board.querySelector('[data-cell="'+lastCell+'"]'):null;
+  const bounds=board.getBoundingClientRect(),cell=source?.getBoundingClientRect();
+  const above=cell&&cell.top+cell.height/2<bounds.top+bounds.height/2;
+  if(cell)body.style.setProperty('--anchor',((cell.left+cell.width/2-bounds.left)/bounds.width*100)+'%');
+  body.style.setProperty('--board-height',bounds.height+'px');
+  body.toggleAttribute('data-above',!!above);
+  board.insertAdjacentElement(above?'beforebegin':'afterend',body);
+ }
  function render(focus=false){
-  const p=state.phase;root.dataset.phase=p;root.dataset.motion=moving()?'on':'off';root.dataset.tool=state.tool;
+  const p=state.phase,phaseChanged=root.dataset.phase!==p;root.dataset.phase=p;root.dataset.motion=moving()?'on':'off';root.dataset.tool=state.tool;
   root.innerHTML='<header class="ak-header"><details class="ak-settings"><summary>설정</summary><div class="ak-settings-panel"><label><input type="checkbox" data-act="reduce" '+(!moving()?'checked ':'')+(reduced()?'disabled':'')+'> 동작 줄이기</label>'+(at(p)>at('rule-light')&&p!=='result'&&!p.startsWith('rule-')?secondary('rules-review','규칙 다시 보기'):'')+secondary('restart','처음부터')+'</div></details></header>'+
    mission()+'<main class="ak-main">'+(p==='intro'?'<div class="ak-scenes" aria-hidden="true"></div>':'')+'<h2 class="ak-prompt" aria-live="polite">'+(p==='intro'?SCENES[intro.scene||0].caption:prompt())+'</h2><div class="ak-stage">'+stageHTML()+'</div>'+(detail()?'<p class="ak-detail ak-toast" role="status">'+detail()+'</p>':'')+''+(p==='practice'||p==='challenge'?'':'<div class="ak-actions">'+actions()+'</div>')+'</main>';
   if(p==='intro'){if(!intro.off)startIntro();paintIntro(true);}else{stopIntro();intro={};}
   if(focus){const t=root.querySelector('.ak-primary')||root.querySelector('.ak-cell[data-cue="true"]')||root.querySelector('button.ak-cell')||root.querySelector('.ak-actions button');t?.focus({preventScroll:true});}
-  setRoving();flash=null;
+  setRoving();placeHelp();flash=null;
+  if(phaseChanged)root.scrollTop=0;
+  if(p==='result')root.querySelector('[data-act="exit-result"]')?.focus({preventScroll:true});
  }
  // roving tabindex inside the board: one cell is tabbable, arrows move
- let lastCell=null;
+ let lastCell=null,lastPhase=null;
  function setRoving(){const cells=[...root.querySelectorAll('button.ak-cell')];if(!cells.length)return;const t=cells.find(c=>c.dataset.cell===lastCell)||cells.find(c=>c.dataset.cue==='true')||cells[0];t.tabIndex=0;}
  function moveFocus(from,dr,dc){
   const [r,c]=from.split(',').map(Number),b=boardFor(STAGE_KEY[state.phase]);if(!b)return;
@@ -828,7 +919,7 @@ typeof module!=='undefined'&&module.exports?module.exports=AkariCore:window.Akar
   const tgt=e.target.closest('[data-intro-target]');if(tgt&&introActive()){keyboard=e.detail===0;introClick();return;}
   const cell=e.target.closest('button.ak-cell'),b=e.target.closest('button[data-act]');
   keyboard=e.detail===0;
-  if(cell){const k=STAGE_KEY[state.phase];if(!k||state.phase==='result')return;lastCell=cell.dataset.cell;const mode=k==='practice'||k==='challenge'?state.tool:'bulb';
+  if(cell){const k=STAGE_KEY[state.phase];if(!k||state.phase==='result')return;lastCell=cell.dataset.cell;lastPhase=state.phase;const mode=k==='practice'||k==='challenge'?state.tool:'bulb';
    const res=toggle(k,cell.dataset.cell,mode);if(state.phase.startsWith('rule-'))afterRuleChange(k,cell.dataset.cell,res);else notice='';
    if(k==='practice'||k==='challenge')state.checked[k]=false;
    if(k==='practice'&&Core.check(MAIN.board,state.boards.practice.bulbs).solved)state.practiceSolved=true;
@@ -836,6 +927,10 @@ typeof module!=='undefined'&&module.exports?module.exports=AkariCore:window.Akar
    render(false);const again=root.querySelector('button.ak-cell[data-cell="'+lastCell+'"]');if(again&&(keyboard||document.activeElement===document.body)){root.querySelectorAll('button.ak-cell').forEach(x=>x.tabIndex=-1);again.tabIndex=0;if(keyboard)again.focus({preventScroll:true});}
    persist();return;}
   if(!b||b.disabled)return;const act=b.dataset.act;notice='';
+  if(act==='exit-result'&&state.phase==='result'&&state.challengeSolved){const leave=window.frameElement?.__xetoAkariReturn;
+    if(leave)leave();
+    else{state.phase='goal';render(true);persist();}
+    return;}
   if(act==='intro-skip'&&introActive()){finishIntro();return;}
   if(act==='intro-go'&&introActive()){introClick();return;}
   if(act==='intro-rest'&&introActive()){introRest();return;}
@@ -858,7 +953,21 @@ typeof module!=='undefined'&&module.exports?module.exports=AkariCore:window.Akar
   else if(act==='rules-review'){state.returnTo=state.challengeReached?'challenge':null;state.phase='rule-light';}
   else if(act==='restart'){const m=state.motion;state=fresh();state.motion=m;}
   else return;
-  if(['tool','check','help','help-next','help-prev'].includes(act)){render(false);persist();const sel='[data-act="'+act+'"]'+(b.dataset.value?'[data-value="'+b.dataset.value+'"]':'');const t=[root.querySelector(sel),root.querySelector('[data-act="help-next"]'),root.querySelector('[data-act="help-prev"]'),root.querySelector('[data-act="help"]')].find(n=>n&&!n.disabled);if(keyboard)t?.focus({preventScroll:true});return;}
+  if(['tool','check','help','help-next','help-prev'].includes(act)){render(false);persist();
+    if(act==='check'&&state.phase==='challenge'&&root.querySelector('.ak-check')){
+      const play=root.querySelector('.ak-play');
+      const marked=play.querySelectorAll('[data-conflict=true],[data-status=over],[data-status=under],[data-dark=true]');
+      for(const cell of marked){
+       const why=document.createElement('span');why.className='ak-reason';
+       why.textContent=cell.dataset.conflict==='true'?'서로 비춰요':cell.dataset.status==='over'?'숫자보다 많아요':cell.dataset.status==='under'?'숫자보다 적어요':'아직 어두워요';
+       cell.append(why);
+      }
+      const recent=[...marked].find(cell=>lastPhase==='challenge'&&cell.dataset.cell===lastCell);
+      (recent||marked[0])?.setAttribute('data-show-reason','');
+      play.classList.add('ak-checked-now');
+      setTimeout(()=>play.classList.remove('ak-checked-now'),1500);
+    }
+    const sel='[data-act="'+act+'"]'+(b.dataset.value?'[data-value="'+b.dataset.value+'"]':'');const t=[root.querySelector(sel),root.querySelector('[data-act="help-next"]'),root.querySelector('[data-act="help-prev"]'),root.querySelector('[data-act="help"]')].find(n=>n&&!n.disabled);if(keyboard)t?.focus({preventScroll:true});return;}
   render(keyboard);persist();
  });
  root.addEventListener('contextmenu',e=>{const cell=e.target.closest('button.ak-cell');const k=STAGE_KEY[state.phase];if(!cell||!(k==='practice'||k==='challenge'))return;e.preventDefault();lastCell=cell.dataset.cell;toggle(k,cell.dataset.cell,'mark');state.checked[k]=false;render(false);persist();});

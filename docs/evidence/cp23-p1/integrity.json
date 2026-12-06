@@ -1,0 +1,22 @@
+{
+  "verifiedProtectedGroups": 21,
+  "previousCheckpoints": 30,
+  "verifiedCheckpointEntriesIncludingPilot": 1213,
+  "pilotEntries": 48,
+  "matchingFilmHashes": 25,
+  "matchingImageHashes": 13,
+  "buildMatchesPilot": true,
+  "fragmentOccursOnceInStandalone": true,
+  "originalSourceHashes": {
+    "game/minigames/choice.mjs": "6ad678e1cbed606ab83b267b7b56cdedc7575cfc05ea766a29a290f9943b1ebc",
+    "game/minigames/guides/akari/guide-fragment.html": "a0784ccff9d86d016d75b84592810182c1cc7c8739dda158c674bc479f0d5b5b",
+    "game/minigames/guides/akari/run-latest.html": "7228b0950100201a27d10543e078127420d25b48da5aa36cac40aa88c663f684"
+  },
+  "pilotSourceHashes": {
+    "game/minigames/choice.mjs": "187501784b5761a0fe3021c6c38b79391643f3a2eeea35c1166036f8eb657b56",
+    "game/minigames/guides/akari/guide-fragment.html": "4018ad8fc63743c598a01f1e91ba6802c123d1c61e4cf9aeaba795ddd1c14422",
+    "game/minigames/guides/akari/run-latest.html": "2efe6e9442e836a7112f806cbda6363ffa34859700108e8c37a5ee32c854dcd3"
+  },
+  "manifestSha256": "f2dc2b87010b6602c8b12a150f01c3f8cca6f4e152f74d435da41f561978786c",
+  "gitIndexSha256Preserved": true
+}
