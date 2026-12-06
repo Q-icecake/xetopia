@@ -1,0 +1,4 @@
+interface:
+  display_name: "XETOPIA Film Style"
+  short_description: "Reference-based film style, subtitles, shot info and game hand-off"
+  default_prompt: "Use $xetopia-film-style for this XETOPIA film cut."
