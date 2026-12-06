@@ -1,0 +1,298 @@
+{
+  "render": "Remotion renderMedia",
+  "entry": "video/src/film/v5/candidates/V08C/d/entry.ts",
+  "concurrency": 2,
+  "media": {
+    "C04_d.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "frames": 342,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sr": 48000,
+      "channels": 2,
+      "videoSec": 11.4,
+      "audioSec": 11.4,
+      "duration": 11.4,
+      "LUFS": -17.13,
+      "dBTP": -2.21,
+      "sha256": "c1cf7581662d8f55bb6fd7f064fc75d9f7a2a02023cee8f01afda88039afcd66"
+    },
+    "C04_d_960.mp4": {
+      "width": 960,
+      "height": 600,
+      "frames": 342,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sr": 48000,
+      "channels": 2,
+      "videoSec": 11.4,
+      "audioSec": 11.4,
+      "duration": 11.4,
+      "LUFS": -17.13,
+      "dBTP": -2.21,
+      "sha256": "049f5f34be96f0e5c2510e763952b380f592906c337b2f0156433810befcc84d"
+    },
+    "C04_d_handles.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "frames": 372,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sr": 48000,
+      "channels": 2,
+      "videoSec": 12.4,
+      "audioSec": 12.4,
+      "duration": 12.4,
+      "LUFS": -16.91,
+      "dBTP": -2.23,
+      "sha256": "cd4430afb3a2cb0d0fe1e02ab54f59b09d2722c1643d498bcda908f457526399"
+    },
+    "C08_d.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "frames": 264,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sr": 48000,
+      "channels": 2,
+      "videoSec": 8.8,
+      "audioSec": 8.8,
+      "duration": 8.8,
+      "LUFS": -16.31,
+      "dBTP": -2.36,
+      "sha256": "8af7d8a42890fc1e1fb59372cd70fc0e2e50e1c6c702219baae388957c6923f6"
+    },
+    "C08_d_960.mp4": {
+      "width": 960,
+      "height": 600,
+      "frames": 264,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sr": 48000,
+      "channels": 2,
+      "videoSec": 8.8,
+      "audioSec": 8.8,
+      "duration": 8.8,
+      "LUFS": -16.31,
+      "dBTP": -2.36,
+      "sha256": "a4bab58e2c0ae298f323fc36a9aa9a0a83cabe3f1645376e4eecf1eb98d4f1ce"
+    },
+    "C08_d_handles.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "frames": 294,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sr": 48000,
+      "channels": 2,
+      "videoSec": 9.8,
+      "audioSec": 9.8,
+      "duration": 9.8,
+      "LUFS": -16.36,
+      "dBTP": -2.3,
+      "sha256": "c4bc077a1c0b89e1902e0dc73912bcfcbb23985a96989800f05354cdbbf88061"
+    }
+  },
+  "checks": {
+    "C04_d.mp4": {
+      "format": true,
+      "duration": true,
+      "loudness": true
+    },
+    "C04_d_960.mp4": {
+      "format": true,
+      "duration": true,
+      "loudness": true
+    },
+    "C04_d_handles.mp4": {
+      "format": true,
+      "duration": true,
+      "loudness": true
+    },
+    "C08_d.mp4": {
+      "format": true,
+      "duration": true,
+      "loudness": true
+    },
+    "C08_d_960.mp4": {
+      "format": true,
+      "duration": true,
+      "loudness": true
+    },
+    "C08_d_handles.mp4": {
+      "format": true,
+      "duration": true,
+      "loudness": true
+    }
+  },
+  "shots": {
+    "C04": [
+      [
+        0,
+        92
+      ],
+      [
+        93,
+        230
+      ],
+      [
+        231,
+        341
+      ]
+    ],
+    "C08": [
+      [
+        0,
+        82
+      ],
+      [
+        83,
+        179
+      ],
+      [
+        180,
+        263
+      ]
+    ]
+  },
+  "brightness": {
+    "C04": {
+      "decodedFrames": 342,
+      "range": "BT.709 8-bit limited luma",
+      "maxAdjacentMeanLumaChange": 14.9353,
+      "frames": [
+        92,
+        93
+      ],
+      "percentOfLegalRange": 6.82,
+      "minimumMean": 24.781
+    },
+    "C08": {
+      "decodedFrames": 264,
+      "range": "BT.709 8-bit limited luma",
+      "maxAdjacentMeanLumaChange": 13.7477,
+      "frames": [
+        82,
+        83
+      ],
+      "percentOfLegalRange": 6.277,
+      "minimumMean": 18.168
+    }
+  },
+  "end": {
+    "dots": [
+      [
+        436.252,
+        824.696
+      ],
+      [
+        466.707,
+        824.738
+      ]
+    ],
+    "gameDots1920": [
+      [
+        435.833,
+        824.472
+      ],
+      [
+        466.658,
+        824.333
+      ]
+    ],
+    "dotErrorsPx": [
+      0.475,
+      0.409
+    ],
+    "floorEdgeY": 966,
+    "gameFloorY": 967.5,
+    "floorErrorPx": 1.5,
+    "ringCrossingsX": [
+      1420.955,
+      1662.851
+    ],
+    "ringCenterX": 1541.903,
+    "gameRingX": 1541.771,
+    "ringCenterErrorPx": 0.132,
+    "ringCode": {
+      "cx": 1541.76,
+      "cy": 853.4399999999999,
+      "rx": 120.96,
+      "ry": 145.92
+    },
+    "hold": [
+      214,
+      263
+    ],
+    "holdFrames": 50,
+    "distinctFullResolutionRGB": 1,
+    "pixelHoldSha256": "5e50119a3f5d375495281972a021b631f524f5409b6e29e8539ee1985a1b2aa5"
+  },
+  "opaqueTiming": true,
+  "silentBeatC04": [
+    205,
+    234
+  ],
+  "endNoBalloon": true,
+  "protectionManifest": "protected-inputs.json",
+  "protectedFileCount": 3088,
+  "maxWarmWhitePixelsInC08ClosingShot390": 1,
+  "maxWarmWhitePixelsInPreviousBalloonArea390": 0,
+  "maxWarmWhitePixelsInHold390": 0,
+  "handles": {
+    "C04": {
+      "leadingFrames": 15,
+      "trailingFrames": 15,
+      "meanRGBErrorLead": 1.32,
+      "meanRGBErrorBody": 0.625,
+      "maxFrameMeanRGBErrorBody": 1.743,
+      "meanRGBErrorTail": 1.245,
+      "passed": true
+    },
+    "C08": {
+      "leadingFrames": 15,
+      "trailingFrames": 15,
+      "meanRGBErrorLead": 1.266,
+      "meanRGBErrorBody": 0.898,
+      "maxFrameMeanRGBErrorBody": 1.783,
+      "dissolveMs": 280,
+      "firstFullyGameOffsetFrames": 8,
+      "perFrameMeanRGBErrorVsLinearPrediction": [
+        1.518,
+        1.346,
+        1.491,
+        1.528,
+        1.959,
+        2.05,
+        2.049,
+        2.437,
+        2.557,
+        2.558,
+        2.548,
+        2.583,
+        2.584,
+        2.585,
+        2.585
+      ],
+      "passed": true
+    }
+  },
+  "protectionResult": {
+    "totalCompared": 3088,
+    "unchanged": 3087,
+    "changes": [
+      {
+        "path": "video/src/Root.tsx",
+        "before": "d848f9dec15b295da5939cb8e5450354b89335210b8c6330df14e03686ae636b",
+        "after": "115e86921f9b8531295cef31bfaad1614899ee3e7929bfcbde49f5be08180617"
+      }
+    ]
+  }
+}

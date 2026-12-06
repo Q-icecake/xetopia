@@ -1,0 +1,589 @@
+{
+  "render": "Remotion renderMedia",
+  "concurrency": 2,
+  "media": {
+    "C04_m3r2.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 354,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 11.8,
+      "audioDuration": 11.8,
+      "LUFS": -16.48,
+      "dBTP": -1.75,
+      "sha256": "776b22adf72f232de72bcf2dd82f7f5ed4e848102356d2d6c3d4dda26b8519ec",
+      "passed": true
+    },
+    "C04_m3r2_960.mp4": {
+      "dimensions": [
+        960,
+        600
+      ],
+      "frames": 354,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 11.8,
+      "audioDuration": 11.8,
+      "LUFS": -16.48,
+      "dBTP": -1.75,
+      "sha256": "39ea92ead56e421262c558dd3a12b01553c2d7ae6474d51388970d463f5ac89a",
+      "passed": true
+    },
+    "C04_m3r2_handles.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 384,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 12.8,
+      "audioDuration": 12.8,
+      "LUFS": -16.62,
+      "dBTP": -1.7,
+      "sha256": "560cd9dd6311bbc4d00efa66eb788e92993450918f01adcb47bd74774b788617",
+      "passed": true
+    },
+    "C08_m3r2.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 288,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 9.6,
+      "audioDuration": 9.6,
+      "LUFS": -16.49,
+      "dBTP": -1.83,
+      "sha256": "eaa6d11466779e21d63cdeab7e66fbcb3b65994c3d4add4c2a8acd1c9fe99a60",
+      "passed": true
+    },
+    "C08_m3r2_960.mp4": {
+      "dimensions": [
+        960,
+        600
+      ],
+      "frames": 288,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 9.6,
+      "audioDuration": 9.6,
+      "LUFS": -16.49,
+      "dBTP": -1.83,
+      "sha256": "fce68a301ccef9d04b63ecd011cc45d3d0071a6791dfd89be8c91e5da1b44e4e",
+      "passed": true
+    },
+    "C08_m3r2_handles.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 318,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 10.6,
+      "audioDuration": 10.6,
+      "LUFS": -16.45,
+      "dBTP": -1.86,
+      "sha256": "fdb487c2d69ec5e192b4815f39aa20d9a16bf5d672c97de362e3cd44bf066832",
+      "passed": true
+    }
+  },
+  "shots": {
+    "C04": [
+      [
+        0,
+        87
+      ],
+      [
+        88,
+        222
+      ],
+      [
+        223,
+        246
+      ],
+      [
+        247,
+        353
+      ]
+    ],
+    "C08": [
+      [
+        0,
+        84
+      ],
+      [
+        85,
+        127
+      ],
+      [
+        128,
+        211
+      ],
+      [
+        212,
+        287
+      ]
+    ]
+  },
+  "brightness": {
+    "C04": {
+      "count": 354,
+      "maxAdjacentMeanLuma": 26.2417,
+      "frames": [
+        246,
+        247
+      ],
+      "percentLegalRange": 11.983,
+      "minimum": 58.787
+    },
+    "C08": {
+      "count": 288,
+      "maxAdjacentMeanLuma": 33.5459,
+      "frames": [
+        211,
+        212
+      ],
+      "percentLegalRange": 15.318,
+      "minimum": 51.112
+    }
+  },
+  "hold": {
+    "C08_m3r2.mp4": {
+      "frames": 50,
+      "first": 238,
+      "last": 287,
+      "distinctDecodedRGB": 1
+    },
+    "C08_m3r2_960.mp4": {
+      "frames": 50,
+      "first": 238,
+      "last": 287,
+      "distinctDecodedRGB": 1
+    }
+  },
+  "geometry": {
+    "measuredDots": [
+      [
+        435.894,
+        824.629
+      ],
+      [
+        466.682,
+        824.791
+      ]
+    ],
+    "bossDots": [
+      [
+        435.818,
+        824.427
+      ],
+      [
+        466.65,
+        824.25
+      ]
+    ],
+    "errorsDots": [
+      0.215,
+      0.542
+    ],
+    "floor": 966,
+    "bossFloor": 967.5,
+    "floorError": 1.5,
+    "ringCrossings": [
+      1420.885,
+      1662.659
+    ],
+    "ringX": 1541.772,
+    "bossRingX": 1541.771,
+    "ringError": 0.001,
+    "declaredRingY": 853.4399999999999,
+    "declaredRingRadii": [
+      120.96,
+      145.92
+    ],
+    "scale": 1.92,
+    "offsetY": 62.4
+  },
+  "joins": {
+    "C04": {
+      "leadMeanAbsRGB": 1.208,
+      "bodyMaxFrameMeanAbsRGB": 1.438,
+      "tailMeanAbsRGBOrMaxVsDissolve": 1.219,
+      "passed": true
+    },
+    "C08": {
+      "leadMeanAbsRGB": 1.242,
+      "bodyMaxFrameMeanAbsRGB": 1.408,
+      "tailMeanAbsRGBOrMaxVsDissolve": 2.39,
+      "passed": true
+    }
+  },
+  "protection": {
+    "files": 3291,
+    "delta": [],
+    "unchanged": true
+  },
+  "readability": {
+    "floorMarks390": [
+      {
+        "chalkPixels": 122,
+        "width": 30,
+        "height": 23
+      },
+      {
+        "chalkPixels": 118,
+        "width": 21,
+        "height": 23
+      },
+      {
+        "chalkPixels": 152,
+        "width": 24,
+        "height": 25
+      }
+    ],
+    "modelOpaqueBasePixels": 138567,
+    "pureBlackDecodedPixelsAt192x120": {
+      "C04": 0,
+      "C08": 0
+    },
+    "brightBalloonInteriorPixelsAtHold": 0,
+    "readableMarks": true
+  },
+  "passed": true,
+  "paint": {
+    "XAssetFace": [
+      216,
+      172,
+      78
+    ],
+    "guardianAssetFace": [
+      105,
+      67,
+      145
+    ],
+    "guardianEncodedHood": {
+      "frame": 43,
+      "region1920": [
+        1460,
+        188,
+        44,
+        25
+      ],
+      "meanRGB": [
+        105.0,
+        65.0,
+        145.0
+      ],
+      "medianRGB": [
+        105.0,
+        65.0,
+        145.0
+      ],
+      "maxMeanChannelError": 2.0
+    },
+    "guardianEncodedEndHood": {
+      "frame": 287,
+      "region1920": [
+        1542,
+        751,
+        6,
+        5
+      ],
+      "meanRGB": [
+        105.0,
+        65.0,
+        145.0
+      ],
+      "medianRGB": [
+        105.0,
+        65.0,
+        145.0
+      ],
+      "maxMeanChannelError": 2.0
+    },
+    "XEncodedFace": {
+      "frame": 115,
+      "region1920": [
+        564,
+        828,
+        30,
+        22
+      ],
+      "meanRGB": [
+        214.0,
+        169.0,
+        77.0
+      ],
+      "medianRGB": [
+        214.0,
+        169.0,
+        77.0
+      ],
+      "maxMeanChannelError": 3.0
+    },
+    "guardianEncodedCloakIncludingShadow": {
+      "frame": 43,
+      "pixels": 484497,
+      "meanRGB": [
+        92.41,
+        56.43,
+        127.47
+      ],
+      "excludes": "face, eyes, occluding shards and boundary pixels"
+    }
+  },
+  "xHeight": {
+    "C04_A_wide": {
+      "frames": [
+        0,
+        72
+      ],
+      "count": 73,
+      "screenHeight": 600,
+      "minPx": 96,
+      "maxPx": 108,
+      "minFrame": 0,
+      "minPercent": 16.0,
+      "maxPercent": 18.0,
+      "region960": [
+        115,
+        298,
+        189,
+        160
+      ]
+    },
+    "C04_D": {
+      "frames": [
+        247,
+        353
+      ],
+      "count": 107,
+      "screenHeight": 600,
+      "minPx": 174,
+      "maxPx": 190,
+      "minFrame": 247,
+      "minPercent": 29.0,
+      "maxPercent": 31.67,
+      "region960": [
+        40,
+        245,
+        292,
+        244
+      ]
+    },
+    "C08_A": {
+      "frames": [
+        0,
+        84
+      ],
+      "count": 85,
+      "screenHeight": 600,
+      "minPx": 66,
+      "maxPx": 98,
+      "minFrame": 79,
+      "minPercent": 11.0,
+      "maxPercent": 16.33,
+      "region960": [
+        128,
+        370,
+        164,
+        147
+      ]
+    }
+  },
+  "dialogue": {
+    "C04": {
+      "checked": 354,
+      "overlappingFrames": [],
+      "scheduleMismatch": [],
+      "visibleBalloonsInHold": null
+    },
+    "C08": {
+      "checked": 288,
+      "overlappingFrames": [],
+      "scheduleMismatch": [],
+      "visibleBalloonsInHold": 0
+    }
+  },
+  "heightMethod": "Visible largest connected component of the two mustard body pigments in decoded 960x600 frames, excluding eyes/chalk. Opening wide before surface push.",
+  "xHeightPassed": true,
+  "paintPassed": true,
+  "visualFixes": [
+    {
+      "number": 1,
+      "cut": "C04",
+      "comparisonFrame": 318,
+      "observed": "종이의 처짐 · 팔 끝의 접점",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 2,
+      "cut": "C04",
+      "comparisonFrame": 78,
+      "observed": "종이 표면으로 진입",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 3,
+      "cut": "C04",
+      "comparisonFrame": 158,
+      "observed": "글줄을 걸어 분필로 쓰기",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 4,
+      "cut": "C04",
+      "comparisonFrame": 234,
+      "observed": "그림자와 눈 · 버티기",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 5,
+      "cut": "C04",
+      "comparisonFrame": 301,
+      "observed": "흰 반쪽 다리 · 가리키기",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 6,
+      "cut": "C08",
+      "comparisonFrame": 79,
+      "observed": "움츠림 · 고리 조각 · 촛불",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 7,
+      "cut": "C08",
+      "comparisonFrame": 43,
+      "observed": "파수꾼의 보라 안료",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 8,
+      "cut": "C08",
+      "comparisonFrame": 91,
+      "observed": "X 형태를 지킨 눌림",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 9,
+      "cut": "C08",
+      "comparisonFrame": 115,
+      "observed": "분필 불씨와 번짐",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 10,
+      "cut": "C08",
+      "comparisonFrame": 128,
+      "observed": "분필 팔로 들어간 근접 숏",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 11,
+      "cut": "C08",
+      "comparisonFrame": 181,
+      "observed": "분필 들기 · 시선",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 12,
+      "cut": "C08",
+      "comparisonFrame": 218,
+      "observed": "배경과 함께 빠지는 카메라",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 13,
+      "cut": "C04",
+      "comparisonFrame": 84,
+      "observed": "첫 풍선이 사라진 전환",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 14,
+      "cut": "C04",
+      "comparisonFrame": 145,
+      "observed": "발과 팔의 걷기 셀",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    },
+    {
+      "number": 15,
+      "cut": "C04",
+      "comparisonFrame": 53,
+      "observed": "홀에서 읽히는 X 높이",
+      "engineeringReview": "implemented",
+      "pairSheet": "fixes.jpg"
+    }
+  ],
+  "pcmS16leSHA256": {
+    "C04_m3r2.mp4": {
+      "r1": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+      "r2": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+      "identical": true
+    },
+    "C04_m3r2_960.mp4": {
+      "r1": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+      "r2": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+      "identical": true
+    },
+    "C04_m3r2_handles.mp4": {
+      "r1": "02107311aca7402d9249bf80f351097fab7afe1754450533ad9450baf4e3635e",
+      "r2": "02107311aca7402d9249bf80f351097fab7afe1754450533ad9450baf4e3635e",
+      "identical": true
+    },
+    "C08_m3r2.mp4": {
+      "r1": "1a50becf15986fc418b2b4628e203482315c2348774f181d097b8ffd68fe44ed",
+      "r2": "1a50becf15986fc418b2b4628e203482315c2348774f181d097b8ffd68fe44ed",
+      "identical": true
+    },
+    "C08_m3r2_960.mp4": {
+      "r1": "1a50becf15986fc418b2b4628e203482315c2348774f181d097b8ffd68fe44ed",
+      "r2": "1a50becf15986fc418b2b4628e203482315c2348774f181d097b8ffd68fe44ed",
+      "identical": true
+    },
+    "C08_m3r2_handles.mp4": {
+      "r1": "027e7f27d9677bf5651d1a48e7cbc2689bdd7a31d2a5ae8609adcd705aa51235",
+      "r2": "027e7f27d9677bf5651d1a48e7cbc2689bdd7a31d2a5ae8609adcd705aa51235",
+      "identical": true
+    }
+  }
+}

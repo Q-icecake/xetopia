@@ -1,0 +1,105 @@
+{
+  "fps": 30,
+  "method": "합성 알파가 정확히 1인 닫힌 구간 전 프레임에서 인코딩된 내부 평면색을 확인. 글자 수는 공백과 문장부호 포함.",
+  "scenes": {
+    "C04": [
+      {
+        "text": "사람 증명은 다 읽혔어?",
+        "count": 13,
+        "requiredSeconds": 2.03,
+        "fullyOpaque": [
+          15,
+          81
+        ],
+        "actualSeconds": 2.2333,
+        "inkHeight390": 15,
+        "decodedPlateRangeRGBMax": 0.0,
+        "decodedPlateMedian": [
+          252.0,
+          247.0,
+          232.0
+        ],
+        "offToOnMaxChannel": 207.5,
+        "passed": true
+      },
+      {
+        "text": "‘자명하다’ 뒤엔 빈칸투성이였잖아.",
+        "count": 19,
+        "requiredSeconds": 2.69,
+        "fullyOpaque": [
+          109,
+          196
+        ],
+        "actualSeconds": 2.9333,
+        "inkHeight390": 16,
+        "decodedPlateRangeRGBMax": 0.0,
+        "decodedPlateMedian": [
+          252.0,
+          247.0,
+          232.0
+        ],
+        "offToOnMaxChannel": 252.0,
+        "passed": true
+      },
+      {
+        "text": "그래서 풀어 줄 사람이 필요해!",
+        "count": 17,
+        "requiredSeconds": 2.47,
+        "fullyOpaque": [
+          245,
+          337
+        ],
+        "actualSeconds": 3.1,
+        "inkHeight390": 15,
+        "decodedPlateRangeRGBMax": 0.0,
+        "decodedPlateMedian": [
+          252.0,
+          247.0,
+          232.0
+        ],
+        "offToOnMaxChannel": 252.0,
+        "passed": true
+      }
+    ],
+    "C08": [
+      {
+        "text": "그럼 직접 보여 줄게!",
+        "count": 12,
+        "requiredSeconds": 1.92,
+        "fullyOpaque": [
+          18,
+          76
+        ],
+        "actualSeconds": 1.9667,
+        "inkHeight390": 15,
+        "decodedPlateRangeRGBMax": 0.0,
+        "decodedPlateMedian": [
+          252.0,
+          247.0,
+          232.0
+        ],
+        "offToOnMaxChannel": 228.0,
+        "passed": true
+      },
+      {
+        "text": "지금까지 모은 빛으로!",
+        "count": 12,
+        "requiredSeconds": 1.92,
+        "fullyOpaque": [
+          98,
+          165
+        ],
+        "actualSeconds": 2.2667,
+        "inkHeight390": 15,
+        "decodedPlateRangeRGBMax": 0.0,
+        "decodedPlateMedian": [
+          252.0,
+          247.0,
+          232.0
+        ],
+        "offToOnMaxChannel": 252.0,
+        "passed": true
+      }
+    ]
+  }
+}

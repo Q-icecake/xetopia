@@ -1,0 +1,176 @@
+{
+  "1920": {
+    "C04": {
+      "matchesV5": true,
+      "cues": [
+        {
+          "text": "사람 증명은 다 읽혔어?",
+          "frames": [
+            0,
+            4,
+            66,
+            72
+          ],
+          "characters": 13,
+          "minSeconds": 2.03,
+          "actualSeconds": 2.1,
+          "inkHeight390": 13,
+          "maxOpaqueColorSwing": 0.0,
+          "passed": true
+        },
+        {
+          "text": "‘자명하다’ 뒤엔 빈칸투성이였잖아.",
+          "frames": [
+            94,
+            105,
+            212,
+            222
+          ],
+          "characters": 19,
+          "minSeconds": 2.69,
+          "actualSeconds": 3.6,
+          "inkHeight390": 13,
+          "maxOpaqueColorSwing": 1.05,
+          "passed": true
+        },
+        {
+          "text": "그래서 풀어 줄 사람이 필요해!",
+          "frames": [
+            251,
+            260,
+            346,
+            353
+          ],
+          "characters": 17,
+          "minSeconds": 2.47,
+          "actualSeconds": 2.9,
+          "inkHeight390": 13,
+          "maxOpaqueColorSwing": 0.0,
+          "passed": true
+        }
+      ]
+    },
+    "C08": {
+      "matchesV5": true,
+      "cues": [
+        {
+          "text": "그럼 직접 보여 줄게!",
+          "frames": [
+            5,
+            15,
+            78,
+            84
+          ],
+          "characters": 12,
+          "minSeconds": 1.92,
+          "actualSeconds": 2.1333,
+          "inkHeight390": 13,
+          "maxOpaqueColorSwing": 0.68,
+          "passed": true
+        },
+        {
+          "text": "지금까지 모은 빛으로!",
+          "frames": [
+            131,
+            140,
+            202,
+            211
+          ],
+          "characters": 12,
+          "minSeconds": 1.92,
+          "actualSeconds": 2.1,
+          "inkHeight390": 13,
+          "maxOpaqueColorSwing": 0.0,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "960": {
+    "C04": {
+      "matchesV5": true,
+      "cues": [
+        {
+          "text": "사람 증명은 다 읽혔어?",
+          "frames": [
+            0,
+            4,
+            66,
+            72
+          ],
+          "characters": 13,
+          "minSeconds": 2.03,
+          "actualSeconds": 2.1,
+          "inkHeight390": 13,
+          "maxOpaqueColorSwing": 0.0,
+          "passed": true
+        },
+        {
+          "text": "‘자명하다’ 뒤엔 빈칸투성이였잖아.",
+          "frames": [
+            94,
+            105,
+            212,
+            222
+          ],
+          "characters": 19,
+          "minSeconds": 2.69,
+          "actualSeconds": 3.6,
+          "inkHeight390": 13,
+          "maxOpaqueColorSwing": 0.0,
+          "passed": true
+        },
+        {
+          "text": "그래서 풀어 줄 사람이 필요해!",
+          "frames": [
+            251,
+            260,
+            346,
+            353
+          ],
+          "characters": 17,
+          "minSeconds": 2.47,
+          "actualSeconds": 2.9,
+          "inkHeight390": 13,
+          "maxOpaqueColorSwing": 0.61,
+          "passed": true
+        }
+      ]
+    },
+    "C08": {
+      "matchesV5": true,
+      "cues": [
+        {
+          "text": "그럼 직접 보여 줄게!",
+          "frames": [
+            5,
+            15,
+            78,
+            84
+          ],
+          "characters": 12,
+          "minSeconds": 1.92,
+          "actualSeconds": 2.1333,
+          "inkHeight390": 13,
+          "maxOpaqueColorSwing": 0.0,
+          "passed": true
+        },
+        {
+          "text": "지금까지 모은 빛으로!",
+          "frames": [
+            131,
+            140,
+            202,
+            211
+          ],
+          "characters": 12,
+          "minSeconds": 1.92,
+          "actualSeconds": 2.1,
+          "inkHeight390": 13,
+          "maxOpaqueColorSwing": 0.0,
+          "passed": true
+        }
+      ]
+    }
+  }
+}

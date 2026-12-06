@@ -1,0 +1,839 @@
+{
+  "render": "Remotion renderMedia",
+  "concurrency": 2,
+  "media": {
+    "C04_m3r3.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 354,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 11.8,
+      "audioDuration": 11.8,
+      "LUFS": -16.48,
+      "dBTP": -1.75,
+      "sha256": "740190ee0ac866a28be16ecd6080b9ef58a5e9c1cd716277daff7653c7dbfe67",
+      "passed": true
+    },
+    "C04_m3r3_960.mp4": {
+      "dimensions": [
+        960,
+        600
+      ],
+      "frames": 354,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 11.8,
+      "audioDuration": 11.8,
+      "LUFS": -16.48,
+      "dBTP": -1.75,
+      "sha256": "7eea7d065db6b82fe5b55fb7f00ed003dbeb567910eea0bd4caff571a6258319",
+      "passed": true
+    },
+    "C04_m3r3_handles.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 384,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 12.8,
+      "audioDuration": 12.8,
+      "LUFS": -16.62,
+      "dBTP": -1.7,
+      "sha256": "c097f5fb03cca0d41c712b0d9f2d941c683d3f62d61b826f07d834daa61e49d5",
+      "passed": true
+    },
+    "C08_m3r3.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 288,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 9.6,
+      "audioDuration": 9.6,
+      "LUFS": -16.49,
+      "dBTP": -1.83,
+      "sha256": "b1059c8e503b0101984b0c3d7542ecb5343823a6903ab0facab43b667c9c0bfe",
+      "passed": true
+    },
+    "C08_m3r3_960.mp4": {
+      "dimensions": [
+        960,
+        600
+      ],
+      "frames": 288,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 9.6,
+      "audioDuration": 9.6,
+      "LUFS": -16.49,
+      "dBTP": -1.83,
+      "sha256": "148ee5f1e2b01ffcd69b2cc3c40e9e1035b84a814a02df7007d849da6e28080a",
+      "passed": true
+    },
+    "C08_m3r3_handles.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 318,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 10.6,
+      "audioDuration": 10.6,
+      "LUFS": -16.45,
+      "dBTP": -1.86,
+      "sha256": "6f26120d3f94f5933104061366882c757e7a7f42311c564fa9cd4f23932a6475",
+      "passed": true
+    }
+  },
+  "shots": {
+    "C04": [
+      [
+        0,
+        87
+      ],
+      [
+        88,
+        222
+      ],
+      [
+        223,
+        246
+      ],
+      [
+        247,
+        353
+      ]
+    ],
+    "C08": [
+      [
+        0,
+        84
+      ],
+      [
+        85,
+        127
+      ],
+      [
+        128,
+        211
+      ],
+      [
+        212,
+        287
+      ]
+    ]
+  },
+  "brightness": {
+    "C04": {
+      "count": 354,
+      "maxAdjacentMeanLuma": 17.1313,
+      "frames": [
+        246,
+        247
+      ],
+      "percentLegalRange": 7.823,
+      "minimum": 58.787
+    },
+    "C08": {
+      "count": 288,
+      "maxAdjacentMeanLuma": 32.979,
+      "frames": [
+        211,
+        212
+      ],
+      "percentLegalRange": 15.059,
+      "minimum": 51.112
+    }
+  },
+  "hold": {
+    "C08_m3r3.mp4": {
+      "frames": 50,
+      "first": 238,
+      "last": 287,
+      "distinctDecodedRGB": 1
+    },
+    "C08_m3r3_960.mp4": {
+      "frames": 50,
+      "first": 238,
+      "last": 287,
+      "distinctDecodedRGB": 1
+    }
+  },
+  "geometry": {
+    "measuredDots": [
+      [
+        435.894,
+        824.629
+      ],
+      [
+        466.682,
+        824.791
+      ]
+    ],
+    "bossDots": [
+      [
+        435.818,
+        824.427
+      ],
+      [
+        466.65,
+        824.25
+      ]
+    ],
+    "errorsDots": [
+      0.215,
+      0.542
+    ],
+    "floor": 966,
+    "bossFloor": 967.5,
+    "floorError": 1.5,
+    "ringCrossings": [
+      1420.885,
+      1662.659
+    ],
+    "ringX": 1541.772,
+    "bossRingX": 1541.771,
+    "ringError": 0.001,
+    "declaredRingY": 853.4399999999999,
+    "declaredRingRadii": [
+      120.96,
+      145.92
+    ],
+    "scale": 1.92,
+    "offsetY": 62.4
+  },
+  "joins": {
+    "C04": {
+      "leadMeanAbsRGB": 1.208,
+      "bodyMaxFrameMeanAbsRGB": 1.439,
+      "tailMeanAbsRGBOrMaxVsDissolve": 1.219,
+      "passed": true
+    },
+    "C08": {
+      "leadMeanAbsRGB": 1.242,
+      "bodyMaxFrameMeanAbsRGB": 1.408,
+      "tailMeanAbsRGBOrMaxVsDissolve": 2.386,
+      "passed": true
+    }
+  },
+  "protection": {
+    "files": 3420,
+    "delta": [],
+    "unchanged": true
+  },
+  "readability": {
+    "floorMarks390": [
+      {
+        "chalkPixels": 72,
+        "width": 17,
+        "height": 18
+      },
+      {
+        "chalkPixels": 88,
+        "width": 18,
+        "height": 20
+      },
+      {
+        "chalkPixels": 108,
+        "width": 21,
+        "height": 22
+      }
+    ],
+    "modelOpaqueBasePixels": 138567,
+    "pureBlackDecodedPixelsAt192x120": {
+      "C04": 0,
+      "C08": 0
+    },
+    "brightBalloonInteriorPixelsAtHold": 0,
+    "readableMarks": true
+  },
+  "passed": true,
+  "paint": {
+    "XAssetFace": [
+      216,
+      172,
+      78
+    ],
+    "guardianAssetFace": [
+      105,
+      67,
+      145
+    ],
+    "guardianEncodedHood": {
+      "frame": 43,
+      "region1920": [
+        1460,
+        188,
+        44,
+        25
+      ],
+      "meanRGB": [
+        105.0,
+        65.0,
+        145.0
+      ],
+      "medianRGB": [
+        105.0,
+        65.0,
+        145.0
+      ],
+      "maxMeanChannelError": 2.0
+    },
+    "guardianEncodedEndHood": {
+      "frame": 287,
+      "region1920": [
+        1542,
+        751,
+        6,
+        5
+      ],
+      "meanRGB": [
+        105.0,
+        65.0,
+        145.0
+      ],
+      "medianRGB": [
+        105.0,
+        65.0,
+        145.0
+      ],
+      "maxMeanChannelError": 2.0
+    },
+    "XEncodedFace": {
+      "frame": 115,
+      "region1920": [
+        564,
+        828,
+        30,
+        22
+      ],
+      "meanRGB": [
+        214.0,
+        169.0,
+        77.0
+      ],
+      "medianRGB": [
+        214.0,
+        169.0,
+        77.0
+      ],
+      "maxMeanChannelError": 3.0
+    },
+    "guardianEncodedCloakIncludingShadow": {
+      "frame": 43,
+      "pixels": 484497,
+      "meanRGB": [
+        92.41,
+        56.43,
+        127.47
+      ],
+      "excludes": "face, eyes, occluding shards and boundary pixels"
+    }
+  },
+  "xHeight": {
+    "C04_A_wide": {
+      "frames": [
+        0,
+        72
+      ],
+      "count": 73,
+      "screenHeight": 600,
+      "minPx": 96,
+      "maxPx": 108,
+      "minFrame": 0,
+      "minPercent": 16.0,
+      "maxPercent": 18.0,
+      "region960": [
+        115,
+        298,
+        189,
+        160
+      ]
+    },
+    "C04_D": {
+      "frames": [
+        247,
+        353
+      ],
+      "count": 107,
+      "screenHeight": 600,
+      "minPx": 176,
+      "maxPx": 192,
+      "minFrame": 283,
+      "minPercent": 29.33,
+      "maxPercent": 32.0,
+      "region960": [
+        126,
+        268,
+        263,
+        255
+      ]
+    },
+    "C08_A": {
+      "frames": [
+        0,
+        84
+      ],
+      "count": 85,
+      "screenHeight": 600,
+      "minPx": 67,
+      "maxPx": 98,
+      "minFrame": 79,
+      "minPercent": 11.17,
+      "maxPercent": 16.33,
+      "region960": [
+        128,
+        370,
+        164,
+        147
+      ]
+    }
+  },
+  "dialogue": {
+    "C04": {
+      "checked": 354,
+      "overlappingFrames": [],
+      "scheduleMismatch": [],
+      "visibleBalloonsInHold": null
+    },
+    "C08": {
+      "checked": 288,
+      "overlappingFrames": [],
+      "scheduleMismatch": [],
+      "visibleBalloonsInHold": 0
+    }
+  },
+  "heightMethod": "Visible largest connected component of the two mustard body pigments in decoded 960x600 frames, excluding eyes/chalk. Opening wide before surface push.",
+  "xHeightPassed": true,
+  "paintPassed": true,
+  "visualFixes": [
+    {
+      "number": 1,
+      "cut": "C04",
+      "comparisonFrame": 318,
+      "observed": "종이의 처짐 · 팔 끝의 접점",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 2,
+      "cut": "C04",
+      "comparisonFrame": 78,
+      "observed": "종이 표면으로 진입",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 3,
+      "cut": "C04",
+      "comparisonFrame": 158,
+      "observed": "글줄을 걸어 분필로 쓰기",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 4,
+      "cut": "C04",
+      "comparisonFrame": 234,
+      "observed": "그림자와 눈 · 버티기",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 5,
+      "cut": "C04",
+      "comparisonFrame": 301,
+      "observed": "흰 반쪽 다리 · 가리키기",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 6,
+      "cut": "C08",
+      "comparisonFrame": 79,
+      "observed": "움츠림 · 고리 조각 · 촛불",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 7,
+      "cut": "C08",
+      "comparisonFrame": 43,
+      "observed": "파수꾼의 보라 안료",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 8,
+      "cut": "C08",
+      "comparisonFrame": 91,
+      "observed": "X 형태를 지킨 눌림",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 9,
+      "cut": "C08",
+      "comparisonFrame": 115,
+      "observed": "분필 불씨와 번짐",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 10,
+      "cut": "C08",
+      "comparisonFrame": 128,
+      "observed": "몸과 분필의 근접 숏",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 11,
+      "cut": "C08",
+      "comparisonFrame": 181,
+      "observed": "분필 들기 · 시선",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 12,
+      "cut": "C08",
+      "comparisonFrame": 218,
+      "observed": "배경과 함께 빠지는 카메라",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 13,
+      "cut": "C04",
+      "comparisonFrame": 84,
+      "observed": "첫 풍선이 사라진 전환",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 14,
+      "cut": "C04",
+      "comparisonFrame": 145,
+      "observed": "발 고정과 쓰기 셀",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    },
+    {
+      "number": 15,
+      "cut": "C04",
+      "comparisonFrame": 53,
+      "observed": "홀에서 읽히는 X 높이",
+      "engineeringReview": "implemented",
+      "pairSheet": "preserved-15.jpg"
+    }
+  ],
+  "pcmS16leSHA256": {
+    "C04_m3r3.mp4": {
+      "r2": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+      "r3": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+      "identical": true
+    },
+    "C04_m3r3_960.mp4": {
+      "r2": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+      "r3": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+      "identical": true
+    },
+    "C04_m3r3_handles.mp4": {
+      "r2": "02107311aca7402d9249bf80f351097fab7afe1754450533ad9450baf4e3635e",
+      "r3": "02107311aca7402d9249bf80f351097fab7afe1754450533ad9450baf4e3635e",
+      "identical": true
+    },
+    "C08_m3r3.mp4": {
+      "r2": "1a50becf15986fc418b2b4628e203482315c2348774f181d097b8ffd68fe44ed",
+      "r3": "1a50becf15986fc418b2b4628e203482315c2348774f181d097b8ffd68fe44ed",
+      "identical": true
+    },
+    "C08_m3r3_960.mp4": {
+      "r2": "1a50becf15986fc418b2b4628e203482315c2348774f181d097b8ffd68fe44ed",
+      "r3": "1a50becf15986fc418b2b4628e203482315c2348774f181d097b8ffd68fe44ed",
+      "identical": true
+    },
+    "C08_m3r3_handles.mp4": {
+      "r2": "027e7f27d9677bf5651d1a48e7cbc2689bdd7a31d2a5ae8609adcd705aa51235",
+      "r3": "027e7f27d9677bf5651d1a48e7cbc2689bdd7a31d2a5ae8609adcd705aa51235",
+      "identical": true
+    }
+  },
+  "r3": {
+    "questions": {
+      "writing": [
+        {
+          "frame": 117,
+          "roi": [
+            572,
+            390,
+            74,
+            112
+          ],
+          "height": 89,
+          "width": 61
+        },
+        {
+          "frame": 161,
+          "roi": [
+            816,
+            409,
+            74,
+            112
+          ],
+          "height": 93,
+          "width": 61
+        },
+        {
+          "frame": 205,
+          "roi": [
+            1125,
+            422,
+            74,
+            112
+          ],
+          "height": 91,
+          "width": 61
+        }
+      ],
+      "pileFrame": 222,
+      "pile390": [
+        {
+          "x": 169,
+          "y": 182,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "x": 172,
+          "y": 197,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "x": 151,
+          "y": 201,
+          "width": 12,
+          "height": 14
+        },
+        {
+          "x": 173,
+          "y": 203,
+          "width": 12,
+          "height": 14
+        },
+        {
+          "x": 157,
+          "y": 216,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "x": 177,
+          "y": 219,
+          "width": 3,
+          "height": 2
+        }
+      ],
+      "separateHooks": 3,
+      "separateDots": 3
+    },
+    "gaps": {
+      "tornEdgeTopGapPx": 279,
+      "approachFrames": [
+        96,
+        140,
+        184
+      ],
+      "bodyWidths": [
+        220,
+        222,
+        220
+      ],
+      "gapToBody": [
+        1.268,
+        1.257,
+        1.268
+      ]
+    },
+    "bridge": {
+      "frame": 318,
+      "inkROI": [
+        690,
+        680,
+        505,
+        210
+      ],
+      "inkSpanPx": 483.0,
+      "axisLengthPx": 494.8,
+      "axisPercent": 25.77,
+      "horizontalPercent": 25.16,
+      "drawFrames": [
+        251,
+        272
+      ],
+      "drawSeconds": 0.7,
+      "centerlineDesignPx": 459.6
+    },
+    "arms": {
+      "cels": [
+        {
+          "frame": 128,
+          "order": [
+            "upperLeft",
+            "upperRight",
+            "lowerLeft",
+            "lowerRight"
+          ],
+          "lengthsPx": [
+            471.43,
+            471.54,
+            472.28,
+            472.92
+          ],
+          "maxMin": 1.00316,
+          "ratiosToMean": [
+            0.9987,
+            0.9989,
+            1.0005,
+            1.0019
+          ]
+        },
+        {
+          "frame": 148,
+          "order": [
+            "upperLeft",
+            "upperRight",
+            "lowerLeft",
+            "lowerRight"
+          ],
+          "lengthsPx": [
+            477.69,
+            476.47,
+            478.87,
+            477.48
+          ],
+          "maxMin": 1.00504,
+          "ratiosToMean": [
+            1.0001,
+            0.9976,
+            1.0026,
+            0.9997
+          ]
+        },
+        {
+          "frame": 160,
+          "order": [
+            "upperLeft",
+            "upperRight",
+            "lowerLeft",
+            "lowerRight"
+          ],
+          "lengthsPx": [
+            480.93,
+            480.95,
+            481.99,
+            480.6
+          ],
+          "maxMin": 1.00289,
+          "ratiosToMean": [
+            0.9996,
+            0.9997,
+            1.0018,
+            0.9989
+          ]
+        },
+        {
+          "frame": 181,
+          "order": [
+            "upperLeft",
+            "upperRight",
+            "lowerLeft",
+            "lowerRight"
+          ],
+          "lengthsPx": [
+            489.76,
+            489.23,
+            490.71,
+            489.94
+          ],
+          "maxMin": 1.00303,
+          "ratiosToMean": [
+            0.9997,
+            0.9986,
+            1.0016,
+            1.0001
+          ]
+        }
+      ],
+      "stretchDesignMaximum": 1.073,
+      "breathingIncludedMaxScale": 1.081584
+    },
+    "outsideSceneSVG": {
+      "C04": {
+        "outside": 112,
+        "differentOutside": [],
+        "changed": 242
+      },
+      "C08": {
+        "outside": 204,
+        "differentOutside": [],
+        "changed": 84
+      }
+    },
+    "outsideDecoded": {
+      "C04": {
+        "sampleSize": [
+          192,
+          120
+        ],
+        "frames": 112,
+        "maxFrameMeanAbsRGB": [
+          86,
+          0.6296
+        ],
+        "averageMAE": 0.3114
+      },
+      "C08": {
+        "sampleSize": [
+          192,
+          120
+        ],
+        "frames": 204,
+        "maxFrameMeanAbsRGB": [
+          0,
+          0.0
+        ],
+        "averageMAE": 0.0
+      }
+    },
+    "passed": true
+  }
+}

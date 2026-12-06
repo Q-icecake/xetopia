@@ -1,0 +1,2918 @@
+[
+  {
+    "frame": 273,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.974867,
+    "alphaAreaPx": 101416,
+    "eyeLineDegrees": 0.114,
+    "adjacentAnglesDeg": [
+      89.361,
+      91.649,
+      87.463,
+      91.527
+    ],
+    "bodyBounds": [
+      440,
+      772,
+      799,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.387,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 911,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 274,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.974532,
+    "alphaAreaPx": 101416,
+    "eyeLineDegrees": -0.062,
+    "adjacentAnglesDeg": [
+      89.361,
+      91.649,
+      87.463,
+      91.527
+    ],
+    "bodyBounds": [
+      440,
+      772,
+      799,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.248,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 885,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 275,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.974768,
+    "alphaAreaPx": 101416,
+    "eyeLineDegrees": -0.189,
+    "adjacentAnglesDeg": [
+      89.361,
+      91.649,
+      87.463,
+      91.527
+    ],
+    "bodyBounds": [
+      440,
+      772,
+      799,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.483,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 896,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 276,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.97465,
+    "alphaAreaPx": 101416,
+    "eyeLineDegrees": -0.08,
+    "adjacentAnglesDeg": [
+      89.361,
+      91.649,
+      87.463,
+      91.527
+    ],
+    "bodyBounds": [
+      440,
+      772,
+      799,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.544,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 890,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 277,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.974719,
+    "alphaAreaPx": 101416,
+    "eyeLineDegrees": -0.14,
+    "adjacentAnglesDeg": [
+      89.361,
+      91.649,
+      87.463,
+      91.527
+    ],
+    "bodyBounds": [
+      440,
+      772,
+      799,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.582,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 864,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 278,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.974719,
+    "alphaAreaPx": 101416,
+    "eyeLineDegrees": -0.14,
+    "adjacentAnglesDeg": [
+      89.361,
+      91.649,
+      87.463,
+      91.527
+    ],
+    "bodyBounds": [
+      440,
+      772,
+      799,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.582,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 864,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 279,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.97299,
+    "alphaAreaPx": 101447,
+    "eyeLineDegrees": 5.294,
+    "adjacentAnglesDeg": [
+      89.361,
+      91.655,
+      87.465,
+      91.519
+    ],
+    "bodyBounds": [
+      441,
+      754,
+      819,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 9,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.283,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 869,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 280,
+    "alphaIoU": 1.0,
+    "decodedBodyIoU": 0.972369,
+    "alphaAreaPx": 101442,
+    "eyeLineDegrees": 8.948,
+    "adjacentAnglesDeg": [
+      89.349,
+      91.645,
+      87.471,
+      91.535
+    ],
+    "bodyBounds": [
+      443,
+      742,
+      834,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 21,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.115,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 846,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 281,
+    "alphaIoU": 1.0,
+    "decodedBodyIoU": 0.97171,
+    "alphaAreaPx": 101448,
+    "eyeLineDegrees": 11.508,
+    "adjacentAnglesDeg": [
+      89.355,
+      91.661,
+      87.457,
+      91.527
+    ],
+    "bodyBounds": [
+      445,
+      735,
+      844,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 16,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.15,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 869,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 282,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.974901,
+    "alphaAreaPx": 101440,
+    "eyeLineDegrees": 12.695,
+    "adjacentAnglesDeg": [
+      89.371,
+      91.647,
+      87.467,
+      91.515
+    ],
+    "bodyBounds": [
+      446,
+      730,
+      849,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 17,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.232,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 858,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 283,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972326,
+    "alphaAreaPx": 101433,
+    "eyeLineDegrees": 14.004,
+    "adjacentAnglesDeg": [
+      89.361,
+      91.645,
+      87.473,
+      91.521
+    ],
+    "bodyBounds": [
+      447,
+      728,
+      852,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 22,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.131,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 864,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 284,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.974121,
+    "alphaAreaPx": 101435,
+    "eyeLineDegrees": 14.642,
+    "adjacentAnglesDeg": [
+      89.355,
+      91.655,
+      87.471,
+      91.519
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      853,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 14,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.185,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 853,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 285,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973859,
+    "alphaAreaPx": 101450,
+    "eyeLineDegrees": 14.618,
+    "adjacentAnglesDeg": [
+      89.369,
+      91.647,
+      87.467,
+      91.517
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 7,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.135,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 857,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 286,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.97448,
+    "alphaAreaPx": 101450,
+    "eyeLineDegrees": 14.55,
+    "adjacentAnglesDeg": [
+      89.369,
+      91.647,
+      87.467,
+      91.517
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 7,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.17,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 851,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 287,
+    "alphaIoU": 0.999972,
+    "decodedBodyIoU": 0.973104,
+    "alphaAreaPx": 105553,
+    "eyeLineDegrees": 14.244,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.649,
+      87.471,
+      91.517
+    ],
+    "bodyBounds": [
+      441,
+      719,
+      856,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 22,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.223,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 871,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 288,
+    "alphaIoU": 0.999991,
+    "decodedBodyIoU": 0.974027,
+    "alphaAreaPx": 109723,
+    "eyeLineDegrees": 13.835,
+    "adjacentAnglesDeg": [
+      89.367,
+      91.643,
+      87.469,
+      91.521
+    ],
+    "bodyBounds": [
+      436,
+      711,
+      859,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 10,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.102,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 927,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 289,
+    "alphaIoU": 0.999991,
+    "decodedBodyIoU": 0.973908,
+    "alphaAreaPx": 109723,
+    "eyeLineDegrees": 13.835,
+    "adjacentAnglesDeg": [
+      89.367,
+      91.643,
+      87.469,
+      91.521
+    ],
+    "bodyBounds": [
+      436,
+      711,
+      859,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 10,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.102,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 927,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 290,
+    "alphaIoU": 0.999972,
+    "decodedBodyIoU": 0.975151,
+    "alphaAreaPx": 105553,
+    "eyeLineDegrees": 14.349,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.649,
+      87.471,
+      91.517
+    ],
+    "bodyBounds": [
+      441,
+      719,
+      856,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 22,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.102,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 888,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 291,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.974551,
+    "alphaAreaPx": 101450,
+    "eyeLineDegrees": 14.136,
+    "adjacentAnglesDeg": [
+      89.369,
+      91.647,
+      87.467,
+      91.517
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 7,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.122,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 868,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 292,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.974445,
+    "alphaAreaPx": 101461,
+    "eyeLineDegrees": 14.136,
+    "adjacentAnglesDeg": [
+      89.367,
+      91.649,
+      87.467,
+      91.517
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 8,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.109,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 868,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 293,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.974144,
+    "alphaAreaPx": 101482,
+    "eyeLineDegrees": 14.161,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.655,
+      87.463,
+      91.519
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 8,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.096,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 871,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 294,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.974586,
+    "alphaAreaPx": 101518,
+    "eyeLineDegrees": 14.318,
+    "adjacentAnglesDeg": [
+      89.369,
+      91.655,
+      87.465,
+      91.511
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 11,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.168,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 864,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 295,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.97331,
+    "alphaAreaPx": 101572,
+    "eyeLineDegrees": 14.398,
+    "adjacentAnglesDeg": [
+      89.371,
+      91.649,
+      87.467,
+      91.513
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 13,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.252,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 872,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 296,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.97327,
+    "alphaAreaPx": 101646,
+    "eyeLineDegrees": 14.465,
+    "adjacentAnglesDeg": [
+      89.365,
+      91.653,
+      87.471,
+      91.511
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.19,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 875,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 297,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972771,
+    "alphaAreaPx": 101729,
+    "eyeLineDegrees": 14.38,
+    "adjacentAnglesDeg": [
+      89.357,
+      91.647,
+      87.475,
+      91.521
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 19,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.184,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 877,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 298,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.974063,
+    "alphaAreaPx": 101826,
+    "eyeLineDegrees": 14.382,
+    "adjacentAnglesDeg": [
+      89.355,
+      91.647,
+      87.475,
+      91.523
+    ],
+    "bodyBounds": [
+      446,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.163,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 870,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 299,
+    "alphaIoU": 0.999971,
+    "decodedBodyIoU": 0.972639,
+    "alphaAreaPx": 101936,
+    "eyeLineDegrees": 14.382,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.645,
+      87.473,
+      91.519
+    ],
+    "bodyBounds": [
+      446,
+      726,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 22,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.195,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 873,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 300,
+    "alphaIoU": 1.0,
+    "decodedBodyIoU": 0.97282,
+    "alphaAreaPx": 102060,
+    "eyeLineDegrees": 14.442,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.649,
+      87.463,
+      91.525
+    ],
+    "bodyBounds": [
+      446,
+      726,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 23,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.186,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 875,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 301,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972002,
+    "alphaAreaPx": 102222,
+    "eyeLineDegrees": 14.349,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.645,
+      87.467,
+      91.525
+    ],
+    "bodyBounds": [
+      446,
+      726,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 2,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.341,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 886,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 302,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973725,
+    "alphaAreaPx": 102339,
+    "eyeLineDegrees": 14.292,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.655,
+      87.461,
+      91.521
+    ],
+    "bodyBounds": [
+      446,
+      725,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 8,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.304,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 876,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 303,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.972417,
+    "alphaAreaPx": 102492,
+    "eyeLineDegrees": 14.057,
+    "adjacentAnglesDeg": [
+      89.365,
+      91.655,
+      87.463,
+      91.517
+    ],
+    "bodyBounds": [
+      446,
+      725,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 14,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.298,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 881,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 304,
+    "alphaIoU": 1.0,
+    "decodedBodyIoU": 0.97238,
+    "alphaAreaPx": 102643,
+    "eyeLineDegrees": 13.875,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.649,
+      87.469,
+      91.519
+    ],
+    "bodyBounds": [
+      445,
+      725,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 19,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.182,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 878,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 305,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972005,
+    "alphaAreaPx": 102805,
+    "eyeLineDegrees": 13.889,
+    "adjacentAnglesDeg": [
+      89.365,
+      91.657,
+      87.461,
+      91.517
+    ],
+    "bodyBounds": [
+      445,
+      724,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.167,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 891,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 306,
+    "alphaIoU": 1.0,
+    "decodedBodyIoU": 0.973779,
+    "alphaAreaPx": 102970,
+    "eyeLineDegrees": 13.919,
+    "adjacentAnglesDeg": [
+      89.359,
+      91.651,
+      87.469,
+      91.521
+    ],
+    "bodyBounds": [
+      445,
+      724,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 22,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.136,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 892,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 307,
+    "alphaIoU": 0.999971,
+    "decodedBodyIoU": 0.972907,
+    "alphaAreaPx": 103121,
+    "eyeLineDegrees": 13.698,
+    "adjacentAnglesDeg": [
+      89.365,
+      91.641,
+      87.475,
+      91.519
+    ],
+    "bodyBounds": [
+      445,
+      724,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 2,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.1,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 911,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 308,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972762,
+    "alphaAreaPx": 103276,
+    "eyeLineDegrees": 13.63,
+    "adjacentAnglesDeg": [
+      89.369,
+      91.635,
+      87.481,
+      91.515
+    ],
+    "bodyBounds": [
+      444,
+      724,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 9,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.099,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 905,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 309,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972683,
+    "alphaAreaPx": 103454,
+    "eyeLineDegrees": 13.815,
+    "adjacentAnglesDeg": [
+      89.353,
+      91.645,
+      87.477,
+      91.525
+    ],
+    "bodyBounds": [
+      444,
+      723,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.156,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 901,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 310,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973976,
+    "alphaAreaPx": 103599,
+    "eyeLineDegrees": 13.892,
+    "adjacentAnglesDeg": [
+      89.355,
+      91.649,
+      87.475,
+      91.521
+    ],
+    "bodyBounds": [
+      444,
+      723,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.149,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 895,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 311,
+    "alphaIoU": 1.0,
+    "decodedBodyIoU": 0.972833,
+    "alphaAreaPx": 103729,
+    "eyeLineDegrees": 13.854,
+    "adjacentAnglesDeg": [
+      89.359,
+      91.649,
+      87.465,
+      91.527
+    ],
+    "bodyBounds": [
+      444,
+      723,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 22,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.3,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 900,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 312,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973581,
+    "alphaAreaPx": 103863,
+    "eyeLineDegrees": 13.923,
+    "adjacentAnglesDeg": [
+      89.355,
+      91.647,
+      87.467,
+      91.531
+    ],
+    "bodyBounds": [
+      444,
+      722,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 23,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.339,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 908,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 313,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973083,
+    "alphaAreaPx": 103987,
+    "eyeLineDegrees": 14.112,
+    "adjacentAnglesDeg": [
+      89.359,
+      91.655,
+      87.461,
+      91.525
+    ],
+    "bodyBounds": [
+      444,
+      722,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 2,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.337,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 906,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 314,
+    "alphaIoU": 0.999962,
+    "decodedBodyIoU": 0.974431,
+    "alphaAreaPx": 104108,
+    "eyeLineDegrees": 14.031,
+    "adjacentAnglesDeg": [
+      89.371,
+      91.651,
+      87.471,
+      91.507
+    ],
+    "bodyBounds": [
+      443,
+      722,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 6,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.249,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 896,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 315,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973236,
+    "alphaAreaPx": 104207,
+    "eyeLineDegrees": 13.953,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.649,
+      87.471,
+      91.517
+    ],
+    "bodyBounds": [
+      443,
+      722,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 10,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.205,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 897,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 316,
+    "alphaIoU": 0.999971,
+    "decodedBodyIoU": 0.973528,
+    "alphaAreaPx": 104301,
+    "eyeLineDegrees": 13.89,
+    "adjacentAnglesDeg": [
+      89.361,
+      91.653,
+      87.471,
+      91.515
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 13,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.203,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 897,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 317,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973261,
+    "alphaAreaPx": 104378,
+    "eyeLineDegrees": 13.823,
+    "adjacentAnglesDeg": [
+      89.367,
+      91.649,
+      87.463,
+      91.521
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.146,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 901,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 318,
+    "alphaIoU": 0.999981,
+    "decodedBodyIoU": 0.974226,
+    "alphaAreaPx": 104442,
+    "eyeLineDegrees": 13.706,
+    "adjacentAnglesDeg": [
+      89.371,
+      91.641,
+      87.465,
+      91.523
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 17,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.078,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 896,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 319,
+    "alphaIoU": 0.999981,
+    "decodedBodyIoU": 0.973738,
+    "alphaAreaPx": 104488,
+    "eyeLineDegrees": 13.725,
+    "adjacentAnglesDeg": [
+      89.375,
+      91.641,
+      87.473,
+      91.511
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      856,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.073,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 899,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 320,
+    "alphaIoU": 0.999981,
+    "decodedBodyIoU": 0.973868,
+    "alphaAreaPx": 104507,
+    "eyeLineDegrees": 13.783,
+    "adjacentAnglesDeg": [
+      89.371,
+      91.647,
+      87.467,
+      91.515
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      856,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.097,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 897,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 321,
+    "alphaIoU": 0.999962,
+    "decodedBodyIoU": 0.973813,
+    "alphaAreaPx": 104516,
+    "eyeLineDegrees": 13.753,
+    "adjacentAnglesDeg": [
+      89.371,
+      91.647,
+      87.469,
+      91.513
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      856,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.105,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 898,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 322,
+    "alphaIoU": 0.999981,
+    "decodedBodyIoU": 0.974614,
+    "alphaAreaPx": 104507,
+    "eyeLineDegrees": 13.752,
+    "adjacentAnglesDeg": [
+      89.371,
+      91.647,
+      87.467,
+      91.515
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      856,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.074,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 898,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 323,
+    "alphaIoU": 0.999981,
+    "decodedBodyIoU": 0.973738,
+    "alphaAreaPx": 104488,
+    "eyeLineDegrees": 13.617,
+    "adjacentAnglesDeg": [
+      89.375,
+      91.641,
+      87.473,
+      91.511
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      856,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.071,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 906,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 324,
+    "alphaIoU": 0.999981,
+    "decodedBodyIoU": 0.973728,
+    "alphaAreaPx": 104442,
+    "eyeLineDegrees": 13.851,
+    "adjacentAnglesDeg": [
+      89.371,
+      91.641,
+      87.465,
+      91.523
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 17,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.081,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 900,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 325,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973816,
+    "alphaAreaPx": 104378,
+    "eyeLineDegrees": 13.841,
+    "adjacentAnglesDeg": [
+      89.367,
+      91.649,
+      87.463,
+      91.521
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.028,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 899,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 326,
+    "alphaIoU": 0.999971,
+    "decodedBodyIoU": 0.974583,
+    "alphaAreaPx": 104301,
+    "eyeLineDegrees": 13.761,
+    "adjacentAnglesDeg": [
+      89.361,
+      91.653,
+      87.471,
+      91.515
+    ],
+    "bodyBounds": [
+      443,
+      721,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 13,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.054,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 888,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 327,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.97316,
+    "alphaAreaPx": 104207,
+    "eyeLineDegrees": 13.985,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.649,
+      87.471,
+      91.517
+    ],
+    "bodyBounds": [
+      443,
+      722,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 10,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.077,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 885,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 328,
+    "alphaIoU": 0.999962,
+    "decodedBodyIoU": 0.973576,
+    "alphaAreaPx": 104108,
+    "eyeLineDegrees": 13.919,
+    "adjacentAnglesDeg": [
+      89.371,
+      91.651,
+      87.471,
+      91.507
+    ],
+    "bodyBounds": [
+      443,
+      722,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 6,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.087,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 881,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 329,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972901,
+    "alphaAreaPx": 103987,
+    "eyeLineDegrees": 13.423,
+    "adjacentAnglesDeg": [
+      89.359,
+      91.655,
+      87.461,
+      91.525
+    ],
+    "bodyBounds": [
+      444,
+      722,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 2,
+    "eyes": 2,
+    "eyeErrorNativePx": 1.342,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 79,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 330,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.974025,
+    "alphaAreaPx": 103863,
+    "eyeLineDegrees": 13.598,
+    "adjacentAnglesDeg": [
+      89.355,
+      91.647,
+      87.467,
+      91.531
+    ],
+    "bodyBounds": [
+      444,
+      722,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 23,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.412,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 91,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 331,
+    "alphaIoU": 1.0,
+    "decodedBodyIoU": 0.972814,
+    "alphaAreaPx": 103729,
+    "eyeLineDegrees": 13.841,
+    "adjacentAnglesDeg": [
+      89.359,
+      91.649,
+      87.465,
+      91.527
+    ],
+    "bodyBounds": [
+      444,
+      723,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 22,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.188,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 905,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 332,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973175,
+    "alphaAreaPx": 103599,
+    "eyeLineDegrees": 14.009,
+    "adjacentAnglesDeg": [
+      89.355,
+      91.649,
+      87.475,
+      91.521
+    ],
+    "bodyBounds": [
+      444,
+      723,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.135,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 909,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 333,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.97278,
+    "alphaAreaPx": 103454,
+    "eyeLineDegrees": 13.879,
+    "adjacentAnglesDeg": [
+      89.353,
+      91.645,
+      87.477,
+      91.525
+    ],
+    "bodyBounds": [
+      444,
+      723,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.131,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 925,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 334,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.974215,
+    "alphaAreaPx": 103276,
+    "eyeLineDegrees": 13.859,
+    "adjacentAnglesDeg": [
+      89.369,
+      91.635,
+      87.481,
+      91.515
+    ],
+    "bodyBounds": [
+      444,
+      724,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 9,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.169,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 910,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 335,
+    "alphaIoU": 0.999971,
+    "decodedBodyIoU": 0.972975,
+    "alphaAreaPx": 103121,
+    "eyeLineDegrees": 14.039,
+    "adjacentAnglesDeg": [
+      89.365,
+      91.641,
+      87.475,
+      91.519
+    ],
+    "bodyBounds": [
+      445,
+      724,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 2,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.094,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 913,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 336,
+    "alphaIoU": 1.0,
+    "decodedBodyIoU": 0.972488,
+    "alphaAreaPx": 102970,
+    "eyeLineDegrees": 13.965,
+    "adjacentAnglesDeg": [
+      89.359,
+      91.651,
+      87.469,
+      91.521
+    ],
+    "bodyBounds": [
+      445,
+      724,
+      855,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 22,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.209,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 915,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 337,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972385,
+    "alphaAreaPx": 102805,
+    "eyeLineDegrees": 13.995,
+    "adjacentAnglesDeg": [
+      89.365,
+      91.657,
+      87.461,
+      91.517
+    ],
+    "bodyBounds": [
+      445,
+      724,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.267,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 917,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 338,
+    "alphaIoU": 1.0,
+    "decodedBodyIoU": 0.974163,
+    "alphaAreaPx": 102643,
+    "eyeLineDegrees": 14.205,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.649,
+      87.469,
+      91.519
+    ],
+    "bodyBounds": [
+      445,
+      725,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 19,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.384,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 907,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 339,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.972271,
+    "alphaAreaPx": 102492,
+    "eyeLineDegrees": 14.134,
+    "adjacentAnglesDeg": [
+      89.365,
+      91.655,
+      87.463,
+      91.517
+    ],
+    "bodyBounds": [
+      446,
+      725,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 14,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.36,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 915,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      251,
+      239,
+      217
+    ]
+  },
+  {
+    "frame": 340,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972572,
+    "alphaAreaPx": 102339,
+    "eyeLineDegrees": 14.365,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.655,
+      87.461,
+      91.521
+    ],
+    "bodyBounds": [
+      446,
+      725,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 8,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.131,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 895,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      251,
+      239,
+      217
+    ]
+  },
+  {
+    "frame": 341,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972335,
+    "alphaAreaPx": 102222,
+    "eyeLineDegrees": 14.268,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.645,
+      87.467,
+      91.525
+    ],
+    "bodyBounds": [
+      446,
+      726,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 2,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.067,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 898,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      251,
+      239,
+      219
+    ]
+  },
+  {
+    "frame": 342,
+    "alphaIoU": 1.0,
+    "decodedBodyIoU": 0.973575,
+    "alphaAreaPx": 102060,
+    "eyeLineDegrees": 14.097,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.649,
+      87.463,
+      91.525
+    ],
+    "bodyBounds": [
+      446,
+      726,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 23,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.186,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 885,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      219
+    ]
+  },
+  {
+    "frame": 343,
+    "alphaIoU": 0.999971,
+    "decodedBodyIoU": 0.972738,
+    "alphaAreaPx": 101936,
+    "eyeLineDegrees": 13.93,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.645,
+      87.473,
+      91.519
+    ],
+    "bodyBounds": [
+      446,
+      726,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 22,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.124,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 893,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      219
+    ]
+  },
+  {
+    "frame": 344,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973052,
+    "alphaAreaPx": 101826,
+    "eyeLineDegrees": 13.949,
+    "adjacentAnglesDeg": [
+      89.355,
+      91.647,
+      87.475,
+      91.523
+    ],
+    "bodyBounds": [
+      446,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 20,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.19,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 889,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 345,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.972456,
+    "alphaAreaPx": 101729,
+    "eyeLineDegrees": 13.86,
+    "adjacentAnglesDeg": [
+      89.357,
+      91.647,
+      87.475,
+      91.521
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 19,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.174,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 888,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      219
+    ]
+  },
+  {
+    "frame": 346,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.973565,
+    "alphaAreaPx": 101646,
+    "eyeLineDegrees": 13.853,
+    "adjacentAnglesDeg": [
+      89.365,
+      91.653,
+      87.471,
+      91.511
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 15,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.191,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 889,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      219
+    ]
+  },
+  {
+    "frame": 347,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.974127,
+    "alphaAreaPx": 101572,
+    "eyeLineDegrees": 14.152,
+    "adjacentAnglesDeg": [
+      89.371,
+      91.649,
+      87.467,
+      91.513
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 13,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.095,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 896,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      219
+    ]
+  },
+  {
+    "frame": 348,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973571,
+    "alphaAreaPx": 101518,
+    "eyeLineDegrees": 14.168,
+    "adjacentAnglesDeg": [
+      89.369,
+      91.655,
+      87.465,
+      91.511
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 11,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.13,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 903,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      219
+    ]
+  },
+  {
+    "frame": 349,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.97373,
+    "alphaAreaPx": 101482,
+    "eyeLineDegrees": 14.215,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.655,
+      87.463,
+      91.519
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 8,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.113,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 900,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      219
+    ]
+  },
+  {
+    "frame": 350,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973369,
+    "alphaAreaPx": 101461,
+    "eyeLineDegrees": 14.208,
+    "adjacentAnglesDeg": [
+      89.367,
+      91.649,
+      87.467,
+      91.517
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 8,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.136,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 901,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      219
+    ]
+  },
+  {
+    "frame": 351,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973732,
+    "alphaAreaPx": 101450,
+    "eyeLineDegrees": 14.225,
+    "adjacentAnglesDeg": [
+      89.369,
+      91.647,
+      87.467,
+      91.517
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 7,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.109,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 899,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 352,
+    "alphaIoU": 0.99999,
+    "decodedBodyIoU": 0.973626,
+    "alphaAreaPx": 101461,
+    "eyeLineDegrees": 14.225,
+    "adjacentAnglesDeg": [
+      89.367,
+      91.649,
+      87.467,
+      91.517
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 8,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.096,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 899,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  },
+  {
+    "frame": 353,
+    "alphaIoU": 0.99998,
+    "decodedBodyIoU": 0.973415,
+    "alphaAreaPx": 101482,
+    "eyeLineDegrees": 14.225,
+    "adjacentAnglesDeg": [
+      89.363,
+      91.655,
+      87.463,
+      91.519
+    ],
+    "bodyBounds": [
+      447,
+      727,
+      854,
+      1144
+    ],
+    "footY": 1144,
+    "scrollIntersectionPx": 0,
+    "scrollContactEdgePixels": 8,
+    "eyes": 2,
+    "eyeErrorNativePx": 0.06,
+    "armEyeIntersectionPx": 0,
+    "eyeInkPixels": 899,
+    "bodyRGB": [
+      214,
+      169,
+      77
+    ],
+    "chalkRGB": [
+      249,
+      240,
+      217
+    ]
+  }
+]

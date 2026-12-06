@@ -1,0 +1,114 @@
+{
+  "fps": 30,
+  "durationRule": "including spaces and punctuation, chars * 0.11 + 0.6",
+  "measurement": "390x244 decoded RGB; sample interior of balloon per frame against stable pigment, Euclidean threshold 6",
+  "C04": [
+    {
+      "text": "사람 증명은 다 읽혔어?",
+      "start": 5,
+      "full": 13,
+      "end": 84,
+      "box": [
+        216,
+        574,
+        826,
+        92
+      ],
+      "charactersIncludingSpacesAndPunctuation": 13,
+      "requiredSec": 2.03,
+      "measuredInclusive": [
+        13,
+        84
+      ],
+      "opaqueFrames": 72,
+      "opaqueSec": 2.4,
+      "inkHeightAt390": 16
+    },
+    {
+      "text": "‘자명하다’ 뒤엔 빈칸투성이였잖아.",
+      "start": 91,
+      "full": 99,
+      "end": 214,
+      "box": [
+        137,
+        29,
+        1256,
+        380
+      ],
+      "charactersIncludingSpacesAndPunctuation": 19,
+      "requiredSec": 2.69,
+      "measuredInclusive": [
+        99,
+        214
+      ],
+      "opaqueFrames": 116,
+      "opaqueSec": 3.8667,
+      "inkHeightAt390": 16
+    },
+    {
+      "text": "그래서 풀어 줄 사람이 필요해!",
+      "start": 247,
+      "full": 255,
+      "end": 335,
+      "box": [
+        115,
+        223,
+        1148,
+        178
+      ],
+      "charactersIncludingSpacesAndPunctuation": 17,
+      "requiredSec": 2.47,
+      "measuredInclusive": [
+        255,
+        335
+      ],
+      "opaqueFrames": 81,
+      "opaqueSec": 2.7,
+      "inkHeightAt390": 16
+    }
+  ],
+  "C08": [
+    {
+      "text": "그럼 직접 보여 줄게!",
+      "start": 6,
+      "full": 14,
+      "end": 81,
+      "box": [
+        159,
+        594,
+        814,
+        133
+      ],
+      "charactersIncludingSpacesAndPunctuation": 12,
+      "requiredSec": 1.92,
+      "measuredInclusive": [
+        14,
+        81
+      ],
+      "opaqueFrames": 68,
+      "opaqueSec": 2.2667,
+      "inkHeightAt390": 16
+    },
+    {
+      "text": "지금까지 모은 빛으로!",
+      "start": 89,
+      "full": 97,
+      "end": 181,
+      "box": [
+        102,
+        38,
+        780,
+        280
+      ],
+      "charactersIncludingSpacesAndPunctuation": 12,
+      "requiredSec": 1.92,
+      "measuredInclusive": [
+        97,
+        181
+      ],
+      "opaqueFrames": 85,
+      "opaqueSec": 2.8333,
+      "inkHeightAt390": 15
+    }
+  ]
+}

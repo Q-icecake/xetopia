@@ -1,0 +1,3897 @@
+{
+  "contactFrames": [
+    {
+      "f": 88,
+      "cel": "walk-2",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 533,
+      "gapPx": 2,
+      "footX": 421,
+      "worldFootX": 257.5,
+      "bodyWidth": 222,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 89,
+      "cel": "walk-2",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 533,
+      "gapPx": 2,
+      "footX": 421,
+      "worldFootX": 257.5,
+      "bodyWidth": 222,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 90,
+      "cel": "walk-2",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 533,
+      "gapPx": 2,
+      "footX": 421,
+      "worldFootX": 257.61,
+      "bodyWidth": 222,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 91,
+      "cel": "walk-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 422,
+      "worldFootX": 258.92,
+      "bodyWidth": 224,
+      "bodyHeight": 247,
+      "squash": 1
+    },
+    {
+      "f": 92,
+      "cel": "walk-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 422,
+      "worldFootX": 258.95,
+      "bodyWidth": 224,
+      "bodyHeight": 247,
+      "squash": 1
+    },
+    {
+      "f": 93,
+      "cel": "walk-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 421,
+      "worldFootX": 258.67,
+      "bodyWidth": 224,
+      "bodyHeight": 247,
+      "squash": 1
+    },
+    {
+      "f": 94,
+      "cel": "walk-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 421,
+      "worldFootX": 259.6,
+      "bodyWidth": 257,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 95,
+      "cel": "walk-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 420,
+      "worldFootX": 259.72,
+      "bodyWidth": 256,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 96,
+      "cel": "walk-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 419,
+      "worldFootX": 260.54,
+      "bodyWidth": 258,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 97,
+      "cel": "write-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 449,
+      "worldFootX": 291.55,
+      "bodyWidth": 241,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 98,
+      "cel": "write-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 448,
+      "worldFootX": 292.74,
+      "bodyWidth": 242,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 99,
+      "cel": "write-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 447,
+      "worldFootX": 293.12,
+      "bodyWidth": 256,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 100,
+      "cel": "write-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 446,
+      "worldFootX": 294.18,
+      "bodyWidth": 256,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 101,
+      "cel": "write-2",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 442,
+      "worldFootX": 292.92,
+      "bodyWidth": 274,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 102,
+      "cel": "write-2",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 441,
+      "worldFootX": 293.83,
+      "bodyWidth": 272,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 103,
+      "cel": "write-3",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 441,
+      "worldFootX": 296.41,
+      "bodyWidth": 289,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 104,
+      "cel": "write-3",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 435,
+      "worldFootX": 293.16,
+      "bodyWidth": 288,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 105,
+      "cel": "write-4",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 436,
+      "worldFootX": 297.58,
+      "bodyWidth": 284,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 106,
+      "cel": "write-4",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 429,
+      "worldFootX": 293.15,
+      "bodyWidth": 286,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 107,
+      "cel": "write-5",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 430,
+      "worldFootX": 297.89,
+      "bodyWidth": 266,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 108,
+      "cel": "write-5",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 422,
+      "worldFootX": 292.77,
+      "bodyWidth": 268,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 109,
+      "cel": "write-6",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 418,
+      "worldFootX": 292.31,
+      "bodyWidth": 264,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 110,
+      "cel": "write-6",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 420,
+      "worldFootX": 298.5,
+      "bodyWidth": 264,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 111,
+      "cel": "write-7",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 417,
+      "worldFootX": 298.83,
+      "bodyWidth": 262,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 112,
+      "cel": "write-7",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 412,
+      "worldFootX": 298.31,
+      "bodyWidth": 262,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 113,
+      "cel": "jump-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 525,
+      "worldFootX": 415.42,
+      "bodyWidth": 250,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 114,
+      "cel": "jump-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 520,
+      "worldFootX": 414.67,
+      "bodyWidth": 250,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 115,
+      "cel": "jump-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 516,
+      "worldFootX": 415.05,
+      "bodyWidth": 250,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 116,
+      "cel": "jump-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 534,
+      "worldFootX": 437.06,
+      "bodyWidth": 240,
+      "bodyHeight": 254,
+      "squash": 1
+    },
+    {
+      "f": 117,
+      "cel": "jump-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 530,
+      "worldFootX": 437.69,
+      "bodyWidth": 240,
+      "bodyHeight": 254,
+      "squash": 1
+    },
+    {
+      "f": 118,
+      "cel": "jump-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 525,
+      "worldFootX": 437.45,
+      "bodyWidth": 238,
+      "bodyHeight": 256,
+      "squash": 1
+    },
+    {
+      "f": 119,
+      "cel": "jump-3",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 833,
+      "worldFootX": 750.32,
+      "bodyWidth": 251,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 120,
+      "cel": "jump-3",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 828,
+      "worldFootX": 750.31,
+      "bodyWidth": 252,
+      "bodyHeight": 210,
+      "squash": 0.85
+    },
+    {
+      "f": 121,
+      "cel": "jump-3",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 823,
+      "worldFootX": 750.41,
+      "bodyWidth": 252,
+      "bodyHeight": 210,
+      "squash": 0.85
+    },
+    {
+      "f": 122,
+      "cel": "jump-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 833,
+      "worldFootX": 766.13,
+      "bodyWidth": 226,
+      "bodyHeight": 202,
+      "squash": 0.9
+    },
+    {
+      "f": 123,
+      "cel": "jump-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 826,
+      "worldFootX": 764.44,
+      "bodyWidth": 226,
+      "bodyHeight": 216,
+      "squash": 0.96
+    },
+    {
+      "f": 124,
+      "cel": "jump-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 821,
+      "worldFootX": 764.86,
+      "bodyWidth": 226,
+      "bodyHeight": 226,
+      "squash": 1
+    },
+    {
+      "f": 125,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 917,
+      "worldFootX": 866.38,
+      "bodyWidth": 220,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 126,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 544,
+      "gapPx": 1,
+      "footX": 913,
+      "worldFootX": 868.0,
+      "bodyWidth": 220,
+      "bodyHeight": 245,
+      "squash": 1
+    },
+    {
+      "f": 127,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 544,
+      "gapPx": 1,
+      "footX": 906,
+      "worldFootX": 866.21,
+      "bodyWidth": 220,
+      "bodyHeight": 245,
+      "squash": 1
+    },
+    {
+      "f": 128,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 902,
+      "worldFootX": 868.0,
+      "bodyWidth": 224,
+      "bodyHeight": 250,
+      "squash": 1
+    },
+    {
+      "f": 129,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 896,
+      "worldFootX": 867.89,
+      "bodyWidth": 224,
+      "bodyHeight": 250,
+      "squash": 1
+    },
+    {
+      "f": 130,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 890,
+      "worldFootX": 867.85,
+      "bodyWidth": 224,
+      "bodyHeight": 250,
+      "squash": 1
+    },
+    {
+      "f": 131,
+      "cel": "walk-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 882,
+      "worldFootX": 865.9,
+      "bodyWidth": 259,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 132,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 974,
+      "worldFootX": 964.03,
+      "bodyWidth": 221,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 133,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 968,
+      "worldFootX": 964.22,
+      "bodyWidth": 220,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 134,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 961,
+      "worldFootX": 963.49,
+      "bodyWidth": 220,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 135,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 544,
+      "gapPx": 1,
+      "footX": 952,
+      "worldFootX": 961.32,
+      "bodyWidth": 224,
+      "bodyHeight": 249,
+      "squash": 1
+    },
+    {
+      "f": 136,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 945,
+      "worldFootX": 960.22,
+      "bodyWidth": 224,
+      "bodyHeight": 250,
+      "squash": 1
+    },
+    {
+      "f": 137,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 544,
+      "gapPx": 1,
+      "footX": 939,
+      "worldFootX": 960.68,
+      "bodyWidth": 224,
+      "bodyHeight": 249,
+      "squash": 1
+    },
+    {
+      "f": 138,
+      "cel": "walk-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 937,
+      "worldFootX": 965.19,
+      "bodyWidth": 258,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 139,
+      "cel": "walk-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 930,
+      "worldFootX": 964.76,
+      "bodyWidth": 258,
+      "bodyHeight": 250,
+      "squash": 1
+    },
+    {
+      "f": 140,
+      "cel": "walk-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 922,
+      "worldFootX": 963.38,
+      "bodyWidth": 258,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 141,
+      "cel": "write-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 544,
+      "gapPx": 1,
+      "footX": 957,
+      "worldFootX": 1005.54,
+      "bodyWidth": 242,
+      "bodyHeight": 245,
+      "squash": 1
+    },
+    {
+      "f": 142,
+      "cel": "write-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 942,
+      "worldFootX": 997.25,
+      "bodyWidth": 242,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 143,
+      "cel": "write-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 936,
+      "worldFootX": 997.5,
+      "bodyWidth": 254,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 144,
+      "cel": "write-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 544,
+      "gapPx": 1,
+      "footX": 996,
+      "worldFootX": 1064.29,
+      "bodyWidth": 254,
+      "bodyHeight": 245,
+      "squash": 1
+    },
+    {
+      "f": 145,
+      "cel": "write-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 544,
+      "gapPx": 1,
+      "footX": 930,
+      "worldFootX": 1005.61,
+      "bodyWidth": 273,
+      "bodyHeight": 245,
+      "squash": 1
+    },
+    {
+      "f": 146,
+      "cel": "write-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 916,
+      "worldFootX": 997.96,
+      "bodyWidth": 274,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 147,
+      "cel": "write-3",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 909,
+      "worldFootX": 997.84,
+      "bodyWidth": 288,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 148,
+      "cel": "write-3",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 902,
+      "worldFootX": 997.75,
+      "bodyWidth": 288,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 149,
+      "cel": "write-4",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 895,
+      "worldFootX": 997.67,
+      "bodyWidth": 286,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 150,
+      "cel": "write-4",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 888,
+      "worldFootX": 997.62,
+      "bodyWidth": 286,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 151,
+      "cel": "write-5",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 881,
+      "worldFootX": 997.58,
+      "bodyWidth": 268,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 152,
+      "cel": "write-5",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 874,
+      "worldFootX": 997.55,
+      "bodyWidth": 269,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 153,
+      "cel": "write-6",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 867,
+      "worldFootX": 997.52,
+      "bodyWidth": 264,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 154,
+      "cel": "write-6",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 860,
+      "worldFootX": 997.51,
+      "bodyWidth": 264,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 155,
+      "cel": "write-7",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 853,
+      "worldFootX": 997.49,
+      "bodyWidth": 262,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 156,
+      "cel": "write-7",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 846,
+      "worldFootX": 997.48,
+      "bodyWidth": 264,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 157,
+      "cel": "jump-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 963,
+      "worldFootX": 1121.45,
+      "bodyWidth": 250,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 158,
+      "cel": "jump-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 956,
+      "worldFootX": 1121.42,
+      "bodyWidth": 250,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 159,
+      "cel": "jump-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 949,
+      "worldFootX": 1121.38,
+      "bodyWidth": 250,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 160,
+      "cel": "jump-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 965,
+      "worldFootX": 1144.33,
+      "bodyWidth": 238,
+      "bodyHeight": 252,
+      "squash": 1
+    },
+    {
+      "f": 161,
+      "cel": "jump-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 957,
+      "worldFootX": 1143.25,
+      "bodyWidth": 240,
+      "bodyHeight": 252,
+      "squash": 1
+    },
+    {
+      "f": 162,
+      "cel": "jump-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 950,
+      "worldFootX": 1143.16,
+      "bodyWidth": 238,
+      "bodyHeight": 252,
+      "squash": 1
+    },
+    {
+      "f": 163,
+      "cel": "jump-3",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1253,
+      "worldFootX": 1453.54,
+      "bodyWidth": 252,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 164,
+      "cel": "jump-3",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1247,
+      "worldFootX": 1453.89,
+      "bodyWidth": 252,
+      "bodyHeight": 206,
+      "squash": 0.85
+    },
+    {
+      "f": 165,
+      "cel": "jump-3",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1240,
+      "worldFootX": 1453.71,
+      "bodyWidth": 250,
+      "bodyHeight": 206,
+      "squash": 0.85
+    },
+    {
+      "f": 166,
+      "cel": "jump-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1249,
+      "worldFootX": 1470.0,
+      "bodyWidth": 226,
+      "bodyHeight": 200,
+      "squash": 0.9
+    },
+    {
+      "f": 167,
+      "cel": "jump-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1243,
+      "worldFootX": 1470.25,
+      "bodyWidth": 226,
+      "bodyHeight": 212,
+      "squash": 0.96
+    },
+    {
+      "f": 168,
+      "cel": "jump-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1236,
+      "worldFootX": 1469.96,
+      "bodyWidth": 226,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 169,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1328,
+      "worldFootX": 1568.62,
+      "bodyWidth": 220,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 170,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1322,
+      "worldFootX": 1569.24,
+      "bodyWidth": 222,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 171,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1317,
+      "worldFootX": 1570.81,
+      "bodyWidth": 220,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 172,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1313,
+      "worldFootX": 1573.32,
+      "bodyWidth": 226,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 173,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1306,
+      "worldFootX": 1572.78,
+      "bodyWidth": 224,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 174,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1300,
+      "worldFootX": 1573.68,
+      "bodyWidth": 224,
+      "bodyHeight": 245,
+      "squash": 1
+    },
+    {
+      "f": 175,
+      "cel": "walk-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1293,
+      "worldFootX": 1573.01,
+      "bodyWidth": 258,
+      "bodyHeight": 243,
+      "squash": 1
+    },
+    {
+      "f": 176,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1379,
+      "worldFootX": 1664.78,
+      "bodyWidth": 222,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 177,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1373,
+      "worldFootX": 1664.97,
+      "bodyWidth": 220,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 178,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1367,
+      "worldFootX": 1665.1,
+      "bodyWidth": 220,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 179,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1360,
+      "worldFootX": 1664.15,
+      "bodyWidth": 226,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 180,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1354,
+      "worldFootX": 1664.11,
+      "bodyWidth": 226,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 181,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1348,
+      "worldFootX": 1664.0,
+      "bodyWidth": 224,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 182,
+      "cel": "walk-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1342,
+      "worldFootX": 1663.79,
+      "bodyWidth": 256,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 183,
+      "cel": "walk-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1337,
+      "worldFootX": 1665.0,
+      "bodyWidth": 256,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 184,
+      "cel": "walk-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1332,
+      "worldFootX": 1665.12,
+      "bodyWidth": 258,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 185,
+      "cel": "write-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1372,
+      "worldFootX": 1710.64,
+      "bodyWidth": 242,
+      "bodyHeight": 245,
+      "squash": 1
+    },
+    {
+      "f": 186,
+      "cel": "write-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1367,
+      "worldFootX": 1711.06,
+      "bodyWidth": 242,
+      "bodyHeight": 245,
+      "squash": 1
+    },
+    {
+      "f": 187,
+      "cel": "write-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1361,
+      "worldFootX": 1710.87,
+      "bodyWidth": 256,
+      "bodyHeight": 247,
+      "squash": 1
+    },
+    {
+      "f": 188,
+      "cel": "write-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1358,
+      "worldFootX": 1712.59,
+      "bodyWidth": 254,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 189,
+      "cel": "write-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1352,
+      "worldFootX": 1712.19,
+      "bodyWidth": 274,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 190,
+      "cel": "write-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1347,
+      "worldFootX": 1711.68,
+      "bodyWidth": 274,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 191,
+      "cel": "write-3",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1343,
+      "worldFootX": 1712.55,
+      "bodyWidth": 290,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 192,
+      "cel": "write-3",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1337,
+      "worldFootX": 1711.81,
+      "bodyWidth": 288,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 193,
+      "cel": "write-4",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1332,
+      "worldFootX": 1710.94,
+      "bodyWidth": 284,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 194,
+      "cel": "write-4",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1329,
+      "worldFootX": 1712.45,
+      "bodyWidth": 284,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 195,
+      "cel": "write-5",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1324,
+      "worldFootX": 1711.83,
+      "bodyWidth": 268,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 196,
+      "cel": "write-5",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1320,
+      "worldFootX": 1712.58,
+      "bodyWidth": 268,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 197,
+      "cel": "write-6",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1316,
+      "worldFootX": 1712.19,
+      "bodyWidth": 264,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 198,
+      "cel": "write-6",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1311,
+      "worldFootX": 1711.17,
+      "bodyWidth": 264,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 199,
+      "cel": "write-7",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1307,
+      "worldFootX": 1711.0,
+      "bodyWidth": 262,
+      "bodyHeight": 247,
+      "squash": 1
+    },
+    {
+      "f": 200,
+      "cel": "write-7",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1303,
+      "worldFootX": 1711.19,
+      "bodyWidth": 262,
+      "bodyHeight": 247,
+      "squash": 1
+    },
+    {
+      "f": 201,
+      "cel": "jump-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1413,
+      "worldFootX": 1824.23,
+      "bodyWidth": 248,
+      "bodyHeight": 188,
+      "squash": 1
+    },
+    {
+      "f": 202,
+      "cel": "jump-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1410,
+      "worldFootX": 1825.11,
+      "bodyWidth": 250,
+      "bodyHeight": 188,
+      "squash": 1
+    },
+    {
+      "f": 203,
+      "cel": "jump-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1407,
+      "worldFootX": 1825.35,
+      "bodyWidth": 250,
+      "bodyHeight": 188,
+      "squash": 1
+    },
+    {
+      "f": 204,
+      "cel": "jump-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1425,
+      "worldFootX": 1845.92,
+      "bodyWidth": 240,
+      "bodyHeight": 258,
+      "squash": 1
+    },
+    {
+      "f": 205,
+      "cel": "jump-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1422,
+      "worldFootX": 1845.84,
+      "bodyWidth": 238,
+      "bodyHeight": 256,
+      "squash": 1
+    },
+    {
+      "f": 206,
+      "cel": "jump-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1419,
+      "worldFootX": 1845.59,
+      "bodyWidth": 240,
+      "bodyHeight": 256,
+      "squash": 1
+    },
+    {
+      "f": 207,
+      "cel": "jump-3",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1728,
+      "worldFootX": 2157.67,
+      "bodyWidth": 250,
+      "bodyHeight": 251,
+      "squash": 1
+    },
+    {
+      "f": 208,
+      "cel": "jump-3",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1725,
+      "worldFootX": 2157.08,
+      "bodyWidth": 251,
+      "bodyHeight": 212,
+      "squash": 0.85
+    },
+    {
+      "f": 209,
+      "cel": "jump-3",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1723,
+      "worldFootX": 2157.32,
+      "bodyWidth": 252,
+      "bodyHeight": 212,
+      "squash": 0.85
+    },
+    {
+      "f": 210,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1738,
+      "worldFootX": 2173.88,
+      "bodyWidth": 228,
+      "bodyHeight": 202,
+      "squash": 0.9
+    },
+    {
+      "f": 211,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1736,
+      "worldFootX": 2173.76,
+      "bodyWidth": 228,
+      "bodyHeight": 216,
+      "squash": 0.96
+    },
+    {
+      "f": 212,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1734,
+      "worldFootX": 2173.45,
+      "bodyWidth": 226,
+      "bodyHeight": 224,
+      "squash": 1
+    },
+    {
+      "f": 213,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1733,
+      "worldFootX": 2174.46,
+      "bodyWidth": 226,
+      "bodyHeight": 224,
+      "squash": 1
+    },
+    {
+      "f": 214,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1731,
+      "worldFootX": 2173.28,
+      "bodyWidth": 228,
+      "bodyHeight": 224,
+      "squash": 1
+    },
+    {
+      "f": 215,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1730,
+      "worldFootX": 2173.4,
+      "bodyWidth": 226,
+      "bodyHeight": 224,
+      "squash": 1
+    },
+    {
+      "f": 216,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1729,
+      "worldFootX": 2173.33,
+      "bodyWidth": 228,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 217,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1729,
+      "worldFootX": 2174.55,
+      "bodyWidth": 226,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 218,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1728,
+      "worldFootX": 2173.58,
+      "bodyWidth": 226,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 219,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1728,
+      "worldFootX": 2173.89,
+      "bodyWidth": 228,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 220,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1728,
+      "worldFootX": 2174.0,
+      "bodyWidth": 228,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 221,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1728,
+      "worldFootX": 2174.0,
+      "bodyWidth": 228,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 222,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1728,
+      "worldFootX": 2174.0,
+      "bodyWidth": 228,
+      "bodyHeight": 222,
+      "squash": 1
+    }
+  ],
+  "Dframes": [
+    {
+      "f": 247,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 79375,
+      "scrollArea": 32481,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        776,
+        759,
+        1097
+      ],
+      "heightPercent": 26.833,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 248,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 79498,
+      "scrollArea": 32498,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        776,
+        759,
+        1097
+      ],
+      "heightPercent": 26.833,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 249,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 79595,
+      "scrollArea": 32539,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        776,
+        759,
+        1097
+      ],
+      "heightPercent": 26.833,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 250,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 79724,
+      "scrollArea": 32597,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        774,
+        759,
+        1097
+      ],
+      "heightPercent": 27.0,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 251,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 79916,
+      "scrollArea": 32692,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        774,
+        759,
+        1097
+      ],
+      "heightPercent": 27.0,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 252,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 80098,
+      "scrollArea": 32786,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        774,
+        759,
+        1097
+      ],
+      "heightPercent": 27.0,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 253,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 80301,
+      "scrollArea": 32897,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        772,
+        759,
+        1097
+      ],
+      "heightPercent": 27.167,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 254,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 80526,
+      "scrollArea": 33032,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        772,
+        759,
+        1097
+      ],
+      "heightPercent": 27.167,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 255,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 80747,
+      "scrollArea": 33159,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 256,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 80974,
+      "scrollArea": 33280,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 257,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81153,
+      "scrollArea": 33410,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 258,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81328,
+      "scrollArea": 33534,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 259,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81517,
+      "scrollArea": 33631,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 260,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81617,
+      "scrollArea": 33748,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 261,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81759,
+      "scrollArea": 33835,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        767,
+        759,
+        1097
+      ],
+      "heightPercent": 27.583,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 262,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81818,
+      "scrollArea": 33884,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 263,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81837,
+      "scrollArea": 33930,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 264,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81815,
+      "scrollArea": 33942,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 265,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81757,
+      "scrollArea": 33939,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 266,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81711,
+      "scrollArea": 33956,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 267,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81595,
+      "scrollArea": 33947,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 268,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81571,
+      "scrollArea": 33944,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 269,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81501,
+      "scrollArea": 33934,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 270,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81439,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 271,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81343,
+      "scrollArea": 33946,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 272,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81286,
+      "scrollArea": 33944,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 273,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81233,
+      "scrollArea": 33938,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 274,
+      "turn": 1,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 79310,
+      "scrollArea": 33952,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 275,
+      "turn": 1,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 79248,
+      "scrollArea": 33949,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 276,
+      "turn": 1,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 79189,
+      "scrollArea": 33944,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 277,
+      "turn": 1,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 79139,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 278,
+      "turn": 2,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 77389,
+      "scrollArea": 33942,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 279,
+      "turn": 2,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 77338,
+      "scrollArea": 33938,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 280,
+      "turn": 2,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 77288,
+      "scrollArea": 33951,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 281,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75745,
+      "scrollArea": 33952,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 282,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75715,
+      "scrollArea": 33947,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 283,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75702,
+      "scrollArea": 33955,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 284,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75692,
+      "scrollArea": 33959,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 285,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75688,
+      "scrollArea": 33955,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 286,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75692,
+      "scrollArea": 33959,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 287,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75702,
+      "scrollArea": 33955,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 288,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75715,
+      "scrollArea": 33947,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 289,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75745,
+      "scrollArea": 33952,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 290,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 75771,
+      "scrollArea": 33951,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 291,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 75813,
+      "scrollArea": 33938,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 292,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 75863,
+      "scrollArea": 33942,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 293,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 75902,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 294,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75937,
+      "scrollArea": 33944,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 295,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 75994,
+      "scrollArea": 33949,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        769,
+        759,
+        1097
+      ],
+      "heightPercent": 27.417,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 296,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 76053,
+      "scrollArea": 33952,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 297,
+      "turn": 3,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 76126,
+      "scrollArea": 33938,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 298,
+      "turn": 2,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 77712,
+      "scrollArea": 33944,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 299,
+      "turn": 2,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 77758,
+      "scrollArea": 33946,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 300,
+      "turn": 2,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 77830,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 301,
+      "turn": 2,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 77905,
+      "scrollArea": 33934,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 302,
+      "turn": 1,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 79712,
+      "scrollArea": 33944,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 303,
+      "turn": 1,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 79754,
+      "scrollArea": 33947,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 304,
+      "turn": 1,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 79831,
+      "scrollArea": 33956,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 305,
+      "turn": 1,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 79885,
+      "scrollArea": 33939,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 306,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81815,
+      "scrollArea": 33942,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 307,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81850,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 308,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81922,
+      "scrollArea": 33937,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 309,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81967,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 310,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81991,
+      "scrollArea": 33957,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 311,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 82007,
+      "scrollArea": 33948,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 312,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 82041,
+      "scrollArea": 33934,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 313,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 82053,
+      "scrollArea": 33952,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 314,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 82060,
+      "scrollArea": 33947,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 315,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 82064,
+      "scrollArea": 33949,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 316,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 82060,
+      "scrollArea": 33947,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 317,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 82053,
+      "scrollArea": 33952,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 318,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 82041,
+      "scrollArea": 33934,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 319,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 82007,
+      "scrollArea": 33948,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 320,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81991,
+      "scrollArea": 33957,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 321,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81967,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 322,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81922,
+      "scrollArea": 33937,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 323,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81850,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 324,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81815,
+      "scrollArea": 33942,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 325,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81757,
+      "scrollArea": 33939,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        766,
+        759,
+        1097
+      ],
+      "heightPercent": 27.667,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 326,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81711,
+      "scrollArea": 33956,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        767,
+        759,
+        1097
+      ],
+      "heightPercent": 27.583,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 327,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81595,
+      "scrollArea": 33947,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 328,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81571,
+      "scrollArea": 33944,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 329,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81501,
+      "scrollArea": 33934,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 330,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81439,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 331,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81343,
+      "scrollArea": 33946,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 332,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81286,
+      "scrollArea": 33944,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 333,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81233,
+      "scrollArea": 33938,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 334,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81159,
+      "scrollArea": 33952,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        768,
+        759,
+        1097
+      ],
+      "heightPercent": 27.5,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 335,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81095,
+      "scrollArea": 33949,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 336,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 81038,
+      "scrollArea": 33944,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        769,
+        759,
+        1097
+      ],
+      "heightPercent": 27.417,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 337,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81003,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 338,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 80963,
+      "scrollArea": 33942,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 339,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 80887,
+      "scrollArea": 33938,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 340,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 80850,
+      "scrollArea": 33951,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 341,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 80821,
+      "scrollArea": 33952,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 342,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 80789,
+      "scrollArea": 33947,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 343,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 80784,
+      "scrollArea": 33955,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 344,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 80773,
+      "scrollArea": 33959,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 345,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 80770,
+      "scrollArea": 33955,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 346,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 80773,
+      "scrollArea": 33959,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 347,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 80784,
+      "scrollArea": 33955,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 348,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 80789,
+      "scrollArea": 33947,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 349,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 5,
+      "bodyArea": 80821,
+      "scrollArea": 33952,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 350,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 80850,
+      "scrollArea": 33951,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 351,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 80887,
+      "scrollArea": 33938,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 352,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 80963,
+      "scrollArea": 33942,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    },
+    {
+      "f": 353,
+      "turn": 0,
+      "overlapPixels": 0,
+      "adjacentGripPixels": 4,
+      "bodyArea": 81003,
+      "scrollArea": 33943,
+      "overlapPercentBody": 0.0,
+      "overlapPercentScroll": 0.0,
+      "boundsPaint": [
+        440,
+        770,
+        759,
+        1097
+      ],
+      "heightPercent": 27.333,
+      "bottomMarginPx": 102
+    }
+  ],
+  "gapPxRange": [
+    0,
+    2
+  ],
+  "floatingFrames": [],
+  "DclippedFrames": [],
+  "DminHeightPercent": 26.833,
+  "DminBottomMargin": 102,
+  "DmaxOverlapPercentBody": 0.0,
+  "DmaxOverlapPercentScroll": 0.0,
+  "DmaxOverlapPx": 0,
+  "DmaskMethod": "Pre-occlusion native alpha masks with 50% coverage, bilinearly projected on integer pixel centers. Body denominator includes visible model and excludes separate chalk/eyes. Both are on the opposite side of the grip.",
+  "questions": [
+    {
+      "gap": 1,
+      "settledFrom": 127,
+      "worldTipX": 533.48,
+      "markCenterScreenX": 87,
+      "openingScreenX": [
+        6,
+        285
+      ],
+      "heightPx": 91,
+      "components390": [
+        {
+          "area": 53,
+          "height": 14
+        },
+        {
+          "area": 7,
+          "height": 3
+        }
+      ]
+    },
+    {
+      "gap": 2,
+      "settledFrom": 171,
+      "worldTipX": 1237.48,
+      "markCenterScreenX": 791,
+      "openingScreenX": [
+        710,
+        989
+      ],
+      "heightPx": 95,
+      "components390": [
+        {
+          "area": 58,
+          "height": 14
+        },
+        {
+          "area": 7,
+          "height": 3
+        }
+      ]
+    },
+    {
+      "gap": 3,
+      "settledFrom": 215,
+      "worldTipX": 1941.48,
+      "markCenterScreenX": 1495,
+      "openingScreenX": [
+        1414,
+        1693
+      ],
+      "heightPx": 93,
+      "components390": [
+        {
+          "area": 56,
+          "height": 14
+        },
+        {
+          "area": 7,
+          "height": 3
+        }
+      ]
+    }
+  ],
+  "bridge": {
+    "measuredFrame": 318,
+    "strokeWidthSpanPx": 468,
+    "screenPercent": 24.38,
+    "drawFrames": [
+      251,
+      272
+    ],
+    "drawSeconds": 0.7
+  },
+  "XpaletteRGB": [
+    216,
+    172,
+    78
+  ],
+  "XdecodedMedianRGB": [
+    214.0,
+    169.0,
+    77.0
+  ],
+  "XdecodedRegion": [
+    591,
+    974,
+    9,
+    8
+  ],
+  "ACmaxFrameMeanAbsRGB192x120": 0.6385,
+  "ACframesChecked": 112,
+  "C08": {
+    "C08_m3r3.mp4": {
+      "source": "video/out/film-v5/candidates/V-08/m3-r3/C08_m3r3.mp4",
+      "hashMatchesR3Report": true
+    },
+    "C08_m3r3_960.mp4": {
+      "source": "video/out/film-v5/candidates/V-08/m3-r3/C08_m3r3_960.mp4",
+      "hashMatchesR3Report": true
+    },
+    "C08_m3r3_handles.mp4": {
+      "source": "video/out/film-v5/candidates/V-08/m3-r3/C08_m3r3_handles.mp4",
+      "hashMatchesR3Report": true
+    }
+  },
+  "audioPCM": {
+    "C04_m3r4.mp4": {
+      "sha256": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+      "identicalToR3": true
+    },
+    "C04_m3r4_960.mp4": {
+      "sha256": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+      "identicalToR3": true
+    },
+    "C04_m3r4_handles.mp4": {
+      "sha256": "02107311aca7402d9249bf80f351097fab7afe1754450533ad9450baf4e3635e",
+      "identicalToR3": true
+    }
+  },
+  "dialogue": {
+    "C04": {
+      "checked": 354,
+      "overlappingFrames": [],
+      "scheduleMismatch": [],
+      "visibleBalloonsInHold": null
+    },
+    "C08": {
+      "checked": 288,
+      "overlappingFrames": [],
+      "scheduleMismatch": [],
+      "visibleBalloonsInHold": 0
+    }
+  },
+  "outsideScene": {
+    "C04": {
+      "outside": 112,
+      "differentOutside": [],
+      "changed": 242
+    },
+    "C08": {
+      "outside": 288,
+      "differentOutside": [],
+      "changed": 0
+    }
+  },
+  "brightness": {
+    "method": "Decoded full-range RGB, Rec.709 luma = 0.2126R + 0.7152G + 0.0722B, rows [600,1200), all 1920 columns, range 0..255",
+    "samples": [
+      {
+        "frame": 90,
+        "seconds": 3.0,
+        "r2": 67.55,
+        "r3": 52.942,
+        "r4": 66.662,
+        "r4MinusR2": -0.888
+      },
+      {
+        "frame": 117,
+        "seconds": 3.9,
+        "r2": 67.983,
+        "r3": 50.699,
+        "r4": 67.201,
+        "r4MinusR2": -0.782
+      },
+      {
+        "frame": 162,
+        "seconds": 5.4,
+        "r2": 68.556,
+        "r3": 49.678,
+        "r4": 64.561,
+        "r4MinusR2": -3.995
+      },
+      {
+        "frame": 195,
+        "seconds": 6.5,
+        "r2": 68.783,
+        "r3": 55.809,
+        "r4": 65.285,
+        "r4MinusR2": -3.498
+      },
+      {
+        "frame": 219,
+        "seconds": 7.3,
+        "r2": 69.067,
+        "r3": 55.788,
+        "r4": 65.654,
+        "r4MinusR2": -3.413
+      }
+    ],
+    "means": {
+      "r2": 68.388,
+      "r3": 52.983,
+      "r4": 65.873
+    }
+  },
+  "passed": true
+}

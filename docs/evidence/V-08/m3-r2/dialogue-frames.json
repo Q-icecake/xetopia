@@ -1,0 +1,14 @@
+{
+  "C04": {
+    "checked": 354,
+    "overlappingFrames": [],
+    "scheduleMismatch": [],
+    "visibleBalloonsInHold": null
+  },
+  "C08": {
+    "checked": 288,
+    "overlappingFrames": [],
+    "scheduleMismatch": [],
+    "visibleBalloonsInHold": 0
+  }
+}

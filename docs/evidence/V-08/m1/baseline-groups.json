@@ -1,0 +1,39 @@
+{
+  "video/out/film-v5/candidates/V-06": {
+    "count": 2761,
+    "sha256": "d25ec119b83d0b4fd172fa2ac5a7eac9e36f416b545f1e70211ea7902a4516d8"
+  },
+  "video/out/film-v5/candidates/V-07": {
+    "count": 53,
+    "sha256": "591e0b86fd81334e964db2620db623569e32be765984b9fefe133a97b91c9516"
+  },
+  "docs/evidence/V-06": {
+    "count": 41,
+    "sha256": "67edcf48b037696e512887dc43cab96989a682735f69ce731202ea6fba52c037"
+  },
+  "docs/evidence/V-07": {
+    "count": 82,
+    "sha256": "462735e51c605fd3327e082d27e3d7631cff332086c4353f38cc692bb4bdc522"
+  },
+  "video/public/art/film-v5/V07D": {
+    "count": 31,
+    "sha256": "01dddf93febea222c1cab2da96bf7afbf3a16a6cd1354fa3f84077892e5756ca"
+  },
+  "video/src/film/v5/candidates/V07C": {
+    "count": 16,
+    "sha256": "6b3a87cd2ef1aea1d76947693b7e8b851aa41a0a7d75782c8988917194de8cac"
+  },
+  "docs/planning/XETOPIA_STORY_V5.json": {
+    "count": 1,
+    "sha256": "82688911f8704ef57811e4d2384bddeb3e68f8ee2281a49d6f0a9d35ebaa6087"
+  },
+  "video/package.json": {
+    "count": 1,
+    "sha256": "05affac9ca644cd95a0c5df3abf5d921d9e05f88e63dca678a88a5abfba4eae9"
+  },
+  "video/package-lock.json": {
+    "count": 1,
+    "sha256": "dd6d25c617b61e1b883cd9fdcbe11a72d06abdb7390e3d2e7fbdad9101624fe9"
+  }
+}
+

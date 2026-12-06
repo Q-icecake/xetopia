@@ -1,0 +1,3366 @@
+{
+  "D": [
+    {
+      "f": 247,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        536,
+        660,
+        923,
+        1061
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 248,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        536,
+        660,
+        923,
+        1061
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 249,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        536,
+        660,
+        923,
+        1061
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 250,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        536,
+        660,
+        923,
+        1061
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 251,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        536,
+        660,
+        923,
+        1061
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 252,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 4,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        538,
+        660,
+        925,
+        1063
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 253,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 18,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        544,
+        660,
+        931,
+        1063
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 254,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 18,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        550,
+        660,
+        943,
+        1063
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 255,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 1,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        562,
+        662,
+        957,
+        1063
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 256,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 18,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        572,
+        660,
+        977,
+        1061
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 257,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 3,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        584,
+        660,
+        997,
+        1059
+      ],
+      "heightPercent": 33.333
+    },
+    {
+      "f": 258,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 18,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        600,
+        660,
+        1019,
+        1063
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 259,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 7,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        616,
+        664,
+        1045,
+        1067
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 260,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 5,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        632,
+        670,
+        1071,
+        1073
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 261,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 6,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        648,
+        676,
+        1097,
+        1077
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 262,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 3,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        668,
+        678,
+        1123,
+        1079
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 263,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 4,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        684,
+        676,
+        1151,
+        1079
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 264,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 18,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        698,
+        676,
+        1177,
+        1077
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 265,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 2,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        714,
+        676,
+        1201,
+        1077
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 266,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 6,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        732,
+        680,
+        1223,
+        1081
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 267,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 3,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        742,
+        682,
+        1245,
+        1085
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 268,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 18,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        756,
+        686,
+        1263,
+        1089
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 269,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 2,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        766,
+        692,
+        1277,
+        1093
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 270,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 6,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        772,
+        692,
+        1289,
+        1095
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 271,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 6,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        776,
+        692,
+        1295,
+        1095
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 272,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        776,
+        694,
+        1299,
+        1095
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 273,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 19,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        774,
+        694,
+        1291,
+        1095
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 274,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 4,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        772,
+        692,
+        1273,
+        1095
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 275,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 3,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        760,
+        688,
+        1247,
+        1093
+      ],
+      "heightPercent": 33.833
+    },
+    {
+      "f": 276,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 3,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        748,
+        684,
+        1209,
+        1089
+      ],
+      "heightPercent": 33.833
+    },
+    {
+      "f": 277,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 18,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        734,
+        680,
+        1169,
+        1083
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 278,
+      "phase": "draw",
+      "overlapPixels": 0,
+      "adjacentPixels": 4,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        714,
+        676,
+        1129,
+        1077
+      ],
+      "heightPercent": 33.5
+    },
+    {
+      "f": 279,
+      "phase": "turn",
+      "overlapPixels": 0,
+      "adjacentPixels": 13,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        650,
+        680,
+        1045,
+        1091
+      ],
+      "heightPercent": 34.333
+    },
+    {
+      "f": 280,
+      "phase": "turn",
+      "overlapPixels": 0,
+      "adjacentPixels": 12,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        633,
+        678,
+        1031,
+        1089
+      ],
+      "heightPercent": 34.333
+    },
+    {
+      "f": 281,
+      "phase": "turn",
+      "overlapPixels": 0,
+      "adjacentPixels": 19,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        624,
+        674,
+        1021,
+        1083
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 282,
+      "phase": "turn",
+      "overlapPixels": 0,
+      "adjacentPixels": 10,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        615,
+        666,
+        1012,
+        1075
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 283,
+      "phase": "half",
+      "overlapPixels": 0,
+      "adjacentPixels": 15,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        596,
+        658,
+        973,
+        1065
+      ],
+      "heightPercent": 34.0
+    },
+    {
+      "f": 284,
+      "phase": "half",
+      "overlapPixels": 0,
+      "adjacentPixels": 15,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        571,
+        650,
+        950,
+        1059
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 285,
+      "phase": "half",
+      "overlapPixels": 0,
+      "adjacentPixels": 15,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        547,
+        646,
+        925,
+        1055
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 286,
+      "phase": "half",
+      "overlapPixels": 0,
+      "adjacentPixels": 14,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        524,
+        644,
+        901,
+        1053
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 287,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 17,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        504,
+        644,
+        881,
+        1053
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 288,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 17,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        486,
+        644,
+        861,
+        1053
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 289,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        471,
+        642,
+        849,
+        1051
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 290,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 24,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        460,
+        642,
+        835,
+        1051
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 291,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        453,
+        642,
+        831,
+        1049
+      ],
+      "heightPercent": 34.0
+    },
+    {
+      "f": 292,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 24,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        449,
+        640,
+        827,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 293,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 24,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        446,
+        640,
+        823,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 294,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 25,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        444,
+        640,
+        821,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 295,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 296,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 297,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 298,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 299,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 300,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 301,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 302,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 303,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 304,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 305,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 306,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 307,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 308,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 309,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 310,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 311,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 312,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 313,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        819,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 314,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        636,
+        819,
+        1049
+      ],
+      "heightPercent": 34.5
+    },
+    {
+      "f": 315,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 15,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        636,
+        819,
+        1049
+      ],
+      "heightPercent": 34.5
+    },
+    {
+      "f": 316,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        636,
+        821,
+        1049
+      ],
+      "heightPercent": 34.5
+    },
+    {
+      "f": 317,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        636,
+        819,
+        1049
+      ],
+      "heightPercent": 34.5
+    },
+    {
+      "f": 318,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        634,
+        819,
+        1049
+      ],
+      "heightPercent": 34.667
+    },
+    {
+      "f": 319,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        634,
+        819,
+        1049
+      ],
+      "heightPercent": 34.667
+    },
+    {
+      "f": 320,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        634,
+        819,
+        1049
+      ],
+      "heightPercent": 34.667
+    },
+    {
+      "f": 321,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        630,
+        819,
+        1049
+      ],
+      "heightPercent": 35.0
+    },
+    {
+      "f": 322,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        630,
+        821,
+        1049
+      ],
+      "heightPercent": 35.0
+    },
+    {
+      "f": 323,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        632,
+        821,
+        1049
+      ],
+      "heightPercent": 34.833
+    },
+    {
+      "f": 324,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 17,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        630,
+        821,
+        1049
+      ],
+      "heightPercent": 35.0
+    },
+    {
+      "f": 325,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 17,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        630,
+        821,
+        1049
+      ],
+      "heightPercent": 35.0
+    },
+    {
+      "f": 326,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 17,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        630,
+        821,
+        1049
+      ],
+      "heightPercent": 35.0
+    },
+    {
+      "f": 327,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        632,
+        821,
+        1049
+      ],
+      "heightPercent": 34.833
+    },
+    {
+      "f": 328,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        632,
+        819,
+        1049
+      ],
+      "heightPercent": 34.833
+    },
+    {
+      "f": 329,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        632,
+        819,
+        1049
+      ],
+      "heightPercent": 34.833
+    },
+    {
+      "f": 330,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        634,
+        821,
+        1049
+      ],
+      "heightPercent": 34.667
+    },
+    {
+      "f": 331,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        634,
+        819,
+        1049
+      ],
+      "heightPercent": 34.667
+    },
+    {
+      "f": 332,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        634,
+        821,
+        1049
+      ],
+      "heightPercent": 34.667
+    },
+    {
+      "f": 333,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        636,
+        821,
+        1049
+      ],
+      "heightPercent": 34.5
+    },
+    {
+      "f": 334,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        634,
+        821,
+        1049
+      ],
+      "heightPercent": 34.667
+    },
+    {
+      "f": 335,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 15,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        638,
+        819,
+        1049
+      ],
+      "heightPercent": 34.333
+    },
+    {
+      "f": 336,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        636,
+        819,
+        1049
+      ],
+      "heightPercent": 34.5
+    },
+    {
+      "f": 337,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        820,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 338,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        638,
+        821,
+        1049
+      ],
+      "heightPercent": 34.333
+    },
+    {
+      "f": 339,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 15,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        638,
+        819,
+        1049
+      ],
+      "heightPercent": 34.333
+    },
+    {
+      "f": 340,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        640,
+        821,
+        1049
+      ],
+      "heightPercent": 34.167
+    },
+    {
+      "f": 341,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        642,
+        821,
+        1049
+      ],
+      "heightPercent": 34.0
+    },
+    {
+      "f": 342,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 15,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        644,
+        821,
+        1049
+      ],
+      "heightPercent": 33.833
+    },
+    {
+      "f": 343,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        644,
+        819,
+        1049
+      ],
+      "heightPercent": 33.833
+    },
+    {
+      "f": 344,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        646,
+        821,
+        1049
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 345,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 15,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        646,
+        819,
+        1049
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 346,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        646,
+        821,
+        1049
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 347,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        646,
+        819,
+        1049
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 348,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 15,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        646,
+        819,
+        1049
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 349,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        444,
+        646,
+        819,
+        1049
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 350,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        646,
+        819,
+        1049
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 351,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        646,
+        819,
+        1049
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 352,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        443,
+        646,
+        819,
+        1049
+      ],
+      "heightPercent": 33.667
+    },
+    {
+      "f": 353,
+      "phase": "front",
+      "overlapPixels": 0,
+      "adjacentPixels": 16,
+      "overlapPercentX": 0.0,
+      "overlapPercentPaper": 0.0,
+      "bodyBoxDecoded": [
+        444,
+        646,
+        819,
+        1049
+      ],
+      "heightPercent": 33.667
+    }
+  ],
+  "B": [
+    {
+      "f": 88,
+      "cel": "walk-2",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 421,
+      "worldFootX": 257.0,
+      "bodyWidth": 221,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 89,
+      "cel": "walk-2",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 421,
+      "worldFootX": 257.0,
+      "bodyWidth": 221,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 90,
+      "cel": "walk-2",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 421,
+      "worldFootX": 257.11,
+      "bodyWidth": 220,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 91,
+      "cel": "walk-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 422,
+      "worldFootX": 258.92,
+      "bodyWidth": 224,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 92,
+      "cel": "walk-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 533,
+      "gapPx": 2,
+      "footX": 422,
+      "worldFootX": 258.95,
+      "bodyWidth": 224,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 93,
+      "cel": "walk-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 533,
+      "gapPx": 2,
+      "footX": 422,
+      "worldFootX": 259.67,
+      "bodyWidth": 224,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 94,
+      "cel": "walk-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 420,
+      "worldFootX": 258.6,
+      "bodyWidth": 258,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 95,
+      "cel": "walk-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 419,
+      "worldFootX": 259.22,
+      "bodyWidth": 256,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 96,
+      "cel": "walk-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 418,
+      "worldFootX": 259.54,
+      "bodyWidth": 258,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 97,
+      "cel": "write-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 456,
+      "worldFootX": 299.05,
+      "bodyWidth": 240,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 98,
+      "cel": "write-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 454,
+      "worldFootX": 298.74,
+      "bodyWidth": 242,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 99,
+      "cel": "write-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 452,
+      "worldFootX": 298.62,
+      "bodyWidth": 254,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 100,
+      "cel": "write-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 533,
+      "gapPx": 2,
+      "footX": 452,
+      "worldFootX": 300.68,
+      "bodyWidth": 254,
+      "bodyHeight": 240,
+      "squash": 1
+    },
+    {
+      "f": 101,
+      "cel": "write-2",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 450,
+      "worldFootX": 300.42,
+      "bodyWidth": 274,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 102,
+      "cel": "write-2",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 446,
+      "worldFootX": 299.33,
+      "bodyWidth": 274,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 103,
+      "cel": "write-3",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 445,
+      "worldFootX": 300.91,
+      "bodyWidth": 288,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 104,
+      "cel": "write-3",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 442,
+      "worldFootX": 300.16,
+      "bodyWidth": 289,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 105,
+      "cel": "write-4",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 440,
+      "worldFootX": 301.08,
+      "bodyWidth": 284,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 106,
+      "cel": "write-4",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 436,
+      "worldFootX": 300.15,
+      "bodyWidth": 286,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 107,
+      "cel": "write-5",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 433,
+      "worldFootX": 300.89,
+      "bodyWidth": 266,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 108,
+      "cel": "write-5",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 429,
+      "worldFootX": 299.77,
+      "bodyWidth": 266,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 109,
+      "cel": "write-6",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 426,
+      "worldFootX": 300.31,
+      "bodyWidth": 263,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 110,
+      "cel": "write-6",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 422,
+      "worldFootX": 300.5,
+      "bodyWidth": 264,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 111,
+      "cel": "write-7",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 416,
+      "worldFootX": 298.33,
+      "bodyWidth": 263,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 112,
+      "cel": "write-7",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 534,
+      "gapPx": 1,
+      "footX": 412,
+      "worldFootX": 298.31,
+      "bodyWidth": 262,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 113,
+      "cel": "jump-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 523,
+      "worldFootX": 413.42,
+      "bodyWidth": 250,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 114,
+      "cel": "jump-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 519,
+      "worldFootX": 413.67,
+      "bodyWidth": 250,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 115,
+      "cel": "jump-0",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 516,
+      "worldFootX": 414.55,
+      "bodyWidth": 252,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 116,
+      "cel": "jump-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 534,
+      "worldFootX": 437.06,
+      "bodyWidth": 240,
+      "bodyHeight": 254,
+      "squash": 1
+    },
+    {
+      "f": 117,
+      "cel": "jump-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 529,
+      "worldFootX": 437.19,
+      "bodyWidth": 241,
+      "bodyHeight": 254,
+      "squash": 1
+    },
+    {
+      "f": 118,
+      "cel": "jump-1",
+      "bank": 0,
+      "measuredLipY": 536,
+      "footLastPixelY": 535,
+      "gapPx": 0,
+      "footX": 525,
+      "worldFootX": 437.95,
+      "bodyWidth": 240,
+      "bodyHeight": 255,
+      "squash": 1
+    },
+    {
+      "f": 119,
+      "cel": "jump-3",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 832,
+      "worldFootX": 749.82,
+      "bodyWidth": 252,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 120,
+      "cel": "jump-3",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 828,
+      "worldFootX": 750.31,
+      "bodyWidth": 252,
+      "bodyHeight": 210,
+      "squash": 0.85
+    },
+    {
+      "f": 121,
+      "cel": "jump-3",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 823,
+      "worldFootX": 750.41,
+      "bodyWidth": 252,
+      "bodyHeight": 210,
+      "squash": 0.85
+    },
+    {
+      "f": 122,
+      "cel": "jump-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 834,
+      "worldFootX": 766.63,
+      "bodyWidth": 226,
+      "bodyHeight": 202,
+      "squash": 0.9
+    },
+    {
+      "f": 123,
+      "cel": "jump-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 828,
+      "worldFootX": 765.94,
+      "bodyWidth": 228,
+      "bodyHeight": 216,
+      "squash": 0.96
+    },
+    {
+      "f": 124,
+      "cel": "jump-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 823,
+      "worldFootX": 766.36,
+      "bodyWidth": 226,
+      "bodyHeight": 226,
+      "squash": 1
+    },
+    {
+      "f": 125,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 918,
+      "worldFootX": 866.88,
+      "bodyWidth": 220,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 126,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 544,
+      "gapPx": 1,
+      "footX": 912,
+      "worldFootX": 867.0,
+      "bodyWidth": 220,
+      "bodyHeight": 245,
+      "squash": 1
+    },
+    {
+      "f": 127,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 906,
+      "worldFootX": 866.71,
+      "bodyWidth": 220,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 128,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 902,
+      "worldFootX": 868.5,
+      "bodyWidth": 224,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 129,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 896,
+      "worldFootX": 867.89,
+      "bodyWidth": 224,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 130,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 889,
+      "worldFootX": 866.85,
+      "bodyWidth": 224,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 131,
+      "cel": "walk-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 888,
+      "worldFootX": 871.9,
+      "bodyWidth": 259,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 132,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 972,
+      "worldFootX": 962.03,
+      "bodyWidth": 220,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 133,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 966,
+      "worldFootX": 962.22,
+      "bodyWidth": 220,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 134,
+      "cel": "walk-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 958,
+      "worldFootX": 960.99,
+      "bodyWidth": 220,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 135,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 952,
+      "worldFootX": 961.32,
+      "bodyWidth": 226,
+      "bodyHeight": 250,
+      "squash": 1
+    },
+    {
+      "f": 136,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 946,
+      "worldFootX": 961.72,
+      "bodyWidth": 224,
+      "bodyHeight": 250,
+      "squash": 1
+    },
+    {
+      "f": 137,
+      "cel": "walk-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 940,
+      "worldFootX": 962.18,
+      "bodyWidth": 224,
+      "bodyHeight": 250,
+      "squash": 1
+    },
+    {
+      "f": 138,
+      "cel": "walk-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 931,
+      "worldFootX": 959.19,
+      "bodyWidth": 257,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 139,
+      "cel": "walk-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 924,
+      "worldFootX": 958.76,
+      "bodyWidth": 259,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 140,
+      "cel": "walk-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 920,
+      "worldFootX": 961.38,
+      "bodyWidth": 258,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 141,
+      "cel": "write-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1075,
+      "worldFootX": 1123.04,
+      "bodyWidth": 242,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 142,
+      "cel": "write-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1068,
+      "worldFootX": 1122.75,
+      "bodyWidth": 241,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 143,
+      "cel": "write-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1062,
+      "worldFootX": 1123.5,
+      "bodyWidth": 256,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 144,
+      "cel": "write-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1055,
+      "worldFootX": 1123.79,
+      "bodyWidth": 255,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 145,
+      "cel": "write-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1048,
+      "worldFootX": 1123.61,
+      "bodyWidth": 274,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 146,
+      "cel": "write-2",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1041,
+      "worldFootX": 1123.46,
+      "bodyWidth": 272,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 147,
+      "cel": "write-3",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1035,
+      "worldFootX": 1123.84,
+      "bodyWidth": 288,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 148,
+      "cel": "write-3",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1028,
+      "worldFootX": 1123.75,
+      "bodyWidth": 288,
+      "bodyHeight": 243,
+      "squash": 1
+    },
+    {
+      "f": 149,
+      "cel": "write-4",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1021,
+      "worldFootX": 1123.67,
+      "bodyWidth": 286,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 150,
+      "cel": "write-4",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1014,
+      "worldFootX": 1123.62,
+      "bodyWidth": 286,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 151,
+      "cel": "write-5",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 1007,
+      "worldFootX": 1123.58,
+      "bodyWidth": 268,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 152,
+      "cel": "write-5",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 999,
+      "worldFootX": 1122.55,
+      "bodyWidth": 266,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 153,
+      "cel": "write-6",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 992,
+      "worldFootX": 1122.52,
+      "bodyWidth": 264,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 154,
+      "cel": "write-6",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 985,
+      "worldFootX": 1122.51,
+      "bodyWidth": 265,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 155,
+      "cel": "write-7",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 978,
+      "worldFootX": 1122.49,
+      "bodyWidth": 260,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 156,
+      "cel": "write-7",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 543,
+      "gapPx": 2,
+      "footX": 971,
+      "worldFootX": 1122.48,
+      "bodyWidth": 261,
+      "bodyHeight": 240,
+      "squash": 1
+    },
+    {
+      "f": 157,
+      "cel": "jump-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 962,
+      "worldFootX": 1120.45,
+      "bodyWidth": 250,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 158,
+      "cel": "jump-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 953,
+      "worldFootX": 1118.92,
+      "bodyWidth": 248,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 159,
+      "cel": "jump-0",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 947,
+      "worldFootX": 1119.38,
+      "bodyWidth": 250,
+      "bodyHeight": 184,
+      "squash": 1
+    },
+    {
+      "f": 160,
+      "cel": "jump-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 964,
+      "worldFootX": 1143.33,
+      "bodyWidth": 238,
+      "bodyHeight": 252,
+      "squash": 1
+    },
+    {
+      "f": 161,
+      "cel": "jump-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 957,
+      "worldFootX": 1143.25,
+      "bodyWidth": 239,
+      "bodyHeight": 252,
+      "squash": 1
+    },
+    {
+      "f": 162,
+      "cel": "jump-1",
+      "bank": 1,
+      "measuredLipY": 546,
+      "footLastPixelY": 545,
+      "gapPx": 0,
+      "footX": 950,
+      "worldFootX": 1143.16,
+      "bodyWidth": 238,
+      "bodyHeight": 252,
+      "squash": 1
+    },
+    {
+      "f": 163,
+      "cel": "jump-3",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1254,
+      "worldFootX": 1454.04,
+      "bodyWidth": 252,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 164,
+      "cel": "jump-3",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1247,
+      "worldFootX": 1453.89,
+      "bodyWidth": 251,
+      "bodyHeight": 208,
+      "squash": 0.85
+    },
+    {
+      "f": 165,
+      "cel": "jump-3",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1240,
+      "worldFootX": 1454.21,
+      "bodyWidth": 252,
+      "bodyHeight": 208,
+      "squash": 0.85
+    },
+    {
+      "f": 166,
+      "cel": "jump-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1250,
+      "worldFootX": 1471.0,
+      "bodyWidth": 226,
+      "bodyHeight": 198,
+      "squash": 0.9
+    },
+    {
+      "f": 167,
+      "cel": "jump-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1244,
+      "worldFootX": 1471.25,
+      "bodyWidth": 226,
+      "bodyHeight": 212,
+      "squash": 0.96
+    },
+    {
+      "f": 168,
+      "cel": "jump-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1237,
+      "worldFootX": 1470.96,
+      "bodyWidth": 227,
+      "bodyHeight": 220,
+      "squash": 1
+    },
+    {
+      "f": 169,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1334,
+      "worldFootX": 1574.62,
+      "bodyWidth": 220,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 170,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1323,
+      "worldFootX": 1570.24,
+      "bodyWidth": 222,
+      "bodyHeight": 242,
+      "squash": 1
+    },
+    {
+      "f": 171,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1319,
+      "worldFootX": 1573.31,
+      "bodyWidth": 221,
+      "bodyHeight": 241,
+      "squash": 1
+    },
+    {
+      "f": 172,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1311,
+      "worldFootX": 1571.32,
+      "bodyWidth": 226,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 173,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1305,
+      "worldFootX": 1571.78,
+      "bodyWidth": 226,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 174,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1297,
+      "worldFootX": 1570.18,
+      "bodyWidth": 224,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 175,
+      "cel": "walk-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1289,
+      "worldFootX": 1569.01,
+      "bodyWidth": 258,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 176,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1379,
+      "worldFootX": 1665.28,
+      "bodyWidth": 222,
+      "bodyHeight": 243,
+      "squash": 1
+    },
+    {
+      "f": 177,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1373,
+      "worldFootX": 1665.47,
+      "bodyWidth": 222,
+      "bodyHeight": 243,
+      "squash": 1
+    },
+    {
+      "f": 178,
+      "cel": "walk-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1367,
+      "worldFootX": 1665.6,
+      "bodyWidth": 221,
+      "bodyHeight": 243,
+      "squash": 1
+    },
+    {
+      "f": 179,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1360,
+      "worldFootX": 1664.15,
+      "bodyWidth": 226,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 180,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1357,
+      "worldFootX": 1667.11,
+      "bodyWidth": 226,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 181,
+      "cel": "walk-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1352,
+      "worldFootX": 1668.0,
+      "bodyWidth": 224,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 182,
+      "cel": "walk-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 554,
+      "gapPx": 1,
+      "footX": 1344,
+      "worldFootX": 1665.79,
+      "bodyWidth": 257,
+      "bodyHeight": 245,
+      "squash": 1
+    },
+    {
+      "f": 183,
+      "cel": "walk-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1333,
+      "worldFootX": 1660.5,
+      "bodyWidth": 256,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 184,
+      "cel": "walk-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1332,
+      "worldFootX": 1665.12,
+      "bodyWidth": 256,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 185,
+      "cel": "write-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1373,
+      "worldFootX": 1712.14,
+      "bodyWidth": 242,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 186,
+      "cel": "write-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1368,
+      "worldFootX": 1712.06,
+      "bodyWidth": 242,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 187,
+      "cel": "write-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1364,
+      "worldFootX": 1713.37,
+      "bodyWidth": 254,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 188,
+      "cel": "write-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1357,
+      "worldFootX": 1711.59,
+      "bodyWidth": 256,
+      "bodyHeight": 244,
+      "squash": 1
+    },
+    {
+      "f": 189,
+      "cel": "write-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1353,
+      "worldFootX": 1712.69,
+      "bodyWidth": 274,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 190,
+      "cel": "write-2",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1347,
+      "worldFootX": 1711.68,
+      "bodyWidth": 274,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 191,
+      "cel": "write-3",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1343,
+      "worldFootX": 1712.55,
+      "bodyWidth": 288,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 192,
+      "cel": "write-3",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1338,
+      "worldFootX": 1712.31,
+      "bodyWidth": 288,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 193,
+      "cel": "write-4",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1335,
+      "worldFootX": 1713.94,
+      "bodyWidth": 284,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 194,
+      "cel": "write-4",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1329,
+      "worldFootX": 1712.45,
+      "bodyWidth": 286,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 195,
+      "cel": "write-5",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1325,
+      "worldFootX": 1713.33,
+      "bodyWidth": 268,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 196,
+      "cel": "write-5",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1320,
+      "worldFootX": 1712.08,
+      "bodyWidth": 268,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 197,
+      "cel": "write-6",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1316,
+      "worldFootX": 1712.19,
+      "bodyWidth": 264,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 198,
+      "cel": "write-6",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1311,
+      "worldFootX": 1711.17,
+      "bodyWidth": 264,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 199,
+      "cel": "write-7",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1308,
+      "worldFootX": 1712.0,
+      "bodyWidth": 262,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 200,
+      "cel": "write-7",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 553,
+      "gapPx": 2,
+      "footX": 1305,
+      "worldFootX": 1712.69,
+      "bodyWidth": 262,
+      "bodyHeight": 246,
+      "squash": 1
+    },
+    {
+      "f": 201,
+      "cel": "jump-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1416,
+      "worldFootX": 1827.23,
+      "bodyWidth": 250,
+      "bodyHeight": 188,
+      "squash": 1
+    },
+    {
+      "f": 202,
+      "cel": "jump-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1413,
+      "worldFootX": 1827.61,
+      "bodyWidth": 250,
+      "bodyHeight": 188,
+      "squash": 1
+    },
+    {
+      "f": 203,
+      "cel": "jump-0",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1410,
+      "worldFootX": 1828.35,
+      "bodyWidth": 250,
+      "bodyHeight": 188,
+      "squash": 1
+    },
+    {
+      "f": 204,
+      "cel": "jump-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1425,
+      "worldFootX": 1845.92,
+      "bodyWidth": 240,
+      "bodyHeight": 256,
+      "squash": 1
+    },
+    {
+      "f": 205,
+      "cel": "jump-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1423,
+      "worldFootX": 1846.84,
+      "bodyWidth": 238,
+      "bodyHeight": 256,
+      "squash": 1
+    },
+    {
+      "f": 206,
+      "cel": "jump-1",
+      "bank": 2,
+      "measuredLipY": 556,
+      "footLastPixelY": 555,
+      "gapPx": 0,
+      "footX": 1420,
+      "worldFootX": 1846.59,
+      "bodyWidth": 240,
+      "bodyHeight": 256,
+      "squash": 1
+    },
+    {
+      "f": 207,
+      "cel": "jump-3",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1729,
+      "worldFootX": 2158.17,
+      "bodyWidth": 252,
+      "bodyHeight": 248,
+      "squash": 1
+    },
+    {
+      "f": 208,
+      "cel": "jump-3",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1725,
+      "worldFootX": 2157.08,
+      "bodyWidth": 252,
+      "bodyHeight": 212,
+      "squash": 0.85
+    },
+    {
+      "f": 209,
+      "cel": "jump-3",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1723,
+      "worldFootX": 2156.82,
+      "bodyWidth": 250,
+      "bodyHeight": 210,
+      "squash": 0.85
+    },
+    {
+      "f": 210,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1737,
+      "worldFootX": 2173.38,
+      "bodyWidth": 228,
+      "bodyHeight": 202,
+      "squash": 0.9
+    },
+    {
+      "f": 211,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1736,
+      "worldFootX": 2173.76,
+      "bodyWidth": 228,
+      "bodyHeight": 216,
+      "squash": 0.96
+    },
+    {
+      "f": 212,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1733,
+      "worldFootX": 2172.45,
+      "bodyWidth": 226,
+      "bodyHeight": 224,
+      "squash": 1
+    },
+    {
+      "f": 213,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1733,
+      "worldFootX": 2173.96,
+      "bodyWidth": 226,
+      "bodyHeight": 224,
+      "squash": 1
+    },
+    {
+      "f": 214,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1730,
+      "worldFootX": 2172.78,
+      "bodyWidth": 226,
+      "bodyHeight": 224,
+      "squash": 1
+    },
+    {
+      "f": 215,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1730,
+      "worldFootX": 2173.4,
+      "bodyWidth": 226,
+      "bodyHeight": 224,
+      "squash": 1
+    },
+    {
+      "f": 216,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1728,
+      "worldFootX": 2172.83,
+      "bodyWidth": 228,
+      "bodyHeight": 224,
+      "squash": 1
+    },
+    {
+      "f": 217,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1728,
+      "worldFootX": 2173.05,
+      "bodyWidth": 226,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 218,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1727,
+      "worldFootX": 2173.08,
+      "bodyWidth": 226,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 219,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1727,
+      "worldFootX": 2173.39,
+      "bodyWidth": 226,
+      "bodyHeight": 224,
+      "squash": 1
+    },
+    {
+      "f": 220,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1727,
+      "worldFootX": 2173.5,
+      "bodyWidth": 226,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 221,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1727,
+      "worldFootX": 2173.5,
+      "bodyWidth": 226,
+      "bodyHeight": 222,
+      "squash": 1
+    },
+    {
+      "f": 222,
+      "cel": "jump-2",
+      "bank": 3,
+      "measuredLipY": 560,
+      "footLastPixelY": 559,
+      "gapPx": 0,
+      "footX": 1727,
+      "worldFootX": 2173.5,
+      "bodyWidth": 226,
+      "bodyHeight": 222,
+      "squash": 1
+    }
+  ]
+}

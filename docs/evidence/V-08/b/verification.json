@@ -1,0 +1,409 @@
+{
+  "checks": {
+    "C04 V5 text": true,
+    "C04_b.mp4 tracks": true,
+    "C04_b.mp4 format": true,
+    "C04_b.mp4 duration": true,
+    "C04_b.mp4 loudness": true,
+    "C04_b_960.mp4 tracks": true,
+    "C04_b_960.mp4 format": true,
+    "C04_b_960.mp4 duration": true,
+    "C04_b_960.mp4 loudness": true,
+    "C04_b_handles.mp4 tracks": true,
+    "C04_b_handles.mp4 format": true,
+    "C04_b_handles.mp4 duration": true,
+    "C04_b_handles.mp4 loudness": true,
+    "C04 brightness sampling": true,
+    "C04 opaque spans 0": true,
+    "C04 reading 0": true,
+    "C04 390px ink height 0": true,
+    "C04 opaque spans 1": true,
+    "C04 reading 1": true,
+    "C04 390px ink height 1": true,
+    "C04 opaque spans 2": true,
+    "C04 reading 2": true,
+    "C04 390px ink height 2": true,
+    "C04 matching previous shot": true,
+    "C04 matching next shot": true,
+    "C08 V5 text": true,
+    "C08_b.mp4 tracks": true,
+    "C08_b.mp4 format": true,
+    "C08_b.mp4 duration": true,
+    "C08_b.mp4 loudness": true,
+    "C08_b_960.mp4 tracks": true,
+    "C08_b_960.mp4 format": true,
+    "C08_b_960.mp4 duration": true,
+    "C08_b_960.mp4 loudness": true,
+    "C08_b_handles.mp4 tracks": true,
+    "C08_b_handles.mp4 format": true,
+    "C08_b_handles.mp4 duration": true,
+    "C08_b_handles.mp4 loudness": true,
+    "C08 brightness sampling": true,
+    "C08 opaque spans 0": true,
+    "C08 reading 0": true,
+    "C08 390px ink height 0": true,
+    "C08 opaque spans 1": true,
+    "C08 reading 1": true,
+    "C08 390px ink height 1": true,
+    "no balloon in upper part of complete hold": true,
+    "C08 matching previous shot": true,
+    "C08 exact dissolve samples": true,
+    "C08_b.mp4 decoded static hold": true,
+    "C08_b_960.mp4 decoded static hold": true,
+    "C08_b_handles.mp4 decoded static hold": true,
+    "geometry at game handoff": true,
+    "game reference matches V07 capture": true,
+    "visible charge cores at f110": true,
+    "visible charge cores at f134": true,
+    "visible charge cores at f166": true,
+    "protected file set and bytes": true,
+    "three real paper apertures": true,
+    "C04 only verified CC0 and no voice": true,
+    "C08 only verified CC0 and no voice": true,
+    "protected inclusive group hashes": true,
+    "throw separate keyed drawings": true,
+    "rise separate keyed drawings": true
+  },
+  "scene": {
+    "C04": {
+      "media": [
+        {
+          "file": "C04_b.mp4",
+          "frames": 336,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 11.2,
+          "audioDurationSec": 11.2,
+          "LUFS": -15.65,
+          "dBTP": -1.96,
+          "sha256": "df0a1f1c9157c9458043394edc148c0274559d88ce3941fcfc44b5f4cb8ddcde"
+        },
+        {
+          "file": "C04_b_960.mp4",
+          "frames": 336,
+          "fps": "30/1",
+          "size": [
+            960,
+            600
+          ],
+          "durationSec": 11.2,
+          "audioDurationSec": 11.2,
+          "LUFS": -15.65,
+          "dBTP": -1.96,
+          "sha256": "6c9ba1b5714f578ae512fcc4f5ad48a3b4993f7bc2f3eeb397c745408cef23a0"
+        },
+        {
+          "file": "C04_b_handles.mp4",
+          "frames": 366,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 12.2,
+          "audioDurationSec": 12.2,
+          "LUFS": -15.84,
+          "dBTP": -1.96,
+          "sha256": "a75473977633e0542a0bfb8a9e94ba4157bb2de288f18b965be305b46c3c7fd5"
+        }
+      ],
+      "luminance": {
+        "framesMeasured": 336,
+        "method": "decoded native frame YAVG, limited range Y (16–235)",
+        "maxAdjacentDelta": 89.16,
+        "pair": [
+          217,
+          218
+        ],
+        "immediateReversalsOver25Y": [],
+        "minMeanY": 54.366,
+        "maxMeanY": 146.26
+      },
+      "shotsInclusive": [
+        [
+          0,
+          86
+        ],
+        [
+          87,
+          217
+        ],
+        [
+          218,
+          241
+        ],
+        [
+          242,
+          335
+        ]
+      ],
+      "handles": {
+        "previousMeanAbsoluteErrors": [
+          1.349,
+          1.408,
+          1.409
+        ],
+        "followingMeanAbsoluteErrors": [
+          1.25,
+          1.258,
+          1.293
+        ],
+        "handleFrames": [
+          15,
+          15
+        ]
+      },
+      "extraVsV5Sec": 5.2,
+      "extraVsBaselineSec": 2.8
+    },
+    "C08": {
+      "media": [
+        {
+          "file": "C08_b.mp4",
+          "frames": 273,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 9.1,
+          "audioDurationSec": 9.1,
+          "LUFS": -15.99,
+          "dBTP": -2.47,
+          "sha256": "cc5b2cd8212203d256d5a8c170d95483b5c18afc8ac5dd34b5b0cf024703bd66"
+        },
+        {
+          "file": "C08_b_960.mp4",
+          "frames": 273,
+          "fps": "30/1",
+          "size": [
+            960,
+            600
+          ],
+          "durationSec": 9.1,
+          "audioDurationSec": 9.1,
+          "LUFS": -15.99,
+          "dBTP": -2.47,
+          "sha256": "1f2f6b5a1e9d66ddc9c175048c1d567465a47c3c23ef878e4b124f44e6cb1ea5"
+        },
+        {
+          "file": "C08_b_handles.mp4",
+          "frames": 303,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 10.1,
+          "audioDurationSec": 10.1,
+          "LUFS": -15.6,
+          "dBTP": -2.47,
+          "sha256": "d3ccbca31d04d7e5d78d903e80ad85521f578ffd415fb728069aa980edde2a0d"
+        }
+      ],
+      "luminance": {
+        "framesMeasured": 273,
+        "method": "decoded native frame YAVG, limited range Y (16–235)",
+        "maxAdjacentDelta": 26.922,
+        "pair": [
+          83,
+          84
+        ],
+        "immediateReversalsOver25Y": [],
+        "minMeanY": 53.704,
+        "maxMeanY": 100.652
+      },
+      "shotsInclusive": [
+        [
+          0,
+          83
+        ],
+        [
+          84,
+          183
+        ],
+        [
+          184,
+          272
+        ]
+      ],
+      "handles": {
+        "previousMeanAbsoluteErrors": [
+          1.224,
+          1.385,
+          1.386
+        ],
+        "followingMeanAbsoluteErrors": [
+          1.044,
+          1.137,
+          1.292,
+          1.375,
+          1.655,
+          1.797,
+          1.905,
+          2.249,
+          2.302,
+          2.302,
+          2.302,
+          2.302,
+          2.302,
+          2.302,
+          2.302
+        ],
+        "handleFrames": [
+          15,
+          15
+        ]
+      },
+      "extraVsV5Sec": 5.1,
+      "extraVsBaselineSec": 1.4
+    }
+  },
+  "endPlacement": {
+    "holdInclusive": [
+      223,
+      272
+    ],
+    "holdFrames": 50,
+    "durationSec": 1.6666666666666667,
+    "uniqueDecodedRgbHashes": 1,
+    "decodedHoldByFile": {
+      "C08_b.mp4": {
+        "frames": 50,
+        "distinct": 1,
+        "firstHash": "26f9ca618402cffbe9dbf5b0c28295aa"
+      },
+      "C08_b_960.mp4": {
+        "frames": 50,
+        "distinct": 1,
+        "firstHash": "f3b3e96105980f2da20349e399b00c4e"
+      },
+      "C08_b_handles.mp4": {
+        "frames": 50,
+        "distinct": 1,
+        "firstHash": "26f9ca618402cffbe9dbf5b0c28295aa"
+      }
+    },
+    "endDots": [
+      [
+        436.24,
+        824.708
+      ],
+      [
+        466.741,
+        824.745
+      ]
+    ],
+    "captureDots1280": [
+      [
+        290.556,
+        549.648
+      ],
+      [
+        311.106,
+        549.555
+      ]
+    ],
+    "dotErrors1920": [
+      0.47,
+      0.421
+    ],
+    "floor1920": 965,
+    "gameFloorScaled": 967.5,
+    "floorErrorPx": 2.5,
+    "ringEndLRTB": [
+      1421.484,
+      1662.707,
+      707.552,
+      999.316
+    ],
+    "ringGameLRTBscaled": [
+      1420.939,
+      1662.707,
+      707.375,
+      998.749
+    ],
+    "ringEdgeAbsErrorsPx": [
+      0.545,
+      0.001,
+      0.177,
+      0.567
+    ],
+    "ringCenterOffsetPx": [
+      0.272,
+      0.372
+    ],
+    "ringCenterErrorPx": 0.461,
+    "transform": "x*1.92, y*1.92+62.4; capture 1280x800 scaled by 1.5",
+    "gamePicture": "docs/evidence/V-06/game/d-boss-zero-isolated.png",
+    "geometrySource": "video/src/film/v5/candidates/V07C/C08.tsx:71-83",
+    "decodedHoldHash": "26f9ca618402cffbe9dbf5b0c28295aa",
+    "readableChargeCores": [
+      {
+        "frame": 110,
+        "corePresentLeftRight": [
+          false,
+          false
+        ]
+      },
+      {
+        "frame": 134,
+        "corePresentLeftRight": [
+          true,
+          false
+        ]
+      },
+      {
+        "frame": 166,
+        "corePresentLeftRight": [
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  "protectedGroupsAfter": {
+    "video/out/film-v5/candidates/V-06": {
+      "count": 2761,
+      "sha256": "d25ec119b83d0b4fd172fa2ac5a7eac9e36f416b545f1e70211ea7902a4516d8"
+    },
+    "video/out/film-v5/candidates/V-07": {
+      "count": 53,
+      "sha256": "591e0b86fd81334e964db2620db623569e32be765984b9fefe133a97b91c9516"
+    },
+    "docs/evidence/V-06": {
+      "count": 41,
+      "sha256": "67edcf48b037696e512887dc43cab96989a682735f69ce731202ea6fba52c037"
+    },
+    "docs/evidence/V-07": {
+      "count": 82,
+      "sha256": "462735e51c605fd3327e082d27e3d7631cff332086c4353f38cc692bb4bdc522"
+    },
+    "video/public/art/film-v5/V07D": {
+      "count": 31,
+      "sha256": "01dddf93febea222c1cab2da96bf7afbf3a16a6cd1354fa3f84077892e5756ca"
+    },
+    "video/src/film/v5/candidates/V07C": {
+      "count": 16,
+      "sha256": "6b3a87cd2ef1aea1d76947693b7e8b851aa41a0a7d75782c8988917194de8cac"
+    },
+    "docs/planning/XETOPIA_STORY_V5.json": {
+      "count": 1,
+      "sha256": "82688911f8704ef57811e4d2384bddeb3e68f8ee2281a49d6f0a9d35ebaa6087"
+    },
+    "video/package.json": {
+      "count": 1,
+      "sha256": "05affac9ca644cd95a0c5df3abf5d921d9e05f88e63dca678a88a5abfba4eae9"
+    },
+    "video/package-lock.json": {
+      "count": 1,
+      "sha256": "dd6d25c617b61e1b883cd9fdcbe11a72d06abdb7390e3d2e7fbdad9101624fe9"
+    }
+  },
+  "protectedCount": 332,
+  "protectedChanges": [],
+  "visualReview": "See engineering report and contact sheets; original references and existing game HUD appear only in comparison evidence and handles."
+}

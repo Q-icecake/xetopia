@@ -1,0 +1,485 @@
+{
+  "commonArt": {
+    "flatFrontRGB": [
+      216,
+      172,
+      78
+    ],
+    "V07RGB": [
+      216,
+      172,
+      78
+    ],
+    "deltaVsV07": [
+      0,
+      0,
+      0
+    ],
+    "decodedFrontMedian": [
+      214.0,
+      169.0,
+      75.0
+    ],
+    "V02DCelDefaultRGB": [
+      255,
+      216,
+      81
+    ],
+    "V02DPaintedFrontPointRGB": [
+      251,
+      175,
+      51
+    ],
+    "deltaVsV02DCelDefault": [
+      -39,
+      -44,
+      -3
+    ],
+    "paperAndFloorMarksAt390": [
+      {
+        "frame": 210,
+        "chalkPixelsPerROI": [
+          107,
+          103,
+          103
+        ]
+      },
+      {
+        "frame": 291,
+        "chalkPixelsPerROI": [
+          88,
+          127,
+          173
+        ]
+      }
+    ],
+    "C04MaxPureBlackPixelsPer390Frame": 0,
+    "C08MaxPureBlackPixelsPer390Frame": 0
+  },
+  "checks": {
+    "C04 V5 text": true,
+    "C04_m1.mp4 tracks": true,
+    "C04_m1.mp4 format": true,
+    "C04_m1.mp4 duration": true,
+    "C04_m1.mp4 loudness": true,
+    "C04_m1_960.mp4 tracks": true,
+    "C04_m1_960.mp4 format": true,
+    "C04_m1_960.mp4 duration": true,
+    "C04_m1_960.mp4 loudness": true,
+    "C04_m1_handles.mp4 tracks": true,
+    "C04_m1_handles.mp4 format": true,
+    "C04_m1_handles.mp4 duration": true,
+    "C04_m1_handles.mp4 loudness": true,
+    "C04 brightness sampling": true,
+    "C04 opaque spans 0": true,
+    "C04 reading 0": true,
+    "C04 390px ink height 0": true,
+    "C04 opaque spans 1": true,
+    "C04 reading 1": true,
+    "C04 390px ink height 1": true,
+    "C04 opaque spans 2": true,
+    "C04 reading 2": true,
+    "C04 390px ink height 2": true,
+    "C04 matching previous shot": true,
+    "C04 matching next shot": true,
+    "C08 V5 text": true,
+    "C08_m1.mp4 tracks": true,
+    "C08_m1.mp4 format": true,
+    "C08_m1.mp4 duration": true,
+    "C08_m1.mp4 loudness": true,
+    "C08_m1_960.mp4 tracks": true,
+    "C08_m1_960.mp4 format": true,
+    "C08_m1_960.mp4 duration": true,
+    "C08_m1_960.mp4 loudness": true,
+    "C08_m1_handles.mp4 tracks": true,
+    "C08_m1_handles.mp4 format": true,
+    "C08_m1_handles.mp4 duration": true,
+    "C08_m1_handles.mp4 loudness": true,
+    "C08 brightness sampling": true,
+    "C08 opaque spans 0": true,
+    "C08 reading 0": true,
+    "C08 390px ink height 0": true,
+    "C08 opaque spans 1": true,
+    "C08 reading 1": true,
+    "C08 390px ink height 1": true,
+    "no balloon in upper part of complete hold": true,
+    "C08 matching previous shot": true,
+    "C08 exact dissolve samples": true,
+    "C08_m1.mp4 decoded static hold": true,
+    "C08_m1_960.mp4 decoded static hold": true,
+    "C08_m1_handles.mp4 decoded static hold": true,
+    "geometry at game handoff": true,
+    "game reference matches V07 capture": true,
+    "visible charge cores at f110": true,
+    "visible charge cores at f134": true,
+    "visible charge cores at f166": true,
+    "protected file set and bytes": true,
+    "three real paper apertures": true,
+    "C04 only verified CC0 and no voice": true,
+    "C08 only verified CC0 and no voice": true,
+    "protected inclusive group hashes": true,
+    "source a C04_a.mp4": true,
+    "source a C04_a_960.mp4": true,
+    "source a C04_a_handles.mp4": true,
+    "source a C08_a.mp4": true,
+    "source a C08_a_960.mp4": true,
+    "source a C08_a_handles.mp4": true,
+    "source b C04_b.mp4": true,
+    "source b C04_b_960.mp4": true,
+    "source b C04_b_handles.mp4": true,
+    "source b C08_b.mp4": true,
+    "source b C08_b_960.mp4": true,
+    "source b C08_b_handles.mp4": true,
+    "throw distinct cel silhouettes": true,
+    "rise distinct cel silhouettes": true,
+    "point distinct cel silhouettes": true,
+    "front matte is V07 mustard": true,
+    "decoded mustard survives lighting": true,
+    "three chalk marks at 390 f210": true,
+    "three chalk marks at 390 f291": true,
+    "C04 no pure black area at 390": true,
+    "C08 no pure black area at 390": true
+  },
+  "scene": {
+    "C04": {
+      "media": [
+        {
+          "file": "C04_m1.mp4",
+          "frames": 336,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 11.2,
+          "audioDurationSec": 11.2,
+          "LUFS": -15.65,
+          "dBTP": -1.96,
+          "sha256": "7711f55765de3656eb5f8d5c1f555bd1d2d16f862a42ab35261e3a52ea88bd01"
+        },
+        {
+          "file": "C04_m1_960.mp4",
+          "frames": 336,
+          "fps": "30/1",
+          "size": [
+            960,
+            600
+          ],
+          "durationSec": 11.2,
+          "audioDurationSec": 11.2,
+          "LUFS": -15.65,
+          "dBTP": -1.96,
+          "sha256": "23f24c4fc0629a1f6cbba8fdb85cbd32a14b7be2e38cb97cc2787205075fc6c4"
+        },
+        {
+          "file": "C04_m1_handles.mp4",
+          "frames": 366,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 12.2,
+          "audioDurationSec": 12.2,
+          "LUFS": -15.84,
+          "dBTP": -1.96,
+          "sha256": "7d53d313e4cea04218402042bcaee562f9e194322cae75e1ef388a21fbd48fa9"
+        }
+      ],
+      "luminance": {
+        "framesMeasured": 336,
+        "method": "decoded native frame YAVG, limited range Y (16–235)",
+        "maxAdjacentDelta": 97.841,
+        "pair": [
+          217,
+          218
+        ],
+        "immediateReversalsOver25Y": [],
+        "minMeanY": 76.679,
+        "maxMeanY": 175.172
+      },
+      "shotsInclusive": [
+        [
+          0,
+          86
+        ],
+        [
+          87,
+          217
+        ],
+        [
+          218,
+          241
+        ],
+        [
+          242,
+          335
+        ]
+      ],
+      "handles": {
+        "previousMeanAbsoluteErrors": [
+          1.349,
+          1.408,
+          1.409
+        ],
+        "followingMeanAbsoluteErrors": [
+          1.252,
+          1.264,
+          1.285
+        ],
+        "handleFrames": [
+          15,
+          15
+        ]
+      },
+      "extraVsV5Sec": 5.2,
+      "extraVsBaselineSec": 2.8
+    },
+    "C08": {
+      "media": [
+        {
+          "file": "C08_m1.mp4",
+          "frames": 273,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 9.1,
+          "audioDurationSec": 9.1,
+          "LUFS": -15.99,
+          "dBTP": -2.47,
+          "sha256": "44b3642727bf00acfe769c50f0ccc3e218555855d198c12081bfc77dac68938a"
+        },
+        {
+          "file": "C08_m1_960.mp4",
+          "frames": 273,
+          "fps": "30/1",
+          "size": [
+            960,
+            600
+          ],
+          "durationSec": 9.1,
+          "audioDurationSec": 9.1,
+          "LUFS": -15.99,
+          "dBTP": -2.47,
+          "sha256": "73c29cea0d4d8b0b460d34d7f3a2d272e49c433cf5545b2a1ef83d885dad5c86"
+        },
+        {
+          "file": "C08_m1_handles.mp4",
+          "frames": 303,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 10.1,
+          "audioDurationSec": 10.1,
+          "LUFS": -15.6,
+          "dBTP": -2.47,
+          "sha256": "785fe462f3aee7d04967d8e1770869200f561088953094e3ae35cf998b3ab26a"
+        }
+      ],
+      "luminance": {
+        "framesMeasured": 273,
+        "method": "decoded native frame YAVG, limited range Y (16–235)",
+        "maxAdjacentDelta": 5.913,
+        "pair": [
+          83,
+          84
+        ],
+        "immediateReversalsOver25Y": [],
+        "minMeanY": 65.849,
+        "maxMeanY": 104.422
+      },
+      "shotsInclusive": [
+        [
+          0,
+          83
+        ],
+        [
+          84,
+          183
+        ],
+        [
+          184,
+          272
+        ]
+      ],
+      "handles": {
+        "previousMeanAbsoluteErrors": [
+          1.224,
+          1.385,
+          1.386
+        ],
+        "followingMeanAbsoluteErrors": [
+          1.077,
+          1.146,
+          1.188,
+          1.31,
+          1.547,
+          1.685,
+          1.89,
+          2.276,
+          2.302,
+          2.302,
+          2.302,
+          2.302,
+          2.302,
+          2.302,
+          2.302
+        ],
+        "handleFrames": [
+          15,
+          15
+        ]
+      },
+      "extraVsV5Sec": 5.1,
+      "extraVsBaselineSec": 1.4
+    }
+  },
+  "endPlacement": {
+    "holdInclusive": [
+      223,
+      272
+    ],
+    "holdFrames": 50,
+    "durationSec": 1.6666666666666667,
+    "uniqueDecodedRgbHashes": 1,
+    "decodedHoldByFile": {
+      "C08_m1.mp4": {
+        "frames": 50,
+        "distinct": 1,
+        "firstHash": "c04ddeb4170f82287ef08818ed3a68ea"
+      },
+      "C08_m1_960.mp4": {
+        "frames": 50,
+        "distinct": 1,
+        "firstHash": "25d45d1b7f087e7c9c39e0b2b7bbe56c"
+      },
+      "C08_m1_handles.mp4": {
+        "frames": 50,
+        "distinct": 1,
+        "firstHash": "c04ddeb4170f82287ef08818ed3a68ea"
+      }
+    },
+    "endDots": [
+      [
+        436.198,
+        824.651
+      ],
+      [
+        466.71,
+        824.745
+      ]
+    ],
+    "captureDots1280": [
+      [
+        290.556,
+        549.648
+      ],
+      [
+        311.106,
+        549.555
+      ]
+    ],
+    "dotErrors1920": [
+      0.406,
+      0.416
+    ],
+    "floor1920": 965,
+    "gameFloorScaled": 967.5,
+    "floorErrorPx": 2.5,
+    "ringEndLRTB": [
+      1420.846,
+      1662.866,
+      707.631,
+      999.173
+    ],
+    "ringGameLRTBscaled": [
+      1420.939,
+      1662.707,
+      707.375,
+      998.749
+    ],
+    "ringEdgeAbsErrorsPx": [
+      0.093,
+      0.159,
+      0.255,
+      0.425
+    ],
+    "ringCenterOffsetPx": [
+      0.033,
+      0.34
+    ],
+    "ringCenterErrorPx": 0.341,
+    "transform": "x*1.92, y*1.92+62.4; capture 1280x800 scaled by 1.5",
+    "gamePicture": "docs/evidence/V-06/game/d-boss-zero-isolated.png",
+    "geometrySource": "video/src/film/v5/candidates/V07C/C08.tsx:71-83",
+    "decodedHoldHash": "c04ddeb4170f82287ef08818ed3a68ea",
+    "readableChargeCores": [
+      {
+        "frame": 110,
+        "corePresentLeftRight": [
+          false,
+          false
+        ]
+      },
+      {
+        "frame": 134,
+        "corePresentLeftRight": [
+          true,
+          false
+        ]
+      },
+      {
+        "frame": 166,
+        "corePresentLeftRight": [
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  "protectedGroupsAfter": {
+    "video/out/film-v5/candidates/V-06": {
+      "count": 2761,
+      "sha256": "d25ec119b83d0b4fd172fa2ac5a7eac9e36f416b545f1e70211ea7902a4516d8"
+    },
+    "video/out/film-v5/candidates/V-07": {
+      "count": 53,
+      "sha256": "591e0b86fd81334e964db2620db623569e32be765984b9fefe133a97b91c9516"
+    },
+    "docs/evidence/V-06": {
+      "count": 41,
+      "sha256": "67edcf48b037696e512887dc43cab96989a682735f69ce731202ea6fba52c037"
+    },
+    "docs/evidence/V-07": {
+      "count": 82,
+      "sha256": "462735e51c605fd3327e082d27e3d7631cff332086c4353f38cc692bb4bdc522"
+    },
+    "video/public/art/film-v5/V07D": {
+      "count": 31,
+      "sha256": "01dddf93febea222c1cab2da96bf7afbf3a16a6cd1354fa3f84077892e5756ca"
+    },
+    "video/src/film/v5/candidates/V07C": {
+      "count": 16,
+      "sha256": "6b3a87cd2ef1aea1d76947693b7e8b851aa41a0a7d75782c8988917194de8cac"
+    },
+    "docs/planning/XETOPIA_STORY_V5.json": {
+      "count": 1,
+      "sha256": "82688911f8704ef57811e4d2384bddeb3e68f8ee2281a49d6f0a9d35ebaa6087"
+    },
+    "video/package.json": {
+      "count": 1,
+      "sha256": "05affac9ca644cd95a0c5df3abf5d921d9e05f88e63dca678a88a5abfba4eae9"
+    },
+    "video/package-lock.json": {
+      "count": 1,
+      "sha256": "dd6d25c617b61e1b883cd9fdcbe11a72d06abdb7390e3d2e7fbdad9101624fe9"
+    }
+  },
+  "protectedCount": 335,
+  "protectedChanges": [],
+  "visualReview": "See engineering report and contact sheets; original references and existing game HUD appear only in comparison evidence and handles."
+}

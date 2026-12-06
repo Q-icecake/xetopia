@@ -1,0 +1,100 @@
+{
+  "method": "합성 완전 불투명 구간 전체를 390px로 디코딩해 풍선 안쪽 평면의 색 정착을 검사. 글자 수에는 공백·문장부호를 포함.",
+  "matchesV5": true,
+  "scenes": {
+    "C04": [
+      {
+        "text": "사람 증명은 다 읽혔어?",
+        "fadeStart": 6,
+        "opaqueFrom": 15,
+        "opaqueThrough": 75,
+        "fadeEnd": 83,
+        "countedWithSpacesAndPunctuation": 13,
+        "requiredSeconds": 2.03,
+        "measuredOpaqueFrames": 61,
+        "opaqueSeconds": 2.033,
+        "decodedPlateMaxDeviationRGB": 0,
+        "decodedPlateRGB": [
+          252.0,
+          240.0,
+          210.0
+        ],
+        "passTiming": true
+      },
+      {
+        "text": "‘자명하다’ 뒤엔 빈칸투성이였잖아.",
+        "fadeStart": 85,
+        "opaqueFrom": 95,
+        "opaqueThrough": 218,
+        "fadeEnd": 226,
+        "countedWithSpacesAndPunctuation": 19,
+        "requiredSeconds": 2.69,
+        "measuredOpaqueFrames": 124,
+        "opaqueSeconds": 4.133,
+        "decodedPlateMaxDeviationRGB": 0,
+        "decodedPlateRGB": [
+          252.0,
+          240.0,
+          210.0
+        ],
+        "passTiming": true
+      },
+      {
+        "text": "그래서 풀어 줄 사람이 필요해!",
+        "fadeStart": 250,
+        "opaqueFrom": 260,
+        "opaqueThrough": 351,
+        "fadeEnd": 354,
+        "countedWithSpacesAndPunctuation": 17,
+        "requiredSeconds": 2.47,
+        "measuredOpaqueFrames": 92,
+        "opaqueSeconds": 3.067,
+        "decodedPlateMaxDeviationRGB": 0,
+        "decodedPlateRGB": [
+          252.0,
+          240.0,
+          210.0
+        ],
+        "passTiming": true
+      }
+    ],
+    "C08": [
+      {
+        "text": "그럼 직접 보여 줄게!",
+        "fadeStart": 6,
+        "opaqueFrom": 15,
+        "opaqueThrough": 78,
+        "fadeEnd": 85,
+        "countedWithSpacesAndPunctuation": 12,
+        "requiredSeconds": 1.92,
+        "measuredOpaqueFrames": 64,
+        "opaqueSeconds": 2.133,
+        "decodedPlateMaxDeviationRGB": 2,
+        "decodedPlateRGB": [
+          252.0,
+          240.0,
+          210.0
+        ],
+        "passTiming": true
+      },
+      {
+        "text": "지금까지 모은 빛으로!",
+        "fadeStart": 87,
+        "opaqueFrom": 97,
+        "opaqueThrough": 172,
+        "fadeEnd": 181,
+        "countedWithSpacesAndPunctuation": 12,
+        "requiredSeconds": 1.92,
+        "measuredOpaqueFrames": 76,
+        "opaqueSeconds": 2.533,
+        "decodedPlateMaxDeviationRGB": 0,
+        "decodedPlateRGB": [
+          252.0,
+          240.0,
+          210.0
+        ],
+        "passTiming": true
+      }
+    ]
+  }
+}

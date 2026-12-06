@@ -1,0 +1,50 @@
+{
+  "C04": {
+    "outside": 232,
+    "differentOutside": [],
+    "changed": 122
+  },
+  "C08": {
+    "outside": 288,
+    "differentOutside": [],
+    "changed": 0
+  },
+  "transition": {
+    "r4Legacy": [
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+    ],
+    "r5Legacy": [],
+    "r5ThroughHole": [
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+    ],
+    "balloons": []
+  }
+}

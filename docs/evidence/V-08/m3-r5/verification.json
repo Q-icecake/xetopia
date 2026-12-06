@@ -1,0 +1,550 @@
+{
+  "render": "Remotion renderMedia",
+  "concurrency": 2,
+  "media": {
+    "C04_m3r5.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 354,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 11.8,
+      "audioDuration": 11.8,
+      "LUFS": -16.48,
+      "dBTP": -1.75,
+      "sha256": "c9d0ab205164199c1b1f2fc966f284ca04fc910a9c380c9601791d9f38dbf00d",
+      "passed": true
+    },
+    "C04_m3r5_960.mp4": {
+      "dimensions": [
+        960,
+        600
+      ],
+      "frames": 354,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 11.8,
+      "audioDuration": 11.8,
+      "LUFS": -16.48,
+      "dBTP": -1.75,
+      "sha256": "52fc7f2c9e48e32bde41f3621d3ab1cde2caba1de0ba9c798b22d89c962ef20b",
+      "passed": true
+    },
+    "C04_m3r5_handles.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 384,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 12.8,
+      "audioDuration": 12.8,
+      "LUFS": -16.62,
+      "dBTP": -1.7,
+      "sha256": "67b737fe338fb17189842218d2306fae8830effb3f1a73899cbcbe4a84383fa5",
+      "passed": true
+    }
+  },
+  "shots": {
+    "C04": [
+      [
+        0,
+        87
+      ],
+      [
+        88,
+        222
+      ],
+      [
+        223,
+        246
+      ],
+      [
+        247,
+        353
+      ]
+    ],
+    "C08": [
+      [
+        0,
+        84
+      ],
+      [
+        85,
+        127
+      ],
+      [
+        128,
+        211
+      ],
+      [
+        212,
+        287
+      ]
+    ]
+  },
+  "brightness": {
+    "C04": {
+      "count": 354,
+      "maxAdjacentMeanLuma": 33.912,
+      "frames": [
+        82,
+        83
+      ],
+      "percentLegalRange": 15.485,
+      "minimum": 58.787
+    },
+    "C08": {
+      "count": 288,
+      "maxAdjacentMeanLuma": 32.979,
+      "frames": [
+        211,
+        212
+      ],
+      "percentLegalRange": 15.059,
+      "minimum": 51.112
+    }
+  },
+  "hold": {
+    "C08_m3r3.mp4": {
+      "frames": 50,
+      "first": 238,
+      "last": 287,
+      "distinctDecodedRGB": 1
+    },
+    "C08_m3r3_960.mp4": {
+      "frames": 50,
+      "first": 238,
+      "last": 287,
+      "distinctDecodedRGB": 1
+    }
+  },
+  "geometry": {
+    "measuredDots": [
+      [
+        435.894,
+        824.629
+      ],
+      [
+        466.682,
+        824.791
+      ]
+    ],
+    "bossDots": [
+      [
+        435.818,
+        824.427
+      ],
+      [
+        466.65,
+        824.25
+      ]
+    ],
+    "errorsDots": [
+      0.215,
+      0.542
+    ],
+    "floor": 966,
+    "bossFloor": 967.5,
+    "floorError": 1.5,
+    "ringCrossings": [
+      1420.885,
+      1662.659
+    ],
+    "ringX": 1541.772,
+    "bossRingX": 1541.771,
+    "ringError": 0.001,
+    "declaredRingY": 853.4399999999999,
+    "declaredRingRadii": [
+      120.96,
+      145.92
+    ],
+    "scale": 1.92,
+    "offsetY": 62.4
+  },
+  "joins": {
+    "C04": {
+      "leadMeanAbsRGB": 1.208,
+      "bodyMaxFrameMeanAbsRGB": 1.378,
+      "tailMeanAbsRGBOrMaxVsDissolve": 1.219,
+      "passed": true
+    },
+    "C08": {
+      "leadMeanAbsRGB": 1.242,
+      "bodyMaxFrameMeanAbsRGB": 1.408,
+      "tailMeanAbsRGBOrMaxVsDissolve": 2.386,
+      "passed": true
+    }
+  },
+  "protection": {
+    "files": 3730,
+    "delta": [],
+    "unchanged": true
+  },
+  "readability": {
+    "floorMarks390": [
+      {
+        "chalkPixels": 46,
+        "width": 16,
+        "height": 12
+      },
+      {
+        "chalkPixels": 50,
+        "width": 17,
+        "height": 13
+      },
+      {
+        "chalkPixels": 55,
+        "width": 17,
+        "height": 13
+      }
+    ],
+    "modelOpaqueBasePixels": 138567,
+    "pureBlackDecodedPixelsAt192x120": {
+      "C04": 0,
+      "C08": 0
+    },
+    "brightBalloonInteriorPixelsAtHold": 0,
+    "readableMarks": true
+  },
+  "passed": true,
+  "r5": {
+    "passThrough": {
+      "r4Legacy": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "r5Legacy": [],
+      "r5ThroughHole": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "balloons": []
+    },
+    "portalToFirstB_MAE192": 0.08494,
+    "r4DoubleTransitionToB_MAE192": 36.73546,
+    "renderedSceneComparison": {
+      "C04": {
+        "outside": 232,
+        "differentOutside": [],
+        "changed": 122
+      },
+      "C08": {
+        "outside": 288,
+        "differentOutside": [],
+        "changed": 0
+      },
+      "transition": {
+        "r4Legacy": [
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87
+        ],
+        "r5Legacy": [],
+        "r5ThroughHole": [
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87
+        ],
+        "balloons": []
+      }
+    },
+    "unmodifiedC04Frames": 232,
+    "maxUnmodifiedMAE192": 0.64198,
+    "BContactRangePx": [
+      0,
+      2
+    ],
+    "BFramesOver3Px": 0,
+    "BLowerLuma": [
+      {
+        "f": 90,
+        "r4": 66.662,
+        "r5": 66.71
+      },
+      {
+        "f": 117,
+        "r4": 67.201,
+        "r5": 67.086
+      },
+      {
+        "f": 162,
+        "r4": 64.561,
+        "r5": 64.647
+      },
+      {
+        "f": 195,
+        "r4": 65.285,
+        "r5": 65.052
+      },
+      {
+        "f": 219,
+        "r4": 65.654,
+        "r5": 65.585
+      }
+    ],
+    "BSettledQuestions": [
+      {
+        "gap": 1,
+        "settledFrom": 127,
+        "worldTipX": 533.48,
+        "markCenterScreenX": 87,
+        "openingScreenX": [
+          6,
+          285
+        ],
+        "heightPx": 91,
+        "components390": [
+          {
+            "area": 53,
+            "height": 14
+          },
+          {
+            "area": 7,
+            "height": 3
+          }
+        ]
+      },
+      {
+        "gap": 2,
+        "settledFrom": 171,
+        "worldTipX": 1237.48,
+        "markCenterScreenX": 791,
+        "openingScreenX": [
+          710,
+          989
+        ],
+        "heightPx": 95,
+        "components390": [
+          {
+            "area": 57,
+            "height": 14
+          },
+          {
+            "area": 7,
+            "height": 3
+          }
+        ]
+      },
+      {
+        "gap": 3,
+        "settledFrom": 215,
+        "worldTipX": 1941.48,
+        "markCenterScreenX": 1495,
+        "openingScreenX": [
+          1414,
+          1693
+        ],
+        "heightPx": 93,
+        "components390": [
+          {
+            "area": 56,
+            "height": 14
+          },
+          {
+            "area": 7,
+            "height": 3
+          }
+        ]
+      }
+    ],
+    "floorBridge": {
+      "frame": 307,
+      "roots": [
+        {
+          "x": 820,
+          "lipMeasuredY": 1024.18,
+          "chalkCenterY": 1022.0,
+          "distancePx": 2.16,
+          "lipSamples": 29
+        },
+        {
+          "x": 920,
+          "lipMeasuredY": 1038.5,
+          "chalkCenterY": 1035.0,
+          "distancePx": 3.47,
+          "lipSamples": 29
+        }
+      ],
+      "visibleSpanPx": 483,
+      "widthPercent": 25.156,
+      "drawFrames": [
+        251,
+        272
+      ],
+      "drawSeconds": 0.7,
+      "rootDesignDistancePx": [
+        0,
+        0
+      ],
+      "tipFractionAcrossGap": [
+        0.5,
+        0.5
+      ],
+      "inkPixelSpanIncludesCap": true
+    },
+    "gesture": {
+      "intermediateCells": [
+        [
+          279,
+          282
+        ],
+        [
+          283,
+          286
+        ]
+      ],
+      "frontFrames": [
+        287,
+        353
+      ],
+      "frontPoseSeconds": 2.2333,
+      "settledBeforeBreath": [
+        295,
+        312
+      ],
+      "settledSeconds": 0.6,
+      "blinkFrames": [
+        328,
+        332
+      ]
+    },
+    "DFramesChecked": 107,
+    "DminHeightPercent": 33.333,
+    "DClippedFrames": [],
+    "maxOverlapPixels": 0,
+    "maxOverlapPercentOfX": 0.0,
+    "maxOverlapPercentOfScroll": 0.0,
+    "minAdjacentGripPixels": 1,
+    "minBottomMargin": 104,
+    "XAssetFaceRGB": [
+      216,
+      172,
+      78
+    ],
+    "XDecodedMedianRGB": [
+      214,
+      169,
+      77
+    ],
+    "XSample": {
+      "frame": 307,
+      "x": 510,
+      "y": 741,
+      "w": 20,
+      "h": 20
+    },
+    "audio": {
+      "C04_m3r5.mp4": {
+        "pcmS16leSHA256": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+        "identicalToR4": true
+      },
+      "C04_m3r5_960.mp4": {
+        "pcmS16leSHA256": "459221fee9d025c7b0e99a4bf022a1daa5cde7c62103b97bb77a060b2e8ac104",
+        "identicalToR4": true
+      },
+      "C04_m3r5_handles.mp4": {
+        "pcmS16leSHA256": "02107311aca7402d9249bf80f351097fab7afe1754450533ad9450baf4e3635e",
+        "identicalToR4": true
+      }
+    },
+    "C08Reused": {
+      "C08_m3r3.mp4": {
+        "sha256": "b1059c8e503b0101984b0c3d7542ecb5343823a6903ab0facab43b667c9c0bfe",
+        "matchesR3Record": true
+      },
+      "C08_m3r3_960.mp4": {
+        "sha256": "148ee5f1e2b01ffcd69b2cc3c40e9e1035b84a814a02df7007d849da6e28080a",
+        "matchesR3Record": true
+      },
+      "C08_m3r3_handles.mp4": {
+        "sha256": "6f26120d3f94f5933104061366882c757e7a7f42311c564fa9cd4f23932a6475",
+        "matchesR3Record": true
+      }
+    },
+    "dialogue": {
+      "C04": {
+        "checked": 354,
+        "overlappingFrames": [],
+        "scheduleMismatch": [],
+        "visibleBalloonsInHold": null
+      },
+      "C08": {
+        "checked": 288,
+        "overlappingFrames": [],
+        "scheduleMismatch": [],
+        "visibleBalloonsInHold": 0
+      }
+    }
+  },
+  "temporaryCleanup": {
+    "status": "automatic approval review rejected the r5 _work cleanup before execution",
+    "reason": "blocked by policy",
+    "remainingFiles": 543,
+    "remainingBytes": 142753668,
+    "reparsePoints": 0,
+    "path": "video/out/film-v5/candidates/V-08/m3-r5/_work"
+  }
+}

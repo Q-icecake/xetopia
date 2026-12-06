@@ -1,0 +1,84 @@
+{
+  "fps": 30,
+  "durationRule": "including spaces and punctuation, chars * 0.11 + 0.6",
+  "measurement": "390x244 decoded RGB; sample interior of balloon per frame against stable pigment, Euclidean threshold 6",
+  "C04": [
+    {
+      "text": "사람 증명은 다 읽혔어?",
+      "start": 4,
+      "full": 10,
+      "end": 77,
+      "charactersIncludingSpacesAndPunctuation": 13,
+      "requiredSec": 2.03,
+      "measuredInclusive": [
+        10,
+        77
+      ],
+      "opaqueFrames": 68,
+      "opaqueSec": 2.2667,
+      "inkHeightAt390": 12
+    },
+    {
+      "text": "‘자명하다’ 뒤엔 빈칸투성이였잖아.",
+      "start": 81,
+      "full": 87,
+      "end": 189,
+      "charactersIncludingSpacesAndPunctuation": 19,
+      "requiredSec": 2.69,
+      "measuredInclusive": [
+        87,
+        189
+      ],
+      "opaqueFrames": 103,
+      "opaqueSec": 3.4333,
+      "inkHeightAt390": 12
+    },
+    {
+      "text": "그래서 풀어 줄 사람이 필요해!",
+      "start": 218,
+      "full": 224,
+      "end": 305,
+      "charactersIncludingSpacesAndPunctuation": 17,
+      "requiredSec": 2.47,
+      "measuredInclusive": [
+        224,
+        305
+      ],
+      "opaqueFrames": 82,
+      "opaqueSec": 2.7333,
+      "inkHeightAt390": 12
+    }
+  ],
+  "C08": [
+    {
+      "text": "그럼 직접 보여 줄게!",
+      "start": 10,
+      "full": 16,
+      "end": 86,
+      "charactersIncludingSpacesAndPunctuation": 12,
+      "requiredSec": 1.92,
+      "measuredInclusive": [
+        16,
+        86
+      ],
+      "opaqueFrames": 71,
+      "opaqueSec": 2.3667,
+      "inkHeightAt390": 13
+    },
+    {
+      "text": "지금까지 모은 빛으로!",
+      "start": 95,
+      "full": 101,
+      "end": 174,
+      "charactersIncludingSpacesAndPunctuation": 12,
+      "requiredSec": 1.92,
+      "measuredInclusive": [
+        101,
+        174
+      ],
+      "opaqueFrames": 74,
+      "opaqueSec": 2.4667,
+      "inkHeightAt390": 12
+    }
+  ]
+}

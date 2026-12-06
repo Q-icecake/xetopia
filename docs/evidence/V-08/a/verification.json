@@ -1,0 +1,316 @@
+{
+  "checks": {
+    "C04 V5 text": true,
+    "C04_a.mp4 tracks": true,
+    "C04_a.mp4 format": true,
+    "C04_a.mp4 duration": true,
+    "C04_a.mp4 loudness": true,
+    "C04_a_960.mp4 tracks": true,
+    "C04_a_960.mp4 format": true,
+    "C04_a_960.mp4 duration": true,
+    "C04_a_960.mp4 loudness": true,
+    "C04_a_handles.mp4 tracks": true,
+    "C04_a_handles.mp4 format": true,
+    "C04_a_handles.mp4 duration": true,
+    "C04_a_handles.mp4 loudness": true,
+    "C04 brightness sampling": true,
+    "C04 opaque spans 0": true,
+    "C04 reading 0": true,
+    "C04 opaque spans 1": true,
+    "C04 reading 1": true,
+    "C04 opaque spans 2": true,
+    "C04 reading 2": true,
+    "C04 matching previous shot": true,
+    "C04 matching next shot": true,
+    "C08 V5 text": true,
+    "C08_a.mp4 tracks": true,
+    "C08_a.mp4 format": true,
+    "C08_a.mp4 duration": true,
+    "C08_a.mp4 loudness": true,
+    "C08_a_960.mp4 tracks": true,
+    "C08_a_960.mp4 format": true,
+    "C08_a_960.mp4 duration": true,
+    "C08_a_960.mp4 loudness": true,
+    "C08_a_handles.mp4 tracks": true,
+    "C08_a_handles.mp4 format": true,
+    "C08_a_handles.mp4 duration": true,
+    "C08_a_handles.mp4 loudness": true,
+    "C08 brightness sampling": true,
+    "C08 opaque spans 0": true,
+    "C08 reading 0": true,
+    "C08 opaque spans 1": true,
+    "C08 reading 1": true,
+    "no balloon in upper part of complete hold": true,
+    "C08 matching previous shot": true,
+    "C08 exact dissolve samples": true,
+    "decoded static hold": true,
+    "geometry at game handoff": true,
+    "game reference matches V07 capture": true,
+    "protected file set and bytes": true,
+    "three real paper apertures": true,
+    "C04 only verified CC0 and no voice": true,
+    "C08 only verified CC0 and no voice": true
+  },
+  "scene": {
+    "C04": {
+      "media": [
+        {
+          "file": "C04_a.mp4",
+          "frames": 306,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 10.2,
+          "audioDurationSec": 10.2,
+          "LUFS": -15.25,
+          "dBTP": -1.99,
+          "sha256": "5f274192556f488d9163dfa28f17d17d23098626f435cc49e0bf9eee8c3c01e6"
+        },
+        {
+          "file": "C04_a_960.mp4",
+          "frames": 306,
+          "fps": "30/1",
+          "size": [
+            960,
+            600
+          ],
+          "durationSec": 10.2,
+          "audioDurationSec": 10.2,
+          "LUFS": -15.25,
+          "dBTP": -1.99,
+          "sha256": "097e01943e1caadc2faed5d4e2e73c28b6a2a1b80e690423d99d661d37c99a04"
+        },
+        {
+          "file": "C04_a_handles.mp4",
+          "frames": 336,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 11.2,
+          "audioDurationSec": 11.2,
+          "LUFS": -15.49,
+          "dBTP": -1.89,
+          "sha256": "aa25c1e9e642f0cbf946be9bb252b4b3fd08db04bd5653dc5f60550d15dc53ef"
+        }
+      ],
+      "luminance": {
+        "framesMeasured": 306,
+        "method": "decoded native frame YAVG, limited range Y (16–235)",
+        "maxAdjacentDelta": 60.018,
+        "pair": [
+          215,
+          216
+        ],
+        "minMeanY": 66.199,
+        "maxMeanY": 134.728
+      },
+      "shotsInclusive": [
+        [
+          0,
+          77
+        ],
+        [
+          78,
+          191
+        ],
+        [
+          192,
+          215
+        ],
+        [
+          216,
+          305
+        ]
+      ],
+      "handles": {
+        "previousMeanAbsoluteErrors": [
+          1.349,
+          1.408,
+          1.41
+        ],
+        "followingMeanAbsoluteErrors": [
+          1.25,
+          1.258,
+          1.293
+        ],
+        "handleFrames": [
+          15,
+          15
+        ]
+      },
+      "extraVsV5Sec": 4.2,
+      "extraVsBaselineSec": 1.8
+    },
+    "C08": {
+      "media": [
+        {
+          "file": "C08_a.mp4",
+          "frames": 252,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 8.4,
+          "audioDurationSec": 8.4,
+          "LUFS": -16.0,
+          "dBTP": -2.89,
+          "sha256": "c9779020d267471c4e776bf7e8d5b8f608ffec66a6a83b4953360f4b75ce7d09"
+        },
+        {
+          "file": "C08_a_960.mp4",
+          "frames": 252,
+          "fps": "30/1",
+          "size": [
+            960,
+            600
+          ],
+          "durationSec": 8.4,
+          "audioDurationSec": 8.4,
+          "LUFS": -16.0,
+          "dBTP": -2.89,
+          "sha256": "1b7eed2127c11d45562e3c3e41515ce7d6bde0dade1ba3c2ab6828614326dabd"
+        },
+        {
+          "file": "C08_a_handles.mp4",
+          "frames": 282,
+          "fps": "30/1",
+          "size": [
+            1920,
+            1200
+          ],
+          "durationSec": 9.4,
+          "audioDurationSec": 9.4,
+          "LUFS": -15.72,
+          "dBTP": -2.89,
+          "sha256": "786fcd2a075b9ca13185db5b3ef962d3f380fd69a8933af100d38d6da06488fa"
+        }
+      ],
+      "luminance": {
+        "framesMeasured": 252,
+        "method": "decoded native frame YAVG, limited range Y (16–235)",
+        "maxAdjacentDelta": 28.652,
+        "pair": [
+          90,
+          91
+        ],
+        "minMeanY": 61.904,
+        "maxMeanY": 112.378
+      },
+      "shotsInclusive": [
+        [
+          0,
+          90
+        ],
+        [
+          91,
+          177
+        ],
+        [
+          178,
+          251
+        ]
+      ],
+      "handles": {
+        "previousMeanAbsoluteErrors": [
+          1.224,
+          1.385,
+          1.386
+        ],
+        "followingMeanAbsoluteErrors": [
+          0.995,
+          1.015,
+          1.115,
+          1.296,
+          1.493,
+          1.624,
+          1.942,
+          2.217,
+          2.302,
+          2.302,
+          2.302,
+          2.302,
+          2.302,
+          2.302,
+          2.302
+        ],
+        "handleFrames": [
+          15,
+          15
+        ]
+      },
+      "extraVsV5Sec": 4.4,
+      "extraVsBaselineSec": 0.7
+    }
+  },
+  "endPlacement": {
+    "holdInclusive": [
+      202,
+      251
+    ],
+    "holdFrames": 50,
+    "durationSec": 1.6666666666666667,
+    "uniqueDecodedRgbHashes": 1,
+    "endDots": [
+      [
+        436.146,
+        824.697
+      ],
+      [
+        466.721,
+        824.717
+      ]
+    ],
+    "captureDots1280": [
+      [
+        290.556,
+        549.648
+      ],
+      [
+        311.106,
+        549.555
+      ]
+    ],
+    "dotErrors1920": [
+      0.385,
+      0.389
+    ],
+    "floor1920": 965,
+    "gameFloorScaled": 967.5,
+    "floorErrorPx": 2.5,
+    "ringEndLRTB": [
+      1420.738,
+      1662.763,
+      707.698,
+      999.542
+    ],
+    "ringGameLRTBscaled": [
+      1420.939,
+      1662.707,
+      707.375,
+      998.749
+    ],
+    "ringEdgeAbsErrorsPx": [
+      0.201,
+      0.055,
+      0.323,
+      0.793
+    ],
+    "ringCenterOffsetPx": [
+      -0.073,
+      0.558
+    ],
+    "ringCenterErrorPx": 0.563,
+    "transform": "x*1.92, y*1.92+62.4; capture 1280x800 scaled by 1.5",
+    "gamePicture": "docs/evidence/V-06/game/d-boss-zero-isolated.png",
+    "geometrySource": "video/src/film/v5/candidates/V07C/C08.tsx:71-83",
+    "decodedHoldHash": "fa28925320c913da7094be51d5e60d0e"
+  },
+  "protectedCount": 332,
+  "protectedChanges": [],
+  "visualReview": "See engineering report and contact sheets; original references and existing game HUD appear only in comparison evidence and handles."
+}

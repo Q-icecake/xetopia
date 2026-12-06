@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "id": "V-08g",
+  "title": "M3 C04 D X 그대로 기울기만 r7 (V20 C04)",
+  "area": "video",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "rev": 7,
+  "baseline": {
+    "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
+    "checkpoint": "cp22-r2"
+  },
+  "spec": "docs/specs/V-08g_M3_R7.md",
+  "sources": [
+    "사용자 2026-12-06 “X 그대로, 기울기만”",
+    "사용자 2026-12-06 “남은 것도 다듬기”(두 번째)",
+    "사용자 2026-12-06 “남은 것도 다듬기”",
+    "사용자 2026-12-06 “세 곳 더 다듬기”",
+    "사용자 2026-12-06 “M3가 좋아 … 덜 다듬은 느낌 … 자연스럽지 않은 곳 … 이상한 곳 … 느낌은 M3가 좋아”",
+    "사용자 지시 2026-12-06 “동시에 해도 되는 것들은 해”",
+    "사용자 지시 2026-12-06 (기준판 r7·r3 지정, 迷因水母 쪽 과감한 시험 4 + 섞은 판 3, 길이 늘림 허용)"
+  ],
+  "paths": {
+    "write": [
+      "video/src/film/v5/candidates/V08C/m3-r7/**",
+      "video/public/art/film-v5/V08D/m3-r7/**",
+      "video/public/audio/film-sfx-20261206/V08-m3r7-*",
+      "video/out/film-v5/candidates/V-08/m3-r7/**",
+      "docs/evidence/V-08/m3-r7/**",
+      "docs/specs/V-08_m3r7.report.md"
+    ],
+    "read": [
+      "AGENTS.md",
+      "docs/specs/V-08_BOLD_MEIYIN_VARIANTS.md",
+      ".agents/skills/xetopia-film-style/**",
+      "docs/specs/V-07*.md",
+      "docs/evidence/V-07/**",
+      "video/out/film-v5/candidates/V-07/**",
+      "video/src/film/v5/candidates/V07C/**",
+      "video/public/art/film-v5/**",
+      "video/public/audio/**",
+      "game/boss/**",
+      "game/world/src/**",
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "docs/evidence/V-06/**",
+      "docs/specs/V-08_MIXES.md",
+      "docs/specs/V-08_*.report.md",
+      "docs/evidence/V-08/**",
+      "video/out/film-v5/candidates/V-08/**",
+      "video/src/film/v5/candidates/V08C/**",
+      "video/public/art/film-v5/V08D/**",
+      "docs/specs/V-08g_M3_POLISH.md",
+      "docs/evidence/V-08-blind/**",
+      "docs/specs/V-08g_M3_R3.md",
+      "docs/specs/V-08_m3r2.report.md",
+      "docs/evidence/V-08/m3-r2/**",
+      "video/out/film-v5/candidates/V-08/m3-r2/**",
+      "video/src/film/v5/candidates/V08C/m3-r2/**",
+      "video/public/art/film-v5/V08D/m3-r2/**",
+      "docs/specs/V-08g_M3_R4.md",
+      "docs/specs/V-08_m3r3.report.md",
+      "docs/evidence/V-08/m3-r3/**",
+      "video/out/film-v5/candidates/V-08/m3-r3/**",
+      "video/src/film/v5/candidates/V08C/m3-r3/**",
+      "video/public/art/film-v5/V08D/m3-r3/**",
+      "docs/specs/V-08g_M3_R5.md",
+      "docs/specs/V-08_m3r4.report.md",
+      "docs/evidence/V-08/m3-r4/**",
+      "video/out/film-v5/candidates/V-08/m3-r4/**",
+      "video/src/film/v5/candidates/V08C/m3-r4/**",
+      "video/public/art/film-v5/V08D/m3-r4/**",
+      "docs/specs/V-08g_M3_R6.md",
+      "docs/specs/V-08_m3r5.report.md",
+      "docs/evidence/V-08/m3-r5/**",
+      "video/out/film-v5/candidates/V-08/m3-r5/**",
+      "video/src/film/v5/candidates/V08C/m3-r5/**",
+      "video/public/art/film-v5/V08D/m3-r5/**",
+      "docs/specs/V-08g_M3_R7.md",
+      "docs/specs/V-08_m3r6.report.md",
+      "docs/evidence/V-08/m3-r6/**",
+      "video/out/film-v5/candidates/V-08/m3-r6/**",
+      "video/src/film/v5/candidates/V08C/m3-r6/**",
+      "video/public/art/film-v5/V08D/m3-r6/**"
+    ],
+    "protect": [
+      "game/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "story_handoff_cp15/**",
+      ".agents/**",
+      ".claude/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "video/package.json",
+      "video/package-lock.json",
+      "video/src/film/v5/candidates/V07C/**",
+      "video/public/art/film-v5/V07D/**",
+      "video/out/film-v5/candidates/V-07/**",
+      "docs/evidence/V-07/**",
+      "video/out/film-v5/candidates/V-06/**",
+      "docs/evidence/V-06/**",
+      "video/src/Root.tsx",
+      "video/src/index.ts",
+      "video/out/film-v5/candidates/V-08/m3/*.mp4",
+      "video/src/film/v5/candidates/V08C/m3/**",
+      "video/public/art/film-v5/V08D/m3/**",
+      "docs/evidence/V-08/m3/**",
+      "video/out/film-v5/candidates/V-08/m3-r2/*.mp4",
+      "video/src/film/v5/candidates/V08C/m3-r2/**",
+      "video/public/art/film-v5/V08D/m3-r2/**",
+      "docs/evidence/V-08/m3-r2/**",
+      "video/out/film-v5/candidates/V-08/m3-r3/*.mp4",
+      "video/src/film/v5/candidates/V08C/m3-r3/**",
+      "video/public/art/film-v5/V08D/m3-r3/**",
+      "docs/evidence/V-08/m3-r3/**",
+      "video/out/film-v5/candidates/V-08/m3-r4/*.mp4",
+      "video/src/film/v5/candidates/V08C/m3-r4/**",
+      "video/public/art/film-v5/V08D/m3-r4/**",
+      "docs/evidence/V-08/m3-r4/**",
+      "video/out/film-v5/candidates/V-08/m3-r5/*.mp4",
+      "video/src/film/v5/candidates/V08C/m3-r5/**",
+      "video/public/art/film-v5/V08D/m3-r5/**",
+      "docs/evidence/V-08/m3-r5/**",
+      "video/out/film-v5/candidates/V-08/m3-r6/*.mp4",
+      "video/src/film/v5/candidates/V08C/m3-r6/**",
+      "video/public/art/film-v5/V08D/m3-r6/**",
+      "docs/evidence/V-08/m3-r6/**"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "V-08g-r7",
+    "text": "작업 ID V-08g, M3 C04 D X 그대로 기울기만 r7. docs/specs/V-08g_M3_R7.md를 읽고, C04 D 숏에서 다리가 멈춘 뒤 X 자세만 고친 r7를 만든다. 네 팔을 따로 돌린 r6 가리키기 자세를 버리고, r4 X 원화를 강체 회전(약 12–15°)·같은 비율 배율·이동만으로 써서 관객 쪽으로 기울고 한 번 콩 튀며 카메라를 보게 한다. 그 밖은 r6 그대로, C08은 r3 그대로 두고, 이전 판에서 고친 항목을 되돌리지 않는다. 먼저 .agents/skills/xetopia-film-style/SKILL.md, docs/specs/V-08g_M3_R6.md, docs/specs/V-08_m3r6.report.md를 읽고, r4·r6 영상과 docs/evidence/V-08/m3-r6/x-model.jpg를 view_image 도구로 실제로 연다. r6 코드·원화는 자기 폴더로 복사해서 고치고 r1–r6은 바꾸지 않는다. video/src/Root.tsx·index.ts는 고치지 않고 자체 entry.ts로 렌더한다. 새 원화는 만들지 않는다. 렌더는 Remotion renderMedia. 게임 파일·V5 JSON을 고치지 않는다. 퍼즐 값을 출력·기록하지 않는다. 목소리·TTS 금지. 네트워크·설치 금지. .env를 읽지 않는다.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다. package.json·lock은 고치지 않는다. 보고는 docs/specs/V-08_m3r7.report.md."
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-06",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "render",
+      "image-gen"
+    ],
+    "status": "verified",
+    "quote": "AI가 대표 장면을 골라 새 기준 원화와 짧은 영상을 만든다 … 성격이 다른 두 번째 짧은 장면에 적용한다 … 반복적인 추출·정리·구현 단계마다 사용자 확인을 요청하지 말고, 이미 허용된 범위에서 진행한다.",
+    "at": "2026-12-06T08:51:02.430Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "V-08g",
+      "repo": "main",
+      "baseline": {
+        "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
+        "checkpoint": "cp22-r2"
+      },
+      "specPath": "docs/specs/V-08g_M3_R7.md",
+      "specSha256": "ee5840d25ae6a261874a1c5f9c1ec2d60754f24873b98135e9429af8067e45a8",
+      "dispatchText": "작업 ID V-08g, M3 C04 D X 그대로 기울기만 r7. docs/specs/V-08g_M3_R7.md를 읽고, C04 D 숏에서 다리가 멈춘 뒤 X 자세만 고친 r7를 만든다. 네 팔을 따로 돌린 r6 가리키기 자세를 버리고, r4 X 원화를 강체 회전(약 12–15°)·같은 비율 배율·이동만으로 써서 관객 쪽으로 기울고 한 번 콩 튀며 카메라를 보게 한다. 그 밖은 r6 그대로, C08은 r3 그대로 두고, 이전 판에서 고친 항목을 되돌리지 않는다. 먼저 .agents/skills/xetopia-film-style/SKILL.md, docs/specs/V-08g_M3_R6.md, docs/specs/V-08_m3r6.report.md를 읽고, r4·r6 영상과 docs/evidence/V-08/m3-r6/x-model.jpg를 view_image 도구로 실제로 연다. r6 코드·원화는 자기 폴더로 복사해서 고치고 r1–r6은 바꾸지 않는다. video/src/Root.tsx·index.ts는 고치지 않고 자체 entry.ts로 렌더한다. 새 원화는 만들지 않는다. 렌더는 Remotion renderMedia. 게임 파일·V5 JSON을 고치지 않는다. 퍼즐 값을 출력·기록하지 않는다. 목소리·TTS 금지. 네트워크·설치 금지. .env를 읽지 않는다.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다. package.json·lock은 고치지 않는다. 보고는 docs/specs/V-08_m3r7.report.md.",
+      "dispatchTextSha256": "26b95efee1d560bfd840b921246de850942afc02b61b16f8be6046692c79107f",
+      "write": [
+        "video/src/film/v5/candidates/V08C/m3-r7/**",
+        "video/public/art/film-v5/V08D/m3-r7/**",
+        "video/public/audio/film-sfx-20261206/V08-m3r7-*",
+        "video/out/film-v5/candidates/V-08/m3-r7/**",
+        "docs/evidence/V-08/m3-r7/**",
+        "docs/specs/V-08_m3r7.report.md"
+      ],
+      "protect": [
+        "game/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "story_handoff_cp15/**",
+        ".agents/**",
+        ".claude/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "video/package.json",
+        "video/package-lock.json",
+        "video/src/film/v5/candidates/V07C/**",
+        "video/public/art/film-v5/V07D/**",
+        "video/out/film-v5/candidates/V-07/**",
+        "docs/evidence/V-07/**",
+        "video/out/film-v5/candidates/V-06/**",
+        "docs/evidence/V-06/**",
+        "video/src/Root.tsx",
+        "video/src/index.ts",
+        "video/out/film-v5/candidates/V-08/m3/*.mp4",
+        "video/src/film/v5/candidates/V08C/m3/**",
+        "video/public/art/film-v5/V08D/m3/**",
+        "docs/evidence/V-08/m3/**",
+        "video/out/film-v5/candidates/V-08/m3-r2/*.mp4",
+        "video/src/film/v5/candidates/V08C/m3-r2/**",
+        "video/public/art/film-v5/V08D/m3-r2/**",
+        "docs/evidence/V-08/m3-r2/**",
+        "video/out/film-v5/candidates/V-08/m3-r3/*.mp4",
+        "video/src/film/v5/candidates/V08C/m3-r3/**",
+        "video/public/art/film-v5/V08D/m3-r3/**",
+        "docs/evidence/V-08/m3-r3/**",
+        "video/out/film-v5/candidates/V-08/m3-r4/*.mp4",
+        "video/src/film/v5/candidates/V08C/m3-r4/**",
+        "video/public/art/film-v5/V08D/m3-r4/**",
+        "docs/evidence/V-08/m3-r4/**",
+        "video/out/film-v5/candidates/V-08/m3-r5/*.mp4",
+        "video/src/film/v5/candidates/V08C/m3-r5/**",
+        "video/public/art/film-v5/V08D/m3-r5/**",
+        "docs/evidence/V-08/m3-r5/**",
+        "video/out/film-v5/candidates/V-08/m3-r6/*.mp4",
+        "video/src/film/v5/candidates/V08C/m3-r6/**",
+        "video/public/art/film-v5/V08D/m3-r6/**",
+        "docs/evidence/V-08/m3-r6/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "20c314a06f3b2fc2303e11ada0bb29e6c2db474bb0d471b1aa548c37ec59ddd5",
+    "legacy": null,
+    "note": "사용자 “X 그대로, 기울기만” → r7"
+  },
+  "log": [
+    {
+      "at": "2026-12-06",
+      "to": "approved",
+      "by": "Master",
+      "note": "M3 전부(A+B+C+D) 동시 실행 승인(A–D 검수 반영, 쓰기 경로 분리)"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "프레임 검수"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자가 M3 선택 → Master 프레임 검토 15개 문제로 다듬기"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r2 프레임 검수. 사용자 시청 대기"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “세 곳 더 다듬기” → r3"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r3 프레임 검수. 사용자 시청 대기"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “남은 것도 다듬기” → r4"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r4 프레임 검수. 사용자 시청 대기"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “남은 것도 다듬기”(두 번째) → r5"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r5 프레임 검수: A→B 통과, D 후퇴 → 같은 지시 범위에서 r6"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "approved",
+      "by": "Master",
+      "note": "r5 D 후퇴 보정 → r6"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r6 프레임 검수. D 가리키기 X 실루엣은 사용자 결정 대기"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “X 그대로, 기울기만” → r7"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r7 프레임 검수. 사용자 시청 대기"
+    }
+  ],
+  "next": "사용자 시청",
+  "runs": [
+    {
+      "name": "V-08g-r1",
+      "ended": "2026-12-06",
+      "result": "M3 전부. C04 11.8초·C08 9.6초, 검증 통과. Master: 종이 겹 서재 세계·머스터드 평면 X·구멍 빛 ? 자국·분필 끝 빛이 한 편으로 묶임 / 파수꾼 색이 자홍으로 치우침, C04 C 그림자 숏이 너무 어두워 눈이 거의 안 보임, 반쪽 분필 다리(f300)가 검은 곡선 덩어리로 읽힘"
+    },
+    {
+      "name": "V-08g-r2",
+      "ended": "2026-12-06",
+      "result": "M3 r2 다듬기. C04 11.8초·C08 9.6초, 풍선 겹침 0, X 높이 16/29/11%. Master: 15개 중 대부분 개선(종이 두루마리·표면 진입·글줄 걷기·파수꾼 보라/가독·X 형태 눌림·손전등 빔 제거·카메라 후퇴) / 남음: C04 B 낱말 띠가 길 아래 매달려 끊긴 길 은유 약함, ? 작음, 반쪽 다리 작음, C08 근접 X 팔이 길게 늘어 X 형태 비대칭. _work 264.75MiB 남음"
+    },
+    {
+      "name": "V-08g-r3",
+      "ended": "2026-12-06",
+      "result": "M3 r3 세 곳. ? 89–93px, 틈 = X 너비 1.26배, 분필 다리 화면 25%·0.70초에 그려지다 멈춤, C08 팔 길이 차 0.51%. Master: 세 곳 모두 개선 확인 / 남음: C04 B에서 X 발이 띠에 닿지 않고 뜨는 프레임, r2의 주황 종이 겹 길이 빠져 배경이 더 어둡고 빔, C04 D 두루마리 위치 어색. _work 264.18MiB 남음"
+    },
+    {
+      "name": "V-08g-r4",
+      "ended": "2026-12-06",
+      "result": "M3 r4 C04 B·D 여섯 곳. B 발 닿음(뜨는 프레임 0), 띠 아래 서가 세 층으로 밝기 r2 68.4/r3 53.0/r4 65.9, ?는 틈 아래 선반에 하나씩, D 바닥 틈은 원근 띠, X 전신 0/107 잘림, 두루마리는 X 옆 아래로 늘어짐. Master: 여섯 곳 개선 확인 / 남음: A→B 전환 중간 프레임이 r3의 주황 길로 들어갔다가 새 B로 끊김, D 두루마리가 구멍 난 치즈 조각처럼도 보임, D 분필 다리가 바닥보다 X 팔 높이에 떠서 뻗음, 관객 가리킴이 4fps 시트에서 거의 안 보임. _work 151.15MiB 남음"
+    },
+    {
+      "name": "V-08g-r5",
+      "ended": "2026-12-06",
+      "result": "M3 r5. A→B 전환: 구멍 너머로 B가 보이며 한 번에 이어짐, r3 주황 길 0프레임(Master 확인, 좋아짐). D: 두루마리를 A 생김새로 맞췄지만 자처럼 곧게 뻗음, 가리키기 팔이 몸 앞으로 접혀 부리처럼 보이고 X 모델이 부풀고 접힌 면이 생김(r4보다 나빠짐), 분필 다리가 틈 앞 바닥에 누워 틈을 건너지 않음. _work 남음"
+    },
+    {
+      "name": "V-08g-r6",
+      "ended": "2026-12-06",
+      "result": "M3 r6 C04 D. 분필 다리: 어두운 틈 위로 뻗어 틈 너비 약 60%에서 끊김(틈 위 비율 99.95%), 두루마리: A 생김새로 위팔에서 아래로 처짐(55.75px, 겹침 0), A→B는 r5 유지. Master: 다리·두루마리·전환 좋아짐 확인 / 남음: 9.7초부터 가리키기 자세에서 네 팔을 따로 돌려 팔 사이 각이 90°를 잃고 X가 나무·버섯 모양으로 읽힘(팔 길이 편차 2.34%는 통과하지만 X 실루엣이 무너짐). 관객 가리키기도 뜻이 잘 안 읽힘. _work 남음"
+    },
+    {
+      "name": "V-08g-r7",
+      "ended": "2026-12-06",
+      "result": "M3 r7 C04 D: r4 X를 통째로 기울이고 콩 튀기·카메라 보기. Master: x-model.jpg와 11.0초 원본에서 X 실루엣 유지 확인(네 팔 90° 유지, 나무·버섯 모양 없음), 다리·두루마리·A→B 유지. 사람 시청·청취 검수 없음. _work 남음"
+    }
+  ]
+}

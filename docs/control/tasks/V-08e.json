@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "id": "V-08e",
+  "title": "V-08 방향 M1 영화형(A+B) (셋 동시 실행)",
+  "area": "video",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "rev": 1,
+  "baseline": {
+    "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
+    "checkpoint": "cp22-r2"
+  },
+  "spec": "docs/specs/V-08_MIXES.md",
+  "sources": [
+    "사용자 지시 2026-12-06 “동시에 해도 되는 것들은 해”",
+    "사용자 지시 2026-12-06 (기준판 r7·r3 지정, 迷因水母 쪽 과감한 시험 4 + 섞은 판 3, 길이 늘림 허용)"
+  ],
+  "paths": {
+    "write": [
+      "video/src/film/v5/candidates/V08C/m1/**",
+      "video/public/art/film-v5/V08D/m1/**",
+      "video/public/audio/film-sfx-20261206/V08-m1-*",
+      "video/out/film-v5/candidates/V-08/m1/**",
+      "docs/evidence/V-08/m1/**",
+      "docs/specs/V-08_m1.report.md"
+    ],
+    "read": [
+      "AGENTS.md",
+      "docs/specs/V-08_BOLD_MEIYIN_VARIANTS.md",
+      ".agents/skills/xetopia-film-style/**",
+      "docs/specs/V-07*.md",
+      "docs/evidence/V-07/**",
+      "video/out/film-v5/candidates/V-07/**",
+      "video/src/film/v5/candidates/V07C/**",
+      "video/public/art/film-v5/**",
+      "video/public/audio/**",
+      "game/boss/**",
+      "game/world/src/**",
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "docs/evidence/V-06/**",
+      "docs/specs/V-08_MIXES.md",
+      "docs/specs/V-08_*.report.md",
+      "docs/evidence/V-08/**",
+      "video/out/film-v5/candidates/V-08/**",
+      "video/src/film/v5/candidates/V08C/**",
+      "video/public/art/film-v5/V08D/**"
+    ],
+    "protect": [
+      "game/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "story_handoff_cp15/**",
+      ".agents/**",
+      ".claude/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "video/package.json",
+      "video/package-lock.json",
+      "video/src/film/v5/candidates/V07C/**",
+      "video/public/art/film-v5/V07D/**",
+      "video/out/film-v5/candidates/V-07/**",
+      "docs/evidence/V-07/**",
+      "video/out/film-v5/candidates/V-06/**",
+      "docs/evidence/V-06/**",
+      "video/src/Root.tsx",
+      "video/src/index.ts"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "V-08e-r1",
+    "text": "작업 ID V-08e, V-08 방향 M1 영화형(A+B) (출력 폴더 이름 m1). docs/specs/V-08_MIXES.md의 섞은 판 M1 하나만 만든다. 내용 기준은 docs/specs/V-08_BOLD_MEIYIN_VARIANTS.md, 숏 계획·공통 수정(X 모델 머스터드 평면, 두 빛이 눈처럼 읽히지 않게, ? 분명히, 순수 검정 금지, 글자 겹침 금지)·동시 실행 경로(자기 폴더에만 쓰기, video/src/Root.tsx 수정 금지, 자체 entry.ts로 렌더)는 V-08_MIXES.md를 반드시 따른다. 다른 Codex 실행이 같은 저장소에서 동시에 돌고 있다 — 다른 방향 파일을 만들거나 고치거나 지우지 않는다. 먼저 .agents/skills/xetopia-film-style/SKILL.md와 그 참고 문서를 읽고, 명세가 가리키는 참고 이미지와 기준판(V-07 c04-r7·c08-r3) 프레임을 view_image 도구로 실제로 연다. 원화는 내장 image_gen, 렌더는 Remotion renderMedia. 게임 파일·V5 JSON을 고치지 않는다. 퍼즐 값을 출력·기록하지 않는다. 목소리·TTS 금지. 네트워크·설치 금지. .env를 읽지 않는다. 이전 판(V-07·V-06) 산출물을 바꾸지 않는다.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 부록의 경로 안에서만 한다. package.json·lock은 고치지 않는다. 보고는 docs/specs/V-08_m1.report.md."
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-06",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "render",
+      "image-gen"
+    ],
+    "status": "verified",
+    "quote": "AI가 대표 장면을 골라 새 기준 원화와 짧은 영상을 만든다 … 성격이 다른 두 번째 짧은 장면에 적용한다 … 반복적인 추출·정리·구현 단계마다 사용자 확인을 요청하지 말고, 이미 허용된 범위에서 진행한다.",
+    "at": "2026-12-06T02:02:31.526Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "V-08e",
+      "repo": "main",
+      "baseline": {
+        "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
+        "checkpoint": "cp22-r2"
+      },
+      "specPath": "docs/specs/V-08_MIXES.md",
+      "specSha256": "2944a3f533a52e9f8969da29162154a8f550bef121218f51770683d05c088f4f",
+      "dispatchText": "작업 ID V-08e, V-08 방향 M1 영화형(A+B) (출력 폴더 이름 m1). docs/specs/V-08_MIXES.md의 섞은 판 M1 하나만 만든다. 내용 기준은 docs/specs/V-08_BOLD_MEIYIN_VARIANTS.md, 숏 계획·공통 수정(X 모델 머스터드 평면, 두 빛이 눈처럼 읽히지 않게, ? 분명히, 순수 검정 금지, 글자 겹침 금지)·동시 실행 경로(자기 폴더에만 쓰기, video/src/Root.tsx 수정 금지, 자체 entry.ts로 렌더)는 V-08_MIXES.md를 반드시 따른다. 다른 Codex 실행이 같은 저장소에서 동시에 돌고 있다 — 다른 방향 파일을 만들거나 고치거나 지우지 않는다. 먼저 .agents/skills/xetopia-film-style/SKILL.md와 그 참고 문서를 읽고, 명세가 가리키는 참고 이미지와 기준판(V-07 c04-r7·c08-r3) 프레임을 view_image 도구로 실제로 연다. 원화는 내장 image_gen, 렌더는 Remotion renderMedia. 게임 파일·V5 JSON을 고치지 않는다. 퍼즐 값을 출력·기록하지 않는다. 목소리·TTS 금지. 네트워크·설치 금지. .env를 읽지 않는다. 이전 판(V-07·V-06) 산출물을 바꾸지 않는다.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 부록의 경로 안에서만 한다. package.json·lock은 고치지 않는다. 보고는 docs/specs/V-08_m1.report.md.",
+      "dispatchTextSha256": "64d01ce2aaf57c54309660b8af08809055994ff574f75cead72ed1e94aab1678",
+      "write": [
+        "video/src/film/v5/candidates/V08C/m1/**",
+        "video/public/art/film-v5/V08D/m1/**",
+        "video/public/audio/film-sfx-20261206/V08-m1-*",
+        "video/out/film-v5/candidates/V-08/m1/**",
+        "docs/evidence/V-08/m1/**",
+        "docs/specs/V-08_m1.report.md"
+      ],
+      "protect": [
+        "game/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "story_handoff_cp15/**",
+        ".agents/**",
+        ".claude/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "video/package.json",
+        "video/package-lock.json",
+        "video/src/film/v5/candidates/V07C/**",
+        "video/public/art/film-v5/V07D/**",
+        "video/out/film-v5/candidates/V-07/**",
+        "docs/evidence/V-07/**",
+        "video/out/film-v5/candidates/V-06/**",
+        "docs/evidence/V-06/**",
+        "video/src/Root.tsx",
+        "video/src/index.ts"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "d8b2df6d99231275192309423b558f06693166bd066320846584487700b0ac4b",
+    "legacy": null,
+    "note": "V-08 M1 영화형(A+B), M1–M3 동시 실행(사용자 “동시에 해도 되는 것들은 해”)"
+  },
+  "log": [
+    {
+      "at": "2026-12-06",
+      "to": "approved",
+      "by": "Master",
+      "note": "M1 영화형(A+B) 동시 실행 승인(A–D 검수 반영, 쓰기 경로 분리)"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "프레임 검수"
+    }
+  ],
+  "next": "V-08e-r1 → 검수",
+  "runs": [
+    {
+      "name": "V-08e-r1",
+      "ended": "2026-12-06",
+      "result": "M1 영화형(A+B). C04 11.2초·C08 9.1초, 검사 82개 통과. Master: X 머스터드 평면 복원(#D8AC4E), 분필 끝에서 크기·높이 다른 네 갈래 빛, ? 분명함, 거대 홀·달빛 줄기·바닥 ? 빛 자국 — 지금까지 가장 완성도 높음 / C04 끝 관객 가리키는 동작이 잘 안 보임"
+    }
+  ]
+}

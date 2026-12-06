@@ -1,0 +1,277 @@
+{
+  "render": "Remotion renderMedia",
+  "concurrency": 2,
+  "media": {
+    "C04_m3.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 354,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 11.8,
+      "audioDuration": 11.8,
+      "LUFS": -16.48,
+      "dBTP": -1.75,
+      "sha256": "8c9168fe478443f2dda09bf853d410e5e2359a273e1814b3063f9fec60c07e7b",
+      "passed": true
+    },
+    "C04_m3_960.mp4": {
+      "dimensions": [
+        960,
+        600
+      ],
+      "frames": 354,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 11.8,
+      "audioDuration": 11.8,
+      "LUFS": -16.48,
+      "dBTP": -1.75,
+      "sha256": "f8a1ecacbcdc73590eb89e57bafeaf29a0d912b40c3f6592d3cda019ec4f94bd",
+      "passed": true
+    },
+    "C04_m3_handles.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 384,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 12.8,
+      "audioDuration": 12.8,
+      "LUFS": -16.62,
+      "dBTP": -1.7,
+      "sha256": "d68af7665e8510dcbdbb5f061477363b7fd1fd521a30c1226b087841cccfb884",
+      "passed": true
+    },
+    "C08_m3.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 288,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 9.6,
+      "audioDuration": 9.6,
+      "LUFS": -16.49,
+      "dBTP": -1.83,
+      "sha256": "0fa4aee5549abb2271ea2a5ad85e8c1fddf8e33cd72c13a91ec01877aa528b1c",
+      "passed": true
+    },
+    "C08_m3_960.mp4": {
+      "dimensions": [
+        960,
+        600
+      ],
+      "frames": 288,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 9.6,
+      "audioDuration": 9.6,
+      "LUFS": -16.49,
+      "dBTP": -1.83,
+      "sha256": "e21a06d34085e7056aca603105ce0f264451d105ca7c3b9e475c5e5c01f5bc0d",
+      "passed": true
+    },
+    "C08_m3_handles.mp4": {
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "frames": 318,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "videoDuration": 10.6,
+      "audioDuration": 10.6,
+      "LUFS": -16.45,
+      "dBTP": -1.86,
+      "sha256": "35b03ef8098d6320c2a9547746dcf1990ec3f669394a8a92145363419c7e0816",
+      "passed": true
+    }
+  },
+  "shots": {
+    "C04": [
+      [
+        0,
+        87
+      ],
+      [
+        88,
+        222
+      ],
+      [
+        223,
+        246
+      ],
+      [
+        247,
+        353
+      ]
+    ],
+    "C08": [
+      [
+        0,
+        84
+      ],
+      [
+        85,
+        127
+      ],
+      [
+        128,
+        211
+      ],
+      [
+        212,
+        287
+      ]
+    ]
+  },
+  "brightness": {
+    "C04": {
+      "count": 354,
+      "maxAdjacentMeanLuma": 32.3713,
+      "frames": [
+        246,
+        247
+      ],
+      "percentLegalRange": 14.781,
+      "minimum": 51.508
+    },
+    "C08": {
+      "count": 288,
+      "maxAdjacentMeanLuma": 9.5937,
+      "frames": [
+        127,
+        128
+      ],
+      "percentLegalRange": 4.381,
+      "minimum": 51.033
+    }
+  },
+  "hold": {
+    "C08_m3.mp4": {
+      "frames": 50,
+      "first": 238,
+      "last": 287,
+      "distinctDecodedRGB": 1
+    },
+    "C08_m3_960.mp4": {
+      "frames": 50,
+      "first": 238,
+      "last": 287,
+      "distinctDecodedRGB": 1
+    }
+  },
+  "geometry": {
+    "measuredDots": [
+      [
+        435.884,
+        824.66
+      ],
+      [
+        466.652,
+        824.703
+      ]
+    ],
+    "bossDots": [
+      [
+        435.818,
+        824.427
+      ],
+      [
+        466.65,
+        824.25
+      ]
+    ],
+    "errorsDots": [
+      0.242,
+      0.453
+    ],
+    "floor": 966,
+    "bossFloor": 967.5,
+    "floorError": 1.5,
+    "ringCrossings": [
+      1420.884,
+      1662.659
+    ],
+    "ringX": 1541.7715,
+    "bossRingX": 1541.771,
+    "ringError": 0.001,
+    "declaredRingY": 853.4399999999999,
+    "declaredRingRadii": [
+      120.96,
+      145.92
+    ],
+    "scale": 1.92,
+    "offsetY": 62.4
+  },
+  "joins": {
+    "C04": {
+      "leadMeanAbsRGB": 1.208,
+      "bodyMaxFrameMeanAbsRGB": 1.567,
+      "tailMeanAbsRGBOrMaxVsDissolve": 1.219,
+      "passed": true
+    },
+    "C08": {
+      "leadMeanAbsRGB": 1.243,
+      "bodyMaxFrameMeanAbsRGB": 1.369,
+      "tailMeanAbsRGBOrMaxVsDissolve": 2.39,
+      "passed": true
+    }
+  },
+  "protection": {
+    "files": 3088,
+    "delta": [],
+    "unchanged": true
+  },
+  "readability": {
+    "floorMarks390": [
+      {
+        "chalkPixels": 85,
+        "width": 18,
+        "height": 20
+      },
+      {
+        "chalkPixels": 111,
+        "width": 21,
+        "height": 22
+      },
+      {
+        "chalkPixels": 151,
+        "width": 24,
+        "height": 25
+      }
+    ],
+    "modelOpaqueBasePixels": 138567,
+    "pureBlackDecodedPixelsAt192x120": {
+      "C04": 0,
+      "C08": 0
+    },
+    "brightBalloonInteriorPixelsAtHold": 0,
+    "readableMarks": true
+  },
+  "passed": true
+}
