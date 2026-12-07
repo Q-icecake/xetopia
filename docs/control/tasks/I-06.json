@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 10,
+  "rev": 11,
   "baseline": {
     "commit": "cba78bdc12f4d26b4002bbd1b69e392eacc31068",
     "checkpoint": "cp24-r1"
@@ -80,7 +80,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -196,6 +196,12 @@
       "at": "2026-12-07",
       "by": "Master",
       "note": "배포 완료: 커밋 cba78bd·cbc3231·9bfa89c를 origin/main에 push(deed7fe..9bfa89c). GitHub Release v0.3.0(Latest, 태그 9bfa89c, ZIP 142,341,125바이트 sha256 1c7d807a…5873). Pages 워크플로 성공, 공개 주소에서 v0.3.0 번들·영상 V00/V21·오프닝 재생 확인, 콘솔 오류 0. 사용자 확인 전"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: I-09 (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 확인(공개 웹판·Windows ZIP·부스 스피커 청음)",
@@ -224,5 +230,11 @@
       "sandbox": "workspace-write",
       "hosted": "DispatchDock"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "I-09",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "v0.3.0 배포는 v0.3.1로 대체. v0.3.1(cp24-r3)에 들어 있다. 사용자 확인은 v0.3.1 플레이·부스 청음(I-09) 한 번으로 받는다. 사용자 승인 기록이 아니다."
+  }
 }

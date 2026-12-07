@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 3,
+  "rev": 4,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -182,7 +182,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -369,6 +369,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r3 프레임 검수 통과. 사용자 시청 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11e (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 시청(25편 모음 페이지)",
@@ -388,5 +394,11 @@
       "ended": "2026-12-06",
       "result": "V16–V20 r2 영상(_m3r2, V20 full 50.5초). E1 멈춘 시계, E2 증명 칸 겨자, E3 빈 면 53.7→4.1%, E4 첫 획 두 칸, E5 창 너머 시상대·파수꾼, E6 석판 한 획+파란 종이 밀어냄. _work-e 397MB는 Master가 삭제"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11e",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

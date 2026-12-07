@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 1,
+  "rev": 2,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -149,7 +149,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -286,6 +286,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "보고·큐 시트·동기 그림 검수 통과. 사용자 청음 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: A-18a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 청음 → 25편 소리 적용",
@@ -295,5 +301,11 @@
       "ended": "2026-12-06",
       "result": "재료 37개(K1 AI 659Hz 한 음색 3길이, K2 X 동기 미-솔-시 마림바+변주 셋, K3 파수꾼, K4 효과음·장소 울림, K5 맵 음악 다섯 바탕), V02·V17 시범(게임용·시청용·handles), 큐 18개 전부 ±2프레임, 시청용 -16 LUFS. 예전 믹스 0, 네트워크 0. _work 94MB는 Master가 삭제"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "A-18a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "사운드 키트는 25편 s1 소리판(A-18, 사용자 “소리는 다 괜찮아”)에 적용됐다. 사용자 승인 기록이 아니다."
+  }
 }

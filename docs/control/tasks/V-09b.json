@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 1,
+  "rev": 2,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -99,7 +99,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -184,6 +184,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r1 검수, 사용자 선택 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: A-18b (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 세계 선택",
@@ -193,5 +199,11 @@
       "ended": "2026-12-06",
       "result": "갸루 세계 A(벽돌·하트 사슬 종이 무대)/B(거대한 리본 회랑) + V01–V05·V22 기준 원화 6장. Master: 게임 갸루 색·소품을 지킨 종이 겹 세계, X 모델 일관, 반쯤 찬 출구 홈·연습이 접히는 병풍 같은 개념 그림 좋음 / 주의: V03·V05에서 X가 바닥에서 떠 보임(P2 발 닿음은 영상 단계에서 검사)"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "A-18b",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

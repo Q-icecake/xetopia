@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 2,
+  "rev": 3,
   "baseline": {
     "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
     "checkpoint": "cp22-r2"
@@ -91,7 +91,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -182,6 +182,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "7개 블라인드(뜻 먼저): C04 M1>A>M2>M3>기준판>C>D>B, C08 M3>M1>A>M2>기준판>B>D>C. AI 판단, 사용자 승인 아님"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 시청·선택",
@@ -196,5 +202,11 @@
       "ended": "2026-12-06",
       "result": "방향 B 연기와 크기. C04 11.2초·C08 9.1초, 검사 63개 통과. Master: 크기 대비·거대 홀·파수꾼 저각·두루마리 위를 걷는 X 좋음 / 근접 X가 두께 있는 장난감 블록처럼 바뀜, 관객을 가리키는 팔이 원통처럼 읽힘, C08 빛이 분필 끝이 아닌 머리 위에서 생김. _work 101.5MiB 남음(삭제 거절)"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

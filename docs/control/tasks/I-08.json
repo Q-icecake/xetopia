@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 5,
+  "rev": 6,
   "baseline": {
     "commit": "14557edda615dfb4c1be6c6e0e17b8cf2c5e0322",
     "checkpoint": "cp24-r2"
@@ -123,7 +123,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -262,6 +262,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "I-08-r2 검수: 배경 64.4초 장면(글자 없음), 7크기 캡처 확인. 단위 21/21(sound-check+return-sound) 직접 실행, verify cp24-r3 통과, 브라우저에서 들어 보기 → 시작하기 → V00 소리 재생(볼륨 0.382), 오프닝 보기 단추 없음 확인. 회귀 245/247(기존 quiz-theme 2건)"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: I-09 (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "I-09 v0.3.1 꾸러미. 사용자 화면·부스 청음 확인은 따로",
@@ -282,5 +288,11 @@
       "sandbox": "workspace-write",
       "hosted": "DispatchDock"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "I-09",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "v0.3.1(cp24-r3)에 들어 있다. 사용자 확인은 v0.3.1 플레이·부스 청음(I-09) 한 번으로 받는다. 사용자 승인 기록이 아니다."
+  }
 }

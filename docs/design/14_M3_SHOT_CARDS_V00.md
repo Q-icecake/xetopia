@@ -1,7 +1,7 @@
 # V00 오프닝 · M3 숏 정보 카드
 
 - 작성: Claude design(Master), 2026-12-06.
-- 근거: 사용자 결정 “25편 전부 · 길이 제한 없음 · V00부터 M3로”(`00_START_HERE.md` §5).
+- 근거: 사용자 결정 “25편 전부 · 길이 제한 없음 · V00부터 M3로”(`00_START_HERE.md` §2).
 - 대사·컷의 뜻: `docs/planning/XETOPIA_STORY_V5.json` `scenes[V00]`. 수정하지 않는다.
 - 화풍 기준: `.agents/skills/xetopia-film-style/references/direction-m3.md`.
 - 연출 참고: 감독판 r3(`video/out/film-v5/V00/DC/r3/`).

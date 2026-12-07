@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 1,
+  "rev": 2,
   "baseline": {
     "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
     "checkpoint": "cp22-r2"
@@ -92,7 +92,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -166,6 +166,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "프레임 검수"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "M1–M3 명세",
@@ -175,5 +181,11 @@
       "ended": "2026-12-06",
       "result": "방향 C 이어지는 전환. C04 11.8초·C08 8.6초, 검사 14항목 통과. Master: 가장 풍부한 종이 겹 서재-성당, C03 파란 두루마리 위에 겹쳐 펼침 좋음 / C04 구멍의 ? 거의 안 보임, C08 중간 두 빛이 나란히 큰 원이라 다시 눈처럼 읽힘, X에 부드러운 입체 음영. _work 305.97MiB 남음(정리 차단)"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

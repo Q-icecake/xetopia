@@ -13,7 +13,7 @@ Phaser 3.90.0·TypeScript·Vite 월드와 JavaScript 퍼즐로 된 축제용 수
 - 게임 상태·정답 검증·이벤트·출구·보스 승리: 실제 코드 `game/world/src/{campaign,bridge,*-model}.ts`, `game/minigames/*course*.mjs`, `game/boss/runtime.mjs`.
 - 미술: 현재 실행 화면, `game/art/`, `game/boss/renderer.mjs`. 예전 제출 원본은 참고 자료다.
 - 이야기 보존 기준: `story_handoff_cp15/XETOPIA_APPROVED_STORY.json`(CP15-approved-1.0)과 `XETOPIA_GEMINI_PRODUCTION.txt`. 읽기 전용이며 대사·컷·길이·재생/스킵 정책의 원래 승인본이다.
-- 현재 영상 제작 기준: `docs/planning/XETOPIA_STORY_V5.json`(`USER_APPROVED_DIRECTION`, 2026-11-12 사용자 “이대로 진행”, CP15 승인본을 `readOnlyBaseline`으로 가리킴). 영상의 대사·컷·길이는 이 JSON에서만 읽고 바꾸지 않는다. 이전 판(V4 등)의 결정 기록은 그대로 둔다. 기준이 불명확한 자료는 임의로 확정하지 않고 보고한다. 대본 승인은 렌더 승인과 다르며, 장면마다 프리뷰·오디오 검수가 따로 필요하다.
+- 현재 영상 제작 기준: `docs/INDEX.md` 0절 ‘현재 기준’ 표의 승인 대본 JSON(판마다 이전 판을 `readOnlyBaseline`으로 가리킴). 영상의 대사·컷·길이는 그 JSON에서만 읽고 바꾸지 않는다. 이전 판(V4·V5 등)과 그 결정 기록은 그대로 둔다. 기준이 불명확한 자료는 임의로 확정하지 않고 보고한다. 대본 승인은 렌더 승인과 다르며, 장면마다 프리뷰·오디오 검수가 따로 필요하다.
 - 자료가 충돌하면 장면 ID·파일·차이·영향을 보고한다. 원문이나 게임 규칙을 임의로 고쳐 맞추지 않는다. `04_SCENE_HANDOFF_TEMPLATE.json`·`08_APPROVED_STORY_TEMPLATE.txt`는 승인본이 아니다.
 
 ## 3. 보존과 작업 단위
@@ -40,7 +40,7 @@ Phaser 3.90.0·TypeScript·Vite 월드와 JavaScript 퍼즐로 된 축제용 수
 
 ## 6. 검증과 보고
 
-- 실행: `node game/server.mjs` → `http://127.0.0.1:5173/checkpoints/cp16-r2/`(현재 고정본). 기존 서버를 끄지 말고 필요하면 `PORT`로 다른 포트를 쓴다.
+- 실행: `node game/server.mjs` → `http://127.0.0.1:5173/checkpoints/<현재 고정본>/`(`docs/INDEX.md` 0절). 기존 서버를 끄지 말고 필요하면 `PORT`로 다른 포트를 쓴다.
 - 덮어쓰지 않는 회귀 검사:
 
 ```powershell

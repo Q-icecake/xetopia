@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 2,
+  "rev": 3,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -152,7 +152,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -300,6 +300,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r2 프레임 검수 통과: 자막 없이 C01 월계·바랜 액자, C02 시상대→길, C03 상징 계주, C04 낙서→그림, C05 끊긴 다리 이어짐, C06 바통. 사용자 시청 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11f (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 시청(25편 모음 페이지)",
@@ -314,5 +320,11 @@
       "ended": "2026-12-06",
       "result": "V21_m3r2 39.067초. F1 파랑 제거, F2 종이 판 넷+객석, F3 바통 팔 끝, F4 겹침 0, F5 컷별 요점 화면화. _work-f 157MB는 Master가 삭제"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11f",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

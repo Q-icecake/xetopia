@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 3,
+  "rev": 4,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -180,7 +180,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -365,6 +365,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r3 프레임 검수 통과. 사용자 시청 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11d (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 시청(25편 모음 페이지)",
@@ -384,5 +390,11 @@
       "ended": "2026-12-06",
       "result": "6편 r2 영상(_m3r2). D1 밝은 격자, D2 끊긴 다리와 마을, D3 파란 탐색 후 첫 줄, D4 조각 셋 결합, D5 이름 패 18%, D6 자막 줄바꿈. _work-d 764MB는 Master가 삭제"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11d",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

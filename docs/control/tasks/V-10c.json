@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 2,
+  "rev": 3,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -177,7 +177,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -350,6 +350,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r2 프레임 검수 통과. 남은 작은 점: V09 C01 청록 선(파랑 경계), V09 C04 파란 다리 작음, V09 C02 빛 띠 가늚. ref-vs-ours.jpg는 커밋 제외. 사용자 시청 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11c (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 시청(25편 모음 페이지)",
@@ -364,5 +370,11 @@
       "ended": "2026-12-06",
       "result": "6편 69.5초. C1 V09 파랑 0%, C2 빛과 나란히 달림, C3 X 기울기 후 파란 다리, C4 교과서 판 솟음, C5 X 6.83→11.5%, C6 석판 화살표. V06·V07·V23은 r1과 동일. _work-c 469MB는 Master가 삭제"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11c",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

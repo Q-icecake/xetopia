@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 1,
+  "rev": 2,
   "baseline": {
     "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
     "checkpoint": "cp22-r2"
@@ -93,7 +93,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -167,6 +167,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "프레임 검수"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "V-08e-r1 → 검수",
@@ -176,5 +182,11 @@
       "ended": "2026-12-06",
       "result": "M1 영화형(A+B). C04 11.2초·C08 9.1초, 검사 82개 통과. Master: X 머스터드 평면 복원(#D8AC4E), 분필 끝에서 크기·높이 다른 네 갈래 빛, ? 분명함, 거대 홀·달빛 줄기·바닥 ? 빛 자국 — 지금까지 가장 완성도 높음 / C04 끝 관객 가리키는 동작이 잘 안 보임"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

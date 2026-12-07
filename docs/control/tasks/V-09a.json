@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 1,
+  "rev": 2,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -99,7 +99,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -184,6 +184,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r1 검수, 사용자 선택 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 세계 선택",
@@ -193,5 +199,11 @@
       "ended": "2026-12-06",
       "result": "V00 장소 5곳 기준 원화 + C14 세계 A/B. Master: X 모델 일관, 종이 겹 구름(C13)·노트 탑(C05) 좋음 / 문제: C11 질문 글자가 V5 원문 앞부분(“AI가 증명까지 해내는 시대,”)이 빠짐 → 글자는 영상 단계에서 코드로 원문 합성, 방 전체가 자두·자홍 한 색이라 C01–C06 따뜻한 방 → C07–C10 파랑 침범의 색 변화가 약함"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

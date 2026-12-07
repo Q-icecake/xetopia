@@ -79,8 +79,8 @@
     "artifact": null
   },
   "next": "없음",
-  "rev": 2,
-  "updated": "2026-11-20",
+  "rev": 3,
+  "updated": "2026-12-08",
   "log": [
     {
       "at": "2026-11-20",
@@ -93,6 +93,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "시험 실행 정상 종료, 검수 pass"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: E-08 (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "runs": [
@@ -114,5 +120,11 @@
     "evidence": "두 파일 첫 줄을 정확히 보고, 파일 변경 0, git 상태·stage 0 불변, 주요 ACL 7곳 SDDL 불변. 이벤트·진행 로그 형식은 0.164 실행과 같음(DispatchDock 정규화 형식)",
     "notes": "응답 자체에는 모델 이름이 없다. 실제 모델은 “전달 인자를 서버가 받아 정상 처리”로만 확인. medium·high·xhigh는 실행하지 않음",
     "keepChecked": null
+  },
+  "supersededBy": {
+    "id": "E-08",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "모델 시험 결과는 E-08 모델 정책 v2(`docs/control/README.md` §10)에 반영됐다. 사용자 승인 기록이 아니다."
   }
 }

@@ -126,10 +126,16 @@
       "to": "reviewed",
       "by": "Master",
       "note": "G-02e-r2 검수 pass-notes: 배경 b, base #3d3742, 회귀 184/186(기준 실패 동일), 열림 615/312ms, 다른 맵 동일. 메모: (나)는 라벤더 회보라로 월드보다 채도 낮음"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: I-09 (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
-  "rev": 1,
-  "updated": "2026-12-04",
+  "rev": 2,
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -209,5 +215,11 @@
       "name": "G-02e-r2",
       "result": "pass-notes"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "I-09",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "v0.3.1(cp24-r3)에 들어 있다. 사용자 확인은 v0.3.1 플레이·부스 청음(I-09) 한 번으로 받는다. 사용자 승인 기록이 아니다."
+  }
 }

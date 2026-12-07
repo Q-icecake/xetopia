@@ -82,10 +82,16 @@
       "to": "reviewed",
       "by": "Master",
       "note": "I-02-r1 검수: 웹 80MB·ZIP 111MB, 첫 상자까지 오류 0. 사용자 “ㅇㅇㅇ”로 커밋·Pages·릴리스 진행"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: I-09 (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
-  "rev": 1,
-  "updated": "2026-12-04",
+  "rev": 2,
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -129,5 +135,11 @@
     },
     "scopeSha256": "bcb563e6344c27029a1ecbced9c80e269e60e793345badcc0bb4a5cb84166ce4",
     "legacy": null
+  },
+  "supersededBy": {
+    "id": "I-09",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "v0.1.0 배포는 v0.3.1로 대체. v0.3.1(cp24-r3)에 들어 있다. 사용자 확인은 v0.3.1 플레이·부스 청음(I-09) 한 번으로 받는다. 사용자 승인 기록이 아니다."
   }
 }

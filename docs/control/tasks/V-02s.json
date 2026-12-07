@@ -103,10 +103,16 @@
       "to": "reviewed",
       "by": "Master",
       "note": "V-02s-r1 검수 pass-notes(s2 최종). 움직이는 시간 b6 41% / S1 48% / S2 58% / S3 48%. S1은 D 배경 유지+X를 셀 윤곽으로, S2는 빈 칠판의 분필 한 줄(배경 세계 사라짐), S3는 게임 같은 픽셀. 사용자 선택 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
-  "rev": 1,
-  "updated": "2026-12-04",
+  "rev": 2,
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -167,5 +173,11 @@
     "scopeSha256": "736a3c69e55fdda7d1a7fa42501a0c56cc899ee1b51be42e31d37aa8fbec8bfd",
     "legacy": null,
     "ultraBasis": "D-06"
+  },
+  "supersededBy": {
+    "id": "V-11a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
   }
 }

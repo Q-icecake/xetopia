@@ -87,10 +87,16 @@
       "to": "reviewed",
       "by": "Master",
       "note": "A-12-r1 pass-notes. 78컷·77줄 V5 일치, 효과음 193건 중 175 보유 음원, 빈 곳 18건 CC0 후보 8. 6.5음절/초에서 2줄 1프레임 초과(V17_C01, V21_C03). A-12.json을 A-13 스크립트가 잘못 덮어써 재생성함"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: A-18a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
-  "rev": 1,
-  "updated": "2026-12-04",
+  "rev": 2,
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -132,5 +138,11 @@
     },
     "scopeSha256": "a7d4b91222549a7fe873494f623e87fa541ba5708d9118c71ceabbf9135d1569",
     "legacy": null
+  },
+  "supersededBy": {
+    "id": "A-18a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "목소리 자리·옛 효과음 후보는 방안 A 소리판(A-17·A-18)으로 대체됐다. 사용자 승인 기록이 아니다."
   }
 }

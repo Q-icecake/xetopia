@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 1,
+  "rev": 2,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -99,7 +99,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -184,6 +184,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r1 검수, 사용자 선택 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11e (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 세계 선택",
@@ -193,5 +199,11 @@
       "ended": "2026-12-06",
       "result": "공포 세계 A(장미·벽돌 성당 + 멈춘 태엽 시계)/B(같은 창과 태엽 사이로 접혀 들어간 종이) + V16–V19·V20 C02 기준 원화 5장. Master: 게임 공포 성당과 V-08 기준판 서재-성당 사이를 잇는 색·형태, X 모델 일관 / 주의: V20 C02 두루마리가 회색 양피지·붉은 자국이라 C04의 크림 두루마리(P4 같은 물건)와 다름 → 영상 단계에서 C04 두루마리로 통일. V20 다른 컷(C01·C03·C05–C07)은 원화 없음. _work 2.9MB는 Master가 지움"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11e",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

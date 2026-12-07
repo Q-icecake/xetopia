@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 1,
+  "rev": 2,
   "baseline": {
     "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
     "checkpoint": "cp22-r2"
@@ -81,7 +81,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -152,6 +152,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "검수 완료, deliverables/art-directions-20261205 로 사용자 전달"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자가 방향 선택 → 선택 방향으로 V20 움직임 시험 명세",
@@ -161,5 +167,11 @@
       "ended": "2026-12-05T17:01+08:00",
       "result": "25장+비교 시트. 새 검수자 순위 D3>D0>D4>D2>D1, 제안 D3+D4. D3 두건 모양 불일치, 공통 S2 빛점·S4 분필 뜸"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

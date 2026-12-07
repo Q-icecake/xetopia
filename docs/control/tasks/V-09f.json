@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 1,
+  "rev": 2,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -99,7 +99,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -184,6 +184,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r1 검수, 사용자 선택 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11f (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 세계 선택",
@@ -193,5 +199,11 @@
       "ended": "2026-12-06",
       "result": "V21 세계 A(보라 성당 창틀)/B(찢긴 책장 창 + 시상대가 펼쳐진 종이 길) + C02 기준 원화(B). Master: B의 “시상대가 길로 펼쳐짐”은 엔딩 뜻(누구나 들어올 자리)과 맞음, X 모델 일관 / 주의: V00·갸루와 같은 자홍·자두 계열이라 엔딩의 해소감(색 변화)이 약함"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11f",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

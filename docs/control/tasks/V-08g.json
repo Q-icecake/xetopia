@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 7,
+  "rev": 8,
   "baseline": {
     "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
     "checkpoint": "cp22-r2"
@@ -154,7 +154,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -324,6 +324,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r7 프레임 검수. 사용자 시청 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 시청",
@@ -363,5 +369,11 @@
       "ended": "2026-12-06",
       "result": "M3 r7 C04 D: r4 X를 통째로 기울이고 콩 튀기·카메라 보기. Master: x-model.jpg와 11.0초 원본에서 X 실루엣 유지 확인(네 팔 90° 유지, 나무·버섯 모양 없음), 다리·두루마리·A→B 유지. 사람 시청·청취 검수 없음. _work 남음"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

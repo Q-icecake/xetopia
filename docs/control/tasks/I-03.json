@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 5,
+  "rev": 6,
   "baseline": {
     "commit": "64e5c7741819e9d9ec4b34833e4a00aab20849ed",
     "checkpoint": "cp21-r3"
@@ -101,7 +101,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -232,6 +232,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r3 점검: guide-host 한 줄(options.clock), 영상 중 challengeMs 0ms, 시계 4/4·결과 88/88·cp22-r2 48/48, 회귀 185/187(기존 2건). 실행 기록 퍼즐 출력 80곳 가림"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: I-09 (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "I-04 배포 꾸러미 → 커밋·push",
@@ -257,5 +263,11 @@
       "observedAt": "2026-12-05T00:38:42.172Z",
       "evidence": ".codex-runs/I-03-r3.md, docs/specs/I-03b_GUIDE_CLOCK_HOLD.report.md"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "I-09",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "셀 영상은 s1 영상(I-05)으로 바뀌었다. v0.3.1(cp24-r3)에 들어 있다. 사용자 확인은 v0.3.1 플레이·부스 청음(I-09) 한 번으로 받는다. 사용자 승인 기록이 아니다."
+  }
 }

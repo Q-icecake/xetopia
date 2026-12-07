@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 2,
+  "rev": 3,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -177,7 +177,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -350,6 +350,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r2 프레임 검수 통과. 남은 작은 점: V02 C02 위쪽 빈 벽, 네 물건이 작음. 사용자 시청 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: A-18b (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 시청(25편 모음 페이지)",
@@ -364,5 +370,11 @@
       "ended": "2026-12-06",
       "result": "6편 61.233초(r1과 같음). B1 V05 대사 V5 원문 복원, B2–B6 화면화. V01·V03·V22는 r1과 동일. _work-b 비어 있음"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "A-18b",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

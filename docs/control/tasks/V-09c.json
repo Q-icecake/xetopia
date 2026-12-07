@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 1,
+  "rev": 2,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -99,7 +99,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -184,6 +184,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r1 검수, 사용자 선택 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11c (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 세계 선택",
@@ -193,5 +199,11 @@
       "ended": "2026-12-06",
       "result": "무인도 세계 A(유적 안뜰)/B(아치 뒤 해안 협곡) + V06–V10·V23 기준 원화 6장. Master: 초록 유적으로 다른 맵과 색이 갈림, X 모델 일관, V10 파란 결과물은 V5 원문(AI), V23 섬만큼 펼쳐진 회로도 좋음 / 주의: A·B 차이가 배경 한 겹뿐이라 B가 덜 과감함, 종이 겹(찢긴 가장자리)이 다른 묶음보다 약하고 일반 삽화에 가까움"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11c",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

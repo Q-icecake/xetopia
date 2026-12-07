@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 2,
+  "rev": 3,
   "baseline": {
     "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
     "checkpoint": "cp22-r2"
@@ -152,7 +152,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -300,6 +300,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r2 프레임 검수 통과(자막 가린 16컷 시트, C03 원해상도 확인). 사용자 시청 대기"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 시청(25편 모음 페이지)",
@@ -314,5 +320,11 @@
       "ended": "2026-12-06",
       "result": "V00_m3r2 74.633초(r1과 같음). A1 가득 찬 칠판+빛나는 빈칸 3.22배, A2 컷마다 한 장 원화로 16/16 선명도 상승, A3 칠판 세 번 쓰고 지움+글줄 계단 마지막 단 비움, A4–A7 완료. _work-a 264MB는 Master가 삭제"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

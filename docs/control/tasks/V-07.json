@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 3,
+  "rev": 4,
   "baseline": {
     "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
     "checkpoint": "cp22-r2"
@@ -101,7 +101,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -195,6 +195,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "r3 프레임 확인·블라인드 3차(C04 r7 근소, C08 r3 우세). 수정 2회 소진, 남은 문제는 13 기록에. AI 판단, 사용자 승인 아님"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "사용자 시청·결정(전체 적용 여부)",
@@ -214,5 +220,11 @@
       "ended": "2026-12-06",
       "result": "C04 r7 45/45·C08 r3 60/60. 블라인드 3차: C04 r7 근소 우세(확신 낮음), C08 r3 우세(약 80%)"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "V-11a",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "M3 화풍 결정(2026-12-06) 뒤 V-11·A-18 판으로 대체됐다. 게임 영상은 game/media/film/s1/(I-05). 사용자 승인 기록이 아니다."
+  }
 }

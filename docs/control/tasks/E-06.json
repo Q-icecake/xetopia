@@ -92,10 +92,16 @@
       "to": "reviewed",
       "by": "Master",
       "note": "승인 “네 가지 모두 승인”, 보관 후 두 파일 수정"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: D-08 (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
-  "rev": 4,
-  "updated": "2026-11-20",
+  "rev": 5,
+  "updated": "2026-12-08",
   "result": {
     "at": "2026-11-20T15:27:52.623Z",
     "archive": [
@@ -106,5 +112,11 @@
       "docs/roles/design.md": "b44dd8384e86c174ea43ab8e2157255366d79f561bcf5f4a3a13ef2dadeb87f2",
       "docs/roles/engineering.md": "fc70032aca6125c33a05f5e5bbc8add266270ff37aabb5af09c66f179d002e63"
     }
+  },
+  "supersededBy": {
+    "id": "D-08",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "역할 문서는 2026-12-08 문서 정리(D-08)에서 현재 기준으로 다시 맞췄다. 사용자 승인 기록이 아니다."
   }
 }

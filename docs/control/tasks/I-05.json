@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 6,
+  "rev": 7,
   "baseline": {
     "commit": "0ad133c90cab60ef487e17abb6e1a77f0054ca5b",
     "checkpoint": "cp23-p3"
@@ -121,7 +121,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -255,6 +255,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "I-05-r1 검수 통과. 회귀 224/226(실패 2건은 기준선과 같은 quiz-theme T14), verify-checkpoint cp24-r1 48/48, 25편 교차 중심 ±1프레임, 효과음:음악 상대 크기 ±0.1 LU, 녹음 6편 화면 확인, G-04 줄 보존. 메모: 게임 안 영상 절대 크기는 승인 시범판보다 9–13 LU 낮음(게임 평소 음량 기준). 영상 시작 때 맵 환경음·직전 효과음이 빠져 시범판보다 1–5 LU 더 작게 느껴질 수 있음 → 부스 스피커 청음 필요. 사용자 청음 확인 전"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: I-09 (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
   "next": "v0.3.0 임시 최종판(I-06)에 포함. 사용자 부스 청음 확인은 따로",
@@ -267,5 +273,11 @@
       "sandbox": "workspace-write",
       "hosted": "DispatchDock"
     }
-  ]
+  ],
+  "supersededBy": {
+    "id": "I-09",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "v0.3.1(cp24-r3)에 들어 있다. 사용자 확인은 v0.3.1 플레이·부스 청음(I-09) 한 번으로 받는다. 사용자 승인 기록이 아니다."
+  }
 }

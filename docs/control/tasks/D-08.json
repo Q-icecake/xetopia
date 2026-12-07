@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "D-08",
+  "title": "문서 정리: 현재 기준 한 곳·진행 기록 분리·선호 한 곳·대체 표시",
+  "area": "docs",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "root-rules",
+      "memory",
+      "public-push",
+      "commit"
+    ],
+    "status": "verified",
+    "quote": "전부 진행",
+    "at": "2026-12-08",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": null,
+    "scopeSha256": null,
+    "legacy": null,
+    "note": "Master가 제시한 3단계 개선안(1 현재 표시 바로잡기, 2 한 곳에만 적기, 3 자동 검사 E-18)과 AGENTS.md 두 줄 변경 요약에 대한 답"
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "paths": {
+    "write": [
+      "AGENTS.md",
+      "README.md",
+      "docs/INDEX.md",
+      "docs/design/00_START_HERE.md",
+      "docs/design/15_SOUND_PLAN.md",
+      "docs/design/PREFERENCES.md",
+      "docs/design/14_M3_SHOT_CARDS_V00.md",
+      "docs/control/LESSONS.md",
+      "docs/roles/engineering.md",
+      "docs/archive/START_HERE_LOG_2026-12.md",
+      "docs/control/tasks/*.json"
+    ],
+    "read": [],
+    "protect": [
+      "story_handoff_cp15/**",
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "docs/planning/XETOPIA_STORY_V6.json",
+      "game/**"
+    ]
+  },
+  "review": {
+    "verdict": "pass",
+    "at": "2026-12-08",
+    "by": "Master",
+    "run": null,
+    "artifact": "docs/INDEX.md",
+    "evidence": null,
+    "notes": "자체 점검: INDEX 4.7KB·AGENTS 7.7KB·START_HERE 6.8KB, INDEX 경로 전부 존재. 자동 검사는 E-18에서"
+  },
+  "next": "E-18 문서 검사 통과 확인 → done",
+  "log": [
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "사용자 “전부 진행”. 현재 기준 표(INDEX 0절), AGENTS 두 줄, 공개 README, START_HERE 결정만 남김(원문 보관 docs/archive/START_HERE_LOG_2026-12.md), 소리 문서 진행 기록 정리, PREFERENCES 유일 원본화와 메모리 포인터화, 검수됨 49개 supersededBy 표시(남은 사용자 확인: I-09·E-11·E-12·G-03)"
+    }
+  ],
+  "rev": 1,
+  "updated": "2026-12-08"
+}

@@ -84,10 +84,16 @@
       "to": "reviewed",
       "by": "Master",
       "note": "A-13-r1 pass-notes. 키트 ZIP 19KB, 3모델×84=252테이크, Qwen VoiceDesign·CustomVoice(Sohee)·CosyVoice3(VoiceDesign 참조만), 전부 Apache-2.0. 이탈: check-A-13.json을 docs/control/out에 씀(검사 도구 기본 출력, 영향 없음). GPU 실행 미검증"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "대체 표시: A-14 (D-08 문서 정리, 상태 이름은 그대로)"
     }
   ],
-  "rev": 1,
-  "updated": "2026-12-04",
+  "rev": 2,
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -132,5 +138,11 @@
     },
     "scopeSha256": "85a8063850330221a11337011bffe7d9b9693e8c412eae3ddb55e66968d7490f",
     "legacy": null
+  },
+  "supersededBy": {
+    "id": "A-14",
+    "at": "2026-12-08",
+    "by": "Master",
+    "note": "TTS 시험 키트는 A-14 시험에 쓰였다. 사용자 승인 기록이 아니다."
   }
 }
