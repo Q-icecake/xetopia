@@ -1,0 +1,13 @@
+{
+  "command": "node --import ./docs/evidence/cp24-r3/regression-output.mjs --test --test-reporter=tap game/world/tests/sound-check*.test.mjs",
+  "exit": 0,
+  "counts": {
+    "tests": 6,
+    "pass": 6,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "failures": []
+}

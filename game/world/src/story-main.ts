@@ -5,9 +5,11 @@ import './story.css';
 import './illustrated.css';
 import './guidance.css';
 import './film.css';
+import './sound-check.css';
+import {waitForSoundCheck} from './sound-check.ts';
 import {showFilm} from './film-player.ts';
 import {FilmDirector, watchPractice} from './film-director.ts';
-import {devices, exits, mapDevices, practices, type Device, type FilmId} from './film-catalog.ts';
+import {devices, exits, filmFile, mapDevices, practices, type Device, type FilmId} from './film-catalog.ts';
 import {MAX_HEARTS,HINT_AFTER,HEART_LABELS,HEART_EVENTS,type HeartSite} from './hearts.ts';
 import {FEEL_EVENTS,reducedMotion} from './feel.ts';
 import {KeyLocks, keyForDevice, NUMERAL, SLOTS} from './key-locks.ts';
@@ -45,6 +47,12 @@ const campaign=new Campaign(),held=new Set<string>(),abort=new AbortController()
 const reviewStage=new URLSearchParams(location.search).get('inspectStage');
 const firstActionPreview=location.pathname==='/checkpoints/cp23-p3/'&&new URLSearchParams(location.search).get('firstAction')==='gyaru';
 const segmentReview=reviewStage==='island'||reviewStage==='ice'||reviewStage==='horror';
+if(!segmentReview&&!firstActionPreview){
+  await waitForSoundCheck($('#sound-check'));
+  $<HTMLVideoElement>('#opening video').src=filmFile('V00');
+}
+$('#sound-check').remove();
+$('#viewport').classList.remove('checking-sound');
 if(segmentReview)campaign.stage=reviewStage;
 const films=new FilmDirector();
 function withGuideClock(mount: Mount): Mount {
@@ -328,10 +336,12 @@ $('#pause').addEventListener('click',pause,{signal:abort.signal});$('#resume').a
 $('#respawn').addEventListener('click',()=>{clear();if(world.mode==='paused')audio.resumeGame();world.respawn();focus();renderUI();},{signal:abort.signal});
 $('#explore').addEventListener('click',()=>location.reload(),{signal:abort.signal});
 document.body.classList.add('story');$('h1').textContent='갸루 · 빛을 잃은 거리';
-game=new Phaser.Game({type:Phaser.CANVAS,width:1920,height:1200,parent:'canvas-host',backgroundColor:'#30233e',banner:false,audio:{noAudio:true},
+function bootWorld(){
+  if(game||disposed)return;
+  game=new Phaser.Game({type:Phaser.CANVAS,width:1920,height:1200,parent:'canvas-host',backgroundColor:'#30233e',banner:false,audio:{noAudio:true},
   scale:{mode:Phaser.Scale.FIT,autoCenter:Phaser.Scale.CENTER_BOTH},scene:[world instanceof IslandModel?new IslandScene(world,tick):world instanceof IceModel?new IceScene(world,tick):world instanceof HorrorModel?new HorrorScene(world,tick):new GyaruScene(campaign.gyaru,tick)],
   callbacks:{postBoot(g){g.canvas.tabIndex=0;g.canvas.setAttribute('aria-label','갸루 맵. A D 이동, Space 점프, W S 사다리, F 스윙, E 상자 열기.');
-    if(opening){showFilm(opening,g.canvas,()=>{audio.enterMap(world.stageId);returned();});}
+    if(opening){if(!opening.active)g.canvas.focus({preventScroll:true});}
     else {audio.enterMap(world.stageId);g.canvas.focus();
       if(firstActionPreview){
         // Start the opt-in inspection at the keyed chest. The normal game owns the whole attempt.
@@ -342,10 +352,16 @@ game=new Phaser.Game({type:Phaser.CANVAS,width:1920,height:1200,parent:'canvas-h
         openRiddle();
       }
     }}}});
+}
+if(opening){
+  // Give the first media frame priority over Phaser's texture loads and canvas boot.
+  $('#opening video').addEventListener('playing',()=>requestAnimationFrame(bootWorld),{once:true,signal:abort.signal});
+  showFilm(opening,$('#canvas-host'),()=>{bootWorld();audio.enterMap(world.stageId);returned();});
+}else bootWorld();
 function destroy(){
   if(disposed)return;disposed=true;clearTimeout(reasonTimer);clearTimeout(restartTimer);clearTimeout(recapTimer);clear();choiceContext=null;
   if(choiceHandle){choiceSaved=choiceHandle.getSnapshot();choiceHandle.destroy();choiceHandle=null;campaign.gyaru.finishQuiz('riddle',false);}
-  sudoku.destroy();grid.destroy();akari.destroy();islandFirst.destroy();iceFirst.destroy();Object.values(horrorBridges).forEach(b=>b.destroy());boss?.destroy();boss=null;campaign.cancelBoss();audio.disposeAudio();locks.cancel();keyDisplay.destroy();worldGuide.destroy();abort.abort();game.destroy(true);
+  sudoku.destroy();grid.destroy();akari.destroy();islandFirst.destroy();iceFirst.destroy();Object.values(horrorBridges).forEach(b=>b.destroy());boss?.destroy();boss=null;campaign.cancelBoss();audio.disposeAudio();locks.cancel();keyDisplay.destroy();worldGuide.destroy();abort.abort();game?.destroy(true);
 }
 window.addEventListener('pagehide',destroy,{signal:abort.signal});
 Object.defineProperty(window,'xetopiaInspect',{value:()=>structuredClone({buildScope:segmentReview?'segment-review':'campaign',world:{...world.snapshot(),feel:world.feel.snapshot(),invincibleMs:world.invincibleMs},campaign:campaign.snapshot(),sudoku:sudoku.inspect(),grid:grid.inspect(),islandFirst:islandFirst.inspect(),iceFirst:iceFirst.inspect(),akari:akari.inspect(),horrorQuizzes:Object.fromEntries(Object.entries(horrorBridges).map(([k,v])=>[k,v.inspect()])),boss:boss?.inspect()??null,riddle:{mounted:!!choiceHandle,snapshot:choiceHandle?.getSnapshot()??choiceSaved,results:choiceResults},held:[...held],disposed,film:films.inspect()}),writable:false,configurable:false});

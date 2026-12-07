@@ -1,0 +1,19 @@
+{
+  "identicalBytes": 46,
+  "sameNameAndBytes": 45,
+  "r1Changed": [
+    "assets/game-DFx4MjGL.js",
+    "assets/game-Dxsl7SYP.css",
+    "assets/soundcheck-bg-NiIdZY8d.webp",
+    "index.html"
+  ],
+  "r2Changed": [
+    "assets/game-2uoYdlJU.css",
+    "assets/game-BzUwdnG0.js",
+    "assets/soundcheck-bg-BxG9lOK5.webp",
+    "index.html"
+  ],
+  "gameJavascriptBytesIdentical": true,
+  "cssChange": "background asset filename only",
+  "htmlChange": "stylesheet and script filenames only"
+}

@@ -1,0 +1,11 @@
+{
+  "source": "game/media/film/s1/V00.mp4",
+  "sourceSha256": "ad70643b44349790a07ec5b3e2f0f59ca1ab5cd85750344ccab9887ab84c598c",
+  "timeSeconds": 64.4,
+  "command": "ffmpeg -nostdin -hide_banner -loglevel error -y -ss 64.400 -i game/media/film/s1/V00.mp4 -map 0:v:0 -frames:v 1 -c:v libwebp -q:v 84 game/art/soundcheck/soundcheck-bg.webp",
+  "file": "soundcheck-bg.webp",
+  "width": 960,
+  "height": 600,
+  "bytes": 72816,
+  "sha256": "5dd1ff3ded0caecdb0f50ca5ef1dd57f6bb2d0f52655159d24b799097bd8e19a"
+}

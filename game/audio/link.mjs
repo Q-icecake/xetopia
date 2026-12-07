@@ -76,6 +76,27 @@ export function puzzleSound(attemptId) {
 
 let muted = false, filmPaused = false;
 try { muted = globalThis.sessionStorage?.getItem('xetopia.audio.muted') === '1'; } catch {}
+export function volumePercent(value) {
+  return Number.isFinite(value) ? Math.max(0, Math.min(100, Math.round(value / 10) * 10)) : 100;
+}
+export const volumeGain = percent => (volumePercent(percent) / 100) ** 2;
+let volume = 100;
+try {
+  const saved = globalThis.sessionStorage?.getItem('xetopia.audio.volume');
+  if (saved != null && saved.trim() !== '') volume = volumePercent(Number(saved));
+} catch {}
+export const gameVolume = () => volume;
+export function setGameVolume(percent) {
+  volume = volumePercent(percent);
+  try { sessionStorage.setItem('xetopia.audio.volume',String(volume)); } catch {}
+  use(r => r.setMasterScale(volumeGain(volume)));
+}
+export const filmUnityGain = db => Math.min(1, 10 ** (db / 20));
+export const filmVolume = db => filmUnityGain(db) * volumeGain(volume);
+export function soundCheckSources(url, cue, second, signal) {
+  const get = runtime => runtime?.soundCheckSources(url, cue, second, signal);
+  return device ? get(device) : ready?.then(get);
+}
 function syncMute() {
   use(r => r.mute('master',muted));
   globalThis.document?.querySelectorAll('[data-audio-mute]').forEach(button => {
@@ -83,19 +104,19 @@ function syncMute() {
     button.setAttribute('aria-pressed', String(muted));
   });
 }
-function toggle() {
+export function toggleMute() {
   muted = !muted;
   try { sessionStorage.setItem('xetopia.audio.muted',muted ? '1' : '0'); } catch {}
   syncMute();
 }
 export function muteKey(e) {
   if (filmPaused || e.code !== 'KeyM' || e.repeat || e.ctrlKey || e.altKey || e.metaKey || e.isComposing) return;
-  e.preventDefault(); toggle();
+  e.preventDefault(); toggleMute();
 }
 export function muteButton(panel) {
   if (!panel || panel.querySelector('[data-audio-mute]')) return;
   const button = panel.ownerDocument.createElement('button');
-  button.type = 'button'; button.dataset.audioMute = ''; button.addEventListener('click',toggle);
+  button.type = 'button'; button.dataset.audioMute = ''; button.addEventListener('click',toggleMute);
   panel.append(button); syncMute();
 }
 export function pauseGame() { play('W13'); use(r => { void r.pause('game'); }); }
@@ -125,5 +146,6 @@ export function disposeAudio() {
 if (typeof window !== 'undefined') {
   window.addEventListener('keydown',muteKey,true);
   window.addEventListener('pagehide',disposeAudio,{once:true});
+  use(r => r.setMasterScale(volumeGain(volume)));
   syncMute();
 }

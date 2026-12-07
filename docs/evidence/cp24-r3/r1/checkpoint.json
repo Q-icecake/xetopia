@@ -1,0 +1,12 @@
+{
+  "id": "cp24-r3",
+  "files": 49,
+  "manifestSha256": "1324143630f4d2125effc8e046360eeb25c287073601a9845ed3a4b2f47f518d",
+  "identicalFilms": 25,
+  "identicalFrame": true,
+  "allBuildFilesMatch": true,
+  "indexAppendedOnce": true,
+  "serverChangedLines": 1,
+  "indexBefore": "9e87e73ca1191431f481ad8213d6fe6c0495ccd505b91a4d32e8fc03208dc32f",
+  "serverBefore": "9df32cf9a5fb4c9d0ab967c9bff61d3c9fa26b4668668c96c970bf86d4cab118"
+}

@@ -1,0 +1,39 @@
+{
+  "video": "h264",
+  "audio": "aac",
+  "seconds": 23.08,
+  "sha256": "7f4d294b12bf545726e2a28e819c9fb7caa0b07e180cc6ca3ca0282d9d84df62",
+  "fullDecode": true,
+  "previewStartsAt": 0.6928333333333333,
+  "openingStartsAt": 12.8065,
+  "openingSecondsOnTrack": 10.190833333333334,
+  "previewCorrelation": 0.9975858926773071,
+  "openingCorrelation": 0.9922457933425903,
+  "openingFrameMeanAbsoluteRGBErrorOf255": 2.4978541666666665,
+  "auditionLevels": [
+    {
+      "part": "film",
+      "from": 0.4,
+      "to": 4.65,
+      "referenceLUFS": -30.6,
+      "recordingLUFS": -30.6,
+      "differenceLU": 0.0
+    },
+    {
+      "part": "music",
+      "from": 5.2,
+      "to": 8.9,
+      "referenceLUFS": -23.0,
+      "recordingLUFS": -23.0,
+      "differenceLU": 0.0
+    },
+    {
+      "part": "effects",
+      "from": 9,
+      "to": 12,
+      "referenceLUFS": -22.7,
+      "recordingLUFS": -22.8,
+      "differenceLU": -0.1
+    }
+  ]
+}

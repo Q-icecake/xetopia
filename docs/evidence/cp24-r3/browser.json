@@ -1,0 +1,325 @@
+{
+  "edge": "158.0.4370.45",
+  "target": "checkpoint",
+  "gate": {
+    "firstFocus": true,
+    "noWorld": true,
+    "voiceCount": 0,
+    "pendingBackgrounds": 0,
+    "videoRequests": 0,
+    "film": null,
+    "idleContext": "uncreated",
+    "visible": true
+  },
+  "screens": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "file": "screens/1920x1080.png",
+      "cardFits": true,
+      "controlsFit": true,
+      "minButtonPx": 44,
+      "cardWidth": 550,
+      "cardHeight": 439.609375
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "file": "screens/1366x768.png",
+      "cardFits": true,
+      "controlsFit": true,
+      "minButtonPx": 44,
+      "cardWidth": 550,
+      "cardHeight": 439.609375
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "file": "screens/1280x720.png",
+      "cardFits": true,
+      "controlsFit": true,
+      "minButtonPx": 44,
+      "cardWidth": 550,
+      "cardHeight": 439.609375
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "file": "screens/1024x768.png",
+      "cardFits": true,
+      "controlsFit": true,
+      "minButtonPx": 44,
+      "cardWidth": 550,
+      "cardHeight": 439.609375
+    },
+    {
+      "width": 800,
+      "height": 600,
+      "file": "screens/800x600.png",
+      "cardFits": true,
+      "controlsFit": true,
+      "minButtonPx": 44,
+      "cardWidth": 550,
+      "cardHeight": 436.15625
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "file": "screens/844x390.png",
+      "cardFits": true,
+      "controlsFit": true,
+      "minButtonPx": 44,
+      "cardWidth": 550,
+      "cardHeight": 334.859375
+    },
+    {
+      "width": 1180,
+      "height": 820,
+      "file": "screens/1180x820.png",
+      "cardFits": true,
+      "controlsFit": true,
+      "minButtonPx": 44,
+      "cardWidth": 550,
+      "cardHeight": 439.609375
+    }
+  ],
+  "controls": {
+    "muteDisabledPreview": true,
+    "muteAndLevelRestored": true,
+    "spaceStopSeconds": 0.19999999999999996,
+    "reduced": {
+      "active": true,
+      "moving": 0,
+      "live": "영상 재생 중"
+    },
+    "liveLevels": [
+      {
+        "percent": 0,
+        "master": 0
+      },
+      {
+        "percent": 50,
+        "master": 0.25
+      },
+      {
+        "percent": 100,
+        "master": 1
+      }
+    ]
+  },
+  "volume": [
+    {
+      "percent": 50,
+      "nativeMaster": 0.25,
+      "master": 0.25,
+      "videoVolume": 0.09548606771001164,
+      "videoMuted": false,
+      "closeMs": 21.600000023841858,
+      "playMs": 51.80000001192093,
+      "playingMs": 189.9000000357628,
+      "offered": false,
+      "audioRunning": true,
+      "mapMusicGain": 0.25
+    },
+    {
+      "percent": 0,
+      "nativeMaster": 0,
+      "master": 0,
+      "videoVolume": 0,
+      "videoMuted": false,
+      "closeMs": 0.19999998807907104,
+      "playMs": 5.199999988079071,
+      "playingMs": 77.80000001192093,
+      "offered": false,
+      "audioRunning": true
+    },
+    {
+      "percent": 100,
+      "nativeMaster": 1,
+      "master": 1,
+      "videoVolume": 0.38194427084004656,
+      "videoMuted": false,
+      "closeMs": 0.09999996423721313,
+      "playMs": 5.399999976158142,
+      "playingMs": 91.59999996423721,
+      "offered": false,
+      "audioRunning": true
+    }
+  ],
+  "developerEntries": {
+    "segment": true,
+    "sealedFirstAction": true,
+    "normalAddressProtected": true
+  },
+  "audition": {
+    "names": [
+      "영상",
+      "음악",
+      "효과음",
+      "영상"
+    ],
+    "durations": [
+      5.026699999988079,
+      3.9975,
+      3.002900000035763
+    ],
+    "peakBars": 6,
+    "filmSample": {
+      "V00": {
+        "gain": 0.3819442689418793,
+        "offset": 60,
+        "position": 60.98566666666667
+      },
+      "M01": {
+        "gain": 0.3162277638912201,
+        "offset": 7.5,
+        "position": 8.485666666666667
+      }
+    },
+    "musicSample": {
+      "M01": {
+        "gain": 1,
+        "offset": 7.5,
+        "position": 13.485666666666667
+      },
+      "A04": {
+        "gain": 1,
+        "offset": 0,
+        "position": 1.1856666666666662
+      }
+    },
+    "jumpSample": {
+      "M01": {
+        "gain": 1,
+        "offset": 7.5,
+        "position": 16.784333333333333
+      },
+      "A04": {
+        "gain": 1,
+        "offset": 0,
+        "position": 4.484333333333334
+      },
+      "W01": {
+        "gain": 1,
+        "offset": 0,
+        "position": 0.08433333333333515
+      }
+    },
+    "chestSample": {
+      "M01": {
+        "gain": 1,
+        "offset": 7.5,
+        "position": 17.34433333333333
+      },
+      "A04": {
+        "gain": 1,
+        "offset": 0,
+        "position": 5.0443333333333324
+      },
+      "W10": {
+        "gain": 1,
+        "offset": 0,
+        "position": 0.1943333333333328
+      }
+    },
+    "heartSample": {
+      "M01": {
+        "gain": 0.5011872053146362,
+        "offset": 7.5,
+        "position": 18.384333333333334
+      },
+      "A04": {
+        "gain": 1,
+        "offset": 0,
+        "position": 6.084333333333333
+      },
+      "X03": {
+        "gain": 1,
+        "offset": 0,
+        "position": 0.23433333333333373
+      }
+    }
+  },
+  "recording": {
+    "seconds": 22.70560009765625,
+    "fps": 25,
+    "capturedFrames": 1083,
+    "method": "Edge CDP screen with native master and HTMLMediaElement audio"
+  },
+  "start": {
+    "closeMs": 0.19999998807907104,
+    "playMs": 5.299999952316284,
+    "playingMs": 37.5,
+    "offered": false,
+    "livePreview": 0,
+    "fadeStopSeconds": [
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993
+    ],
+    "muted": false
+  },
+  "handoff": {
+    "sameVoice": true,
+    "releaseSeconds": 0.5,
+    "positionSeconds": 24.39999999999999,
+    "musicGate": 1,
+    "ambientGate": 1,
+    "filmPause": false
+  },
+  "reference": {
+    "filmRef": {
+      "media": {
+        "volume": 0.38194427084004656,
+        "muted": false,
+        "time": 61,
+        "paused": false
+      },
+      "M01": {
+        "gain": 0.3162277638912201,
+        "offset": 0,
+        "position": 8.512
+      }
+    },
+    "mapRef": {
+      "M01": {
+        "gain": 1,
+        "offset": 0,
+        "position": 24.391999999999996
+      },
+      "A04": {
+        "gain": 1,
+        "offset": 0,
+        "position": 0.8613333333333344
+      }
+    },
+    "effectsRef": {
+      "W01": 1,
+      "W10": 1,
+      "X03": 1,
+      "duck": 0.5011872053146362
+    },
+    "deltaDb": {
+      "filmAAC": -4.316669483585362e-8,
+      "filmB09": 0,
+      "mapB09": 0,
+      "mapA04": 0,
+      "W01": 0,
+      "W10": 0,
+      "X03": 0,
+      "rewardB09": 0
+    },
+    "method": "product of native source-to-speaker gains and HTMLMediaElement.volume"
+  },
+  "status": "passed",
+  "counters": {
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "externalRequests": 0
+  }
+}

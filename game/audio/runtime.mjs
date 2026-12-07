@@ -2,6 +2,7 @@ import {EVENTS, GAME_EVENTS, SUCCESS_IDS} from './events.mjs';
 
 export const BUS_PARENTS = Object.freeze({master: null, bgm: 'master', amb: 'master', sfx: 'master', ui: 'sfx'});
 const dbGain = db => 10 ** (db / 20);
+const rewardGain = dbGain(-6), rewardRelease = .4;
 const systemClock = {now: () => performance.now(), setTimeout: (fn, ms) => setTimeout(fn, ms), clearTimeout: id => clearTimeout(id)};
 const clamp = x => Math.min(1, Math.max(0, x));
 const returnEffects = new Set(['P06', 'W10', 'P07', 'X03']);
@@ -52,6 +53,8 @@ export function createAudioRuntime({
 } = {}) {
   let context, unlocked = false, disposed = false, unlocking, pauseEpoch = 0, serial = 0;
   const buses = new Map(Object.entries(BUS_PARENTS).map(([id]) => [id, {db: 0, muted: false, node: null}]));
+  let masterScale = 1;
+  const busGain = bus => bus.muted ? 0 : dbGain(bus.db) * (bus === buses.get('master') ? masterScale : 1);
   const cache = new Map(), inFlight = new Map(), voices = new Set(), reservations = new Set();
   // Keep the six short hit-stop effects decoded across a boss retry.
   const impactSounds = new Set(['W04', 'W05', 'W06', 'X04', 'X08', 'X10'].map(id => events[id]?.soundId));
@@ -86,7 +89,7 @@ export function createAudioRuntime({
       for (const bus of buses.values()) bus.node = context.createGain();
       for (const [id, parent] of Object.entries(BUS_PARENTS)) {
         const bus = buses.get(id);
-        bus.node.gain.value = bus.muted ? 0 : dbGain(bus.db);
+        bus.node.gain.value = busGain(bus);
         if (id === 'bgm') {
           musicDuck = context.createGain();
           bus.node.connect(musicDuck);
@@ -232,8 +235,8 @@ export function createAudioRuntime({
     cancelTimer(voice.duckTimer);
     if (!rewards.delete(voice) || rewards.size || disposed || (film && !film.releasing)) return;
     const t = context.currentTime, gain = musicDuck.gain;
-    gain.cancelScheduledValues(t); gain.setValueAtTime(dbGain(-6), t);
-    gain.linearRampToValueAtTime(1, t + 0.4);
+    gain.cancelScheduledValues(t); gain.setValueAtTime(rewardGain, t);
+    gain.linearRampToValueAtTime(1, t + rewardRelease);
     record('duck', {db:0, rampMs:400});
   }
   function duckFor(voice) {
@@ -241,7 +244,7 @@ export function createAudioRuntime({
     rewards.add(voice);
     const t = context.currentTime;
     musicDuck.gain.cancelScheduledValues(t);
-    musicDuck.gain.setValueAtTime(dbGain(-6), t);
+    musicDuck.gain.setValueAtTime(rewardGain, t);
     record('duck', {db:-6, gain:dbGain(-6), eventId:voice.def.id});
     voice.duckTimer = schedule(2500, () => releaseReward(voice));
   }
@@ -681,8 +684,31 @@ export function createAudioRuntime({
     bus.muted = !!muted; applyBus(bus); return true;
   }
   function applyBus(bus) {
-    try { if (bus.node) bus.node.gain.setValueAtTime(bus.muted ? 0 : dbGain(bus.db), context.currentTime); }
+    try { if (bus.node) bus.node.gain.setValueAtTime(busGain(bus), context.currentTime); }
     catch (error) { report('bus-failed', error.message); }
+  }
+  function setMasterScale(gain) {
+    if (!Number.isFinite(gain)) return;
+    masterScale = clamp(gain);
+    applyBus(buses.get('master'));
+  }
+  // An audition owns its sources. It shares the output and decoded assets, but never
+  // reserves a world voice, requests a film, or enters the map reward replay queue.
+  async function soundCheckSources(url, cue, second, signal) {
+    if (!await unlock() || signal.aborted) return null;
+    const filmAudio = async () => {
+      const response = await fetcher(url, {signal});
+      if (!response.ok) throw Error('Opening audio unavailable');
+      return context.decodeAudioData(await response.arrayBuffer());
+    };
+    const [movie, music, ambient, jump, chest, heart] = await Promise.all([
+      filmAudio(), ...['M01','A04','W01','W10','X03'].map(id => load(events[id])),
+    ]);
+    if (disposed || signal.aborted || !music || !ambient || !jump || !chest || !heart) return null;
+    const mix = filmMixAt(cue, Math.round(second * 30));
+    return {context, master:buses.get('master').node, movie, music, ambient, jump, chest, heart,
+      filmDb:filmVideoLevel(cue, 0), musicGain:mix.gain, musicOffset:second - mix.start / 30,
+      rewardGain, rewardDuration:Math.min(2.5, events.P07.durationSeconds), rewardRelease};
   }
   function scene(sceneId) {
     if (typeof sceneId !== 'string') return null;
@@ -731,11 +757,11 @@ export function createAudioRuntime({
     filmGains:Object.fromEntries(['bgm','amb','sfx'].map(id=>[id,filmGates.get(id)?.gain.value ?? 1])),
     duckGain:musicDuck?.gain.value ?? 1,
     effectiveGains:Object.fromEntries([...buses].map(([id,b]) => [id,
-      b.muted || buses.get('master').muted || (id === 'ui' && buses.get('sfx').muted) ? 0 : dbGain(b.db)])),
+      b.muted || buses.get('master').muted || (id === 'ui' && buses.get('sfx').muted) ? 0 : dbGain(b.db) * masterScale])),
     pendingBackgrounds: [...desired.values()].map(r => r.def.id), pendingEffects: reservations.size,
     cachedSounds: [...cache.keys()], timers: timers.size, diagnostics: diagnostics.map(d => ({...d}))});
   return Object.freeze({unlock, play, scene, preload, prepare, after, heartFeedback, pause, resume, stopScene, setVolume, mute, inspect, dispose,
-    beginFilm, filmFrame, endFilm, discardReturns,
+    beginFilm, filmFrame, endFilm, discardReturns, setMasterScale, soundCheckSources,
     signal(name, scene, variant, delay = 0) {
       const mapping = GAME_EVENTS[name];
       const id = typeof mapping === 'object' && mapping ? mapping[variant] : mapping;

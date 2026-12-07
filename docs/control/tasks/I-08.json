@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "id": "I-08",
+  "title": "시작 전 소리 확인 화면 (cp24-r3)",
+  "area": "integration",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "rev": 5,
+  "baseline": {
+    "commit": "14557edda615dfb4c1be6c6e0e17b8cf2c5e0322",
+    "checkpoint": "cp24-r2"
+  },
+  "output": {
+    "checkpoint": "cp24-r3"
+  },
+  "spec": "docs/specs/I-08_SOUND_CHECK.md",
+  "sources": [
+    "docs/specs/I-07_FIRST_MAP_FIXES.report.md",
+    "docs/specs/I-05_FILM_SOUND_IN_GAME.md",
+    "docs/design/15_SOUND_PLAN.md"
+  ],
+  "paths": {
+    "write": [
+      "game/world/src/sound-check.ts",
+      "game/world/src/sound-check.css",
+      "game/art/soundcheck/**",
+      "game/world/src/story-main.ts",
+      "game/world/src/film-player.ts",
+      "game/world/src/film-director.ts",
+      "game/world/index.html",
+      "game/audio/link.mjs",
+      "game/audio/runtime.mjs",
+      "game/world/tests/sound-check*.test.mjs",
+      "game/world/tests/film-*.test.mjs",
+      "game/world/tests/audio-*.test.mjs",
+      "game/verification/film-*.test.mjs",
+      "game/browser-tests/sound-check*.mjs",
+      "game/browser-tests/film-*.mjs",
+      "game/browser-tests/audio-*.mjs",
+      "game/checkpoints/cp24-r3/**",
+      "game/checkpoints/index.json",
+      "game/server.mjs",
+      "docs/evidence/cp24-r3/**",
+      "docs/CP24R3_VERIFICATION.md",
+      "docs/specs/I-08_SOUND_CHECK.report.md"
+    ],
+    "read": [
+      "game/**",
+      "docs/**",
+      "release/v0.3.0/guide/opening.png"
+    ],
+    "protect": [
+      "game/checkpoints/cp0*/**",
+      "game/checkpoints/cp1*/**",
+      "game/checkpoints/cp20*/**",
+      "game/checkpoints/cp21*/**",
+      "game/checkpoints/cp22*/**",
+      "game/checkpoints/cp23*/**",
+      "game/checkpoints/cp24-r1/**",
+      "game/checkpoints/cp24-r2/**",
+      "game/minigames/**",
+      "game/boss/**",
+      "game/world/src/campaign.ts",
+      "game/world/src/bridge.ts",
+      "game/world/src/guidance.ts",
+      "game/world/src/gyaru-model.ts",
+      "game/world/src/horror-model.ts",
+      "game/world/src/ice-model.ts",
+      "game/world/src/island-model.ts",
+      "game/world/src/terrace-model.ts",
+      "game/world/src/hearts.ts",
+      "game/world/src/story.css",
+      "game/world/src/style.css",
+      "game/audio/assets.json",
+      "game/audio/events.mjs",
+      "game/audio/ogg/**",
+      "game/audio/mp3/**",
+      "game/media/**",
+      "game/world/dist/**",
+      "story_handoff_cp15/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "docs/evidence/cp24-r1/**",
+      "docs/evidence/cp24-r2/**",
+      "docs/evidence/A-18/**",
+      "video/**",
+      "release/**",
+      ".github/**",
+      "tools/**",
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "protectExceptions": [
+      "game/checkpoints/cp24-r3/**",
+      "game/checkpoints/index.json"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "blockers": [],
+  "dispatch": {
+    "name": "I-08-r2",
+    "text": "[다시 보냄] 작업 ID I-08 (r2), 시작 전 소리 확인 화면의 배경 장면만 고친다. r1은 완료됐고 Master 검수에서 한 가지만 고치기로 했다: 배경으로 쓴 V00 3초 장면에 오프닝 첫 자막이 박혀 있어 카드 아래에 글자가 보인다. docs/specs/I-08_SOUND_CHECK.md 2절 1(r2 수정)을 읽고, 게임용 V00에서 자막·말풍선 등 글자가 하나도 없는 장면(약 64초, 분홍 거리에 X와 상자)을 프레임을 직접 보고 골라 game/art/soundcheck/soundcheck-bg.webp와 provenance.json을 바꾼다. 그 밖의 소리 확인 화면 동작·문구·소리·크기는 r1 그대로 둔다. 그 뒤 cp24-r3을 같은 방법으로 다시 만든다(분리 빌드 docs/evidence/cp24-r3/build → checkpoint.mjs cp24-r3 → verify-checkpoint.mjs cp24-r3, 점검 목록 항목은 하나만 유지). 다시 할 검사: sound-check 단위 검사, AGENTS.md 6절 회귀(+first-action-pilot), 7개 화면 크기 캡처(새 배경, 글자가 카드 밖에 보이지 않는지 눈으로 확인), 시작하기 → V00 재생 확인 한 번, 청음 MP4(docs/evidence/cp24-r3/listen/soundcheck.mp4) 다시 녹화. 보고서 docs/specs/I-08_SOUND_CHECK.report.md와 docs/CP24R3_VERIFICATION.md에 r2 변경을 덧붙인다(r1 내용은 지우지 않는다). 명세 8절의 허용 경로, 5절의 금지, 퍼즐 보호(답·배치·초기값·수수께끼 정답·드라이버 고정 입력을 출력하지 않음, 풀린 판 캡처 금지)는 그대로다. .env를 읽지 않는다. 네트워크·내려받기·설치·목소리·TTS·새 소리 만들기 금지.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). package.json·lock은 고치지 않는다.\n"
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-07",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "game-code",
+      "checkpoint"
+    ],
+    "status": "verified",
+    "quote": "그리고 처음 시작하기 전에 먼저 음량 크기 괜찮은지 플레이어가 테스트 할 수 있게 하고 기다려 주는 무언가 있으면 좋겠어. github에 올리기 전에 먼저 이거 까지 만들어서 해줘.",
+    "at": "2026-12-07T06:10:08.307Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "I-08",
+      "repo": "main",
+      "baseline": {
+        "commit": "14557edda615dfb4c1be6c6e0e17b8cf2c5e0322",
+        "checkpoint": "cp24-r2"
+      },
+      "specPath": "docs/specs/I-08_SOUND_CHECK.md",
+      "specSha256": "be9f707b2847272175ff982b9cfce645ca249b30fa800d4d963bac1cd0367cc8",
+      "dispatchText": "[다시 보냄] 작업 ID I-08 (r2), 시작 전 소리 확인 화면의 배경 장면만 고친다. r1은 완료됐고 Master 검수에서 한 가지만 고치기로 했다: 배경으로 쓴 V00 3초 장면에 오프닝 첫 자막이 박혀 있어 카드 아래에 글자가 보인다. docs/specs/I-08_SOUND_CHECK.md 2절 1(r2 수정)을 읽고, 게임용 V00에서 자막·말풍선 등 글자가 하나도 없는 장면(약 64초, 분홍 거리에 X와 상자)을 프레임을 직접 보고 골라 game/art/soundcheck/soundcheck-bg.webp와 provenance.json을 바꾼다. 그 밖의 소리 확인 화면 동작·문구·소리·크기는 r1 그대로 둔다. 그 뒤 cp24-r3을 같은 방법으로 다시 만든다(분리 빌드 docs/evidence/cp24-r3/build → checkpoint.mjs cp24-r3 → verify-checkpoint.mjs cp24-r3, 점검 목록 항목은 하나만 유지). 다시 할 검사: sound-check 단위 검사, AGENTS.md 6절 회귀(+first-action-pilot), 7개 화면 크기 캡처(새 배경, 글자가 카드 밖에 보이지 않는지 눈으로 확인), 시작하기 → V00 재생 확인 한 번, 청음 MP4(docs/evidence/cp24-r3/listen/soundcheck.mp4) 다시 녹화. 보고서 docs/specs/I-08_SOUND_CHECK.report.md와 docs/CP24R3_VERIFICATION.md에 r2 변경을 덧붙인다(r1 내용은 지우지 않는다). 명세 8절의 허용 경로, 5절의 금지, 퍼즐 보호(답·배치·초기값·수수께끼 정답·드라이버 고정 입력을 출력하지 않음, 풀린 판 캡처 금지)는 그대로다. .env를 읽지 않는다. 네트워크·내려받기·설치·목소리·TTS·새 소리 만들기 금지.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). package.json·lock은 고치지 않는다.\n",
+      "dispatchTextSha256": "80cf34af38741a7cfeacfa7ea101ec13d32d11b8f81308494476a7280f788f3b",
+      "write": [
+        "game/world/src/sound-check.ts",
+        "game/world/src/sound-check.css",
+        "game/art/soundcheck/**",
+        "game/world/src/story-main.ts",
+        "game/world/src/film-player.ts",
+        "game/world/src/film-director.ts",
+        "game/world/index.html",
+        "game/audio/link.mjs",
+        "game/audio/runtime.mjs",
+        "game/world/tests/sound-check*.test.mjs",
+        "game/world/tests/film-*.test.mjs",
+        "game/world/tests/audio-*.test.mjs",
+        "game/verification/film-*.test.mjs",
+        "game/browser-tests/sound-check*.mjs",
+        "game/browser-tests/film-*.mjs",
+        "game/browser-tests/audio-*.mjs",
+        "game/checkpoints/cp24-r3/**",
+        "game/checkpoints/index.json",
+        "game/server.mjs",
+        "docs/evidence/cp24-r3/**",
+        "docs/CP24R3_VERIFICATION.md",
+        "docs/specs/I-08_SOUND_CHECK.report.md"
+      ],
+      "protect": [
+        "game/checkpoints/cp0*/**",
+        "game/checkpoints/cp1*/**",
+        "game/checkpoints/cp20*/**",
+        "game/checkpoints/cp21*/**",
+        "game/checkpoints/cp22*/**",
+        "game/checkpoints/cp23*/**",
+        "game/checkpoints/cp24-r1/**",
+        "game/checkpoints/cp24-r2/**",
+        "game/minigames/**",
+        "game/boss/**",
+        "game/world/src/campaign.ts",
+        "game/world/src/bridge.ts",
+        "game/world/src/guidance.ts",
+        "game/world/src/gyaru-model.ts",
+        "game/world/src/horror-model.ts",
+        "game/world/src/ice-model.ts",
+        "game/world/src/island-model.ts",
+        "game/world/src/terrace-model.ts",
+        "game/world/src/hearts.ts",
+        "game/world/src/story.css",
+        "game/world/src/style.css",
+        "game/audio/assets.json",
+        "game/audio/events.mjs",
+        "game/audio/ogg/**",
+        "game/audio/mp3/**",
+        "game/media/**",
+        "game/world/dist/**",
+        "story_handoff_cp15/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "docs/evidence/cp24-r1/**",
+        "docs/evidence/cp24-r2/**",
+        "docs/evidence/A-18/**",
+        "video/**",
+        "release/**",
+        ".github/**",
+        "tools/**",
+        "AGENTS.md",
+        "CLAUDE.md"
+      ],
+      "protectExceptions": [
+        "game/checkpoints/cp24-r3/**",
+        "game/checkpoints/index.json"
+      ],
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "df591672130cdd5af27abe30dbe790f2c1000d78f40feb8179d9c453684e6541",
+    "legacy": null,
+    "note": "I-07 수정 요청 직후 사용자가 더한 요청. 배포(I-09 v0.3.1) 전에 만든다 · r2: Master 검수 재작업(배경 장면의 자막 제거)으로 범위 갱신. 같은 사용자 요청 범위 안"
+  },
+  "log": [
+    {
+      "at": "2026-12-07",
+      "to": "approved",
+      "by": "Master",
+      "quote": "그리고 처음 시작하기 전에 먼저 음량 크기 괜찮은지 플레이어가 테스트 할 수 있게 하고 기다려 주는 무언가 있으면 좋겠어. github에 올리기 전에 먼저 이거 까지 만들어서 해줘.",
+      "note": "명세 작성(I-07 실행 중). I-07과 같은 파일을 고쳐 순차 실행"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "running",
+      "by": "Master",
+      "note": "I-08-r1 전달(cp check WARN: C01·C07·C08·C13 평소 항목)"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "rework",
+      "by": "Master",
+      "note": "I-08-r1 검수: 동작·크기·시작 흐름 통과. 배경 V00 3초 장면에 오프닝 첫 자막이 박혀 카드 아래 보임 → 글자 없는 약 64초 장면으로 교체(r2, high)"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "approved",
+      "by": "Master",
+      "note": "명세 2절 1 수정, 범위 갱신"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "running",
+      "by": "Master",
+      "note": "I-08-r2 전달"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "I-08-r2 검수: 배경 64.4초 장면(글자 없음), 7크기 캡처 확인. 단위 21/21(sound-check+return-sound) 직접 실행, verify cp24-r3 통과, 브라우저에서 들어 보기 → 시작하기 → V00 소리 재생(볼륨 0.382), 오프닝 보기 단추 없음 확인. 회귀 245/247(기존 quiz-theme 2건)"
+    }
+  ],
+  "next": "I-09 v0.3.1 꾸러미. 사용자 화면·부스 청음 확인은 따로",
+  "runs": [
+    {
+      "name": "I-08-r1",
+      "at": "2026-12-07T05:35:23.863Z",
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "sandbox": "workspace-write",
+      "hosted": "DispatchDock"
+    },
+    {
+      "name": "I-08-r2",
+      "at": "2026-12-07T06:12:06.275Z",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "sandbox": "workspace-write",
+      "hosted": "DispatchDock"
+    }
+  ]
+}

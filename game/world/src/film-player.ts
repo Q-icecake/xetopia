@@ -4,7 +4,7 @@ import * as audio from '../../audio/link.mjs';
 
 // The outgoing frame can fade above a newly opened native puzzle dialog while input
 // and the game clock are already back. The frame exists only in display memory.
-function dissolve(video: HTMLVideoElement, canvas: HTMLCanvasElement) {
+function dissolve(video: HTMLVideoElement, canvas: HTMLElement) {
   if (video.readyState < 2 || !video.videoWidth || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const still = document.createElement('canvas');
   still.className = 'film-dissolve';
@@ -27,7 +27,7 @@ function dissolve(video: HTMLVideoElement, canvas: HTMLCanvasElement) {
   }
 }
 
-export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned: () => void) {
+export function showFilm(opening: FilmView, canvas: HTMLElement, returned: () => void) {
   const layer = document.querySelector<HTMLDialogElement>('#opening')!;
   const viewport = layer.parentElement!;
   const video = layer.querySelector('video')!;
@@ -52,7 +52,7 @@ export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned:
   const inactive = () => document.hidden || blurred;
   const filmLevel = audio.beginFilm(filmMusic[opening.id]);
   video.muted = audio.filmMuted();
-  video.volume = Math.min(1,10 ** (filmLevel / 20));
+  video.volume = audio.filmVolume(filmLevel);
 
   function mediaTime() {
     const frame = Math.round(video.currentTime * 30);

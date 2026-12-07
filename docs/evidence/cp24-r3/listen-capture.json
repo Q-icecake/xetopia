@@ -1,0 +1,34 @@
+{
+  "target": "checkpoint",
+  "edge": "158.0.4370.45",
+  "recording": {
+    "seconds": 23.08860009765625,
+    "fps": 25,
+    "capturedFrames": 1103,
+    "method": "Edge CDP screen with native master and HTMLMediaElement audio"
+  },
+  "start": {
+    "closeMs": 0.5,
+    "playMs": 25.80000001192093,
+    "playingMs": 88.30000001192093,
+    "offered": false,
+    "livePreview": 0,
+    "fadeStopSeconds": [
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993,
+      0.1999999999999993
+    ],
+    "muted": false
+  },
+  "status": "passed",
+  "counters": {
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "externalRequests": 0
+  }
+}

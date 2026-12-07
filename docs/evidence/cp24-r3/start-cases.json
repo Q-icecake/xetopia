@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "soundCase": "cold",
+      "playingMs": 283.30000001192093,
+      "master": 1,
+      "muted": false,
+      "offered": false,
+      "livePreview": 0,
+      "playing": true,
+      "firstViewRequired": true,
+      "film": "V00"
+    },
+    {
+      "soundCase": "silent",
+      "playingMs": 67.5,
+      "master": 0,
+      "muted": true,
+      "offered": false,
+      "livePreview": 0,
+      "playing": true,
+      "firstViewRequired": true,
+      "film": "V00"
+    },
+    {
+      "soundCase": "pending-preview",
+      "playingMs": 65.40000003576279,
+      "master": 1,
+      "muted": false,
+      "offered": false,
+      "livePreview": 0,
+      "playing": true,
+      "firstViewRequired": true,
+      "film": "V00"
+    }
+  ],
+  "counters": {
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "externalRequests": 0
+  }
+}

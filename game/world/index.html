@@ -16,7 +16,34 @@ body.story #puzzle-container .choice-heading .heart-pips{
 }
 </style></head>
 <body>
-  <main id="viewport" aria-label="갸루 메인 스토리 플레이 공간">
+  <main id="viewport" class="checking-sound" aria-label="갸루 메인 스토리 플레이 공간">
+    <section id="sound-check">
+      <div class="sound-card" role="dialog" aria-modal="true" aria-labelledby="sound-title" aria-describedby="sound-intro sound-advice">
+        <header>
+          <small>XETOPIA</small>
+          <h2 id="sound-title">소리 크기를 먼저 맞춰요</h2>
+          <p id="sound-intro">버튼을 누르면 게임에서 나는 소리가 차례로 나와요.</p>
+          <p id="sound-advice"><strong>영상 소리가 가장 작아요.</strong> 영상 소리가 잘 들리게 맞춰 주세요.</p>
+        </header>
+        <div class="sound-sample">
+          <button type="button" data-listen aria-keyshortcuts="Space" aria-pressed="false">▶ 소리 들어 보기</button>
+          <div class="sound-readout">
+            <div class="sound-parts"><span>영상</span><span>음악</span><span>효과음</span></div>
+            <div class="sound-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <span class="sound-status" role="status" aria-live="polite" aria-atomic="true"></span>
+        </div>
+        <div class="sound-volume">
+          <label for="game-volume">게임 소리 크기</label><output for="game-volume">100%</output>
+          <input id="game-volume" type="range" min="0" max="100" step="10" value="100" aria-describedby="sound-volume-help">
+          <p id="sound-volume-help">더 크게 하려면 컴퓨터 소리를 올려 주세요.</p>
+        </div>
+        <footer>
+          <button type="button" data-start aria-keyshortcuts="Enter" autofocus>준비됐어요! 시작하기</button>
+          <button type="button" data-silent aria-keyshortcuts="M" aria-pressed="false">소리 없이 하기</button>
+        </footer>
+      </div>
+    </section>
     <div id="canvas-host"></div>
     <canvas id="heart-fx" width="64" height="48" aria-hidden="true"></canvas>
     <dialog id="opening" aria-label="오프닝" tabindex="-1" hidden>

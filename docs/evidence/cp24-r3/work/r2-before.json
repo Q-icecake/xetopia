@@ -1,0 +1,210 @@
+{
+  "docs/specs/I-08_SOUND_CHECK.report.md": {
+    "bytes": 15746,
+    "sha256": "5c2b04cfcc1a3a766046f8ef3f9d280a78058edc39fe82628c2aa1d4a53d3c0c"
+  },
+  "docs/CP24R3_VERIFICATION.md": {
+    "bytes": 3198,
+    "sha256": "705040159d031dccf71492cdead1726e44410898b25d615e8958f2b58d462c2f"
+  },
+  "game/server.mjs": {
+    "bytes": 3893,
+    "sha256": "3d3fa461a3b2195e02dd253f41b5ae4da6427e5fb08002139e7cc8ac17299b68"
+  },
+  "game/checkpoints/index.json": {
+    "bytes": 14663,
+    "sha256": "c234abfd6bc896129197d39fe499c7b43a40510f12e5419dd91c789ba5904267"
+  },
+  "game/world/src/art.ts": {
+    "bytes": 6863,
+    "sha256": "a4b8448fd31cbc2ca4fd64edc2db86b937bb235015868604642e204b7c0f1482"
+  },
+  "game/world/src/bridge.ts": {
+    "bytes": 3868,
+    "sha256": "a803ffedf3aa50b0bf2619d6a8332acd3b225384638ab8246c36b7b1c22dd473"
+  },
+  "game/world/src/campaign.ts": {
+    "bytes": 3763,
+    "sha256": "e484796e743c3ea3a14f3673e58f54c81ddf1f2de3f4f35cba68519947788a89"
+  },
+  "game/world/src/feel.ts": {
+    "bytes": 4867,
+    "sha256": "83e6fe6f35000dfe955ecc11cb3f9c946544b1aba5576d295bd36068158f457b"
+  },
+  "game/world/src/film-catalog.ts": {
+    "bytes": 1797,
+    "sha256": "b8e95b636b74164afbd545acd105df588c831753fe4a52a034ef99ecc40d0dc7"
+  },
+  "game/world/src/film-director.ts": {
+    "bytes": 3893,
+    "sha256": "1ef7ea400df87eac55c58656e1762ec787ff6e2ef060f4d3109326767206b603"
+  },
+  "game/world/src/film-player.ts": {
+    "bytes": 8582,
+    "sha256": "7681f0396b7d18449e44d9596c0c8d6dbfebb494371f66da4535336ee0513c63"
+  },
+  "game/world/src/film.css": {
+    "bytes": 1550,
+    "sha256": "c9b601215502c1687dbdd638ea7d7178b46200336582eb9c86b143c293465c8c"
+  },
+  "game/world/src/garden.ts": {
+    "bytes": 6166,
+    "sha256": "fdfd286592f0004d77fb1992a784a59104de76de2af90b4909ffa12f50f2d524"
+  },
+  "game/world/src/guidance.css": {
+    "bytes": 2880,
+    "sha256": "d9631a7b21642f2fe51e79412fa5f696bc757c8cbf1a8a896d41944db7a82c94"
+  },
+  "game/world/src/guidance.ts": {
+    "bytes": 9914,
+    "sha256": "b62686f3f9eccdc6f829001df5c911c8b388eeb86560119b430ebeb8d5aacac4"
+  },
+  "game/world/src/gyaru-model.ts": {
+    "bytes": 9627,
+    "sha256": "029bb81529b65af593189b3ae8163abcb31773dad694c6256fed278cc673c94a"
+  },
+  "game/world/src/gyaru-scene.ts": {
+    "bytes": 3084,
+    "sha256": "3ea7aa03fbe284dd9f8d720e2f220924c37ee8e837ea47ccdb0463d3905f0293"
+  },
+  "game/world/src/hearts.ts": {
+    "bytes": 3060,
+    "sha256": "d2dd4b1ede9e80e9129aba77f7fa52b17449bc101a73870c65113bd91186731f"
+  },
+  "game/world/src/horror-model.ts": {
+    "bytes": 13003,
+    "sha256": "2ca9d889d41d10c5b28ca1971a36cfaa32aa90f2f31b75908a77126f284f65d4"
+  },
+  "game/world/src/horror-scene.ts": {
+    "bytes": 5803,
+    "sha256": "fff1009ef65e4f32e8c79c9d8f99317ca4d7ede994cab037d6b718ac40d518c2"
+  },
+  "game/world/src/ice-model.ts": {
+    "bytes": 123,
+    "sha256": "93224581963da388608e542f4d191750d5c812888790324109a8b7e6324c4213"
+  },
+  "game/world/src/ice-scene.ts": {
+    "bytes": 2419,
+    "sha256": "0c42107085c4593b9d7a3fa53cfde9b313c92710427207cdf0db8acebe0726db"
+  },
+  "game/world/src/illustrated.css": {
+    "bytes": 2770,
+    "sha256": "ccc1c10aae3f8047577499cdda43cbb60db862d7af83b4fcd13fd8aee4879fcf"
+  },
+  "game/world/src/island-model.ts": {
+    "bytes": 129,
+    "sha256": "8475b0aa6081536e7ee4d9e464cfabe838d1d7f8a7fb76b54319ba91d92d2e7e"
+  },
+  "game/world/src/island-scene.ts": {
+    "bytes": 2165,
+    "sha256": "928bf8dd0c93ae4d605baaa20b16bd384183de43e0598d05871e914bdb1b81c8"
+  },
+  "game/world/src/key-display.ts": {
+    "bytes": 4379,
+    "sha256": "03ef41579d340d52b64d166a01dfd8bf672e117d1db08047e0552e048bace28f"
+  },
+  "game/world/src/key-locks.ts": {
+    "bytes": 1636,
+    "sha256": "6ad1f489fdd2008141e60672f97fa251c6a3bb992886d1364a89c84827d6e3e9"
+  },
+  "game/world/src/main.ts": {
+    "bytes": 6151,
+    "sha256": "0e969849a20e40586c290604df18a1e5f673471cc5942563e148a1b4726ab512"
+  },
+  "game/world/src/model.ts": {
+    "bytes": 4052,
+    "sha256": "c67b121ae27f481298d01b10c7c826d41718a6800ece9ac434ec165e7159703b"
+  },
+  "game/world/src/puzzle-preview.css": {
+    "bytes": 682,
+    "sha256": "9beaa011125a4c4ceac6ef757ae8940af9634fb4d33b553555fc7f451b48d598"
+  },
+  "game/world/src/puzzle-preview.ts": {
+    "bytes": 2958,
+    "sha256": "e6e471bcac05cb2db813dc02973c0c4b048fed67426f21699b1bddf29e412dd0"
+  },
+  "game/world/src/sound-check.css": {
+    "bytes": 3699,
+    "sha256": "ecccdbe2a9eb61a701fa3aa8aed6097fdaec7bae488da4d20357088549a90755"
+  },
+  "game/world/src/sound-check.ts": {
+    "bytes": 9103,
+    "sha256": "c2b68b8ec2fc20e83b74243bd16552b9d3f964d0a5fdc7587e9cbabc25f63848"
+  },
+  "game/world/src/story-main.ts": {
+    "bytes": 25734,
+    "sha256": "14274dd54d954531f2fce965e286b7b9331d673445868dc7e5e6c75c445b9402"
+  },
+  "game/world/src/story.css": {
+    "bytes": 13531,
+    "sha256": "99a13ca94f5ff47964d01192a6e65d0bb130af5f2ef664834441470191bf825c"
+  },
+  "game/world/src/style.css": {
+    "bytes": 4204,
+    "sha256": "71344317de3a12d08d91a5bbe802c6ec6437a07dad892860bbd6dda53f747b13"
+  },
+  "game/world/src/terrace-model.ts": {
+    "bytes": 10760,
+    "sha256": "dde37b180cc0d7059985dd447f2d29b060cfcbb71f71894ec1cde3d4523f0363"
+  },
+  "game/world/src/vfx.ts": {
+    "bytes": 8305,
+    "sha256": "02fc5de094e22f8a6175d981b3adc38b76f3a02db31786869dfa3ab4eb0ec87f"
+  },
+  "game/world/index.html": {
+    "bytes": 5527,
+    "sha256": "a37b31f8a6b1dde97d62322a4631cecc90b3513eb7e536dc40cbd30f0c8e6b50"
+  },
+  "game/audio/course-feedback.mjs": {
+    "bytes": 1906,
+    "sha256": "d8472ae197a18e7eb859b241a55c6652ac488099ee9508f2553fa69eed9c1b15"
+  },
+  "game/audio/events.mjs": {
+    "bytes": 20295,
+    "sha256": "bf6e0afdf2c8b9ebf36f98486e213b4c9495e393853969f3dfc7202e9f7569dd"
+  },
+  "game/audio/guide-feedback.mjs": {
+    "bytes": 4446,
+    "sha256": "e1d63814eacf80a58c29687cdd975313ce627cc21f48f3e57e0c2de17b83008a"
+  },
+  "game/audio/link.mjs": {
+    "bytes": 6629,
+    "sha256": "2f9d3d2f69fe014a7c12214cbb393f81d5e46426edd11802e0784cdf6f40decb"
+  },
+  "game/audio/runtime.mjs": {
+    "bytes": 39966,
+    "sha256": "67d1d904fba99f5b674c9646760f7800468713919bb19c26b7543b84862db243"
+  },
+  "game/world/tests/sound-check.test.mjs": {
+    "bytes": 6382,
+    "sha256": "de0406a3ac39bb147ddcc0c1407af250d4f97936f81dbeb8175948f0faebc630"
+  },
+  "game/browser-tests/sound-check-observe.mjs": {
+    "bytes": 5314,
+    "sha256": "b4afe82fccf452182a18454a8743818135fd0ebd0d4a419c08c609c4a8f12163"
+  },
+  "game/browser-tests/sound-check-session.mjs": {
+    "bytes": 4432,
+    "sha256": "29b56985ae82f7deefe740db2d0f7be5aee66bf151fbeb4992c1e163b9a213c4"
+  },
+  "game/browser-tests/sound-check-start-cases.mjs": {
+    "bytes": 2216,
+    "sha256": "1d3836c5381bb9347586d2034bb8d8222be0c4e26302b94ae57238d7ac73d436"
+  },
+  "game/browser-tests/sound-check.mjs": {
+    "bytes": 13972,
+    "sha256": "8cbc591c34b379c119590c0d58466428dca6e06deefe9637623cc7847a7a77b7"
+  },
+  "game/package.json": {
+    "bytes": 378,
+    "sha256": "a9ddcd7b5b304623e4d529944220a71193ea8b2aaf20789818447afba888b20a"
+  },
+  "game/world/package.json": {
+    "bytes": 401,
+    "sha256": "c8fade52d6742743940d7f682ef231d196e0fa0bf73d2804169436270f4a8f53"
+  },
+  "game/world/package-lock.json": {
+    "bytes": 38367,
+    "sha256": "d10dfcdc241d5a64e842711eb58c6342a9b9aa7056512eaf46c934065d6481aa"
+  }
+}

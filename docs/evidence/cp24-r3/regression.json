@@ -1,0 +1,16 @@
+{
+  "command": "node --import ./docs/evidence/cp24-r3/regression-output.mjs --test --test-reporter=tap game/verification/session.test.mjs game/verification/guide.test.mjs game/verification/learning.test.mjs game/verification/video-proof.test.mjs game/verification/sudoku-challenge.test.mjs game/verification/first-action-pilot.test.mjs game/world/tests/*.test.mjs",
+  "exit": 1,
+  "counts": {
+    "tests": 247,
+    "pass": 245,
+    "fail": 2,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "failures": [
+    "quiz-theme.test.mjs:11",
+    "quiz-theme.test.mjs:21"
+  ]
+}

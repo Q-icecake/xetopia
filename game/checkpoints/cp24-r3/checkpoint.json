@@ -1,0 +1,251 @@
+{
+  "id": "cp24-r3",
+  "createdAt": "2026-12-07T06:16:04.820Z",
+  "files": [
+    {
+      "path": "assets/boss-background-v1-A1nXhYQo.png",
+      "bytes": 2310002,
+      "sha256": "65124fad419bc8485fd641a900f1c192dbf1063f12b830aa313c9d19058f7028"
+    },
+    {
+      "path": "assets/game-2uoYdlJU.css",
+      "bytes": 70876,
+      "sha256": "b12bb1a98d33d68611cab33453375cb5dbd21afbf6b23e1300e2c1c7066f2617"
+    },
+    {
+      "path": "assets/game-BzUwdnG0.js",
+      "bytes": 258932,
+      "sha256": "55b8203609bb0df96e8cc8496dda5326c39fa2624c33f3d6dffde88ccf7f1186"
+    },
+    {
+      "path": "assets/guide-feedback-Bqc1fqTI.js",
+      "bytes": 3036466,
+      "sha256": "af46618d77a14a352731021c3d02219cd727780e5d23f13459f2b4af6368ac51"
+    },
+    {
+      "path": "assets/guide-feedback-yUcOvBhk.css",
+      "bytes": 69125,
+      "sha256": "aee8366e2ae93fa260779d44899f33c0570e0060fda581cf5f795930a21d9c2d"
+    },
+    {
+      "path": "assets/gyaru-atlas-v1-CC3N3-L0.png",
+      "bytes": 1502583,
+      "sha256": "06b3898c348e6bfc4ff7a87995ea4afd8c582a690577bf87f2545d420caf87f3"
+    },
+    {
+      "path": "assets/gyaru-backdrop-CQYmd7UE.webp",
+      "bytes": 155328,
+      "sha256": "e8b026b1a972f8f92dace5748b227a77608b834f86609c27f50af8f00149a290"
+    },
+    {
+      "path": "assets/gyaru-background-v1-DcU4sslS.png",
+      "bytes": 3077227,
+      "sha256": "9fd11b51e2ef7016a867d9f009b0207cf96ac80a62378932f33048bc90591a0a"
+    },
+    {
+      "path": "assets/horror-atlas-v1-CdhtbkYV.png",
+      "bytes": 1124389,
+      "sha256": "531468a79a4a15b9ca408e76193abd51df11d479f450c064e1aec40b29ba8019"
+    },
+    {
+      "path": "assets/horror-backdrop-b-CqFP-1wH.webp",
+      "bytes": 63566,
+      "sha256": "917fb8a949faa3a80bfbc9abe55128816116f45ec1d5586edc50c622fa0b3b09"
+    },
+    {
+      "path": "assets/horror-background-v2-Dhjgjl10.png",
+      "bytes": 2223341,
+      "sha256": "6d441715be165d192431b57ac0a2251cc288335d1bbb627df6d57b536aac7ccb"
+    },
+    {
+      "path": "assets/ice-atlas-v1-Bkdm2bLY.png",
+      "bytes": 1239894,
+      "sha256": "0fbe29acf7e363d54cc99e03d39594a02017f0cb6bb09208ed313d8390684e06"
+    },
+    {
+      "path": "assets/ice-backdrop-CEYXvYPt.webp",
+      "bytes": 100728,
+      "sha256": "435415543ed78968675a7234c9c90f208dc37a7920dc56b724dd23a6625c12d8"
+    },
+    {
+      "path": "assets/ice-background-v1-B5WErWL8.png",
+      "bytes": 2263020,
+      "sha256": "17b43e1c2a7a69b1a741fadfc2742d3829b43934dda0de0070d9d132e185296d"
+    },
+    {
+      "path": "assets/island-atlas-v1-D0HYV0Al.png",
+      "bytes": 1050415,
+      "sha256": "49b2cba68f97e4931c6b6c8de82606f41517adb6f981690776c7dc4e8737855a"
+    },
+    {
+      "path": "assets/island-backdrop-B5B85aZq.webp",
+      "bytes": 134142,
+      "sha256": "adbd3d89e8356da5db10cbb514a33a3258f5e28bb7c6c83c77b182fa411bc48d"
+    },
+    {
+      "path": "assets/island-background-v1-B0JVj2C-.png",
+      "bytes": 2883609,
+      "sha256": "c6103064d8c1082563517b40dc283687078ee6e587f182c55a8ed886dcadf404"
+    },
+    {
+      "path": "assets/phaser-D8At0iQG.js",
+      "bytes": 1194425,
+      "sha256": "84be3a4bbc0dc194737d0e8808721f836f4508757b68804d9fa7b0519f50ce02"
+    },
+    {
+      "path": "assets/puzzles-BBvT3yvK.css",
+      "bytes": 672,
+      "sha256": "80c240740a511405dce45250a3f097456e95311a179fb64699bcde109ff6f4c7"
+    },
+    {
+      "path": "assets/puzzles-DpQgrx5d.js",
+      "bytes": 1498,
+      "sha256": "b86594abddc692ceb6c301d69da3f02d9b83fdca958fbb6dc50a066ea4f5bff3"
+    },
+    {
+      "path": "assets/rolldown-runtime-XKyaHtl9.js",
+      "bytes": 726,
+      "sha256": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7"
+    },
+    {
+      "path": "assets/soundcheck-bg-BxG9lOK5.webp",
+      "bytes": 72816,
+      "sha256": "5dd1ff3ded0caecdb0f50ca5ef1dd57f6bb2d0f52655159d24b799097bd8e19a"
+    },
+    {
+      "path": "assets/V00-BfXd9CVd.mp4",
+      "bytes": 10833220,
+      "sha256": "ad70643b44349790a07ec5b3e2f0f59ca1ab5cd85750344ccab9887ab84c598c"
+    },
+    {
+      "path": "assets/V01-BZd_286u.mp4",
+      "bytes": 419664,
+      "sha256": "166400e2d60842b220f56819c65d3c58b5c1762fd6716ccaaae3cbaf8dd666fd"
+    },
+    {
+      "path": "assets/V02-8sxHIXkZ.mp4",
+      "bytes": 907944,
+      "sha256": "4ad415e02e451e0c609470cf5bdfec61216eec66288af51ff29344d177579729"
+    },
+    {
+      "path": "assets/V03-CQXrI1P9.mp4",
+      "bytes": 438238,
+      "sha256": "f86c75907f113d26b79e3c737c596d8bd236b0a41d8004dd8fe59a553c8555e6"
+    },
+    {
+      "path": "assets/V04-CIa-AE0D.mp4",
+      "bytes": 1309654,
+      "sha256": "b29d831237a2b89a37e67024f99f091a89791916a535da53298166b28004468c"
+    },
+    {
+      "path": "assets/V05-Y8Kmn7LJ.mp4",
+      "bytes": 2031171,
+      "sha256": "10db9d24953867c9319e584703351a424109210a9ed04c851cadbe81155af165"
+    },
+    {
+      "path": "assets/V06-BHtRb2Lf.mp4",
+      "bytes": 646668,
+      "sha256": "1db9f75f24a13f04d62cad3fcbd07963e70d1c241a46a3b46accd294a51f30d1"
+    },
+    {
+      "path": "assets/V07-CRjg-Kqe.mp4",
+      "bytes": 3843589,
+      "sha256": "b3ffd3eeda0c6850958e77d50c59e6613a198388d72fd5e61e69a2011f7c0551"
+    },
+    {
+      "path": "assets/V08-Bf8rSri8.mp4",
+      "bytes": 621903,
+      "sha256": "5db9fa7bd819b0c28cfe9761936c6ad4ae0ed9b8c0c5334647669cc79e12798d"
+    },
+    {
+      "path": "assets/V09-DMiyHqe2.mp4",
+      "bytes": 5015553,
+      "sha256": "ab26cb636c03792494e4a29c7e8635b7e5f41e92a1848a7525e9d341770174ce"
+    },
+    {
+      "path": "assets/V10-Bkh-gqTa.mp4",
+      "bytes": 4825498,
+      "sha256": "243d1c6bf47ebc940f26dc3e5096ff97b9a3bef18c79c36c594051ad04cf17b3"
+    },
+    {
+      "path": "assets/V11-CXjQO0q1.mp4",
+      "bytes": 659188,
+      "sha256": "0bfadc2f6d871e787777577d2ff5a48cae42051a1c0f45d673de5c734adf6193"
+    },
+    {
+      "path": "assets/V12-C8WhM9iN.mp4",
+      "bytes": 3232783,
+      "sha256": "ec1bc3aaaf85dda4dc2a34924367d7cd31b0e6ba5b1fc9b3012a685fa9e01fea"
+    },
+    {
+      "path": "assets/V13-DUMKyFtb.mp4",
+      "bytes": 617937,
+      "sha256": "5257c4f0547b9a1ed449bc035cf692256a40290e9d04cf46ef08513e54d7ab8c"
+    },
+    {
+      "path": "assets/V14-CmbZPpcq.mp4",
+      "bytes": 3481407,
+      "sha256": "84d7e2404abb4d14515ec226564fa06813abca760a8537553fc9062ac5de7c04"
+    },
+    {
+      "path": "assets/V15-B4IUe_kD.mp4",
+      "bytes": 2133537,
+      "sha256": "4dd72bd9454ec8510c2e8c63137b4d1447b7555848b974a96fc4fab9a3228e5d"
+    },
+    {
+      "path": "assets/V16-DoJhYQe3.mp4",
+      "bytes": 628542,
+      "sha256": "e7c2cc964eb63425bd7c6003ab6ca867ae6cb4ccff246d783eab310848c85315"
+    },
+    {
+      "path": "assets/V17-Dw5BHRLa.mp4",
+      "bytes": 1826034,
+      "sha256": "db9f0a8c89adc782d0af51fd1fc4ac6af3eb36182d28bdce3668a840d4d48012"
+    },
+    {
+      "path": "assets/V18-BsWDxmvh.mp4",
+      "bytes": 623001,
+      "sha256": "d75370e2c484ea3f99fabf4f5bda931a10d39b263fbdf293d2f4f66c749b1078"
+    },
+    {
+      "path": "assets/V19-Jpcaw854.mp4",
+      "bytes": 2798999,
+      "sha256": "05315700aec38811f4995d6d2b0eeb6eeabd9f3fddff902db6435948a0084371"
+    },
+    {
+      "path": "assets/V20-DGR23WdD.mp4",
+      "bytes": 4912253,
+      "sha256": "bc3d450f5d4ea194b44e90813f1d4226cb5e26f1e5d5439487e337c8dfa82c95"
+    },
+    {
+      "path": "assets/V21-BClS1mzb.mp4",
+      "bytes": 2908951,
+      "sha256": "4c8b6b3d1af596fc90657f836d982fae701cda0c782d307a3fb855625ab0cc74"
+    },
+    {
+      "path": "assets/V22-Bg6TD5en.mp4",
+      "bytes": 391323,
+      "sha256": "4765badb01cdd357672fa58604c5a277699cfd63f675cd80948ede7211713373"
+    },
+    {
+      "path": "assets/V23-CNUI_-3M.mp4",
+      "bytes": 750430,
+      "sha256": "605690bfa093bfb1b585c6aa3e0a029f321ae3fd0d2d0fd87c722fd7a2061f3b"
+    },
+    {
+      "path": "assets/V24-B84Pup9G.mp4",
+      "bytes": 547130,
+      "sha256": "c8d9ab78cd298524d80d31f9af37c2c8a86c66e0d6a5d4db22c8455dd890db74"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5888,
+      "sha256": "51c713142d4a90eafc760dfc54de988d76311e572d53c2e9f509fa75d7159477"
+    },
+    {
+      "path": "puzzles.html",
+      "bytes": 1207,
+      "sha256": "c62c81a7884918fec34aef9a768d11b0904b0b93c7039828ce18932f18cde31c"
+    }
+  ]
+}
