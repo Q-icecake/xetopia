@@ -1,0 +1,20 @@
+{
+  "command": "node --test --test-reporter=tap game/verification/guide-integration.test.mjs",
+  "exit": 1,
+  "counts": {
+    "tests": 18,
+    "pass": 16,
+    "fail": 2,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "failures": [
+    "guide-integration.test.mjs:74",
+    "guide-integration.test.mjs:82"
+  ],
+  "errorCodes": [
+    "ENOENT",
+    "ENOENT"
+  ]
+}

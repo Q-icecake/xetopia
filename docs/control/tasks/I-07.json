@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "id": "I-07",
+  "title": "첫 맵 보상 소리 잘림·스도쿠 가이드 모서리 가림 수정 (cp24-r2)",
+  "area": "integration",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "rev": 3,
+  "baseline": {
+    "commit": "ca518be0bdb24519007c1eb6f6a3f755902ff45f",
+    "checkpoint": "cp24-r1"
+  },
+  "output": {
+    "checkpoint": "cp24-r2"
+  },
+  "spec": "docs/specs/I-07_FIRST_MAP_FIXES.md",
+  "sources": [
+    "docs/specs/I-05_FILM_SOUND_IN_GAME.md",
+    "docs/specs/I-05_FILM_SOUND_IN_GAME.report.md",
+    "docs/design/15_SOUND_PLAN.md",
+    "game/minigames/guides/provenance.json"
+  ],
+  "paths": {
+    "write": [
+      "game/audio/runtime.mjs",
+      "game/audio/link.mjs",
+      "game/world/src/story-main.ts",
+      "game/world/src/film-player.ts",
+      "game/minigames/guide-host.mjs",
+      "game/minigames/guide-contract.mjs",
+      "game/minigames/guide-fixes.css",
+      "game/world/tests/film-*.test.mjs",
+      "game/world/tests/audio-*.test.mjs",
+      "game/verification/film-*.test.mjs",
+      "game/verification/guide*.test.mjs",
+      "game/browser-tests/film-*.mjs",
+      "game/browser-tests/audio-*.mjs",
+      "game/browser-tests/guide-*.mjs",
+      "game/checkpoints/cp24-r2/**",
+      "game/checkpoints/index.json",
+      "game/server.mjs",
+      "docs/evidence/cp24-r2/**",
+      "docs/CP24R2_VERIFICATION.md",
+      "docs/specs/I-07_FIRST_MAP_FIXES.report.md"
+    ],
+    "read": [
+      "game/**",
+      "docs/**",
+      "video/out/film-v5/m3/**"
+    ],
+    "protect": [
+      "game/checkpoints/cp0*/**",
+      "game/checkpoints/cp1*/**",
+      "game/checkpoints/cp20*/**",
+      "game/checkpoints/cp21*/**",
+      "game/checkpoints/cp22*/**",
+      "game/checkpoints/cp23*/**",
+      "game/checkpoints/cp24-r1/**",
+      "game/minigames/guides/**",
+      "game/minigames/data/**",
+      "game/minigames/choice.mjs",
+      "game/boss/**",
+      "game/world/src/campaign.ts",
+      "game/world/src/bridge.ts",
+      "game/world/src/guidance.ts",
+      "game/world/src/gyaru-model.ts",
+      "game/world/src/horror-model.ts",
+      "game/world/src/ice-model.ts",
+      "game/world/src/island-model.ts",
+      "game/world/src/terrace-model.ts",
+      "game/world/src/hearts.ts",
+      "game/world/src/story.css",
+      "game/world/src/style.css",
+      "game/audio/assets.json",
+      "game/audio/events.mjs",
+      "game/audio/ogg/**",
+      "game/audio/mp3/**",
+      "game/media/**",
+      "game/world/dist/**",
+      "story_handoff_cp15/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "docs/evidence/cp24-r1/**",
+      "docs/evidence/A-18/**",
+      "video/**",
+      "release/**",
+      ".github/**",
+      "tools/**",
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "protectExceptions": [
+      "game/checkpoints/cp24-r2/**",
+      "game/checkpoints/index.json"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "max",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": [
+      "max-effort"
+    ]
+  },
+  "blockers": [],
+  "dispatch": {
+    "name": "I-07-r1",
+    "text": "작업 ID I-07 (r1), 첫 맵 보상 소리 잘림과 스도쿠 가이드 말풍선의 모서리 가림 수정 → 새 체크포인트 cp24-r2. docs/specs/I-07_FIRST_MAP_FIXES.md를 읽고(배경: docs/specs/I-05_FILM_SOUND_IN_GAME.md와 보고서, docs/design/15_SOUND_PLAN.md) 그 내용을 모두 수행하고, 명세 3절의 검사를 실행한 뒤 보고하라. 먼저 0절의 HEAD와 verify-checkpoint cp24-r1만 확인한다. Git CLI나 객체 읽기가 막혀도 그것만으로 멈추지 않고 0절의 Master 확인을 따른다. 고칠 것은 두 가지다: (A) 맵으로 돌아올 때의 보상 소리 P06·P07·W10·X03만 영상 시작 때 보류했다가 영상이 끝난 뒤 한 번씩 순서·간격대로 낸다. (B) 사용자가 확정한 스도쿠 가이드 파일은 바이트 그대로 두고, 게임 쪽에서 덧씌운 스타일로 말풍선이 세는 칸과 대상 칸을 가리지 않게 한다. 영상 소리 크기·덕킹·교차 값, 영상·음악표·오디오 자산, 평소 놀이의 곡·효과음·음량, G-04가 고친 줄, 퍼즐·판정·보스 규칙·문제 데이터·조작, 하트·열쇠·상자 상태 처리는 바꾸지 않는다. 영상 재생·완료·건너뛰기를 결과 증거로 쓰지 않는다. 퍼즐 답·배치·초기 상태 값, 수수께끼 정답, 브라우저 드라이버의 고정 입력·좌표는 도구 출력·로그·보고서 어디에도 찍지 않고, game/minigames/data는 출력하지 않으며, 풀린 판은 캡처하지 않는다. .env를 읽지 않는다. 네트워크·내려받기·설치·목소리·TTS 금지.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 5절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않는다. 보고는 docs/specs/I-07_FIRST_MAP_FIXES.report.md.\n"
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-07",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "game-code",
+      "checkpoint"
+    ],
+    "status": "verified",
+    "quote": "첫번째 맵에서 소리가 이상하고 그리고 그맵의 퀴즈부분에서 모서리 4칸이 다 표시가 안된 상황이 있어. 알아서 수정해서 다시 github에 올려줘.",
+    "at": "2026-12-07T04:40:36.634Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "I-07",
+      "repo": "main",
+      "baseline": {
+        "commit": "ca518be0bdb24519007c1eb6f6a3f755902ff45f",
+        "checkpoint": "cp24-r1"
+      },
+      "specPath": "docs/specs/I-07_FIRST_MAP_FIXES.md",
+      "specSha256": "5e9c40c2c35020e6b041770fa62f8ecfa1655bfa6fe8e81a62c2233ce4237b69",
+      "dispatchText": "작업 ID I-07 (r1), 첫 맵 보상 소리 잘림과 스도쿠 가이드 말풍선의 모서리 가림 수정 → 새 체크포인트 cp24-r2. docs/specs/I-07_FIRST_MAP_FIXES.md를 읽고(배경: docs/specs/I-05_FILM_SOUND_IN_GAME.md와 보고서, docs/design/15_SOUND_PLAN.md) 그 내용을 모두 수행하고, 명세 3절의 검사를 실행한 뒤 보고하라. 먼저 0절의 HEAD와 verify-checkpoint cp24-r1만 확인한다. Git CLI나 객체 읽기가 막혀도 그것만으로 멈추지 않고 0절의 Master 확인을 따른다. 고칠 것은 두 가지다: (A) 맵으로 돌아올 때의 보상 소리 P06·P07·W10·X03만 영상 시작 때 보류했다가 영상이 끝난 뒤 한 번씩 순서·간격대로 낸다. (B) 사용자가 확정한 스도쿠 가이드 파일은 바이트 그대로 두고, 게임 쪽에서 덧씌운 스타일로 말풍선이 세는 칸과 대상 칸을 가리지 않게 한다. 영상 소리 크기·덕킹·교차 값, 영상·음악표·오디오 자산, 평소 놀이의 곡·효과음·음량, G-04가 고친 줄, 퍼즐·판정·보스 규칙·문제 데이터·조작, 하트·열쇠·상자 상태 처리는 바꾸지 않는다. 영상 재생·완료·건너뛰기를 결과 증거로 쓰지 않는다. 퍼즐 답·배치·초기 상태 값, 수수께끼 정답, 브라우저 드라이버의 고정 입력·좌표는 도구 출력·로그·보고서 어디에도 찍지 않고, game/minigames/data는 출력하지 않으며, 풀린 판은 캡처하지 않는다. .env를 읽지 않는다. 네트워크·내려받기·설치·목소리·TTS 금지.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 5절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않는다. 보고는 docs/specs/I-07_FIRST_MAP_FIXES.report.md.\n",
+      "dispatchTextSha256": "655bdfadfc3ae023fa6c2ca9a4b0cdbdb18be52f42b27f36a669cbcd028a5113",
+      "write": [
+        "game/audio/runtime.mjs",
+        "game/audio/link.mjs",
+        "game/world/src/story-main.ts",
+        "game/world/src/film-player.ts",
+        "game/minigames/guide-host.mjs",
+        "game/minigames/guide-contract.mjs",
+        "game/minigames/guide-fixes.css",
+        "game/world/tests/film-*.test.mjs",
+        "game/world/tests/audio-*.test.mjs",
+        "game/verification/film-*.test.mjs",
+        "game/verification/guide*.test.mjs",
+        "game/browser-tests/film-*.mjs",
+        "game/browser-tests/audio-*.mjs",
+        "game/browser-tests/guide-*.mjs",
+        "game/checkpoints/cp24-r2/**",
+        "game/checkpoints/index.json",
+        "game/server.mjs",
+        "docs/evidence/cp24-r2/**",
+        "docs/CP24R2_VERIFICATION.md",
+        "docs/specs/I-07_FIRST_MAP_FIXES.report.md"
+      ],
+      "protect": [
+        "game/checkpoints/cp0*/**",
+        "game/checkpoints/cp1*/**",
+        "game/checkpoints/cp20*/**",
+        "game/checkpoints/cp21*/**",
+        "game/checkpoints/cp22*/**",
+        "game/checkpoints/cp23*/**",
+        "game/checkpoints/cp24-r1/**",
+        "game/minigames/guides/**",
+        "game/minigames/data/**",
+        "game/minigames/choice.mjs",
+        "game/boss/**",
+        "game/world/src/campaign.ts",
+        "game/world/src/bridge.ts",
+        "game/world/src/guidance.ts",
+        "game/world/src/gyaru-model.ts",
+        "game/world/src/horror-model.ts",
+        "game/world/src/ice-model.ts",
+        "game/world/src/island-model.ts",
+        "game/world/src/terrace-model.ts",
+        "game/world/src/hearts.ts",
+        "game/world/src/story.css",
+        "game/world/src/style.css",
+        "game/audio/assets.json",
+        "game/audio/events.mjs",
+        "game/audio/ogg/**",
+        "game/audio/mp3/**",
+        "game/media/**",
+        "game/world/dist/**",
+        "story_handoff_cp15/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "docs/evidence/cp24-r1/**",
+        "docs/evidence/A-18/**",
+        "video/**",
+        "release/**",
+        ".github/**",
+        "tools/**",
+        "AGENTS.md",
+        "CLAUDE.md"
+      ],
+      "protectExceptions": [
+        "game/checkpoints/cp24-r2/**",
+        "game/checkpoints/index.json"
+      ],
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": [
+        "max-effort"
+      ]
+    },
+    "scopeSha256": "cdcbf4971be742a2850f1a86062de39ad90c70fb01cbffaf487c3404bc2c9757",
+    "legacy": null,
+    "note": "v0.3.0 공개 뒤 사용자 보고와 수정·재배포 요청. Master가 cp24-r1에서 재현(보상 소리 잘림, 말풍선 가림) 후 범위를 정함. 배포는 I-08"
+  },
+  "log": [
+    {
+      "at": "2026-12-07",
+      "to": "approved",
+      "by": "Master",
+      "quote": "첫번째 맵에서 소리가 이상하고 그리고 그맵의 퀴즈부분에서 모서리 4칸이 다 표시가 안된 상황이 있어. 알아서 수정해서 다시 github에 올려줘.",
+      "note": "Master 재현: V02 시작 때 P06·W10·P07 0.2초 잘림, X03 미재생 / 스도쿠 corner 단계 말풍선이 왼쪽 위 모서리 아래 두 칸을 가림. 영상-맵 크기 차(5–6 LU)는 승인한 _s1_handles와 같아 바꾸지 않음"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "running",
+      "by": "Master",
+      "note": "I-07-r1 전달(cp check WARN: C01·C07·C08·C13 평소 항목)"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "I-07-r1 검수: V02·V04 복귀음 4개가 영상 뒤 한 번씩 자연 종료, P07→X03 150ms, 영상 첫 300ms 이득 0. 말풍선 7크기 겹침 0, 꼬리 ≤5.34px. 원리 체험 구역 표지 가림 추가 수정. 회귀 239/241(기존 quiz-theme 2건). 별도 guide-integration 2건 ENOENT는 바탕화면 예전 전달본 부재(기존 환경 문제)"
+    }
+  ],
+  "next": "I-08 소리 확인 화면(cp24-r3) → I-09 v0.3.1. 사용자 부스 청음은 따로",
+  "runs": [
+    {
+      "name": "I-07-r1",
+      "at": "2026-12-07T04:42:37.407Z",
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "sandbox": "workspace-write",
+      "hosted": "DispatchDock"
+    }
+  ]
+}

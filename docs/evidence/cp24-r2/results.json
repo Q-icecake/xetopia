@@ -1,0 +1,14 @@
+{
+  "command": "node --test --test-reporter=tap game/verification/film-results.test.mjs",
+  "exit": 0,
+  "counts": {
+    "tests": 94,
+    "pass": 94,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "failures": [],
+  "errorCodes": []
+}

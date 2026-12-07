@@ -1,0 +1,48 @@
+{
+  "before": {
+    "samples": 432640,
+    "sampleRate": 24000,
+    "digitalPeak": 0.8134,
+    "matches": {
+      "P06": {
+        "msAfterClose": 523.1,
+        "correlation": 0.0961
+      },
+      "W10": {
+        "msAfterClose": 867.2,
+        "correlation": 0.0337
+      },
+      "P07": {
+        "msAfterClose": 427.5,
+        "correlation": 0.0178
+      },
+      "X03": {
+        "msAfterClose": 661.0,
+        "correlation": 0.0228
+      }
+    }
+  },
+  "after": {
+    "samples": 432640,
+    "sampleRate": 24000,
+    "digitalPeak": 0.98411,
+    "matches": {
+      "P06": {
+        "msAfterClose": 534.3,
+        "correlation": 0.5108
+      },
+      "W10": {
+        "msAfterClose": 545.0,
+        "correlation": 0.6064
+      },
+      "P07": {
+        "msAfterClose": 545.0,
+        "correlation": 0.5725
+      },
+      "X03": {
+        "msAfterClose": 695.0,
+        "correlation": 0.2687
+      }
+    }
+  }
+}

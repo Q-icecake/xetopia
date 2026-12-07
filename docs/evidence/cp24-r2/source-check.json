@@ -1,0 +1,22 @@
+[
+  {
+    "file": "game/audio/link.mjs",
+    "normalizedBaselineBlob": "0448c0b6d3065fa862b415d25edca298499f406b",
+    "matches": true
+  },
+  {
+    "file": "game/audio/runtime.mjs",
+    "normalizedBaselineBlob": "cd2392814c0d28323d2c6bee83ba14d59e2cf918",
+    "matches": true
+  },
+  {
+    "file": "game/minigames/guide-contract.mjs",
+    "normalizedBaselineBlob": "668d617ac931c9ac0a222f60e81e272afb6af091",
+    "matches": true
+  },
+  {
+    "file": "game/minigames/guide-host.mjs",
+    "normalizedBaselineBlob": "ac08977bdd55dc44187d28ecf853266e0923d3d7",
+    "matches": true
+  }
+]

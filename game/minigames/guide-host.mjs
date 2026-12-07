@@ -6,6 +6,7 @@ import akariHTML from './guides/akari/guide-fragment.html?raw';
 import sudokuPage from './guides/sudoku/run-latest.html?raw';
 import gridPage from './guides/grid/run-latest.html?raw';
 import akariPage from './guides/akari/run-latest.html?raw';
+import sudokuFixes from './guide-fixes.css?raw';
 import './guide-host.css';
 
 const fragments={sudoku:sudokuHTML,grid:gridHTML,akari:akariHTML};
@@ -65,8 +66,7 @@ export function mountGuide(kind,container,options,onComplete){
  const isolate=e=>{if(e.key==='Escape'){e.preventDefault();finish();}e.stopPropagation();};
  dialog.addEventListener('keydown',isolate,{signal:abort.signal});dialog.addEventListener('keyup',isolate,{signal:abort.signal});
  dialog.showModal();
- // Reuse the confirmed page shell byte for byte; replace only its portable storage adapter.
- frame.srcdoc=createGuideDocument(pages[kind],fragments[kind]);
+ frame.srcdoc=createGuideDocument(pages[kind],fragments[kind],kind==='sudoku'?sudokuFixes:'');
  frame.addEventListener('load',()=>{refresh();if(manual&&resultWasVisible)focusResult();else frame.contentWindow?.focus();},{once:true,signal:abort.signal});
  return {getSnapshot:()=>session.snapshot(),destroy(){if(disposed)return;disposed=true;auto.stop();clearTimeout(reasonTimer);clearTimeout(hintTimer);session.destroy();abort.abort();delete frame.__xetoGuideAPI;delete frame.__xetoGuideEscape;delete frame.__xetoAkariReturn;dialog.close();dialog.remove();}};
 }

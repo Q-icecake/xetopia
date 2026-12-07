@@ -30,6 +30,7 @@ export const mark = (kind, details) => use(r => r.record(kind,details));
 export function enterMap(id, restart = false) {
   if (!tracks[id]) return;
   const old = stage;
+  if (restart || (old && old !== id)) use(r => r.discardReturns());
   stage = id;
   const scene = worldScene();
   if (restart) stop(scene);
@@ -44,6 +45,7 @@ export function enterMap(id, restart = false) {
 }
 export function leaveMap() {
   if (!stage) return;
+  use(r => r.discardReturns());
   stop(worldScene(), {fadeMusic:true}); stop(worldScene() + ':amb'); stage = ''; bellBusy = false;
 }
 export function bellActive(active) {

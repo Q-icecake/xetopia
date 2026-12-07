@@ -5,7 +5,7 @@ import {once} from 'node:events';
 import {createRequire} from 'node:module';
 import {mkdir,writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
-process.env.XETOPIA_FILM_CHECKPOINT ??= 'cp24-r1';
+process.env.XETOPIA_FILM_CHECKPOINT ??= 'cp24-r2';
 const {localBrowser,evidence}=await import('../browser-tests/film-local.mjs');
 import {installReplayDriver} from '../browser-tests/film-result-fixture.mjs';
 import {filmIds,firstViewRequired} from '../world/src/film-catalog.ts';
@@ -76,7 +76,7 @@ test('CP22 all 25 films preserve the campaign, world, boss and bridge results fo
   const page=await run.page();
   await installReplayDriver(page);
   // Segment review suppresses the automatic opening. The live game and all models are running.
-  await page.goto(run.url+'?inspectStage=island');
+  await page.goto(run.url+'?inspectStage=island&audioTrace=1');
   await page.waitForFunction(()=>typeof window.i03ResultCase==='function'&&!!document.querySelector('#canvas-host canvas'));
   const cases=[];
   for(const id of filmIds)for(const outcome of ['ended','skipped','failed']){
@@ -110,7 +110,32 @@ test('CP22 all 25 films preserve the campaign, world, boss and bridge results fo
     assert.deepEqual(await replay,{ready:true,same:true,state:'skipped',skipAllowed:true});
     requiredReplays.push({id,firstEscapeBlocked:true,actualEnded:true,replayControl:control});
   });
+  const returnCases=[];
+  for(const id of ['V02','V04'])for(const terminal of ['ended','skipped','failed']){
+    await t.test(id+' held sound preserves results through '+terminal+' and release',async()=>{
+      const result=await page.evaluate(async ({id,terminal})=>{
+        const r=(await import('/audio/runtime.mjs')).getAudioRuntime();
+        const wait=async()=>{const limit=performance.now()+4000;
+          while(r.inspect().film&&performance.now()<limit)await new Promise(resolve=>setTimeout(resolve,20));};
+        const proof=()=>{const s=window.xetopiaInspect(), w=s.world;
+          return JSON.stringify([w.player.hp,w.keys,w.quiz,w.solvedCount,w.completed,s.campaign.bossResults,
+            s.boss?.result,...[s.riddle,s.sudoku,s.grid,s.akari,s.islandFirst,s.iceFirst,...Object.values(s.horrorQuizzes)].map(b=>b.results)]);};
+        await wait();await r.unlock();await r.preload(['P07']);
+        const idleBy=performance.now()+4000;
+        while(r.inspect().voices.some(v=>v.eventId==='P07')&&performance.now()<idleBy)await new Promise(resolve=>setTimeout(resolve,30));
+        const before=proof(),cursor=r.trace().length;
+        if(!await r.play('P07','result-observer'))throw Error('Return sound did not start');
+        const view=await window.i03ResultCase(id,terminal);
+        await wait();
+        const events=r.trace().slice(cursor);
+        return {id,terminal,unchanged:before===proof()&&view.same,
+          once:events.filter(e=>e.kind==='return-replay'&&e.eventId==='P07').length===1,
+          restored:events.some(e=>e.kind==='film-restored'&&e.id===id)};
+      },{id,terminal});
+      assert.ok(result.unchanged&&result.once&&result.restored);returnCases.push(result);
+    });
+  }
   await writeFile(join(evidence,'film-results.json'),JSON.stringify({browser:run.browser.version(),
     fixture:'in-memory replay request, real game models and player, DOM terminal matrix and six decoded replays',
-    cases,requiredReplays},null,2)+'\n');
+    cases,requiredReplays,returnCases},null,2)+'\n');
 });

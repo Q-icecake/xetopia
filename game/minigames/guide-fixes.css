@@ -1,0 +1,51 @@
+/* The approved fragment supplies the target row/column and the tap animation. */
+#xeto-gyaru-reasoning[data-phase=corner] .gg-coach {
+  left: calc((var(--c) + 1) * 100% / 9 + 8px);
+  top: calc((var(--r) + .5) * 100% / 9);
+  translate: 0 -50%;
+}
+#xeto-gyaru-reasoning[data-phase=corner] .gg-coach::before {
+  left: -5px;
+  top: 50%;
+  translate: 0 -50%;
+  rotate: -45deg;
+}
+#xeto-gyaru-reasoning[data-phase=ring] .gg-coach {
+  left: calc((var(--c) + .5) * 100% / 9);
+  top: auto;
+  bottom: calc((9 - var(--r)) * 100% / 9 + 12px);
+  translate: -50% 0;
+}
+#xeto-gyaru-reasoning[data-phase=ring] .gg-coach::before {
+  left: 50%;
+  top: auto;
+  bottom: -5px;
+  translate: -50% 0;
+  rotate: 225deg;
+}
+
+/* Each unit touches the edge of the board. Keep its letter beside that edge,
+   with the original outline and button covering precisely the original unit. */
+#xeto-gyaru-reasoning .gg-proof-board .gg-frame:has(.gg-board .gg-unit-outlines) {
+  padding-inline: 20px;
+}
+#xeto-gyaru-reasoning .gg-proof-board .gg-frame:has(.gg-unit-box[style*="height:100%"]) {
+  padding-top: 20px;
+}
+#xeto-gyaru-reasoning .gg-unit-outlines .gg-unit-box b {
+  left: calc(100% + 4px);
+  top: 50%;
+  translate: 0 -50%;
+  pointer-events: none;
+}
+#xeto-gyaru-reasoning .gg-unit-outlines .gg-unit-box[style^="left:0%"] b {
+  left: auto;
+  right: calc(100% + 4px);
+}
+#xeto-gyaru-reasoning .gg-unit-outlines .gg-unit-box[style*="height:100%"] b {
+  left: 50%;
+  right: auto;
+  top: auto;
+  bottom: calc(100% + 4px);
+  translate: -50% 0;
+}

@@ -1,0 +1,14 @@
+{
+  "game": {
+    "status": 200,
+    "matches": true
+  },
+  "checkpoint": {
+    "status": 200,
+    "matches": true
+  },
+  "audio": {
+    "status": 200,
+    "matches": true
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스도쿠 가이드 말풍선 전후 비교</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 system-ui,sans-serif;background:#211c24;color:#f5edf4}
+body{margin:1.5rem auto;max-width:1600px;padding:0 1rem} h1{font-size:1.6rem} nav{display:flex;flex-wrap:wrap;gap:.7rem}
+a{color:#e6bfe1} section{margin:2.5rem 0} h2{font-size:1.2rem} h3{margin:1.2rem 0 .4rem;font-size:1rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}figure{margin:0;min-width:0}figcaption{margin:.2rem 0;color:#ddd0dd}
+img{display:block;width:100%;height:auto} 
+</style>
+<h1>스도쿠 가이드 말풍선 전후 비교</h1><nav aria-label="화면 크기"></nav><main></main>
+<script>
+const sizes=['1920x1080','1366x768','1280x720','1024x768','800x600','844x390','1180x820'];
+for(const size of sizes){
+ const section=document.createElement('section');section.id='s'+size;
+ const heading=document.createElement('h2');heading.textContent=size.replace('x',' × ');section.append(heading);
+ const anchor=document.createElement('a');anchor.href='#'+section.id;anchor.textContent=heading.textContent;document.querySelector('nav').append(anchor);
+ for(const [phase,name] of [['corner','모서리'],['ring','고리']]){
+  const label=document.createElement('h3');label.textContent=name;section.append(label);
+  const pair=document.createElement('div');pair.className='pair';
+  for(const [edition,checkpoint] of [['before','cp24-r1'],['after','cp24-r2']]){
+   const figure=document.createElement('figure'),caption=document.createElement('figcaption'),link=document.createElement('a'),img=new Image();
+   caption.textContent=checkpoint;link.href=edition+'-'+phase+'-'+size+'.png';
+   img.src=link.href;img.alt=checkpoint+' '+name+' 단계 첫 화면';img.loading='lazy';link.append(img);figure.append(caption,link);pair.append(figure);
+  }
+  section.append(pair);
+ }
+ document.querySelector('main').append(section);
+}
+</script></html>

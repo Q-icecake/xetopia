@@ -4,6 +4,13 @@ export const BUS_PARENTS = Object.freeze({master: null, bgm: 'master', amb: 'mas
 const dbGain = db => 10 ** (db / 20);
 const systemClock = {now: () => performance.now(), setTimeout: (fn, ms) => setTimeout(fn, ms), clearTimeout: id => clearTimeout(id)};
 const clamp = x => Math.min(1, Math.max(0, x));
+const returnEffects = new Set(['P06', 'W10', 'P07', 'X03']);
+const mapExitFilms = new Set(['V05', 'V10', 'V15', 'V20', 'V21']);
+function isMapReturn(id, origin) {
+  // Opening a puzzle and evading a boss attack reuse two of the reward samples.
+  return returnEffects.has(id) && !(id === 'W10' && origin.startsWith('puzzle:')) &&
+    !(id === 'X03' && origin.startsWith('boss:'));
+}
 
 export function filmMixAt(cue, frame) {
   if (cue.entry) {
@@ -59,6 +66,8 @@ export function createAudioRuntime({
     recording.push({kind, at:clock.now(), ...detail});
   }
   let musicDuck, film, filmGeneration = 0;
+  const heldReturns = new Map(), delayedReturns = new Map();
+  let returnOrder = 0, mapEpoch = 0, replayAfter = 0;
   const filmGates = new Map();
   const rewards = new Set(), warmScenes = new Map();
   let contextSync = Promise.resolve();
@@ -142,6 +151,7 @@ export function createAudioRuntime({
       for (const timer of timers) if (timer.id === null) arm(timer);
       if (unlocked) await flushBackgrounds();
       updateFilm();
+      void replayReturns();
     }
     return !paused();
   }
@@ -167,6 +177,7 @@ export function createAudioRuntime({
           for (const [scene, ids] of warmScenes) void preload(ids, scene);
           await flushBackgrounds();
           updateFilm();
+          void replayReturns();
         }
         return unlocked;
       } catch (error) { report('unlock-failed', error.message); return false; }
@@ -234,8 +245,10 @@ export function createAudioRuntime({
     record('duck', {db:-6, gain:dbGain(-6), eventId:voice.def.id});
     voice.duckTimer = schedule(2500, () => releaseReward(voice));
   }
-  function stopVoice(voice) {
+  function stopVoice(voice, reason) {
     if (voice.stopped) return;
+    if (recording && voice.returnSound) record('return-stop', {eventId:voice.def.id, voice:voice.id,
+      natural:reason === 'ended', audioTime:context.currentTime});
     voice.stopped = true; releaseReward(voice); cancelTimer(voice.timer); cancelTimer(voice.fadeTimer);
     if (voice.source) { voice.source.onended = null; try { voice.source.stop(); } catch {} safeDisconnect(voice.source); }
     safeDisconnect(voice.gain); voices.delete(voice);
@@ -258,7 +271,7 @@ export function createAudioRuntime({
       source.onended = () => {
         safeDisconnect(source); if (voice.source === source) voice.source = null;
         if (voice.stopped || disposed || voice.retiring) return;
-        if (voice.def.mode === 'oneshot') stopVoice(voice);
+        if (voice.def.mode === 'oneshot') stopVoice(voice, 'ended');
         else if (voice.def.mode !== 'loop') voice.timer = schedule(voice.def.mode === 'gap' ? voice.def.gapMs : interval(voice.def), () => playCycle(voice));
       };
       const nativeAt = recording ? clock.now() : 0;
@@ -269,11 +282,13 @@ export function createAudioRuntime({
       if (recording) record('start', {eventId:voice.def.id, soundId:voice.def.soundId, scene:voice.scene, nativeAt,
         audioTime:voice.startedAt, voice:voice.id, loop:source.loop,
         simultaneous:[...voices].filter(v => v.source && v.def.soundId === voice.def.soundId).length});
-      duckFor(voice);
+      if (voice.returnSound && when>audioNow && SUCCESS_IDS.includes(voice.def.id)) {
+        voice.duckTimer=schedule((when-audioNow)*1000,()=>duckFor(voice));
+      } else duckFor(voice);
     } catch (error) { report('play-failed', error.message); stopVoice(voice); }
   }
-  function makeVoice(def, scene, buffer, fadeIn, when = 0, offset = 0) {
-    const voice = {id: ++serial, def, scene, buffer, gain: context.createGain(), source: null, stopped: false, retiring: false};
+  function makeVoice(def, scene, buffer, fadeIn, when = 0, offset = 0, returnSound = null) {
+    const voice = {id: ++serial, def, scene, buffer, returnSound, gain: context.createGain(), source: null, stopped: false, retiring: false};
     voice.gain.gain.value = fadeIn ? 0 : 1; voice.gain.connect(buses.get(def.bus).node); voices.add(voice);
     if (fadeIn) fade(voice, 1, crossfadeSeconds);
     if (def.mode === 'interval') voice.timer = schedule(interval(def), () => playCycle(voice));
@@ -393,6 +408,69 @@ export function createAudioRuntime({
       s.logged = frame;
     }
   }
+  function returnRequest(def, origin, at) {
+    return {def, origin, at, order:++returnOrder, mapEpoch};
+  }
+  function holdReturn(item) {
+    if (item.mapEpoch !== mapEpoch || film.discardReturns) return;
+    const old = heldReturns.get(item.def.id);
+    if (old && (old.at < item.at || old.at === item.at && old.order <= item.order)) return;
+    heldReturns.set(item.def.id, item);
+    record('return-held', {eventId:item.def.id, intendedAt:item.at, order:item.order});
+  }
+  function discardReturns() {
+    mapEpoch++;
+    heldReturns.clear();
+    for (const timer of delayedReturns.keys()) cancelTimer(timer);
+    delayedReturns.clear();
+    for (const voice of voices) {
+      if (voice.replayed && voice.startedAt > context.currentTime) stopVoice(voice);
+    }
+    if (film) film.discardReturns = true;
+  }
+  function holdRecentReturns() {
+    for (const [timer, item] of delayedReturns) { holdReturn(item); cancelTimer(timer); }
+    delayedReturns.clear();
+    for (const ticket of reservations) if (ticket.returnSound) holdReturn(ticket.returnSound);
+    const now = context?.currentTime ?? 0;
+    for (const voice of voices) {
+      if (!voice.returnSound || voice.returnFaded || !voice.source) continue;
+      const age = now - voice.startedAt;
+      if (age > .300 || age >= voice.buffer.duration) continue;
+      holdReturn({...voice.returnSound, at:voice.startedAt, buffer:voice.buffer});
+      // An unrendered or future source can be silenced before its first sample.
+      // For an audible tail, avoid a discontinuity at the sound/film boundary.
+      voice.returnFaded = true;
+      releaseReward(voice);
+      fade(voice, 0, age <= 0 ? 0 : .008);
+      cancelTimer(voice.fadeTimer);
+      voice.fadeTimer = schedule(8, () => stopVoice(voice));
+      record('return-fade', {eventId:voice.def.id, voice:voice.id, audioTime:now, seconds:age <= 0 ? 0 : .008});
+    }
+  }
+  async function replayReturns() {
+    if (film || !unlocked || paused() || disposed || !heldReturns.size) return;
+    const generation = filmGeneration;
+    const batch = [...heldReturns.values()].sort((a,b) => a.at-b.at || a.order-b.order);
+    // Decode before scheduling any member. Cold or evicted samples share one native clock origin.
+    const buffers = await Promise.all(batch.map(item => item.buffer ?? load(item.def)));
+    if (film || generation !== filmGeneration || paused() || disposed) return;
+    const start = Math.max(context.currentTime, replayAfter);
+    for (const [i,item] of batch.entries()) {
+      if (heldReturns.get(item.def.id) !== item) continue;
+      heldReturns.delete(item.def.id);
+      if (!buffers[i]) continue;
+      const when = start + (item.at-batch[0].at);
+      const scene = SUCCESS_IDS.includes(item.def.id) ? 'transition:' + item.def.id : item.origin;
+      const voice = makeVoice(item.def, scene, buffers[i], false, when, 0, item);
+      if (!voice.stopped) {
+        voice.replayed = true;
+        lastPlay.set(item.def.soundId, clock.now());
+        record('return-replay', {eventId:item.def.id, voice:voice.id, intendedAt:item.at,
+          audioTime:voice.startedAt, duration:buffers[i].duration});
+      }
+    }
+  }
   function beginFilm(cue) {
     if (disposed) return;
     filmGeneration++;
@@ -401,8 +479,10 @@ export function createAudioRuntime({
     const previous = music.find(v => v.def.soundId === cue.before);
     const priorPosition = previous?.source ? (previous.offset??0)+Math.max(0,context.currentTime-previous.startedAt) : 0;
     const videoDb = filmVideoLevel(cue,priorPosition);
-    const state = {cue, frame:0, releasing:false, loading:new Set()};
+    const state = {cue, frame:0, releasing:false, loading:new Set(), discardReturns:mapExitFilms.has(cue.id)};
     film = state;
+    if (state.discardReturns) discardReturns();
+    holdRecentReturns();
     record('film-begin',{id:cue.id, before:previous?.def.soundId ?? null,
       observed:music.map(v=>v.def.soundId), requested:desired.get('bgm')?.def.soundId ?? null, priorPosition,videoDb});
     backgrounds.delete('bgm');
@@ -470,7 +550,9 @@ export function createAudioRuntime({
         setFilmVoice(s.incoming,1); backgrounds.set('bgm',s.incoming);
       }
       film = null;
+      replayAfter = s.releaseAt+s.seconds;
       record('film-restored',{id:cue.id,voice:s.incoming?.id,atAudio:context?.currentTime});
+      void replayReturns();
       void flushBackgrounds();
     });
   }
@@ -492,18 +574,24 @@ export function createAudioRuntime({
         if (!unlocked || paused()) return true;
         return await startBackground(request);
       }
-      if (!unlocked || paused() || (film && !film.releasing)) return false;
+      if (!unlocked) return false;
+      const item = isMapReturn(eventId,origin) ? returnRequest(def, origin, Math.max(context.currentTime, when)) : null;
+      if (item && film) { holdReturn(item); return !film.discardReturns; }
+      if (paused() || (film && !film.releasing)) return false;
       const now = clock.now();
       if (now - (lastPlay.get(def.soundId) ?? -Infinity) < def.cooldownMs) return false;
       const count = [...voices, ...reservations].filter(v => !v.stopped && v.def.soundId === def.soundId).length;
       if (count >= def.maxVoices) return false;
-      const ticket = {def, scene, epoch: generation(scene), pauseEpoch};
+      const ticket = {def, scene, epoch: generation(scene), pauseEpoch, returnSound:item};
       const originEpoch = generation(origin);
       reservations.add(ticket); lastPlay.set(def.soundId, now);
       try {
-        const buffer = cache.get(def.soundId) ?? await load(def);
+        // A validated return may open its film later in this same game callback.
+        // Keep even a warm return sample cancellable until that callback has finished.
+        const cached = cache.get(def.soundId);
+        const buffer = item ? await (cached ?? load(def)) : cached ?? await load(def);
         if (!buffer || disposed || paused() || pauseEpoch !== ticket.pauseEpoch || generation(scene) !== ticket.epoch || !reservations.has(ticket)) return false;
-        const voice = makeVoice(def, scene, buffer, false, when);
+        const voice = makeVoice(def, scene, buffer, false, when, 0, item);
         if (voice.stopped) return false;
         const kind = {P03:'wrong', P04:'success', P05:'success', P07:'success'}[eventId];
         if (kind && generation(origin) === originEpoch) {
@@ -518,8 +606,15 @@ export function createAudioRuntime({
   function after(scene, ms, id) {
     const epoch = generation(scene);
     const atRequest = filmGeneration;
+    const item = events[id] && typeof scene === 'string' && isMapReturn(id,scene)
+      ? returnRequest(events[id], scene, (context?.currentTime ?? 0) + ms/1000) : null;
+    if (item && film) { if (unlocked) holdReturn(item); return; }
     if (film && !film.releasing) return;
-    schedule(ms, () => { if (generation(scene) === epoch && filmGeneration === atRequest) void play(id, scene); });
+    const timer = schedule(ms, () => {
+      delayedReturns.delete(timer);
+      if (generation(scene) === epoch && filmGeneration === atRequest) void play(id, scene);
+    });
+    if (item) delayedReturns.set(timer, item);
   }
   function heartFeedback(name, scene, variant, anchorScene) {
     const lost = name === 'heart:lost';
@@ -527,12 +622,15 @@ export function createAudioRuntime({
     if (!(lost ? variant === 'quiz' || variant === 'guide' : name === 'heart:gained' || name === 'heart:bonus')) return;
     const gap = lost ? 0.120 : 0.150;
     if (recording) record('signal', {name, scene, eventId:id, variant, anchorScene});
-    if (disposed || !unlocked || paused()) return;
-    const published = context.currentTime, epoch = generation(scene), active = pauseEpoch;
+    if (disposed || !unlocked || (paused() && !(film && !lost))) return;
+    const published = context.currentTime, epoch = generation(scene), active = pauseEpoch, owner = mapEpoch;
     function submit() {
-      if (disposed || paused() || pauseEpoch !== active || generation(scene) !== epoch) return;
+      const invalidPause = (lost || !film) && (paused() || pauseEpoch !== active);
+      if (disposed || invalidPause || generation(scene) !== epoch || (!lost && mapEpoch !== owner)) return;
       const now = context.currentTime;
-      const anchor = feedbackStarts.get(anchorScene)?.[lost ? 'wrong' : 'success'];
+      const deferred = !lost && heldReturns.get('P07');
+      const anchor = deferred && deferred.origin === anchorScene ? {id:'P07', at:deferred.at} :
+        feedbackStarts.get(anchorScene)?.[lost ? 'wrong' : 'success'];
       let when = now;
       if (anchor && now - anchor.at <= 0.400) when = Math.max(now, anchor.at + gap);
       else if (!anchor && !lost) when = Math.max(now, published + gap);
@@ -572,6 +670,7 @@ export function createAudioRuntime({
       }
     }
     for (const ticket of reservations) if (ticket.scene === scene) reservations.delete(ticket);
+    for (const [timer,item] of delayedReturns) if (item.origin === scene) { cancelTimer(timer); delayedReturns.delete(timer); }
   }
   function setVolume(busId, db) {
     const bus = buses.get(busId); if (!bus || !Number.isFinite(db)) return false;
@@ -613,6 +712,7 @@ export function createAudioRuntime({
   }
   async function dispose() {
     if (disposed) return;
+    discardReturns();
     disposed = true; desired.clear(); reservations.clear(); warmScenes.clear(); feedbackStarts.clear();
     for (const voice of [...voices]) stopVoice(voice);
     for (const timer of [...timers]) cancelTimer(timer);
@@ -625,7 +725,8 @@ export function createAudioRuntime({
   const inspect = () => ({unlocked, disposed, contextState: context?.state ?? 'uncreated', pauseReasons: [...reasons],
     buses: Object.fromEntries([...buses].map(([id, b]) => [id, {db: b.db, muted: b.muted, parent: BUS_PARENTS[id]}])),
     voices: [...voices].map(v => ({eventId: v.def.id, soundId: v.def.soundId, scene: v.scene, mode: v.def.mode, retiring: v.retiring, playing: !!v.source,
-      voice:v.id, position:v.source ? (v.offset ?? 0)+Math.max(0,context.currentTime-v.startedAt) : null})),
+      voice:v.id, position:v.source ? (v.offset ?? 0)+Math.max(0,context.currentTime-v.startedAt) : null,
+      ...(v.returnSound && recording ? {gain:v.gain.gain.value, startedAt:v.startedAt} : {})})),
     film:film ? {id:film.cue.id, frame:film.frame, releasing:film.releasing, ...filmMixAt(film.cue,film.frame)} : null,
     filmGains:Object.fromEntries(['bgm','amb','sfx'].map(id=>[id,filmGates.get(id)?.gain.value ?? 1])),
     duckGain:musicDuck?.gain.value ?? 1,
@@ -634,7 +735,7 @@ export function createAudioRuntime({
     pendingBackgrounds: [...desired.values()].map(r => r.def.id), pendingEffects: reservations.size,
     cachedSounds: [...cache.keys()], timers: timers.size, diagnostics: diagnostics.map(d => ({...d}))});
   return Object.freeze({unlock, play, scene, preload, prepare, after, heartFeedback, pause, resume, stopScene, setVolume, mute, inspect, dispose,
-    beginFilm, filmFrame, endFilm,
+    beginFilm, filmFrame, endFilm, discardReturns,
     signal(name, scene, variant, delay = 0) {
       const mapping = GAME_EVENTS[name];
       const id = typeof mapping === 'object' && mapping ? mapping[variant] : mapping;

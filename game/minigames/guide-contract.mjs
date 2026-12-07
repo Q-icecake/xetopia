@@ -9,7 +9,7 @@ import akariChallenge from './data/akari-challenge.json' with {type:'json'};
 
 export const GUIDE_VERSION='confirmed-guide/1';
 /** The standalone shell is part of the presentation contract, not a second stylesheet. */
-export function createGuideDocument(page,fragment){
+export function createGuideDocument(page,fragment,hostStyle=''){
  const start=page.indexOf(fragment);
  if(!fragment||start<0||page.indexOf(fragment,start+fragment.length)!==-1)throw Error('Expected one unchanged guide fragment');
  let prefix=page.slice(0,start);
@@ -17,6 +17,7 @@ export function createGuideDocument(page,fragment){
  if(adapters.length!==1)throw Error('Expected one portable local adapter');
  prefix=prefix.replace(adapters[0][0],'<script>window.openai=frameElement.__xetoGuideAPI;window.addEventListener("keydown",e=>{if(e.key==="Escape"){e.preventDefault();frameElement.__xetoGuideEscape();}},true);</script>');
  const csp='<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\'; style-src \'unsafe-inline\'; img-src data: blob:; media-src data: blob:; font-src data:; connect-src \'none\'">';
+ if(hostStyle)prefix=prefix.replace('</head>','<style data-sudoku-coach>'+hostStyle+'</style></head>');
  return prefix.replace('<head>','<head>'+csp)+fragment+page.slice(start+fragment.length);
 }
 export const GUIDES={

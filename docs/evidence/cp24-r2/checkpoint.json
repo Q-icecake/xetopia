@@ -1,0 +1,9 @@
+{
+  "files": 48,
+  "videos": 25,
+  "manifestSha256": "3a4ed6243f9eaa248339366d691eda04b79a7fe63052943e5aada0447a2563ef",
+  "registeredOnce": true,
+  "previousIndexSha256": "3ac566e537da04a4f219914842cafbe0e61e23874292a55a591df149361330ae",
+  "previousServerSha256": "3199eae5e4c23df4438910ea28cf22798fbb810581b59686c27a600cbd10f78f",
+  "isolatedBuildMatches": true
+}

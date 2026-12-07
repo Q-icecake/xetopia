@@ -14,12 +14,29 @@ export const correct={
  akari:{v:1,phase:'result',boards:{practice:{bulbs:['0,1','0,3','2,4','3,0','4,1']},challenge:{bulbs:['0,2','0,4','1,0','2,3','2,5','3,1','3,4','5,3']}}},
 };
 const widget=(kind,raw)=>({modelContent:{solved:true,challengeSolved:true},privateContent:{[GUIDES[kind].key]:raw}});
+test('both approved Sudoku HTML files match their recorded byte counts and SHA-256',async()=>{
+ const dir='game/minigames/guides/';
+ const provenance=JSON.parse(await readFile(dir+'provenance.json','utf8'));
+ for(const name of ['sudoku/guide-fragment.html','sudoku/run-latest.html']){
+   const bytes=await readFile(dir+name),source=provenance.files.find(row=>row.copy===name);
+   assert.equal(bytes.length,source.bytes);assert.equal(createHash('sha256').update(bytes).digest('hex'),source.sha256);
+ }
+});
 for(const kind of Object.keys(GUIDES))test(`${kind}: hosted page preserves the standalone shell and fragment bytes`,async()=>{
  const fragment=await readFile(`game/minigames/guides/${kind}/guide-fragment.html`,'utf8');
  const page=await readFile(`game/minigames/guides/${kind}/run-latest.html`,'utf8');
- const hosted=createGuideDocument(page,fragment);
+ const css=kind==='sudoku'?await readFile('game/minigames/guide-fixes.css','utf8'):'';
+ const hosted=createGuideDocument(page,fragment,css);
+ const tag='<style data-sudoku-coach>'+css+'</style>';
+ assert.equal(hosted.split('<style data-sudoku-coach>').length-1,kind==='sudoku'?1:0);
+ const shell=css?hosted.replace(tag,''):hosted;
+ assert.ok(!css||hosted.indexOf(tag)>0&&hosted.indexOf(tag)<hosted.indexOf('</head>'));
+ const previous={sudoku:'8eb86953567f6b716fcea84f872193343ef527e6784318032ab15b8072b0a2cf',
+   grid:'5874029a417f793b3e71bfa0df48d1687f3b82cd9d467d0fefc04607f9931c9c',
+   akari:'5af6cace0321164f50bbfc90262e1ea271aafc74ae63b0664e050da581a3cea7'};
+ assert.equal(createHash('sha256').update(shell).digest('hex'),previous[kind]);
  const withoutAdapter=s=>s.replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/,'').replace(/<script>(?:\/\/ Portable local adapter\.|window.openai=frameElement)[\s\S]*?<\/script>/,'');
- assert.equal(withoutAdapter(hosted),withoutAdapter(page));
+ assert.ok(withoutAdapter(shell)===withoutAdapter(page));
  assert.equal(hosted.slice(hosted.indexOf(fragment),hosted.indexOf(fragment)+fragment.length),fragment);
  assert(!hosted.slice(0,hosted.indexOf(fragment)).includes('localStorage'));assert(hosted.includes('window.openai=frameElement.__xetoGuideAPI'));
  assert.throws(()=>createGuideDocument(page,'missing fragment'));

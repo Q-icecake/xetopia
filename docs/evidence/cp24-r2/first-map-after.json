@@ -1,0 +1,393 @@
+{
+  "cp": "cp24-r2",
+  "browser": "158.0.4370.45",
+  "rows": [
+    {
+      "id": "V00",
+      "stats": {
+        "observations": 43,
+        "maxProduct": 0,
+        "paused": false,
+        "seenAmbAtQuiet": false,
+        "quietChecked": true,
+        "maxFrameDelta": 1,
+        "firstMediaTime": 0.003605,
+        "firstProduct": 0
+      },
+      "proof": {
+        "unchanged": true
+      },
+      "onsetDb": null,
+      "onsetFound": true,
+      "center": 1710,
+      "observedCenter": 1711,
+      "releaseSeconds": 0.5,
+      "restoredSeconds": 0.5093333333333305,
+      "unity": 1,
+      "continued": true,
+      "playhead": 24.29733333333333,
+      "ambientRestored": true,
+      "ambientOwners": [
+        "A04"
+      ],
+      "rewardDuck": false,
+      "requestOrder": [],
+      "first300Starts": 0,
+      "played": [],
+      "starts": [],
+      "preFilmStarts": []
+    },
+    {
+      "id": "V01",
+      "stats": {
+        "observations": 57,
+        "maxProduct": 0,
+        "paused": false,
+        "seenAmbAtQuiet": false,
+        "quietChecked": true,
+        "maxFrameDelta": 2,
+        "firstMediaTime": 0.020715,
+        "firstProduct": 0
+      },
+      "proof": {
+        "unchanged": true
+      },
+      "onsetDb": -10.00000005838476,
+      "onsetFound": true,
+      "center": 75,
+      "observedCenter": 76,
+      "releaseSeconds": 0.5,
+      "restoredSeconds": 0.49066666666665526,
+      "unity": 1,
+      "continued": true,
+      "playhead": 3.9073333333333276,
+      "ambientRestored": true,
+      "ambientOwners": [
+        "A04"
+      ],
+      "rewardDuck": false,
+      "requestOrder": [],
+      "first300Starts": 0,
+      "played": [],
+      "starts": [
+        "W10"
+      ],
+      "preFilmStarts": []
+    },
+    {
+      "id": "V02",
+      "stats": {
+        "observations": 55,
+        "maxProduct": 0,
+        "paused": false,
+        "seenAmbAtQuiet": false,
+        "quietChecked": true,
+        "maxFrameDelta": 1,
+        "firstMediaTime": 0.016289,
+        "firstProduct": 0
+      },
+      "proof": {
+        "validated": true,
+        "unchanged": true
+      },
+      "onsetDb": -10.00000005838476,
+      "onsetFound": true,
+      "center": 150,
+      "observedCenter": 151,
+      "releaseSeconds": 0.5,
+      "restoredSeconds": 0.49866666666666504,
+      "unity": 1,
+      "continued": true,
+      "playhead": 12.165999999999999,
+      "ambientRestored": true,
+      "ambientOwners": [
+        "A04"
+      ],
+      "rewardDuck": true,
+      "requestOrder": [
+        "P06",
+        "W10",
+        "P07",
+        "X03"
+      ],
+      "first300Starts": 0,
+      "played": [
+        {
+          "id": "P06",
+          "originalMs": 0,
+          "actualMs": 0,
+          "requestMs": 0,
+          "msAfterReleaseEndpoint": 0,
+          "starts": 1,
+          "afterRestore": true,
+          "duration": 0.17410416666666667,
+          "playedSeconds": 0.18000000000000682,
+          "natural": true
+        },
+        {
+          "id": "W10",
+          "originalMs": 10.666666666665492,
+          "actualMs": 10.666666666665492,
+          "requestMs": 6,
+          "msAfterReleaseEndpoint": 10.666666666665492,
+          "starts": 1,
+          "afterRestore": true,
+          "duration": 1.1580416666666666,
+          "playedSeconds": 1.1586666666666758,
+          "natural": true
+        },
+        {
+          "id": "P07",
+          "originalMs": 10.666666666665492,
+          "actualMs": 10.666666666665492,
+          "requestMs": 6,
+          "msAfterReleaseEndpoint": 10.666666666665492,
+          "starts": 1,
+          "afterRestore": true,
+          "duration": 1.2094375,
+          "playedSeconds": 1.220000000000013,
+          "natural": true
+        },
+        {
+          "id": "X03",
+          "originalMs": 160.66666666667118,
+          "actualMs": 160.66666666667118,
+          "requestMs": 156,
+          "msAfterReleaseEndpoint": 160.66666666667118,
+          "starts": 1,
+          "afterRestore": true,
+          "duration": 1.3,
+          "playedSeconds": 1.3100000000000023,
+          "natural": true
+        }
+      ],
+      "starts": [
+        "P06",
+        "W10",
+        "P07",
+        "X03"
+      ],
+      "preFilmStarts": []
+    },
+    {
+      "id": "V03",
+      "stats": {
+        "observations": 60,
+        "maxProduct": 0,
+        "paused": false,
+        "seenAmbAtQuiet": false,
+        "quietChecked": true,
+        "maxFrameDelta": 1,
+        "firstMediaTime": 0.010667,
+        "firstProduct": 0
+      },
+      "proof": {
+        "unchanged": true
+      },
+      "onsetDb": -10.00000005838476,
+      "onsetFound": true,
+      "center": 49,
+      "observedCenter": 50,
+      "releaseSeconds": 0.5,
+      "restoredSeconds": 0.5013333333333208,
+      "unity": 1,
+      "continued": true,
+      "playhead": 4.718000000000004,
+      "ambientRestored": true,
+      "ambientOwners": [
+        "A04"
+      ],
+      "rewardDuck": false,
+      "requestOrder": [],
+      "first300Starts": 0,
+      "played": [],
+      "starts": [],
+      "preFilmStarts": []
+    },
+    {
+      "id": "V22",
+      "stats": {
+        "observations": 41,
+        "maxProduct": 0,
+        "paused": false,
+        "seenAmbAtQuiet": false,
+        "quietChecked": true,
+        "maxFrameDelta": 1,
+        "firstMediaTime": 0.017688,
+        "firstProduct": 0
+      },
+      "proof": {
+        "unchanged": true
+      },
+      "onsetDb": -10.00000005838476,
+      "onsetFound": true,
+      "center": null,
+      "observedCenter": null,
+      "releaseSeconds": 0.5,
+      "restoredSeconds": 0.5013333333333208,
+      "unity": 1,
+      "continued": true,
+      "playhead": 45.89666666666666,
+      "ambientRestored": true,
+      "ambientOwners": [
+        "A04"
+      ],
+      "rewardDuck": false,
+      "requestOrder": [],
+      "first300Starts": 0,
+      "played": [],
+      "starts": [],
+      "preFilmStarts": []
+    },
+    {
+      "id": "V04",
+      "stats": {
+        "observations": 60,
+        "maxProduct": 0,
+        "paused": false,
+        "seenAmbAtQuiet": false,
+        "quietChecked": true,
+        "maxFrameDelta": 1,
+        "firstMediaTime": 0.008472,
+        "firstProduct": 0
+      },
+      "proof": {
+        "validated": true,
+        "unchanged": true
+      },
+      "onsetDb": -10.00000005838476,
+      "onsetFound": true,
+      "center": 111,
+      "observedCenter": 112,
+      "releaseSeconds": 0.5,
+      "restoredSeconds": 0.5013333333333208,
+      "unity": 1,
+      "continued": true,
+      "playhead": 14.467333333333345,
+      "ambientRestored": true,
+      "ambientOwners": [
+        "A04"
+      ],
+      "rewardDuck": true,
+      "requestOrder": [
+        "P06",
+        "W10",
+        "P07",
+        "X03"
+      ],
+      "first300Starts": 0,
+      "played": [
+        {
+          "id": "P06",
+          "originalMs": 0,
+          "actualMs": 0,
+          "requestMs": 0,
+          "msAfterReleaseEndpoint": 1.333333333320752,
+          "starts": 1,
+          "afterRestore": true,
+          "duration": 0.17410416666666667,
+          "playedSeconds": 0.17866666666665765,
+          "natural": true
+        },
+        {
+          "id": "W10",
+          "originalMs": 0,
+          "actualMs": 0,
+          "requestMs": 0.699999988079071,
+          "msAfterReleaseEndpoint": 1.333333333320752,
+          "starts": 1,
+          "afterRestore": true,
+          "duration": 1.1580416666666666,
+          "playedSeconds": 1.1599999999999966,
+          "natural": true
+        },
+        {
+          "id": "P07",
+          "originalMs": 0,
+          "actualMs": 0,
+          "requestMs": 0.699999988079071,
+          "msAfterReleaseEndpoint": 1.333333333320752,
+          "starts": 1,
+          "afterRestore": true,
+          "duration": 1.2094375,
+          "playedSeconds": 1.2106666666666683,
+          "natural": true
+        },
+        {
+          "id": "X03",
+          "originalMs": 150.00000000000568,
+          "actualMs": 150.00000000000568,
+          "requestMs": 150.69999998807907,
+          "msAfterReleaseEndpoint": 151.33333333332644,
+          "starts": 1,
+          "afterRestore": true,
+          "duration": 1.3,
+          "playedSeconds": 1.3006666666666717,
+          "natural": true
+        }
+      ],
+      "starts": [
+        "P06",
+        "W10",
+        "P07",
+        "X03"
+      ],
+      "preFilmStarts": []
+    },
+    {
+      "id": "V05",
+      "stats": {
+        "observations": 51,
+        "maxProduct": 0,
+        "paused": false,
+        "seenAmbAtQuiet": false,
+        "quietChecked": true,
+        "maxFrameDelta": 1,
+        "firstMediaTime": 0.03757,
+        "firstProduct": 0
+      },
+      "proof": {
+        "enteredNextMap": true,
+        "unchanged": true
+      },
+      "onsetDb": -10.00000005838476,
+      "onsetFound": true,
+      "center": 409,
+      "observedCenter": 410,
+      "releaseSeconds": 0.5,
+      "restoredSeconds": 0.5013333333333492,
+      "unity": 1,
+      "continued": true,
+      "playhead": 10.656666666666654,
+      "ambientRestored": true,
+      "ambientOwners": [
+        "A01"
+      ],
+      "rewardDuck": false,
+      "requestOrder": [],
+      "first300Starts": 0,
+      "played": [],
+      "starts": [],
+      "preFilmStarts": []
+    }
+  ],
+  "record": {
+    "file": "listen/V02-after.mp4",
+    "sha256": "868c63a87121ebce2a8822212b0f0d3fad1c3ef1e64a083860bceee8c43ef5eb",
+    "duration": 18.021,
+    "beforeClick": 3,
+    "afterClose": 4,
+    "clickToFilm": 0.010666666666665492,
+    "peakDb": -2.5,
+    "codec": "AAC",
+    "videoTracks": 0
+  },
+  "incidents": {
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "externalRequests": 0
+  },
+  "runtimeSha256": "10a27cf945ae3db2e42b3c8279059177de2121370b429d6aa2424b0cb14ee7ca",
+  "mixedPolicy": true,
+  "passed": true
+}
