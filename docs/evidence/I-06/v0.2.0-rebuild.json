@@ -1,0 +1,11 @@
+{
+  "tag": "v0.2.0",
+  "checkpointId": "cp22-r2",
+  "digest": "5b8f7ccd8f75d6fe776dfcec6ae5d0cfdf9a1862dd31976046d2b47ff1e418b7",
+  "publicFilesCompared": 140,
+  "windowsFiles": 136,
+  "zipBytes": 133312219,
+  "zipSha256": "c102402a084fefdf4b9bb0194326e02101f4daf6be5db33cd544994b93ac2db0",
+  "identical": true,
+  "temporaryStorage": "memory"
+}

@@ -7,10 +7,11 @@ import { pipeline } from 'node:stream/promises';
 import { chromium } from '../../game/browser-tests/node_modules/playwright/index.mjs';
 
 const root = resolve(import.meta.dirname, '../..');
-const cel = process.argv[2] === 'v0.2.0';
-const tag = cel ? 'v0.2.0' : 'v0.1.0';
+const sound = process.argv[2] === 'v0.3.0';
+const cel = sound || process.argv[2] === 'v0.2.0';
+const tag = cel ? process.argv[2] : 'v0.1.0';
 const web = join(root, 'release', tag, 'web'), guide = join(root, 'release', tag, 'guide');
-const evidence = join(root, 'docs/evidence', cel ? 'I-04' : 'R-01');
+const evidence = join(root, 'docs/evidence', sound ? 'I-06' : cel ? 'I-04' : 'R-01');
 const types = { '.js':'text/javascript', '.mjs':'text/javascript', '.css':'text/css', '.html':'text/html',
   '.webp':'image/webp', '.png':'image/png', '.mp4':'video/mp4', '.ogg':'audio/ogg', '.mp3':'audio/mpeg' };
 const exeUrl = process.argv[cel ? 3 : 2];
@@ -52,7 +53,7 @@ async function opening(viewport, touch = false) {
     if (r.status() >= 400) result.badResponses.push([r.status(), name]);
     requests.add(name);
   });
-  await tab.goto(url, { waitUntil:'domcontentloaded' });
+  await tab.goto(sound ? url + '?audioTrace=1' : url, { waitUntil:'domcontentloaded' });
   await tab.locator('#opening').waitFor();
   if (cel) {
     const play = tab.locator('[data-film-play]');
@@ -102,12 +103,49 @@ async function firstChest(page, skipWith = 'escape') {
     const layer = page.locator('#opening[open][data-film="V01"]');
     await layer.waitFor();
     await wait(() => document.querySelector('#opening video').currentTime > 0.15);
+    if (sound) {
+      await page.evaluate(async () => {
+        const { getAudioRuntime } = await import(new URL('./audio/runtime.mjs', location.href));
+        const runtime = getAudioRuntime();
+        window.releaseAudio = runtime;
+        window.releaseAudioSamples = [];
+        const timer = setInterval(() => {
+          const a = runtime.inspect();
+          if (a.film?.id !== 'V01') return clearInterval(timer);
+          window.releaseAudioSamples.push({gain:a.filmGains.bgm, running:a.contextState === 'running',
+            filmPause:a.pauseReasons.includes('film'), voices:a.voices.filter(v => v.playing && v.scene === 'film:V01')
+              .map(v => ({id:v.voice, position:v.position}))});
+        }, 20);
+      });
+      await wait(() => window.releaseAudioSamples.some(s => s.gain > 0 && s.gain < 0.99));
+      await wait(() => window.releaseAudio.trace().some(e => e.id === 'V01' && e.kind === 'film-frame' && e.afterGain > 0.1));
+    }
     assert(await layer.locator('[data-film-skip]').isVisible());
     if (skipWith === 'escape') {
       await layer.locator('video').screenshot({ path: join(evidence, 'first-chest-film.png') });
       await page.keyboard.press('Escape');
     } else await layer.locator('[data-film-skip]').click();
     await wait(expected => window.xetopiaInspect().film.V01.reason === expected, skipWith);
+    if (sound) {
+      await wait(() => window.releaseAudio.trace().some(e => e.id === 'V01' && e.kind === 'film-restored'));
+      const music = await page.evaluate(() => {
+        const runtime = window.releaseAudio, a = runtime.inspect();
+        const events = runtime.trace().filter(e => e.id === 'V01');
+        const release = events.find(e => e.kind === 'film-release');
+        const restored = events.find(e => e.kind === 'film-restored');
+        const voice = a.voices.find(v => v.voice === restored.voice && v.playing);
+        const samples = window.releaseAudioSamples;
+        const during = samples.flatMap(s => s.voices).find(v => v.id === restored.voice);
+        return { samples:samples.length, filmPause:samples.some(s => s.filmPause),
+          clockRunning:samples.every(s => s.running), lowestGain:Math.min(...samples.map(s => s.gain)),
+          restoredGain:a.filmGains.bgm, releaseSeconds:release.seconds,
+          duringPosition:during?.position, restoredPosition:voice?.position,
+          continued:voice != null && voice.voice === release.voice && during != null && voice.position > during.position };
+      });
+      (result.music ??= {})[skipWith] = music;
+      assert(music.samples && !music.filmPause && music.clockRunning && music.lowestGain < 1 &&
+        music.restoredGain === 1 && music.releaseSeconds === 0.5 && music.continued);
+    }
     await page.locator('.story-quiz[open]').waitFor();
     result.firstChest ??= { film: 'V01', played: true, puzzleOpened: true };
     result.firstChest[skipWith + 'Skipped'] = true;
@@ -158,14 +196,16 @@ try {
       const assets = readdirSync(join(web, 'assets'));
       const bundle = assets.find(n => /^game-.*\.js$/.test(n));
       const code = readFileSync(join(web, 'assets', bundle), 'utf8');
-      const movies = assets.filter(n => /^V\d\d-.*\.mp4$/.test(n)).sort();
+      const directory = sound ? 'media/film/s1' : 'assets';
+      const movies = readdirSync(join(web, directory)).filter(n => /^V\d\d.*\.mp4$/.test(n)).sort();
       assert.equal(movies.length, 25);
       for (const [i, name] of movies.entries()) {
-        assert(name.startsWith('V' + String(i).padStart(2, '0') + '-'));
-        assert(code.includes('new URL(' + String.fromCharCode(96) + name + String.fromCharCode(96) + ',import.meta.url)'));
-        const response = await page.request.get(new URL(name, new URL('assets/' + bundle, url)).href);
+        assert(name.startsWith('V' + String(i).padStart(2, '0') + (sound ? '.' : '-')));
+        const reference = sound ? '../' + directory + '/' + name : name;
+        assert(code.includes('new URL(' + String.fromCharCode(96) + reference + String.fromCharCode(96) + ',import.meta.url)'));
+        const response = await page.request.get(new URL(reference, new URL('assets/' + bundle, url)).href);
         assert.equal(response.status(), 200);
-        assert((await response.body()).equals(readFileSync(join(web, 'assets', name))));
+        assert((await response.body()).equals(readFileSync(join(web, directory, name))));
       }
       result.moviePathsVerified = movies.length;
     } else await page.locator('[data-film-skip]').click();

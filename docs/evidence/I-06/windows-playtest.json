@@ -1,0 +1,42 @@
+{
+  "mode": "windows",
+  "mount": "/",
+  "errors": [],
+  "badResponses": [],
+  "external": [],
+  "opened": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "touch": false,
+      "currentTime": 1.014249,
+      "pcNotice": false
+    }
+  ],
+  "browser": "158.0.4370.45",
+  "openingAudio": {
+    "playButton": true,
+    "firstEscapeKeptOpening": true,
+    "unmuted": true,
+    "decodedAudio": true
+  },
+  "passed": true,
+  "requests": [
+    "/",
+    "/assets/game-C9tlpqaK.js",
+    "/assets/game-DuOx9pub.css",
+    "/assets/guide-feedback-BY6mRJnB.js",
+    "/assets/guide-feedback-yUcOvBhk.css",
+    "/assets/gyaru-atlas-v1-CC3N3-L0.png",
+    "/assets/gyaru-background-v1-DcU4sslS.png",
+    "/assets/island-atlas-v1-D0HYV0Al.png",
+    "/assets/island-background-v1-B0JVj2C-.png",
+    "/assets/phaser-D8At0iQG.js",
+    "/assets/rolldown-runtime-XKyaHtl9.js",
+    "/audio/events.mjs",
+    "/audio/runtime.mjs",
+    "/media/film/s1/V00.mp4"
+  ]
+}

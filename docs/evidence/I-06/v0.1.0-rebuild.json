@@ -1,0 +1,11 @@
+{
+  "tag": "v0.1.0",
+  "checkpointId": "cp21-r3",
+  "digest": "96d262cb9715b9d7dfd1be406080bd97b2a4296c4ee8cc9df357ca6041713f64",
+  "publicFilesCompared": 115,
+  "windowsFiles": 112,
+  "zipBytes": 116167068,
+  "zipSha256": "cd03b01211d18dc0e1a780c00c15b31fd9645dab442760140572b6ab60f25142",
+  "identical": true,
+  "temporaryStorage": "memory"
+}

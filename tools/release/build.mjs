@@ -4,13 +4,14 @@ import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, writeFileSyn
 import { join, resolve, dirname, relative } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { EVENTS } from '../../game/audio/events.mjs';
-import { files, zipFolder } from './zip.mjs';
+import { files, zipFolder, zipBytes } from './zip.mjs';
 
 const root = resolve(import.meta.dirname, '../..');
 const original = join(root, 'release/v0.1.0');
 const releases = {
   'v0.1.0': ['cp21-r3', '96d262cb9715b9d7dfd1be406080bd97b2a4296c4ee8cc9df357ca6041713f64'],
   'v0.2.0': ['cp22-r2', '5b8f7ccd8f75d6fe776dfcec6ae5d0cfdf9a1862dd31976046d2b47ff1e418b7'],
+  'v0.3.0': ['cp24-r1', '49d1aaa4af21c4c89f2e8bd38a69e68705284d2e9031859068b5fe9eed34446c'],
 };
 const [command, first, second, third, ...extra] = process.argv.slice(2);
 // 초판의 'build rebuild-이름' 호출도 지원한다. 임시 출력과 검사 기록은 서로 분리한다.
@@ -21,16 +22,34 @@ assert(Object.hasOwn(releases, tag) && !extra.length, '지원하는 버전과 �
 const [checkpointId, digest] = releases[tag];
 assert(first && !legacyRebuild ? second === checkpointId : !second && !third, '체크포인트가 배포 버전과 다릅니다.');
 assert(rebuild === undefined || /^rebuild-[a-z0-9-]+$/.test(rebuild), '재생성 이름을 확인해 주세요.');
-const proof = join(root, 'docs/evidence/I-04');
-const version = rebuild ? join(proof, rebuild, tag) : join(root, 'release', tag);
-assert(version !== original || command === 'notes', '초판 원본에는 쓸 수 없습니다. rebuild-이름을 지정하세요.');
+const current = tag === 'v0.3.0';
+const verifyOnly = command === 'verify-rebuild';
+const proof = join(root, 'docs/evidence', current || verifyOnly ? 'I-06' : 'I-04');
+const rebuildRoot = rebuild?.startsWith('rebuild-i06-')
+  ? 'C:/Users/q_ice/AppData/Local/XetopiaTools/i06-work' : proof;
+const version = rebuild ? join(rebuildRoot, rebuild, tag) : join(root, 'release', tag);
+assert(version !== original || command === 'notes' || verifyOnly, '초판 원본에는 쓸 수 없습니다. rebuild-이름을 지정하세요.');
 const web = join(version, 'web'), windows = join(version, 'windows');
-const evidence = rebuild ? join(proof, rebuild, 'evidence') : proof;
+const evidence = rebuild ? join(rebuildRoot, rebuild, 'evidence') : proof;
 const checkpoint = join(root, 'game/checkpoints', checkpointId), audio = join(root, 'game/audio');
 const exe = join(windows, 'XETOPIA 시작.exe');
 const archive = join(version, `XETOPIA-${tag}-Windows.zip`);
-const copy = (from, to) => { mkdirSync(dirname(to), { recursive: true }); copyFileSync(from, to, constants.COPYFILE_EXCL); };
-const write = (to, content) => { mkdirSync(dirname(to), { recursive: true }); writeFileSync(to, content, { flag: 'wx' }); };
+// 이전 판의 독립 재생성은 같은 출력 함수를 쓰되 파일을 메모리에만 만든다.
+const regenerated = new Map();
+function write(to, content) {
+  if (verifyOnly) {
+    assert(!regenerated.has(to));
+    regenerated.set(to, Buffer.from(content));
+  } else {
+    mkdirSync(dirname(to), { recursive: true });
+    writeFileSync(to, content, { flag: 'wx' });
+  }
+}
+function copy(from, to) {
+  if (verifyOnly) return write(to, readFileSync(from));
+  mkdirSync(dirname(to), { recursive: true });
+  copyFileSync(from, to, constants.COPYFILE_EXCL);
+}
 const read = file => readFileSync(file, 'utf8');
 
 function snapshot() {
@@ -63,9 +82,23 @@ function buildWeb() {
       write(dest, replace(html, '</head>', '<script>addEventListener("pageshow", e => { if (e.persisted) location.reload(); });</script></head>'));
     } else if (name.startsWith('assets/guide-feedback-') && name.endsWith('.js')) {
       write(dest, replace(read(src), '/audio/runtime.mjs', '../audio/runtime.mjs'));
+    } else if (current && /^assets\/V\d\d-.*\.mp4$/.test(name)) {
+      copy(src, join(web, 'media/film/s1', name.slice(7, 10) + '.mp4'));
+    } else if (current && /^assets\/game-.*\.js$/.test(name)) {
+      let code = read(src);
+      for (const {path} of manifest.files.filter(f => /^assets\/V\d\d-.*\.mp4$/.test(f.path))) {
+        code = replace(code, '`' + path.slice(7) + '`', '`../media/film/s1/' + path.slice(7, 10) + '.mp4`');
+      }
+      write(dest, code);
     } else copy(src, dest);
   }
-  for (const name of ['events.mjs', 'runtime.mjs']) copy(join(audio, name), join(web, 'audio', name));
+  for (const name of ['events.mjs', 'runtime.mjs']) {
+    const source = !current && name === 'runtime.mjs' ? join(original, 'web/audio', name) : join(audio, name);
+    if (name === 'runtime.mjs') assert.equal(hash('sha256', readFileSync(source)), current
+      ? 'a84ae64ec2fecebb38f2397269d7aa82b9f70f9eb2e8ff659393117769805939'
+      : 'd3e4bb9986258f49db89f5a36d8c718bba6edc352888036b3569cb287b4a69c4');
+    copy(source, join(web, 'audio', name));
+  }
   const media = new Set(Object.values(EVENTS).flatMap(event => Object.values(event.files)));
   const assets = JSON.parse(read(join(audio, 'assets.json'))).assets;
   const expected = new Map(Object.values(assets).flatMap(asset => Object.values(asset.formats).map(fmt => [fmt.file, fmt.processedSha256])));
@@ -87,17 +120,18 @@ function buildWeb() {
 function build() {
   assert.equal(process.platform, 'win32'); assert.equal(process.arch, 'x64');
   assert.equal(Number(process.versions.node.split('.')[0]), 26);
-  for (const dir of [web, windows]) assert(!existsSync(dir), '기존 결과를 보존합니다. ' + dir);
+  if (!verifyOnly) for (const dir of [web, windows]) assert(!existsSync(dir), '기존 결과를 보존합니다. ' + dir);
   const before = snapshot();
-  write(join(evidence, 'checkpoint-before.json'), JSON.stringify(before, null, 2) + '\n');
+  if (!verifyOnly) write(join(evidence, 'checkpoint-before.json'), JSON.stringify(before, null, 2) + '\n');
   buildWeb();
-  if (tag === 'v0.2.0') write(join(version, '.gitignore'), '/windows/\n/XETOPIA-v0.2.0-Windows.zip\n');
+  if (tag !== 'v0.1.0') write(join(version, '.gitignore'), '/windows/\n/XETOPIA-' + tag + '-Windows.zip\n');
   for (const name of ['시작하기.txt', ...files(join(original, 'guide')).map(f => 'guide/' + f)]) {
-    if (tag === 'v0.2.0' && name === 'guide/opening.png') {
-      const movie = files(web).find(n => /^assets\/V00-.*\.mp4$/.test(n));
+    if (tag !== 'v0.1.0' && name === 'guide/opening.png') {
+      const movie = files(checkpoint).find(n => /^assets\/V00-.*\.mp4$/.test(n));
       // 새 오프닝 본편에서 안내용 그림 한 장만 뽑는다.
-      execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-n', '-ss', '3', '-i', join(web, movie),
-        '-frames:v', '1', '-threads', '1', join(version, name)]);
+      const frame = execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-ss', '3', '-i', join(checkpoint, movie),
+        '-frames:v', '1', '-threads', '1', '-c:v', 'png', '-f', 'image2pipe', 'pipe:1'], {maxBuffer: 10_000_000});
+      write(join(version, name), frame);
     } else copy(join(original, name), join(version, name));
   }
   let notes = read(join(original, 'RELEASE_NOTES_KO.md'));
@@ -114,7 +148,24 @@ function build() {
     ].join(notes.includes('\r\n') ? '\r\n' : '\n');
     notes = replace(notes, '## 무엇을 할 수 있나요?', changes + '## 무엇을 할 수 있나요?');
   }
+  if (current) {
+    const previous = read(join(root, 'release/v0.2.0/RELEASE_NOTES_KO.md'));
+    const newline = previous.includes('\r\n') ? '\r\n' : '\n';
+    const changes = [
+      '## 이번 판에서 달라진 점', '',
+      '- 영상 25편의 이야기와 그림이 바뀌었어요. 종이를 겹친 듯한 그림 아래에 큰 자막이 나와 읽기 쉬워요.',
+      '- 영상 소리를 새로 만들었어요. 화면에서 움직이는 것에서만 효과음이 나요.',
+      '- 영상이 나와도 맵 음악은 작게 이어져요. 다른 맵으로 이동하는 영상에서는 다음 맵 음악으로 자연스럽게 넘어가요.',
+      '- M을 눌러 소리를 꺼 두면 영상도 소리 없이 나와요.',
+      '- 갸루 첫 퀴즈에서 보기를 고르고 정답을 확인하는 표시가 더 또렷해졌어요. 아카리에서는 도움말을 찾기 쉽고, 전구를 놓으면 빛과 숫자벽의 반응을 더 잘 볼 수 있어요.',
+      '- 오프닝, 맵 이동 3편, 보스 입장, 엔딩까지 6편은 처음 한 번 끝까지 봐 주세요. 나머지는 오른쪽 아래 **건너뛰기** 버튼이나 **Esc**로 넘길 수 있어요. 새로고침하면 첫 시청 기록도 초기화돼요.', '', ''
+    ].join(newline);
+    notes = 'v0.3.0은 축제용 임시 최종판입니다.' + newline + newline + previous.replaceAll('v0.2.0', tag)
+      .replace('셀 그림 오프닝', '종이를 겹친 듯한 오프닝')
+      .replace(/## 이번 판에서 달라진 점[\s\S]+?(?=## 무엇을 할 수 있나요\?)/, changes);
+  }
   write(join(version, 'RELEASE_NOTES_KO.md'), notes);
+  if (verifyOnly) return;
   mkdirSync(windows);
   const config = join(evidence, 'sea-config.json');
   // SEA의 진입 파일 이름은 상대 경로로 넣어 제작 PC의 경로가 들어가지 않게 한다.
@@ -126,7 +177,31 @@ function build() {
   console.log('웹 파일과 Windows 실행 파일을 만들었습니다.');
 }
 
+function verifyRebuild() {
+  assert(!current && !rebuild);
+  build();
+  const expected = [...files(web).map(name => 'web/' + name),
+    ...files(join(version, 'guide')).map(name => 'guide/' + name), '시작하기.txt', 'RELEASE_NOTES_KO.md'];
+  if (tag !== 'v0.1.0') expected.push('.gitignore');
+  assert.deepEqual([...regenerated.keys()].map(p => relative(version, p).replaceAll('\\', '/')).sort(), expected.sort());
+  for (const name of expected) assert(regenerated.get(join(version, name)).equals(readFileSync(join(version, name))), name);
+  // 세 판의 SEA 진입 코드와 Node 버전은 같다. 이번 빌드에서 생성한 EXE를 쓴다.
+  const windowsFiles = new Map([['XETOPIA 시작.exe', readFileSync(join(root, 'release/v0.3.0/windows/XETOPIA 시작.exe'))]]);
+  for (const name of expected.filter(n => n.startsWith('web/') || n === '시작하기.txt'))
+    windowsFiles.set('자료/' + name, regenerated.get(join(version, name)));
+  const zip = zipBytes([...windowsFiles.keys()].sort(), name => windowsFiles.get(name));
+  const historic = tag === 'v0.1.0' ? 'R-01' : 'I-04';
+  const expectedZip = JSON.parse(read(join(root, 'docs/evidence', historic, 'windows-zip.json'))).zipSha256;
+  const zipSha256 = hash('sha256', zip);
+  assert.equal(zipSha256, expectedZip);
+  const report = { tag, checkpointId, digest, publicFilesCompared: expected.length, windowsFiles: windowsFiles.size,
+    zipBytes: zip.length, zipSha256, identical: true, temporaryStorage: 'memory' };
+  writeFileSync(join(proof, tag + '-rebuild.json'), JSON.stringify(report, null, 2) + '\n');
+  console.log(JSON.stringify(report));
+}
+
 switch (command) {
+  case 'verify-rebuild': verifyRebuild(); break;
   case 'build': build(); break;
   case 'notes':
     // 로컬 안내문의 상대 그림 주소를 GitHub 릴리스 본문에서 보이는 태그 주소로 바꿔 표준 출력한다.
@@ -142,5 +217,5 @@ switch (command) {
     write(join(evidence, 'checkpoint-after.json'), JSON.stringify(after, null, 2) + '\n');
     console.log(after.files.length + '개 원본 SHA-256 일치 · ' + after.sha256); break;
   }
-  default: throw Error('사용법: node tools/release/build.mjs <build|zip|preserve|notes> <버전> <체크포인트> [rebuild-이름]');
+  default: throw Error('사용법: node tools/release/build.mjs <build|zip|preserve|notes|verify-rebuild> <버전> <체크포인트> [rebuild-이름]');
 }

@@ -1,0 +1,818 @@
+[
+  {
+    "path": "XETOPIA 시작.exe",
+    "bytes": 105466184,
+    "crc32": "c0c15946",
+    "sha256": "dcaf8dfa0f68d02252a559e5df3ad29bd6b128d5f91e8a8c8db1f9265e39830b"
+  },
+  {
+    "path": "자료/web/.nojekyll",
+    "bytes": 0,
+    "crc32": "00000000",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "자료/web/assets/boss-background-v1-A1nXhYQo.png",
+    "bytes": 2310002,
+    "crc32": "4de4a477",
+    "sha256": "65124fad419bc8485fd641a900f1c192dbf1063f12b830aa313c9d19058f7028"
+  },
+  {
+    "path": "자료/web/assets/game-C9tlpqaK.js",
+    "bytes": 254409,
+    "crc32": "13ad9e93",
+    "sha256": "6d81a16d4481c0207aff0f7df6f122f62af359d268e625b668a3e847450f7897"
+  },
+  {
+    "path": "자료/web/assets/game-DuOx9pub.css",
+    "bytes": 67687,
+    "crc32": "07afe3b4",
+    "sha256": "3c4deca90e66a90f3b8572002ee16815f8ae3601041fcf7f3e3c9607130d95a8"
+  },
+  {
+    "path": "자료/web/assets/guide-feedback-BY6mRJnB.js",
+    "bytes": 3034195,
+    "crc32": "79622154",
+    "sha256": "35e1ce04772d6b7920ba7ff65936c327e2b5b890553d0e1c69d0f233c54af46d"
+  },
+  {
+    "path": "자료/web/assets/guide-feedback-yUcOvBhk.css",
+    "bytes": 69125,
+    "crc32": "cc9293a4",
+    "sha256": "aee8366e2ae93fa260779d44899f33c0570e0060fda581cf5f795930a21d9c2d"
+  },
+  {
+    "path": "자료/web/assets/gyaru-atlas-v1-CC3N3-L0.png",
+    "bytes": 1502583,
+    "crc32": "dd2ed3d6",
+    "sha256": "06b3898c348e6bfc4ff7a87995ea4afd8c582a690577bf87f2545d420caf87f3"
+  },
+  {
+    "path": "자료/web/assets/gyaru-backdrop-CQYmd7UE.webp",
+    "bytes": 155328,
+    "crc32": "90ca51aa",
+    "sha256": "e8b026b1a972f8f92dace5748b227a77608b834f86609c27f50af8f00149a290"
+  },
+  {
+    "path": "자료/web/assets/gyaru-background-v1-DcU4sslS.png",
+    "bytes": 3077227,
+    "crc32": "9716ae84",
+    "sha256": "9fd11b51e2ef7016a867d9f009b0207cf96ac80a62378932f33048bc90591a0a"
+  },
+  {
+    "path": "자료/web/assets/horror-atlas-v1-CdhtbkYV.png",
+    "bytes": 1124389,
+    "crc32": "655c458c",
+    "sha256": "531468a79a4a15b9ca408e76193abd51df11d479f450c064e1aec40b29ba8019"
+  },
+  {
+    "path": "자료/web/assets/horror-backdrop-b-CqFP-1wH.webp",
+    "bytes": 63566,
+    "crc32": "fb7fad53",
+    "sha256": "917fb8a949faa3a80bfbc9abe55128816116f45ec1d5586edc50c622fa0b3b09"
+  },
+  {
+    "path": "자료/web/assets/horror-background-v2-Dhjgjl10.png",
+    "bytes": 2223341,
+    "crc32": "947da014",
+    "sha256": "6d441715be165d192431b57ac0a2251cc288335d1bbb627df6d57b536aac7ccb"
+  },
+  {
+    "path": "자료/web/assets/ice-atlas-v1-Bkdm2bLY.png",
+    "bytes": 1239894,
+    "crc32": "a1ac026a",
+    "sha256": "0fbe29acf7e363d54cc99e03d39594a02017f0cb6bb09208ed313d8390684e06"
+  },
+  {
+    "path": "자료/web/assets/ice-backdrop-CEYXvYPt.webp",
+    "bytes": 100728,
+    "crc32": "794fb566",
+    "sha256": "435415543ed78968675a7234c9c90f208dc37a7920dc56b724dd23a6625c12d8"
+  },
+  {
+    "path": "자료/web/assets/ice-background-v1-B5WErWL8.png",
+    "bytes": 2263020,
+    "crc32": "4b38c11e",
+    "sha256": "17b43e1c2a7a69b1a741fadfc2742d3829b43934dda0de0070d9d132e185296d"
+  },
+  {
+    "path": "자료/web/assets/island-atlas-v1-D0HYV0Al.png",
+    "bytes": 1050415,
+    "crc32": "4b9de92b",
+    "sha256": "49b2cba68f97e4931c6b6c8de82606f41517adb6f981690776c7dc4e8737855a"
+  },
+  {
+    "path": "자료/web/assets/island-backdrop-B5B85aZq.webp",
+    "bytes": 134142,
+    "crc32": "eb80b159",
+    "sha256": "adbd3d89e8356da5db10cbb514a33a3258f5e28bb7c6c83c77b182fa411bc48d"
+  },
+  {
+    "path": "자료/web/assets/island-background-v1-B0JVj2C-.png",
+    "bytes": 2883609,
+    "crc32": "d3babf16",
+    "sha256": "c6103064d8c1082563517b40dc283687078ee6e587f182c55a8ed886dcadf404"
+  },
+  {
+    "path": "자료/web/assets/phaser-D8At0iQG.js",
+    "bytes": 1194425,
+    "crc32": "4f732a87",
+    "sha256": "84be3a4bbc0dc194737d0e8808721f836f4508757b68804d9fa7b0519f50ce02"
+  },
+  {
+    "path": "자료/web/assets/puzzles-BBvT3yvK.css",
+    "bytes": 672,
+    "crc32": "5a950818",
+    "sha256": "80c240740a511405dce45250a3f097456e95311a179fb64699bcde109ff6f4c7"
+  },
+  {
+    "path": "자료/web/assets/puzzles-CYbU6hMF.js",
+    "bytes": 1488,
+    "crc32": "904bbf00",
+    "sha256": "c9058cc02fc68636296ce3217f20dee1f1e8d00a9594662e12d6549cedb240bf"
+  },
+  {
+    "path": "자료/web/assets/rolldown-runtime-XKyaHtl9.js",
+    "bytes": 726,
+    "crc32": "d7c95f83",
+    "sha256": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7"
+  },
+  {
+    "path": "자료/web/audio/events.mjs",
+    "bytes": 20295,
+    "crc32": "7ae91672",
+    "sha256": "bf6e0afdf2c8b9ebf36f98486e213b4c9495e393853969f3dfc7202e9f7569dd"
+  },
+  {
+    "path": "자료/web/audio/mp3/B02.mp3",
+    "bytes": 3026037,
+    "crc32": "a8e0c8cb",
+    "sha256": "45adf058535a74ef9afbbb09ad8f9303beb25effc76d96608580950fcdffdeff"
+  },
+  {
+    "path": "자료/web/audio/mp3/B04.mp3",
+    "bytes": 1940580,
+    "crc32": "ad138456",
+    "sha256": "257389b2b2fb4606d02346633b1b99df848434d3ac0a14efb8cf122f04eb5c80"
+  },
+  {
+    "path": "자료/web/audio/mp3/B06.mp3",
+    "bytes": 1901537,
+    "crc32": "41441953",
+    "sha256": "198cda604a457f10c737dbcc8641fdb29823e8ae5950738ba46cf85f281a5724"
+  },
+  {
+    "path": "자료/web/audio/mp3/B08_loop.mp3",
+    "bytes": 2423923,
+    "crc32": "b303dd26",
+    "sha256": "cde1c414d5f20b86b6861385cb2885a038f254c611d4760b833e7fff2326a9fe"
+  },
+  {
+    "path": "자료/web/audio/mp3/B09_loop.mp3",
+    "bytes": 3076567,
+    "crc32": "e1cafc5b",
+    "sha256": "2432215f8454411fb6b6bb3753f073f3de1e68eabd36720aa27c40a06c4a9833"
+  },
+  {
+    "path": "자료/web/audio/mp3/B15.mp3",
+    "bytes": 666666,
+    "crc32": "cc3c9467",
+    "sha256": "c2779ebdea0bffd13cdaf884c0e3b8f3262a69a4c47e178a0f130b9e5ab60348"
+  },
+  {
+    "path": "자료/web/audio/mp3/S02.mp3",
+    "bytes": 2989,
+    "crc32": "6258c830",
+    "sha256": "f85919219928800acf8057fd31d3fb07320574889c6ccfac6a69fef92900cda7"
+  },
+  {
+    "path": "자료/web/audio/mp3/S03.mp3",
+    "bytes": 3929,
+    "crc32": "906d401e",
+    "sha256": "5e0ffd32b341329d741fbeea0cbb41fe3040d471df3ba84662216d1d0b2e123a"
+  },
+  {
+    "path": "자료/web/audio/mp3/S04.mp3",
+    "bytes": 3485,
+    "crc32": "4d6d4c29",
+    "sha256": "b2457a060fea8d0f95f11ca9febba51bf9adeab9f2ae6fc87b978135c253ddd2"
+  },
+  {
+    "path": "자료/web/audio/mp3/S09.mp3",
+    "bytes": 25091,
+    "crc32": "76aca7bb",
+    "sha256": "4d887ca7a94b61131a1c4fa07111bdcbb324bd5c03994f904e75c39e29db96e8"
+  },
+  {
+    "path": "자료/web/audio/mp3/S10.mp3",
+    "bytes": 23788,
+    "crc32": "8e17e476",
+    "sha256": "179da25dee7ba9a2aeb906be4e170c1aab11ee4aae58ac1b3bb8b86aad752326"
+  },
+  {
+    "path": "자료/web/audio/mp3/S101.mp3",
+    "bytes": 20082,
+    "crc32": "4787b218",
+    "sha256": "2f85cfe7ac144f616e4b783c8f2eb3eb7b5779d293e667a6ccb0a782105a335b"
+  },
+  {
+    "path": "자료/web/audio/mp3/S105.mp3",
+    "bytes": 23781,
+    "crc32": "6d4dcaf7",
+    "sha256": "8dedd7f1485a321958ef856c9baf47b1761342c89db2cc2a45fcef2b06a6c586"
+  },
+  {
+    "path": "자료/web/audio/mp3/S14.mp3",
+    "bytes": 4268,
+    "crc32": "daf160dc",
+    "sha256": "2b9a3a4edb82ae0a6d2311587a969e693b91878e16f59d93ea5b96a4b3be967e"
+  },
+  {
+    "path": "자료/web/audio/mp3/S15.mp3",
+    "bytes": 24405,
+    "crc32": "b72ebc8b",
+    "sha256": "187d9b1adc1bd8f3907c0f83078072547defe22f9897212cb51d0b6f5b57cac8"
+  },
+  {
+    "path": "자료/web/audio/mp3/S16.mp3",
+    "bytes": 7890,
+    "crc32": "d3f8150d",
+    "sha256": "2bddfe58cc623d1eece0ab4026d7eee176f98b656946264ed93e47914f5ac44b"
+  },
+  {
+    "path": "자료/web/audio/mp3/S20.mp3",
+    "bytes": 3407,
+    "crc32": "6be58744",
+    "sha256": "21408141f1ed1039243c7cab22411a2ab8e7218cc99eb7be3128108ae497b6d7"
+  },
+  {
+    "path": "자료/web/audio/mp3/S22.mp3",
+    "bytes": 21795,
+    "crc32": "50f66b51",
+    "sha256": "0713a3d937a883d7d1455a1cef086d3c17f24060e2037157b514552fa06f6db3"
+  },
+  {
+    "path": "자료/web/audio/mp3/S27.mp3",
+    "bytes": 21893,
+    "crc32": "700368c4",
+    "sha256": "9a52fdf5ce2dc939b887a4ba5153550d3154173852b2e8cfe12ad0edba270242"
+  },
+  {
+    "path": "자료/web/audio/mp3/S28.mp3",
+    "bytes": 31141,
+    "crc32": "223b79fd",
+    "sha256": "927a07bff3ebecc1b8c6e0b2b394ad897255cc5df15c84e60e8992c84f510afd"
+  },
+  {
+    "path": "자료/web/audio/mp3/S30.mp3",
+    "bytes": 21969,
+    "crc32": "8ddc2ec5",
+    "sha256": "f0c5b042666e2909e5406871cba8a8d34a24a452e09587ac30f4dfa49f58e537"
+  },
+  {
+    "path": "자료/web/audio/mp3/S32.mp3",
+    "bytes": 23694,
+    "crc32": "d1d7d49a",
+    "sha256": "166f4580555298b1926d0c61d2a00f20dd1f1fb9d2dc14985024acd9ea641461"
+  },
+  {
+    "path": "자료/web/audio/mp3/S33.mp3",
+    "bytes": 91252,
+    "crc32": "aa2e6145",
+    "sha256": "0aa5b4390c8a853738790185b87847a67569057a5efdd3572332ea76041fba69"
+  },
+  {
+    "path": "자료/web/audio/mp3/S35.mp3",
+    "bytes": 57850,
+    "crc32": "9eb8f57d",
+    "sha256": "7ae30b2da64ad28a1a55bf51cada3d68b63794ac1236a2172d775ccde1a33869"
+  },
+  {
+    "path": "자료/web/audio/mp3/S36.mp3",
+    "bytes": 100398,
+    "crc32": "b8f6f655",
+    "sha256": "542c387806836641e44eb13f7a904c1c48764829e94137c40da808bdf4c53ea0"
+  },
+  {
+    "path": "자료/web/audio/mp3/S38_loop.mp3",
+    "bytes": 243925,
+    "crc32": "b811a304",
+    "sha256": "b4ba8fbccebebef00b67202b0ca56fa9ae9add55a38a535b0d4c9e68bbcfce19"
+  },
+  {
+    "path": "자료/web/audio/mp3/S39_loop.mp3",
+    "bytes": 120667,
+    "crc32": "07628fc1",
+    "sha256": "29c5ecd24291774f065e2539df63c875349ed9946131d5a958e5901622e18e2f"
+  },
+  {
+    "path": "자료/web/audio/mp3/S43.mp3",
+    "bytes": 7448,
+    "crc32": "0c50bbb1",
+    "sha256": "6f33060b2771afd79a4df1a238e4e1034802d81943d245ee022e59244ae6e665"
+  },
+  {
+    "path": "자료/web/audio/mp3/S44.mp3",
+    "bytes": 8777,
+    "crc32": "cb9020bc",
+    "sha256": "75636d40f782a9d3ac36053949e12de40f12effab7afd6d372eb00e8168c3e20"
+  },
+  {
+    "path": "자료/web/audio/mp3/S47.mp3",
+    "bytes": 14287,
+    "crc32": "23bd01f9",
+    "sha256": "d9cdbf02fa9da04c54092f9c8a26a28812b7dd1375eb6e4f275d2aa12c8ea227"
+  },
+  {
+    "path": "자료/web/audio/mp3/S54.mp3",
+    "bytes": 19071,
+    "crc32": "7381fba7",
+    "sha256": "d674573ea18d6f24c3a4e9165d3c341b87c0e5e4d508c07782aa55b746f26d09"
+  },
+  {
+    "path": "자료/web/audio/mp3/S55.mp3",
+    "bytes": 51554,
+    "crc32": "6cd2c9f2",
+    "sha256": "f46381364011bf4aa7422ab6cb5d181ce38f47b3f898fc30927962e8f0a9a8b5"
+  },
+  {
+    "path": "자료/web/audio/mp3/S58.mp3",
+    "bytes": 9429,
+    "crc32": "ce572c1f",
+    "sha256": "edd48b4793a46289e7f18d7a4dc3c751a4830b5a0eef603025698da837a2d8e6"
+  },
+  {
+    "path": "자료/web/audio/mp3/S60.mp3",
+    "bytes": 40422,
+    "crc32": "6b4d845f",
+    "sha256": "6a2b8c3cf58552f92098066219ff79a973a4483625e5bea3ce63f95d89fecfc5"
+  },
+  {
+    "path": "자료/web/audio/mp3/S61.mp3",
+    "bytes": 57284,
+    "crc32": "12db5d12",
+    "sha256": "56893c52b23b722d715add97cf9f0c9e9bf6458bb38843301ae9f1ebe97f7d95"
+  },
+  {
+    "path": "자료/web/audio/mp3/S63_loop.mp3",
+    "bytes": 139584,
+    "crc32": "7504988b",
+    "sha256": "5e80007f08f7437b5769bcfa2facc72c6912bc7ad0ec95590b51b7b049afa326"
+  },
+  {
+    "path": "자료/web/audio/mp3/S80.mp3",
+    "bytes": 6199,
+    "crc32": "1842b80b",
+    "sha256": "7957f45ed96e583c47771b72ee3edbc1abce9404b5e50cbaa1ddda46b15e7353"
+  },
+  {
+    "path": "자료/web/audio/mp3/S86.mp3",
+    "bytes": 8077,
+    "crc32": "385a5d66",
+    "sha256": "495fb801457bfaaa2dec4de4d2df7ec4ffec50afe924ae9a48110f5808123a31"
+  },
+  {
+    "path": "자료/web/audio/mp3/S90.mp3",
+    "bytes": 11940,
+    "crc32": "586a8b07",
+    "sha256": "a8ca7cf98984ce25467caa03d0ab4a2c0128aeae1f8887e2a7915f9297670558"
+  },
+  {
+    "path": "자료/web/audio/mp3/S99.mp3",
+    "bytes": 44189,
+    "crc32": "48ed22b2",
+    "sha256": "90ff71d2e87ab8abb806ae0182d7d0485ff46f0baf94608b47c8bba33d09ace7"
+  },
+  {
+    "path": "자료/web/audio/ogg/B02.ogg",
+    "bytes": 3044071,
+    "crc32": "055bc136",
+    "sha256": "9bebd8f3f1d6a97e10db6b345f4e7b07e1b4432e910462f926f5481b99cc1d62"
+  },
+  {
+    "path": "자료/web/audio/ogg/B04.ogg",
+    "bytes": 1699933,
+    "crc32": "37faa239",
+    "sha256": "909002ffc2959812dfa32799b82a36379b2f75c65008269c273e5f8c8fc6ba2f"
+  },
+  {
+    "path": "자료/web/audio/ogg/B06.ogg",
+    "bytes": 1684364,
+    "crc32": "74ec66aa",
+    "sha256": "3d5d7d13a2180f230dd0bbb318a20b3f744102b5361e33dc529bb5a8b91990c9"
+  },
+  {
+    "path": "자료/web/audio/ogg/B08_loop.ogg",
+    "bytes": 2083113,
+    "crc32": "52f8799e",
+    "sha256": "dd4143315b474efbdac7538393e601d59bad9e8542a88db358d56a84f6942ad2"
+  },
+  {
+    "path": "자료/web/audio/ogg/B09_loop.ogg",
+    "bytes": 2395983,
+    "crc32": "a880e095",
+    "sha256": "c4c312e73aa58b9925c24423f91d2c79380a712cd66d11c626bd38001bc427ec"
+  },
+  {
+    "path": "자료/web/audio/ogg/B15.ogg",
+    "bytes": 550543,
+    "crc32": "4dde8719",
+    "sha256": "ddff8e54f13e10916f2ed3166e9f9bb9d6cface77d75f1764521ac2eb1c47ec0"
+  },
+  {
+    "path": "자료/web/audio/ogg/S02.ogg",
+    "bytes": 6928,
+    "crc32": "0fe4d99c",
+    "sha256": "47c7b67e2752aeae9e91db6d16550956c1f48cfe9ceb82520e02331c5cdad2da"
+  },
+  {
+    "path": "자료/web/audio/ogg/S03.ogg",
+    "bytes": 7512,
+    "crc32": "40d12952",
+    "sha256": "901e9088c29602548baf1c6e4d487d3ebc5fc7f694b81f4a2c1a008b1fcc5847"
+  },
+  {
+    "path": "자료/web/audio/ogg/S04.ogg",
+    "bytes": 6803,
+    "crc32": "e02576f6",
+    "sha256": "8689be9a09aba2da4487df9e149b4df6a8d20d20e05ea38d8d42a96846100667"
+  },
+  {
+    "path": "자료/web/audio/ogg/S09.ogg",
+    "bytes": 25737,
+    "crc32": "36abb012",
+    "sha256": "d86302b51d46986385ce43d236349a488687e6d0c75843f1b68391e69603f918"
+  },
+  {
+    "path": "자료/web/audio/ogg/S10.ogg",
+    "bytes": 24349,
+    "crc32": "9ba05a38",
+    "sha256": "504db99d0ae45ca4a782abebbcf83206676b6aed3a8c4dff60ae6a7f6114ded4"
+  },
+  {
+    "path": "자료/web/audio/ogg/S101.ogg",
+    "bytes": 20935,
+    "crc32": "7b84c35d",
+    "sha256": "8216000b62851e3961b19b3f9ec70151f2b47cbce91bbbb367d3db9f626a5e05"
+  },
+  {
+    "path": "자료/web/audio/ogg/S105.ogg",
+    "bytes": 25326,
+    "crc32": "13b5c1fb",
+    "sha256": "8159cfc1699f90c2a1b61cc85ae29aeab4b19c81448b877005e2acf3fdfc054e"
+  },
+  {
+    "path": "자료/web/audio/ogg/S14.ogg",
+    "bytes": 7776,
+    "crc32": "b906d907",
+    "sha256": "88d9d42f00af77d5cf009478eae79c1076b77a3d53da2ed0b26572753aca4aaa"
+  },
+  {
+    "path": "자료/web/audio/ogg/S15.ogg",
+    "bytes": 26068,
+    "crc32": "905ef271",
+    "sha256": "d9869962156f11d4e4921c3ae299098432bc6ff2884f1f092776d0954a3d572c"
+  },
+  {
+    "path": "자료/web/audio/ogg/S16.ogg",
+    "bytes": 11348,
+    "crc32": "87f1a076",
+    "sha256": "e3244245af4d9fea4ed7182811fe39e86bc9b94e1f0907f7e9b442c6d383d418"
+  },
+  {
+    "path": "자료/web/audio/ogg/S20.ogg",
+    "bytes": 7165,
+    "crc32": "e72c2aaa",
+    "sha256": "a67ee59f08e2a3ad5469ce66f5d73af4a2fe96b4245d3b431b7182e94dafcc12"
+  },
+  {
+    "path": "자료/web/audio/ogg/S22.ogg",
+    "bytes": 23697,
+    "crc32": "949a81c1",
+    "sha256": "adc64c6c5116dbae9ea7f8ca1eb250f782c894eb38980342cd538c0e9904411f"
+  },
+  {
+    "path": "자료/web/audio/ogg/S27.ogg",
+    "bytes": 23269,
+    "crc32": "e369fb3e",
+    "sha256": "0af837204005e5b18760737d7321b7b63daa547708920821d28e339a7f0eb58c"
+  },
+  {
+    "path": "자료/web/audio/ogg/S28.ogg",
+    "bytes": 30093,
+    "crc32": "a91cc64f",
+    "sha256": "3b8d4d6651184fb2524ec62c69656b4cb108d881516f8e1f5309be94e5c809f5"
+  },
+  {
+    "path": "자료/web/audio/ogg/S30.ogg",
+    "bytes": 24545,
+    "crc32": "9694cb6d",
+    "sha256": "abe77defe1ab642362a09d40512b0169837e3ae8a6ee0ef45cd28ee5033d65ac"
+  },
+  {
+    "path": "자료/web/audio/ogg/S32.ogg",
+    "bytes": 25672,
+    "crc32": "d131551a",
+    "sha256": "3d86a08b3d87402c68b378aa2b92c1327f5242df5ea5ee943af3fafc7cba4474"
+  },
+  {
+    "path": "자료/web/audio/ogg/S33.ogg",
+    "bytes": 86495,
+    "crc32": "00423e2c",
+    "sha256": "91b6c4e01483c57d19d0f50cc41c8f3436a12c607ea0e94cb8131f9d7f62dc56"
+  },
+  {
+    "path": "자료/web/audio/ogg/S35.ogg",
+    "bytes": 60956,
+    "crc32": "1c081b73",
+    "sha256": "35e73912bbf3d00d180f888c3e6ce49dffd1b9bc51e4baf6456a540b603d1d33"
+  },
+  {
+    "path": "자료/web/audio/ogg/S36.ogg",
+    "bytes": 90676,
+    "crc32": "06b673b1",
+    "sha256": "12e26ed89ee625f40edfad2dbe0c8f4f520466474233436cf26c7fa087fd6f94"
+  },
+  {
+    "path": "자료/web/audio/ogg/S38_loop.ogg",
+    "bytes": 226797,
+    "crc32": "bb042c9d",
+    "sha256": "c8beaf6668147df6e944513417002740f7aab92e4b0d960ceed1812077eb3e20"
+  },
+  {
+    "path": "자료/web/audio/ogg/S39_loop.ogg",
+    "bytes": 125237,
+    "crc32": "90a5aa6e",
+    "sha256": "5fc7cb52987ff4fc34bd5a66f71632614a5a203d7b4234a78b279ac41b3738bd"
+  },
+  {
+    "path": "자료/web/audio/ogg/S43.ogg",
+    "bytes": 11021,
+    "crc32": "4b5974ef",
+    "sha256": "ee0d0f10cfcdcb6493b9fb0f59361279026ce287b5fb470ca6ceb65496fc4953"
+  },
+  {
+    "path": "자료/web/audio/ogg/S44.ogg",
+    "bytes": 11838,
+    "crc32": "0029305c",
+    "sha256": "8ff0f4bb18c6e8574564756559bf1b104950d2a0e5551ae2cda201db7e7b0c28"
+  },
+  {
+    "path": "자료/web/audio/ogg/S47.ogg",
+    "bytes": 16243,
+    "crc32": "79f9cb30",
+    "sha256": "ab74c42ab8a4498fc500eabcb5d00e660b50d4970f103936ae789b556ee4af26"
+  },
+  {
+    "path": "자료/web/audio/ogg/S54.ogg",
+    "bytes": 25297,
+    "crc32": "7f8b52b5",
+    "sha256": "d295f75e64aa907dd619719e847b6fe47f31033d35bf6b6890eeb65c7f118fef"
+  },
+  {
+    "path": "자료/web/audio/ogg/S55.ogg",
+    "bytes": 44242,
+    "crc32": "5cbbc593",
+    "sha256": "c8b0f0530fcf6346957011da97e388e705c410f42f3a6444e502e99f9d07e6c8"
+  },
+  {
+    "path": "자료/web/audio/ogg/S58.ogg",
+    "bytes": 13619,
+    "crc32": "7d3738cf",
+    "sha256": "09c19d5d4698e19abaf7c30275f6967615a29a6cdfb98347d0f8164f0035f9fc"
+  },
+  {
+    "path": "자료/web/audio/ogg/S60.ogg",
+    "bytes": 37556,
+    "crc32": "de4f0218",
+    "sha256": "4c691279175e4328e79a2fb48a61a4d2e33df1dd18582ca9fd9c9ebb69ca3d48"
+  },
+  {
+    "path": "자료/web/audio/ogg/S61.ogg",
+    "bytes": 73969,
+    "crc32": "b19a5bb6",
+    "sha256": "47f85a59e5f3ed03a2059ec251d9f1590da8d861a80a30de46e2a864d2520851"
+  },
+  {
+    "path": "자료/web/audio/ogg/S63_loop.ogg",
+    "bytes": 124635,
+    "crc32": "199e2fd2",
+    "sha256": "a1dc3573c99e8178e1e1c1487e0ee0f5319d2bf1b657bcdbbcaa565f4f4b59b5"
+  },
+  {
+    "path": "자료/web/audio/ogg/S80.ogg",
+    "bytes": 9768,
+    "crc32": "f4c2d457",
+    "sha256": "44ac0c9606e2c95db34349e073e9bb6869174112825aa9a779a097a56c16deb1"
+  },
+  {
+    "path": "자료/web/audio/ogg/S86.ogg",
+    "bytes": 11570,
+    "crc32": "b5622766",
+    "sha256": "ae2caf93f50cf22972756bbe4fa8bd3cd8c4e09348790f0a4cf84368a9d45982"
+  },
+  {
+    "path": "자료/web/audio/ogg/S90.ogg",
+    "bytes": 14514,
+    "crc32": "4698d4f1",
+    "sha256": "ff8c9d70668fe1fb97040a966e401624e6069a97b03c10f877ce8c39e98df248"
+  },
+  {
+    "path": "자료/web/audio/ogg/S99.ogg",
+    "bytes": 39740,
+    "crc32": "01b93256",
+    "sha256": "a2007254d1cfde3c0f50620763c548286f100d64600002acd5d44fd2dc173725"
+  },
+  {
+    "path": "자료/web/audio/runtime.mjs",
+    "bytes": 32844,
+    "crc32": "7471a336",
+    "sha256": "a84ae64ec2fecebb38f2397269d7aa82b9f70f9eb2e8ff659393117769805939"
+  },
+  {
+    "path": "자료/web/credits/Phaser.txt",
+    "bytes": 1120,
+    "crc32": "90e40c7a",
+    "sha256": "080f3d5539e766bb556df5b8e86c4f5d581ece35c692b80956ca352b84d29134"
+  },
+  {
+    "path": "자료/web/credits/PixelFX.txt",
+    "bytes": 1115,
+    "crc32": "659254f0",
+    "sha256": "553c30b19cb6dc6f717885e3f1c96ce905085399f82645a2ab14a7671a3eb48f"
+  },
+  {
+    "path": "자료/web/credits/소리.txt",
+    "bytes": 2033,
+    "crc32": "21a5be3d",
+    "sha256": "bd7998f119c7c41d356eb21ad9719ac8f29b471d0b4117a6f998589d4ad4b14a"
+  },
+  {
+    "path": "자료/web/index.html",
+    "bytes": 4183,
+    "crc32": "1ac9eaf1",
+    "sha256": "fda6887551473cc64ec1e45bab146b99339df83545464180d7e6207bf5f4d005"
+  },
+  {
+    "path": "자료/web/media/film/s1/V00.mp4",
+    "bytes": 10833220,
+    "crc32": "1358ca04",
+    "sha256": "ad70643b44349790a07ec5b3e2f0f59ca1ab5cd85750344ccab9887ab84c598c"
+  },
+  {
+    "path": "자료/web/media/film/s1/V01.mp4",
+    "bytes": 419664,
+    "crc32": "fa110086",
+    "sha256": "166400e2d60842b220f56819c65d3c58b5c1762fd6716ccaaae3cbaf8dd666fd"
+  },
+  {
+    "path": "자료/web/media/film/s1/V02.mp4",
+    "bytes": 907944,
+    "crc32": "e64d23ac",
+    "sha256": "4ad415e02e451e0c609470cf5bdfec61216eec66288af51ff29344d177579729"
+  },
+  {
+    "path": "자료/web/media/film/s1/V03.mp4",
+    "bytes": 438238,
+    "crc32": "b385f6c8",
+    "sha256": "f86c75907f113d26b79e3c737c596d8bd236b0a41d8004dd8fe59a553c8555e6"
+  },
+  {
+    "path": "자료/web/media/film/s1/V04.mp4",
+    "bytes": 1309654,
+    "crc32": "89be6ce3",
+    "sha256": "b29d831237a2b89a37e67024f99f091a89791916a535da53298166b28004468c"
+  },
+  {
+    "path": "자료/web/media/film/s1/V05.mp4",
+    "bytes": 2031171,
+    "crc32": "0cf3762a",
+    "sha256": "10db9d24953867c9319e584703351a424109210a9ed04c851cadbe81155af165"
+  },
+  {
+    "path": "자료/web/media/film/s1/V06.mp4",
+    "bytes": 646668,
+    "crc32": "8a11c975",
+    "sha256": "1db9f75f24a13f04d62cad3fcbd07963e70d1c241a46a3b46accd294a51f30d1"
+  },
+  {
+    "path": "자료/web/media/film/s1/V07.mp4",
+    "bytes": 3843589,
+    "crc32": "c67a5808",
+    "sha256": "b3ffd3eeda0c6850958e77d50c59e6613a198388d72fd5e61e69a2011f7c0551"
+  },
+  {
+    "path": "자료/web/media/film/s1/V08.mp4",
+    "bytes": 621903,
+    "crc32": "83e93789",
+    "sha256": "5db9fa7bd819b0c28cfe9761936c6ad4ae0ed9b8c0c5334647669cc79e12798d"
+  },
+  {
+    "path": "자료/web/media/film/s1/V09.mp4",
+    "bytes": 5015553,
+    "crc32": "ab09d1be",
+    "sha256": "ab26cb636c03792494e4a29c7e8635b7e5f41e92a1848a7525e9d341770174ce"
+  },
+  {
+    "path": "자료/web/media/film/s1/V10.mp4",
+    "bytes": 4825498,
+    "crc32": "55221354",
+    "sha256": "243d1c6bf47ebc940f26dc3e5096ff97b9a3bef18c79c36c594051ad04cf17b3"
+  },
+  {
+    "path": "자료/web/media/film/s1/V11.mp4",
+    "bytes": 659188,
+    "crc32": "84e1edea",
+    "sha256": "0bfadc2f6d871e787777577d2ff5a48cae42051a1c0f45d673de5c734adf6193"
+  },
+  {
+    "path": "자료/web/media/film/s1/V12.mp4",
+    "bytes": 3232783,
+    "crc32": "b8503e81",
+    "sha256": "ec1bc3aaaf85dda4dc2a34924367d7cd31b0e6ba5b1fc9b3012a685fa9e01fea"
+  },
+  {
+    "path": "자료/web/media/film/s1/V13.mp4",
+    "bytes": 617937,
+    "crc32": "9242d96d",
+    "sha256": "5257c4f0547b9a1ed449bc035cf692256a40290e9d04cf46ef08513e54d7ab8c"
+  },
+  {
+    "path": "자료/web/media/film/s1/V14.mp4",
+    "bytes": 3481407,
+    "crc32": "eae326c6",
+    "sha256": "84d7e2404abb4d14515ec226564fa06813abca760a8537553fc9062ac5de7c04"
+  },
+  {
+    "path": "자료/web/media/film/s1/V15.mp4",
+    "bytes": 2133537,
+    "crc32": "3ee259a8",
+    "sha256": "4dd72bd9454ec8510c2e8c63137b4d1447b7555848b974a96fc4fab9a3228e5d"
+  },
+  {
+    "path": "자료/web/media/film/s1/V16.mp4",
+    "bytes": 628542,
+    "crc32": "bb63aa81",
+    "sha256": "e7c2cc964eb63425bd7c6003ab6ca867ae6cb4ccff246d783eab310848c85315"
+  },
+  {
+    "path": "자료/web/media/film/s1/V17.mp4",
+    "bytes": 1826034,
+    "crc32": "85f5fe10",
+    "sha256": "db9f0a8c89adc782d0af51fd1fc4ac6af3eb36182d28bdce3668a840d4d48012"
+  },
+  {
+    "path": "자료/web/media/film/s1/V18.mp4",
+    "bytes": 623001,
+    "crc32": "f26cbd86",
+    "sha256": "d75370e2c484ea3f99fabf4f5bda931a10d39b263fbdf293d2f4f66c749b1078"
+  },
+  {
+    "path": "자료/web/media/film/s1/V19.mp4",
+    "bytes": 2798999,
+    "crc32": "87a29a04",
+    "sha256": "05315700aec38811f4995d6d2b0eeb6eeabd9f3fddff902db6435948a0084371"
+  },
+  {
+    "path": "자료/web/media/film/s1/V20.mp4",
+    "bytes": 4912253,
+    "crc32": "9fc2e170",
+    "sha256": "bc3d450f5d4ea194b44e90813f1d4226cb5e26f1e5d5439487e337c8dfa82c95"
+  },
+  {
+    "path": "자료/web/media/film/s1/V21.mp4",
+    "bytes": 2908951,
+    "crc32": "a9f12c1e",
+    "sha256": "4c8b6b3d1af596fc90657f836d982fae701cda0c782d307a3fb855625ab0cc74"
+  },
+  {
+    "path": "자료/web/media/film/s1/V22.mp4",
+    "bytes": 391323,
+    "crc32": "c28df4f5",
+    "sha256": "4765badb01cdd357672fa58604c5a277699cfd63f675cd80948ede7211713373"
+  },
+  {
+    "path": "자료/web/media/film/s1/V23.mp4",
+    "bytes": 750430,
+    "crc32": "1d9fdf40",
+    "sha256": "605690bfa093bfb1b585c6aa3e0a029f321ae3fd0d2d0fd87c722fd7a2061f3b"
+  },
+  {
+    "path": "자료/web/media/film/s1/V24.mp4",
+    "bytes": 547130,
+    "crc32": "2a1decb1",
+    "sha256": "c8d9ab78cd298524d80d31f9af37c2c8a86c66e0d6a5d4db22c8455dd890db74"
+  },
+  {
+    "path": "자료/web/puzzles.html",
+    "bytes": 1259,
+    "crc32": "bb0edc5c",
+    "sha256": "07e96e35478492f618b1249e77ed626c39032d7dd21f1f3142c72e14941e4b4c"
+  },
+  {
+    "path": "자료/시작하기.txt",
+    "bytes": 565,
+    "crc32": "03f0c0a4",
+    "sha256": "eed9bc7a574cae3434a190ac4fdf3e93903563cf42e1cd4699bdfc49db784d06"
+  }
+]

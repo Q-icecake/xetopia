@@ -1,0 +1,343 @@
+{
+  "files": 136,
+  "additionalGuideFiles": 5,
+  "webFiles": 134,
+  "webBytes": 106329110,
+  "windowsBytes": 211795859,
+  "zipBytes": 142341125,
+  "zipSha256": "1c7d807a0d0af48f0acd89b8443d2a6bbe38b1de0c123c7fa613f40d095d5873",
+  "executableSha256": "dcaf8dfa0f68d02252a559e5df3ad29bd6b128d5f91e8a8c8db1f9265e39830b",
+  "encodings": [
+    "ASCII/Latin-1",
+    "UTF-16LE"
+  ],
+  "findings": [
+    {
+      "file": "windows/XETOPIA 시작.exe",
+      "credentialInNode": 699,
+      "emailInNode": 7,
+      "urlInNode": 120,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/boss-background-v1-A1nXhYQo.png",
+      "emailCount": 2,
+      "hosts": [
+        "ca.trufo.ai",
+        "cv.iptc.org",
+        "ocsp.trufo.ai0",
+        "trufo.ai",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/guide-feedback-BY6mRJnB.js",
+      "emailCount": 1,
+      "hosts": [
+        "github.com",
+        "localhost",
+        "react.dev",
+        "remotion.dev",
+        "www.remotion.dev",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/gyaru-atlas-v1-CC3N3-L0.png",
+      "emailCount": 2,
+      "hosts": [
+        "ca.trufo.ai",
+        "cv.iptc.org",
+        "ocsp.trufo.ai0",
+        "trufo.ai",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/gyaru-background-v1-DcU4sslS.png",
+      "emailCount": 1,
+      "hosts": [
+        "crt-c2pa.ssl.com",
+        "cv.iptc.org",
+        "ocsp-c2pa.ssl.com0",
+        "ocsp-c2pa.ssl.com0b",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/horror-atlas-v1-CdhtbkYV.png",
+      "emailCount": 1,
+      "hosts": [
+        "ca.trufo.ai",
+        "cv.iptc.org",
+        "ocsp.trufo.ai0",
+        "trufo.ai",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/horror-background-v2-Dhjgjl10.png",
+      "emailCount": 1,
+      "hosts": [
+        "ca.trufo.ai",
+        "cv.iptc.org",
+        "ocsp.trufo.ai0",
+        "trufo.ai",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/ice-atlas-v1-Bkdm2bLY.png",
+      "emailCount": 3,
+      "hosts": [
+        "ca.trufo.ai",
+        "cv.iptc.org",
+        "ocsp.trufo.ai0",
+        "trufo.ai",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/ice-background-v1-B5WErWL8.png",
+      "emailCount": 2,
+      "hosts": [
+        "ca.trufo.ai",
+        "cv.iptc.org",
+        "ocsp.trufo.ai0",
+        "trufo.ai",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/island-atlas-v1-D0HYV0Al.png",
+      "emailCount": 1,
+      "hosts": [
+        "ca.trufo.ai",
+        "cv.iptc.org",
+        "ocsp.trufo.ai0",
+        "trufo.ai",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/island-backdrop-B5B85aZq.webp",
+      "emailCount": 1
+    },
+    {
+      "file": "windows/자료/web/assets/island-background-v1-B0JVj2C-.png",
+      "hosts": [
+        "crt-c2pa.ssl.com",
+        "cv.iptc.org",
+        "ocsp-c2pa.ssl.com0",
+        "ocsp-c2pa.ssl.com0b",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/assets/phaser-D8At0iQG.js",
+      "hosts": [
+        "phaser.io",
+        "www.w3.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/audio/mp3/B04.mp3",
+      "emailCount": 1
+    },
+    {
+      "file": "windows/자료/web/audio/mp3/B09_loop.mp3",
+      "emailCount": 3
+    },
+    {
+      "file": "windows/자료/web/audio/mp3/S38_loop.mp3",
+      "emailCount": 1
+    },
+    {
+      "file": "windows/자료/web/audio/ogg/B02.ogg",
+      "emailCount": 1
+    },
+    {
+      "file": "windows/자료/web/audio/ogg/B06.ogg",
+      "emailCount": 1
+    },
+    {
+      "file": "windows/자료/web/audio/ogg/B08_loop.ogg",
+      "emailCount": 1
+    },
+    {
+      "file": "windows/자료/web/audio/ogg/S43.ogg",
+      "emailCount": 1
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V00.mp4",
+      "emailCount": 1,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V01.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V02.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V03.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V04.mp4",
+      "emailCount": 1,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V05.mp4",
+      "emailCount": 1,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V06.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V07.mp4",
+      "emailCount": 2,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V08.mp4",
+      "emailCount": 1,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V09.mp4",
+      "emailCount": 1,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V10.mp4",
+      "emailCount": 3,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V11.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V12.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V13.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V14.mp4",
+      "emailCount": 1,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V15.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V16.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V17.mp4",
+      "emailCount": 1,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V18.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V19.mp4",
+      "emailCount": 1,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V20.mp4",
+      "emailCount": 2,
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V21.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V22.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V23.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "windows/자료/web/media/film/s1/V24.mp4",
+      "hosts": [
+        "www.videolan.org"
+      ]
+    },
+    {
+      "file": "RELEASE_NOTES_KO.md",
+      "hosts": [
+        "github.com",
+        "learn.microsoft.com",
+        "q-icecake.github.io"
+      ]
+    }
+  ]
+}

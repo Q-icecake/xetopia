@@ -14,11 +14,15 @@ export function files(root, prefix = '') {
 
 // 한글 이름은 UTF-8, 날짜는 초판 날짜로 고정한다. Windows 기본 압축 풀기와 호환되는 ZIP32다.
 export function zipFolder(root, output) {
+  writeFileSync(output, zipBytes(files(root), name => readFileSync(join(root, name))), { flag: 'wx' });
+}
+
+export function zipBytes(names, read) {
   const bodies = [], directory = [];
   let offset = 0;
-  for (const name of files(root)) {
+  for (const name of names) {
     const filename = Buffer.from(name);
-    const data = readFileSync(join(root, name));
+    const data = read(name);
     const body = deflateRawSync(data, { level: 9 });
     const local = Buffer.alloc(30);
     local.writeUInt32LE(0x04034b50);
@@ -46,5 +50,5 @@ export function zipFolder(root, output) {
   end.writeUInt16LE(directory.length / 2, 10);
   end.writeUInt32LE(index.length, 12);
   end.writeUInt32LE(offset, 16);
-  writeFileSync(output, Buffer.concat([...bodies, index, end]), { flag: 'wx' });
+  return Buffer.concat([...bodies, index, end]);
 }

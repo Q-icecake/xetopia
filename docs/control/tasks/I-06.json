@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "id": "I-06",
+  "title": "세 번째 배포 꾸러미 v0.3.0 임시 최종판 (cp24-r1)",
+  "area": "release",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "rev": 9,
+  "baseline": {
+    "commit": "cba78bdc12f4d26b4002bbd1b69e392eacc31068",
+    "checkpoint": "cp24-r1"
+  },
+  "output": {
+    "release": "v0.3.0"
+  },
+  "spec": "docs/specs/I-06_RELEASE_V030.md",
+  "sources": [
+    "docs/specs/I-04_RELEASE_V020.md",
+    "docs/specs/I-05_FILM_SOUND_IN_GAME.md"
+  ],
+  "paths": {
+    "write": [
+      "tools/release/**",
+      "release/v0.3.0/**",
+      ".github/workflows/pages.yml",
+      "docs/evidence/I-06/**",
+      "docs/specs/I-06_RELEASE_V030.report.md"
+    ],
+    "read": [
+      "game/**",
+      "tools/**",
+      "release/**",
+      "docs/**",
+      ".github/**",
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "protect": [
+      "release/v0.1.0/**",
+      "release/v0.2.0/**",
+      "game/**",
+      "docs/evidence/R-01/**",
+      "docs/evidence/I-04/**",
+      "game/minigames/data/**",
+      "story_handoff_cp15/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "video/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "tools/control/**"
+    ],
+    "protectExceptions": []
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "blockers": [],
+  "dispatch": {
+    "name": "I-06-r3",
+    "text": "이전 실행 I-06-r1·r2는 명세 0절의 기준 확인 문구가 너무 엄격해 시작 전에 멈췄다(정상 동작, Master 명세 문제). Master가 실제 계정 Git으로 기준을 확인해 0절에 적었고, Codex는 HEAD ref와 cp24-r1 검증만 다시 확인하면 된다. Git 무시 대상 파일과 Git 객체 읽기 제한은 중단 사유가 아니다. docs/specs/I-06_RELEASE_V030.report.md는 이번 결과로 새로 쓴다.\n작업 ID I-06 (r3), 세 번째 배포 꾸러미 v0.3.0 임시 최종판(cp24-r1). docs/specs/I-06_RELEASE_V030.md를 읽고(I-04·R-01 명세와 보고서, tools/release가 기준) 그 내용을 모두 수행하고, 명세 2절의 검사를 실행한 뒤 보고하라. release/v0.1.0·release/v0.2.0과 game/은 한 바이트도 바꾸지 않는다. 퍼즐 답·배치·초기 상태 값은 도구 출력·로그·노트·보고서 어디에도 찍지 않고, game/minigames/data와 .env는 출력하지 않는다.\ngit add·commit·push·tag, GitHub Release 만들기, 외부 업로드, 네트워크는 하지 않는다(Master가 한다. AGENTS.md 우선). 쓰기는 명세 4절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다. 보고는 docs/specs/I-06_RELEASE_V030.report.md.\n"
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-07",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "release",
+      "external-upload"
+    ],
+    "status": "verified",
+    "quote": "이대로 진행",
+    "at": "2026-12-07T01:40:05.272Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "I-06",
+      "repo": "main",
+      "baseline": {
+        "commit": "cba78bdc12f4d26b4002bbd1b69e392eacc31068",
+        "checkpoint": "cp24-r1"
+      },
+      "specPath": "docs/specs/I-06_RELEASE_V030.md",
+      "specSha256": "a55ed0ad2010dff384d1f9c27f15f8c861aabe1c86bb8d366bb3cea737ad74dd",
+      "dispatchText": "이전 실행 I-06-r1·r2는 명세 0절의 기준 확인 문구가 너무 엄격해 시작 전에 멈췄다(정상 동작, Master 명세 문제). Master가 실제 계정 Git으로 기준을 확인해 0절에 적었고, Codex는 HEAD ref와 cp24-r1 검증만 다시 확인하면 된다. Git 무시 대상 파일과 Git 객체 읽기 제한은 중단 사유가 아니다. docs/specs/I-06_RELEASE_V030.report.md는 이번 결과로 새로 쓴다.\n작업 ID I-06 (r3), 세 번째 배포 꾸러미 v0.3.0 임시 최종판(cp24-r1). docs/specs/I-06_RELEASE_V030.md를 읽고(I-04·R-01 명세와 보고서, tools/release가 기준) 그 내용을 모두 수행하고, 명세 2절의 검사를 실행한 뒤 보고하라. release/v0.1.0·release/v0.2.0과 game/은 한 바이트도 바꾸지 않는다. 퍼즐 답·배치·초기 상태 값은 도구 출력·로그·노트·보고서 어디에도 찍지 않고, game/minigames/data와 .env는 출력하지 않는다.\ngit add·commit·push·tag, GitHub Release 만들기, 외부 업로드, 네트워크는 하지 않는다(Master가 한다. AGENTS.md 우선). 쓰기는 명세 4절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다. 보고는 docs/specs/I-06_RELEASE_V030.report.md.\n",
+      "dispatchTextSha256": "4fefadb298ce04709ab1833f6475ada5f36ea8d19a4fbe2c5f7570aa45bbbedd",
+      "write": [
+        "tools/release/**",
+        "release/v0.3.0/**",
+        ".github/workflows/pages.yml",
+        "docs/evidence/I-06/**",
+        "docs/specs/I-06_RELEASE_V030.report.md"
+      ],
+      "protect": [
+        "release/v0.1.0/**",
+        "release/v0.2.0/**",
+        "game/**",
+        "docs/evidence/R-01/**",
+        "docs/evidence/I-04/**",
+        "game/minigames/data/**",
+        "story_handoff_cp15/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "video/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "tools/control/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "724845a8cb6d5b5999ea5bf88596dd93f8c8386699534cbf08d5a0b9fef54e07",
+    "legacy": null,
+    "note": "사용자 요청 “그리고 다 끝나면 현재의 임시최종판으로 github에 올리자. 그리고 release도 하고.” 뒤, 계획(I-05 검수 → v0.3.0 꾸러미 → 커밋·push·GitHub Release v0.3.0·웹판 주소 변경, 올릴 것·올리지 않을 것 목록)에 대한 답"
+  },
+  "log": [
+    {
+      "at": "2026-12-07",
+      "to": "draft",
+      "by": "Master",
+      "quote": "이대로 진행",
+      "note": "사용자 요청 “그리고 다 끝나면 현재의 임시최종판으로 github에 올리자. 그리고 release도 하고.” → 계획 확인 “이대로 진행”. I-05 검수·커밋 뒤 실행"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "approved",
+      "by": "user",
+      "quote": "이대로 진행",
+      "note": "기준 커밋 cba78bd(I-05) 기록 뒤 범위 고정"
+    },
+    {
+      "at": "2026-12-07",
+      "by": "Master",
+      "note": "after I-05 → 기준 커밋 cba78bd로 묶음. I-05는 Master 검수 뒤 커밋됨(state reviewed). 사용자 계획 “이대로 진행”이 I-05 검수 뒤 바로 꾸러미로 넘어가는 순서를 승인함. I-05의 사용자 청음 확인은 따로 남음. 읽기 범위에서 .git 제외(C08: 새 커밋 객체에 샌드박스 항목 없음, Codex는 .git 불필요)"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "running",
+      "by": "Master",
+      "note": "cp check WARN만(C01·C08·C13). I-06-r1 전달, DispatchDock 관리"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "approved",
+      "by": "Master",
+      "note": "I-06-r1: 사전 검사에서 v0.2.0 windows/·ZIP(기존 Git 밖 배포물)이 예외 목록에 없어 시작 전 중단(정상). 명세 0절 예외에 두 경로 추가, 범위(쓰기·금지·모델)는 그대로. 같은 사용자 승인 “이대로 진행”으로 범위 해시 다시 기록 → r2"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "running",
+      "by": "Master",
+      "note": "cp check WARN만(C01·C07·C08·C13). I-06-r2 전달"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "approved",
+      "by": "Master",
+      "note": "I-06-r2: Git 무시 대상(node_modules·캐시·dist·로그) 6경로와 Git 객체 읽기 제한으로 시작 전 중단(정상). 0절을 Master 직접 확인 기록 + Codex 재확인 2가지로 고침. 쓰기·금지·모델 범위는 그대로. 같은 승인 “이대로 진행”으로 범위 해시 다시 기록 → r3"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "running",
+      "by": "Master",
+      "note": "cp check WARN만(C01·C07·C08·C13). I-06-r3 전달"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "I-06-r3 검수 통과. 웹 134개(최대 10.8MB), 영상 25/25 해시 일치, 브라우저 film 정지 0·음악 −10 dB 후 0.5초 복구, Windows ZIP 136항목·EXE 실행, v0.1.0·v0.2.0 재생성 해시 일치, 회귀 224/226(기존 2건). ZIP 142,341,125바이트 SHA-256 1c7d807a…5873(Master 재계산 일치). 노트에 퍼즐 답 없음. docs/evidence/I-06/unpacked(203MB, Git 제외)는 삭제 승인 전이라 남김"
+    }
+  ],
+  "next": "커밋 → push → GitHub Release v0.3.0 → Pages 확인",
+  "runs": [
+    {
+      "name": "I-06-r1",
+      "at": "2026-12-07T01:31:10.085Z",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "sandbox": "workspace-write",
+      "hosted": "DispatchDock"
+    },
+    {
+      "name": "I-06-r2",
+      "at": "2026-12-07T01:35:56.648Z",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "sandbox": "workspace-write",
+      "hosted": "DispatchDock"
+    },
+    {
+      "name": "I-06-r3",
+      "at": "2026-12-07T01:41:41.230Z",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "sandbox": "workspace-write",
+      "hosted": "DispatchDock"
+    }
+  ]
+}
