@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 9,
+  "rev": 10,
   "baseline": {
     "commit": "cba78bdc12f4d26b4002bbd1b69e392eacc31068",
     "checkpoint": "cp24-r1"
@@ -191,9 +191,14 @@
       "to": "reviewed",
       "by": "Master",
       "note": "I-06-r3 검수 통과. 웹 134개(최대 10.8MB), 영상 25/25 해시 일치, 브라우저 film 정지 0·음악 −10 dB 후 0.5초 복구, Windows ZIP 136항목·EXE 실행, v0.1.0·v0.2.0 재생성 해시 일치, 회귀 224/226(기존 2건). ZIP 142,341,125바이트 SHA-256 1c7d807a…5873(Master 재계산 일치). 노트에 퍼즐 답 없음. docs/evidence/I-06/unpacked(203MB, Git 제외)는 삭제 승인 전이라 남김"
+    },
+    {
+      "at": "2026-12-07",
+      "by": "Master",
+      "note": "배포 완료: 커밋 cba78bd·cbc3231·9bfa89c를 origin/main에 push(deed7fe..9bfa89c). GitHub Release v0.3.0(Latest, 태그 9bfa89c, ZIP 142,341,125바이트 sha256 1c7d807a…5873). Pages 워크플로 성공, 공개 주소에서 v0.3.0 번들·영상 V00/V21·오프닝 재생 확인, 콘솔 오류 0. 사용자 확인 전"
     }
   ],
-  "next": "커밋 → push → GitHub Release v0.3.0 → Pages 확인",
+  "next": "사용자 확인(공개 웹판·Windows ZIP·부스 스피커 청음)",
   "runs": [
     {
       "name": "I-06-r1",
