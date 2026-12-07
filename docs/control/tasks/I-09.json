@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "id": "I-09",
+  "title": "고침판 v0.3.1 배포 꾸러미 (cp24-r3)",
+  "area": "release",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "rev": 5,
+  "baseline": {
+    "commit": "e740d85700670bb6e9e1bc9bc4ce167e338cb9ec",
+    "checkpoint": "cp24-r3"
+  },
+  "output": {
+    "release": "v0.3.1"
+  },
+  "spec": "docs/specs/I-09_RELEASE_V031.md",
+  "sources": [
+    "docs/specs/I-06_RELEASE_V030.md",
+    "docs/specs/I-06_RELEASE_V030.report.md",
+    "docs/specs/I-07_FIRST_MAP_FIXES.report.md",
+    "docs/specs/I-08_SOUND_CHECK.report.md"
+  ],
+  "paths": {
+    "write": [
+      "tools/release/**",
+      "release/v0.3.1/**",
+      ".github/workflows/pages.yml",
+      "docs/evidence/I-09/**",
+      "docs/specs/I-09_RELEASE_V031.report.md"
+    ],
+    "read": [
+      "game/**",
+      "tools/**",
+      "release/**",
+      "docs/**",
+      ".github/**",
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "protect": [
+      "release/v0.1.0/**",
+      "release/v0.2.0/**",
+      "release/v0.3.0/**",
+      "game/**",
+      "docs/evidence/R-01/**",
+      "docs/evidence/I-04/**",
+      "docs/evidence/I-06/**",
+      "game/minigames/data/**",
+      "story_handoff_cp15/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "video/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "tools/control/**"
+    ],
+    "protectExceptions": []
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "blockers": [],
+  "dispatch": {
+    "name": "I-09-r2",
+    "text": "[다시 보냄] 작업 ID I-09 (r2), v0.3.1 꾸러미의 시작 안내 한 줄만 고친다. r1은 완료됐고 Master 검수에서 한 가지만 고치기로 했다: release/v0.3.1/시작하기.txt(ZIP 안의 자료/시작하기.txt 포함)는 v0.1.0 원본을 그대로 복사해 4번 줄이 “열리면 오프닝을 보세요.”로 남아 새 소리 확인 화면과 맞지 않는다. docs/specs/I-09_RELEASE_V031.md 1절 3의 r2 항목대로 v0.3.1에서만 그 구절을 “열리면 소리 크기를 맞추고 ‘시작하기’를 누르세요.”로 바꾼다(5줄, 나머지 줄·인코딩·줄바꿈 그대로). tools/release/build.mjs에서 v0.3.1일 때만 바꾸고, v0.1.0·v0.2.0·v0.3.0 재생성 결과는 그대로여야 한다. 그 뒤 release/v0.3.1의 windows/와 ZIP을 다시 만들고 다시 검사한다: verify-web, audit, ZIP 내용·CRC·바이트 대조, Windows EXE 실행(소리 확인 화면 → 시작 → 오프닝), v0.1.0·v0.2.0·v0.3.0 verify-rebuild, 회귀(AGENTS.md 6절 + first-action-pilot). 웹판(release/v0.3.1/web)은 바뀌지 않아야 한다(해시 비교). 보고서 docs/specs/I-09_RELEASE_V031.report.md에 r2 변경과 새 ZIP 크기·SHA-256을 덧붙인다(r1 내용은 지우지 않는다). 명세 4절의 허용 경로와 금지, 퍼즐 보호(답·배치·초기값·수수께끼 정답·드라이버 고정 입력을 출력하지 않음)는 그대로다. .env를 읽지 않는다. 네트워크·설치·외부 업로드·목소리·TTS 금지.\ngit add·commit·push·tag와 GitHub Release 만들기는 하지 않는다(Master가 한다, AGENTS.md 우선). package.json·lock은 고치지 않는다.\n"
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-07",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "release",
+      "external-upload"
+    ],
+    "status": "verified",
+    "quote": "첫번째 맵에서 소리가 이상하고 그리고 그맵의 퀴즈부분에서 모서리 4칸이 다 표시가 안된 상황이 있어. 알아서 수정해서 다시 github에 올려줘. · 그리고 처음 시작하기 전에 먼저 음량 크기 괜찮은지 플레이어가 테스트 할 수 있게 하고 기다려 주는 무언가 있으면 좋겠어. github에 올리기 전에 먼저 이거 까지 만들어서 해줘.",
+    "at": "2026-12-07T06:43:08.478Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "I-09",
+      "repo": "main",
+      "baseline": {
+        "commit": "e740d85700670bb6e9e1bc9bc4ce167e338cb9ec",
+        "checkpoint": "cp24-r3"
+      },
+      "specPath": "docs/specs/I-09_RELEASE_V031.md",
+      "specSha256": "835b53344354b4b1eaf8235d051a452a6367c99e2b2b699e25c5995ca05bfa7a",
+      "dispatchText": "[다시 보냄] 작업 ID I-09 (r2), v0.3.1 꾸러미의 시작 안내 한 줄만 고친다. r1은 완료됐고 Master 검수에서 한 가지만 고치기로 했다: release/v0.3.1/시작하기.txt(ZIP 안의 자료/시작하기.txt 포함)는 v0.1.0 원본을 그대로 복사해 4번 줄이 “열리면 오프닝을 보세요.”로 남아 새 소리 확인 화면과 맞지 않는다. docs/specs/I-09_RELEASE_V031.md 1절 3의 r2 항목대로 v0.3.1에서만 그 구절을 “열리면 소리 크기를 맞추고 ‘시작하기’를 누르세요.”로 바꾼다(5줄, 나머지 줄·인코딩·줄바꿈 그대로). tools/release/build.mjs에서 v0.3.1일 때만 바꾸고, v0.1.0·v0.2.0·v0.3.0 재생성 결과는 그대로여야 한다. 그 뒤 release/v0.3.1의 windows/와 ZIP을 다시 만들고 다시 검사한다: verify-web, audit, ZIP 내용·CRC·바이트 대조, Windows EXE 실행(소리 확인 화면 → 시작 → 오프닝), v0.1.0·v0.2.0·v0.3.0 verify-rebuild, 회귀(AGENTS.md 6절 + first-action-pilot). 웹판(release/v0.3.1/web)은 바뀌지 않아야 한다(해시 비교). 보고서 docs/specs/I-09_RELEASE_V031.report.md에 r2 변경과 새 ZIP 크기·SHA-256을 덧붙인다(r1 내용은 지우지 않는다). 명세 4절의 허용 경로와 금지, 퍼즐 보호(답·배치·초기값·수수께끼 정답·드라이버 고정 입력을 출력하지 않음)는 그대로다. .env를 읽지 않는다. 네트워크·설치·외부 업로드·목소리·TTS 금지.\ngit add·commit·push·tag와 GitHub Release 만들기는 하지 않는다(Master가 한다, AGENTS.md 우선). package.json·lock은 고치지 않는다.\n",
+      "dispatchTextSha256": "1af6e2a1ec3a30d10cbe3197940d6d6a8a187f297ff8bd21e2e45e838c91e786",
+      "write": [
+        "tools/release/**",
+        "release/v0.3.1/**",
+        ".github/workflows/pages.yml",
+        "docs/evidence/I-09/**",
+        "docs/specs/I-09_RELEASE_V031.report.md"
+      ],
+      "protect": [
+        "release/v0.1.0/**",
+        "release/v0.2.0/**",
+        "release/v0.3.0/**",
+        "game/**",
+        "docs/evidence/R-01/**",
+        "docs/evidence/I-04/**",
+        "docs/evidence/I-06/**",
+        "game/minigames/data/**",
+        "story_handoff_cp15/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "video/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "tools/control/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "1d39301c898396e79afafcbef55b8f0e005ab299d8937292ffa28dd0472c0785",
+    "legacy": null,
+    "note": "수정(I-07)과 소리 확인 화면(I-08)을 담아 다시 GitHub에 올리라는 사용자 요청. Master 단계: 커밋·push·Release v0.3.1(Latest)·Pages 경로 변경·공개 확인 · r2: Master 검수 재작업(시작하기.txt 한 줄)으로 범위 갱신. 같은 사용자 요청 범위 안"
+  },
+  "log": [
+    {
+      "at": "2026-12-07",
+      "to": "approved",
+      "by": "Master",
+      "quote": "첫번째 맵에서 소리가 이상하고 그리고 그맵의 퀴즈부분에서 모서리 4칸이 다 표시가 안된 상황이 있어. 알아서 수정해서 다시 github에 올려줘. · 그리고 처음 시작하기 전에 먼저 음량 크기 괜찮은지 플레이어가 테스트 할 수 있게 하고 기다려 주는 무언가 있으면 좋겠어. github에 올리기 전에 먼저 이거 까지 만들어서 해줘.",
+      "note": "명세 작성·기준 확인(HEAD e740d85, game·tools/release·release·.github 추적 변경 0)"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "running",
+      "by": "Master",
+      "note": "I-09-r1 전달(cp check WARN: C01·C08·C13 평소 항목)"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "rework",
+      "by": "Master",
+      "note": "I-09-r1 검수: 웹판·노트·Pages 경로·재생성 통과. ZIP 안 시작하기.txt 4번 줄이 “오프닝을 보세요”로 남아 새 소리 확인 화면과 불일치 → v0.3.1만 한 구절 교체(r2)"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "approved",
+      "by": "Master",
+      "note": "명세 1절 3 r2 항목 추가, 범위 갱신"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "running",
+      "by": "Master",
+      "note": "I-09-r2 전달"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "I-09-r2 검수: 시작하기.txt 4번 줄·ZIP 해시 직접 확인, 도구 diff(v0.3.1 분기만 추가) 검토, 옛 배포판 무변경. 남은 일: 커밋·push·Release·Pages 확인"
+    }
+  ],
+  "next": "커밋·push·Release v0.3.1·Pages 확인. 사용자 화면·부스 청음 확인은 따로",
+  "runs": [
+    {
+      "name": "I-09-r1",
+      "at": "2026-12-07T06:24:57.155Z",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "sandbox": "workspace-write",
+      "hosted": "DispatchDock"
+    },
+    {
+      "name": "I-09-r2",
+      "at": "2026-12-07T06:45:05.528Z",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "sandbox": "workspace-write",
+      "hosted": "DispatchDock"
+    }
+  ],
+  "review": {
+    "verdict": "pass",
+    "at": "2026-12-07",
+    "by": "Master",
+    "run": "I-09-r2",
+    "artifact": "release/v0.3.1/XETOPIA-v0.3.1-Windows.zip",
+    "evidence": "docs/evidence/I-09/",
+    "notes": "ZIP 142,420,085바이트, SHA-256 8add5c8a3eee148b4e50614e8dbc6cd1f7fb41f92ae455ecd9ee371f6739b1fd(Master sha256sum 확인). 시작하기.txt 4번 줄 소리 확인 문구, 5줄. 웹판 135개 r1과 동일. v0.1.0·v0.2.0·v0.3.0 배포 폴더 git diff 없음. 추적 대상 개인 경로 없음."
+  }
+}

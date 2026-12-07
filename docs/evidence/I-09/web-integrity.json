@@ -1,0 +1,21 @@
+{
+  "manifest": 49,
+  "identical": 45,
+  "transformed": [
+    "assets/game-BzUwdnG0.js",
+    "assets/guide-feedback-Bqc1fqTI.js",
+    "index.html",
+    "puzzles.html"
+  ],
+  "identicalExtras": 86,
+  "provenanceMatches": 25,
+  "webFiles": 135,
+  "largest": {
+    "path": "media/film/s1/V00.mp4",
+    "bytes": 10833220
+  },
+  "maxBytesAllowed": 50000000,
+  "bytes": 106421058,
+  "guideImages": 3,
+  "startGuideLines": 5
+}

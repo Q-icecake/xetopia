@@ -8,20 +8,27 @@ import { once } from 'node:events';
 import { files } from './zip.mjs';
 
 const tag = process.argv[2] ?? 'v0.1.0';
-assert(['v0.1.0', 'v0.2.0', 'v0.3.0'].includes(tag));
+assert(['v0.1.0', 'v0.2.0', 'v0.3.0', 'v0.3.1'].includes(tag));
 const root = resolve(import.meta.dirname, '../..'), dist = join(root, 'release', tag);
-const evidence = join(root, 'docs/evidence', tag === 'v0.3.0' ? 'I-06' : tag === 'v0.2.0' ? 'I-04' : 'R-01'), unpacked = join(evidence, 'unpacked');
+const evidence = join(root, 'docs/evidence', tag === 'v0.3.1' ? 'I-09' : tag === 'v0.3.0' ? 'I-06' : tag === 'v0.2.0' ? 'I-04' : 'R-01');
 const windows = join(dist, 'windows'), zipName = `XETOPIA-${tag}-Windows.zip`;
 const listing = files(windows);
-// 탐색기에서 새 폴더로 실제 압축 해제한 파일 전체를 원본 트리와 대조한다.
-assert.deepEqual(files(unpacked), listing);
-for (const file of listing) assert.equal(hash('sha256', readFileSync(join(unpacked, file))),
-  hash('sha256', readFileSync(join(windows, file))), file);
+// CRC와 전체 바이트를 독립 ZIP 판독기로 비교한 트리에서 실행한다.
+const patched = tag === 'v0.3.1';
+const unpacked = patched ? windows : join(evidence, 'unpacked');
+if (patched) {
+  execFileSync('python', ['-B', join(import.meta.dirname, 'verify-windows-zip.py'), tag],
+    {cwd:root, stdio:'inherit'});
+} else {
+  assert.deepEqual(files(unpacked), listing);
+  for (const file of listing) assert.equal(hash('sha256', readFileSync(join(unpacked, file))),
+    hash('sha256', readFileSync(join(windows, file))), file);
+}
 const webFiles = files(join(dist, 'web'));
 assert.deepEqual(webFiles, files(join(unpacked, '자료/web')));
 for (const file of webFiles)
   assert(readFileSync(join(dist, 'web', file)).equals(readFileSync(join(unpacked, '자료/web', file))), file);
-const result = { zipSha256: hash('sha256', readFileSync(join(dist, zipName))), extractedFiles: listing.length,
+const result = { zipSha256: hash('sha256', readFileSync(join(dist, zipName))), ...(patched ? {crcAndByteCompared: listing.length, extractedCopyBytes: 0} : {extractedFiles: listing.length}),
   webFiles: webFiles.length, executablePathEnvironment: '', preferredPort: 5173 };
 const blocker = createServer(socket => socket.end());
 try { await new Promise((ok, fail) => blocker.once('error', fail).listen(5173, '127.0.0.1', ok)); }

@@ -7,9 +7,10 @@ import { files } from './zip.mjs';
 // 초판과 같은 추가 음원·크레딧 및 Pages 경로 보정만 허용한다.
 const root = resolve(import.meta.dirname, '../..');
 const tag = process.argv[2] ?? 'v0.2.0';
-assert(['v0.2.0', 'v0.3.0'].includes(tag));
-const current = tag === 'v0.3.0';
-const checkpoint = join(root, 'game/checkpoints', current ? 'cp24-r1' : 'cp22-r2');
+assert(['v0.2.0', 'v0.3.0', 'v0.3.1'].includes(tag));
+const patched = tag === 'v0.3.1';
+const current = patched || tag === 'v0.3.0';
+const checkpoint = join(root, 'game/checkpoints', patched ? 'cp24-r3' : current ? 'cp24-r1' : 'cp22-r2');
 const dist = join(root, 'release', tag);
 const web = join(dist, 'web');
 const original = join(root, 'release/v0.1.0/web');
@@ -62,8 +63,12 @@ for (const { path: name, sha256 } of manifest) {
 }
 assert.equal(transformed.length, current ? 4 : 3);
 for (const name of extras) {
-  const reference = current && name === 'audio/runtime.mjs' ? join(root, 'game') : original;
-  assert(read(web, name).equals(read(reference, name)), name);
+  if (tag === 'v0.3.0' && name === 'audio/runtime.mjs') {
+    assert.equal(hash('sha256', read(web, name)), 'a84ae64ec2fecebb38f2397269d7aa82b9f70f9eb2e8ff659393117769805939');
+  } else {
+    const reference = patched && name === 'audio/runtime.mjs' ? join(root, 'game') : original;
+    assert(read(web, name).equals(read(reference, name)), name);
+  }
 }
 const sizes = listing.map(path => ({ path, bytes: statSync(join(web, path)).size }));
 const largest = sizes.reduce((a, b) => a.bytes >= b.bytes ? a : b);
@@ -74,13 +79,19 @@ const notes = read(dist, 'RELEASE_NOTES_KO.md').toString('utf8');
 assert(!notes.includes('v0.1.0'));
 if (current) {
   assert(notes.split(/\r?\n/)[0].includes('임시 최종판') && !notes.includes('v0.2.0'));
-  assert.equal(read(dist, '.gitignore').toString().trim(), '/windows/\n/XETOPIA-v0.3.0-Windows.zip');
+  assert.equal(read(dist, '.gitignore').toString().trim(), '/windows/\n/XETOPIA-' + tag + '-Windows.zip');
 }
 const images = [...notes.matchAll(/!\[[^\]]*\]\((guide\/[^)]+)\)/g)].map(m => m[1]);
 assert.equal(images.length, 3);
 for (const image of images) assert(statSync(join(dist, image)).size > 0);
+if (patched) {
+  const prior = join(root, 'release/v0.3.0');
+  for (const image of images) assert(read(dist, image).equals(read(prior, image)), image);
+  assert.equal(notes.split(/\r?\n/)[0], 'v0.3.1은 v0.3.0을 고친 임시 최종판입니다.');
+  assert(notes.includes('/download/' + tag + '/XETOPIA-' + tag + '-Windows.zip'));
+}
 const report = { manifest: manifest.length, identical: manifest.length - transformed.length, transformed,
   identicalExtras: extras.length, provenanceMatches: movies.size, webFiles: listing.length, largest, maxBytesAllowed: 50_000_000,
   bytes: sizes.reduce((n, f) => n + f.bytes, 0), guideImages: images.length, startGuideLines: 5 };
-writeFileSync(join(root, 'docs/evidence', current ? 'I-06' : 'I-04', 'web-integrity.json'), JSON.stringify(report, null, 2) + '\n');
+writeFileSync(join(root, 'docs/evidence', patched ? 'I-09' : current ? 'I-06' : 'I-04', 'web-integrity.json'), JSON.stringify(report, null, 2) + '\n');
 console.log(JSON.stringify(report));

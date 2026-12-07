@@ -1,0 +1,64 @@
+{
+  "mode": "windows",
+  "mount": "/",
+  "errors": [],
+  "badResponses": [],
+  "external": [],
+  "opened": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "touch": false,
+      "currentTime": 1.011448,
+      "pcNotice": false
+    }
+  ],
+  "browser": "158.0.4370.45",
+  "startChecks": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "cardFirst": true,
+      "audibleParts": [
+        "영상",
+        "음악",
+        "효과음"
+      ],
+      "simulatedBlock": false,
+      "extraPlayRequired": false
+    }
+  ],
+  "openingAudio": {
+    "playButton": false,
+    "firstEscapeKeptOpening": true,
+    "unmuted": true,
+    "decodedAudio": true
+  },
+  "passed": true,
+  "requests": [
+    "/",
+    "/assets/game-2uoYdlJU.css",
+    "/assets/game-BzUwdnG0.js",
+    "/assets/guide-feedback-Bqc1fqTI.js",
+    "/assets/guide-feedback-yUcOvBhk.css",
+    "/assets/gyaru-atlas-v1-CC3N3-L0.png",
+    "/assets/gyaru-background-v1-DcU4sslS.png",
+    "/assets/island-atlas-v1-D0HYV0Al.png",
+    "/assets/island-background-v1-B0JVj2C-.png",
+    "/assets/phaser-D8At0iQG.js",
+    "/assets/rolldown-runtime-XKyaHtl9.js",
+    "/assets/soundcheck-bg-BxG9lOK5.webp",
+    "/audio/events.mjs",
+    "/audio/ogg/B09_loop.ogg",
+    "/audio/ogg/S22.ogg",
+    "/audio/ogg/S30.ogg",
+    "/audio/ogg/S43.ogg",
+    "/audio/ogg/S63_loop.ogg",
+    "/audio/runtime.mjs",
+    "/media/film/s1/V00.mp4"
+  ]
+}

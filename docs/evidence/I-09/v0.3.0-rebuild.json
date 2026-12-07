@@ -1,0 +1,11 @@
+{
+  "tag": "v0.3.0",
+  "checkpointId": "cp24-r1",
+  "digest": "49d1aaa4af21c4c89f2e8bd38a69e68705284d2e9031859068b5fe9eed34446c",
+  "publicFilesCompared": 140,
+  "windowsFiles": 136,
+  "zipBytes": 142341125,
+  "zipSha256": "1c7d807a0d0af48f0acd89b8443d2a6bbe38b1de0c123c7fa613f40d095d5873",
+  "identical": true,
+  "temporaryStorage": "memory"
+}

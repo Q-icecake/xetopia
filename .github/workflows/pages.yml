@@ -1,11 +1,11 @@
-# v0.3.0 웹판을 GitHub Pages에 올린다.
+# v0.3.1 웹판을 GitHub Pages에 올린다.
 # main에 웹 폴더가 바뀌어 올라오거나 Actions 화면에서 직접 실행하면 동작한다.
 name: Pages
 
 on:
   push:
     branches: [main]
-    paths: ["release/v0.3.0/web/**", ".github/workflows/pages.yml"]
+    paths: ["release/v0.3.1/web/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -28,6 +28,6 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: release/v0.3.0/web
+          path: release/v0.3.1/web
       - id: deployment
         uses: actions/deploy-pages@v4

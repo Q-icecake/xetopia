@@ -5,7 +5,7 @@ import { hash } from 'node:crypto';
 import { files } from './zip.mjs';
 
 const tag = process.argv[2] ?? 'v0.1.0';
-assert(['v0.1.0', 'v0.2.0', 'v0.3.0'].includes(tag));
+assert(['v0.1.0', 'v0.2.0', 'v0.3.0', 'v0.3.1'].includes(tag));
 const root = resolve(import.meta.dirname, '../..'), out = join(root, 'release', tag);
 const distribution = join(out, 'windows'), zip = join(out, `XETOPIA-${tag}-Windows.zip`);
 const exe = 'XETOPIA 시작.exe';
@@ -54,11 +54,11 @@ for (const {name,dir} of [...paths.map(name => ({ name, dir: distribution })), .
 }
 const web = join(out, 'web'), webFiles = files(web);
 const zipBytes = statSync(zip).size;
-assert(zipBytes < (tag === 'v0.3.0' ? 2_000_000_000 : 200_000_000));
+assert(zipBytes < (tag.startsWith('v0.3.') ? 2_000_000_000 : 200_000_000));
 const result = { files: paths.length, additionalGuideFiles: publicDocs.length, webFiles: webFiles.length, webBytes: webFiles.reduce((s, p) => s + statSync(join(web,p)).size,0),
   windowsBytes: paths.reduce((s,p) => s + statSync(join(distribution,p)).size,0), zipBytes,
   zipSha256: hash('sha256',readFileSync(zip)), executableSha256: hash('sha256',readFileSync(join(distribution,exe))),
   encodings: ['ASCII/Latin-1','UTF-16LE'], findings: items };
-writeFileSync(join(root, 'docs/evidence', tag === 'v0.3.0' ? 'I-06' : tag === 'v0.2.0' ? 'I-04' : 'R-01', 'package-audit.json'), JSON.stringify(result, null, 2) + '\n');
+writeFileSync(join(root, 'docs/evidence', tag === 'v0.3.1' ? 'I-09' : tag === 'v0.3.0' ? 'I-06' : tag === 'v0.2.0' ? 'I-04' : 'R-01', 'package-audit.json'), JSON.stringify(result, null, 2) + '\n');
 console.log(JSON.stringify({ files:result.files, webBytes:result.webBytes, zipBytes, zipSha256:result.zipSha256 }));
 assert(!items.some(item => item.credentialCount || item.localPathCount || item.phoneCount), '검토할 비밀값 또는 개인 식별 문자열 후보가 있습니다.');

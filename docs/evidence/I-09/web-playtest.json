@@ -1,0 +1,221 @@
+{
+  "mode": "web",
+  "mount": "/xetopia/",
+  "errors": [],
+  "badResponses": [],
+  "external": [],
+  "opened": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "touch": false,
+      "currentTime": 1.007868,
+      "pcNotice": false
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "touch": true,
+      "currentTime": 1.00906,
+      "pcNotice": false
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "touch": true,
+      "currentTime": 1.00866,
+      "pcNotice": false
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "touch": false,
+      "currentTime": 1.012232,
+      "pcNotice": false
+    }
+  ],
+  "browser": "158.0.4370.45",
+  "startChecks": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "cardFirst": true,
+      "audibleParts": [
+        "영상",
+        "음악",
+        "효과음"
+      ],
+      "simulatedBlock": false,
+      "extraPlayRequired": false
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "cardFirst": true,
+      "audibleParts": [],
+      "simulatedBlock": false,
+      "extraPlayRequired": false
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "cardFirst": true,
+      "audibleParts": [],
+      "simulatedBlock": false,
+      "extraPlayRequired": false
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "cardFirst": true,
+      "audibleParts": [],
+      "simulatedBlock": true,
+      "extraPlayRequired": true
+    }
+  ],
+  "openingAudio": {
+    "playButton": true,
+    "firstEscapeKeptOpening": true,
+    "unmuted": true,
+    "decodedAudio": true
+  },
+  "music": {
+    "escape": {
+      "samples": 121,
+      "filmPause": false,
+      "clockRunning": true,
+      "lowestGain": 0.3162277638912201,
+      "restoredGain": 1,
+      "releaseSeconds": 0.5,
+      "duringPosition": 0.016666666666666666,
+      "restoredPosition": 0.8673333333333356,
+      "continued": true
+    },
+    "button": {
+      "samples": 105,
+      "filmPause": false,
+      "clockRunning": true,
+      "lowestGain": 0.3162277638912201,
+      "restoredGain": 1,
+      "releaseSeconds": 0.5,
+      "duringPosition": 0.016666666666666666,
+      "restoredPosition": 0.5473333333333282,
+      "continued": true
+    }
+  },
+  "firstChest": {
+    "film": "V01",
+    "played": true,
+    "puzzleOpened": true,
+    "escapeSkipped": true,
+    "buttonSkipped": true
+  },
+  "returnSounds": [
+    {
+      "id": "P07",
+      "starts": 1,
+      "afterRestore": true,
+      "delayMs": 11
+    },
+    {
+      "id": "W10",
+      "starts": 1,
+      "afterRestore": true,
+      "delayMs": 11
+    },
+    {
+      "id": "X03",
+      "starts": 1,
+      "afterRestore": true,
+      "delayMs": 161
+    }
+  ],
+  "corner": {
+    "viewport": [
+      1366,
+      768
+    ],
+    "samples": [
+      {
+        "cells": 16,
+        "overlapPx2": 0,
+        "targetPx2": 0,
+        "tipGap": 5.3431396484375,
+        "inside": true,
+        "controlsPx2": 0
+      },
+      {
+        "cells": 16,
+        "overlapPx2": 0,
+        "targetPx2": 0,
+        "tipGap": 2.3431396484375,
+        "inside": true,
+        "controlsPx2": 0
+      }
+    ]
+  },
+  "moviePathsVerified": 25,
+  "reloadAndBack": true,
+  "blockedPlayRecovery": true,
+  "passed": true,
+  "requests": [
+    "/xetopia/",
+    "/xetopia/assets/game-2uoYdlJU.css",
+    "/xetopia/assets/game-BzUwdnG0.js",
+    "/xetopia/assets/guide-feedback-Bqc1fqTI.js",
+    "/xetopia/assets/guide-feedback-yUcOvBhk.css",
+    "/xetopia/assets/gyaru-atlas-v1-CC3N3-L0.png",
+    "/xetopia/assets/gyaru-backdrop-CQYmd7UE.webp",
+    "/xetopia/assets/gyaru-background-v1-DcU4sslS.png",
+    "/xetopia/assets/island-atlas-v1-D0HYV0Al.png",
+    "/xetopia/assets/island-background-v1-B0JVj2C-.png",
+    "/xetopia/assets/phaser-D8At0iQG.js",
+    "/xetopia/assets/puzzles-BBvT3yvK.css",
+    "/xetopia/assets/puzzles-DpQgrx5d.js",
+    "/xetopia/assets/rolldown-runtime-XKyaHtl9.js",
+    "/xetopia/assets/soundcheck-bg-BxG9lOK5.webp",
+    "/xetopia/audio/events.mjs",
+    "/xetopia/audio/ogg/B08_loop.ogg",
+    "/xetopia/audio/ogg/B09_loop.ogg",
+    "/xetopia/audio/ogg/S03.ogg",
+    "/xetopia/audio/ogg/S04.ogg",
+    "/xetopia/audio/ogg/S09.ogg",
+    "/xetopia/audio/ogg/S101.ogg",
+    "/xetopia/audio/ogg/S14.ogg",
+    "/xetopia/audio/ogg/S16.ogg",
+    "/xetopia/audio/ogg/S20.ogg",
+    "/xetopia/audio/ogg/S22.ogg",
+    "/xetopia/audio/ogg/S27.ogg",
+    "/xetopia/audio/ogg/S30.ogg",
+    "/xetopia/audio/ogg/S33.ogg",
+    "/xetopia/audio/ogg/S43.ogg",
+    "/xetopia/audio/ogg/S44.ogg",
+    "/xetopia/audio/ogg/S47.ogg",
+    "/xetopia/audio/ogg/S60.ogg",
+    "/xetopia/audio/ogg/S63_loop.ogg",
+    "/xetopia/audio/ogg/S80.ogg",
+    "/xetopia/audio/ogg/S86.ogg",
+    "/xetopia/audio/runtime.mjs",
+    "/xetopia/media/film/s1/V00.mp4",
+    "/xetopia/media/film/s1/V01.mp4",
+    "/xetopia/media/film/s1/V02.mp4",
+    "/xetopia/media/film/s1/V03.mp4",
+    "/xetopia/puzzles.html"
+  ]
+}

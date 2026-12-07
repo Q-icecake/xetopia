@@ -7,11 +7,13 @@ import { pipeline } from 'node:stream/promises';
 import { chromium } from '../../game/browser-tests/node_modules/playwright/index.mjs';
 
 const root = resolve(import.meta.dirname, '../..');
-const sound = process.argv[2] === 'v0.3.0';
+const patched = process.argv[2] === 'v0.3.1';
+const checks = patched ? await import('./playtest-v031.mjs') : null;
+const sound = patched || process.argv[2] === 'v0.3.0';
 const cel = sound || process.argv[2] === 'v0.2.0';
 const tag = cel ? process.argv[2] : 'v0.1.0';
 const web = join(root, 'release', tag, 'web'), guide = join(root, 'release', tag, 'guide');
-const evidence = join(root, 'docs/evidence', sound ? 'I-06' : cel ? 'I-04' : 'R-01');
+const evidence = join(root, 'docs/evidence', patched ? 'I-09' : sound ? 'I-06' : cel ? 'I-04' : 'R-01');
 const types = { '.js':'text/javascript', '.mjs':'text/javascript', '.css':'text/css', '.html':'text/html',
   '.webp':'image/webp', '.png':'image/png', '.mp4':'video/mp4', '.ogg':'audio/ogg', '.mp3':'audio/mpeg' };
 const exeUrl = process.argv[cel ? 3 : 2];
@@ -37,7 +39,7 @@ const requests = new Set();
 let browser, page;
 const shot = (page, name, dir = evidence) => page.screenshot({ path: join(dir, name + '.png') });
 
-async function opening(viewport, touch = false) {
+async function opening(viewport, touch = false, blockOnce = false) {
   const context = await browser.newContext({ viewport, isMobile: touch, hasTouch: touch, deviceScaleFactor: 1 });
   // 외부 요청은 보내기 전에 차단하고 실패로 집계한다.
   await context.route(/^https?:/, route => {
@@ -45,6 +47,7 @@ async function opening(viewport, touch = false) {
     if (address.origin !== new URL(url).origin) { result.external.push(address.hostname); return route.abort(); }
     return route.continue();
   });
+  if (blockOnce) await context.addInitScript(checks.blockFirstMoviePlay);
   const tab = await context.newPage();
   tab.on('pageerror', e => result.errors.push(cel ? 'pageerror' : e.message));
   tab.on('console', m => { if (m.type() === 'error') result.errors.push(cel ? 'console.error' : m.text()); });
@@ -54,23 +57,35 @@ async function opening(viewport, touch = false) {
     requests.add(name);
   });
   await tab.goto(sound ? url + '?audioTrace=1' : url, { waitUntil:'domcontentloaded' });
+  if (patched) {
+    const audition = !touch && !blockOnce;
+    if (audition) await shotAfterCard(tab);
+    const card = await checks.startGame(tab, {audition, blockOnce});
+    (result.startChecks ??= []).push({viewport, ...card});
+  }
   await tab.locator('#opening').waitFor();
   if (cel) {
     const play = tab.locator('[data-film-play]');
-    await play.waitFor({ timeout: 15000 });
+    if (!patched || blockOnce) await play.waitFor({ timeout: 15000 });
+    else assert(await play.isHidden());
     assert(await tab.locator('[data-film-skip]').isHidden());
     await tab.keyboard.press('Escape');
-    await play.click();
+    if (!patched || blockOnce) await play.click();
     await tab.waitForFunction(() => {
       const video = document.querySelector('#opening video');
       return !video.paused && !video.muted && video.volume > 0 && video.webkitAudioDecodedByteCount > 0;
     });
-    result.openingAudio = { playButton: true, firstEscapeKeptOpening: true, unmuted: true, decodedAudio: true };
+    result.openingAudio = { playButton: !patched || blockOnce, firstEscapeKeptOpening: true, unmuted: true, decodedAudio: true };
   }
   await tab.waitForFunction(() => document.querySelector('video').currentTime > 1.0, null, { timeout: 20000 });
   result.opened.push({ viewport, touch, currentTime: await tab.locator('video').evaluate(v => v.currentTime),
     pcNotice: await tab.getByText(/PC에서 해 주세요|키보드가 필요/).count() > 0 });
   return tab;
+}
+
+async function shotAfterCard(tab) {
+  await tab.locator('#sound-check').waitFor();
+  await shot(tab, mode + '-sound-check');
 }
 
 async function firstChest(page, skipWith = 'escape') {
@@ -143,7 +158,7 @@ async function firstChest(page, skipWith = 'escape') {
           continued:voice != null && voice.voice === release.voice && during != null && voice.position > during.position };
       });
       (result.music ??= {})[skipWith] = music;
-      assert(music.samples && !music.filmPause && music.clockRunning && music.lowestGain < 1 &&
+      assert(music.samples && !music.filmPause && music.clockRunning && (patched ? Math.abs(music.lowestGain - 10 ** (-10/20)) < .002 : music.lowestGain < 1) &&
         music.restoredGain === 1 && music.releaseSeconds === 0.5 && music.continued);
     }
     await page.locator('.story-quiz[open]').waitFor();
@@ -175,14 +190,17 @@ try {
     await page.locator('#viewport.revealing-opening').waitFor({state:'hidden'});
     if (!cel) await shot(page, 'web-first-map');
     await firstChest(page);
-    await page.keyboard.press('Escape');
+    if (patched) result.returnSounds = await checks.rewardSounds(page);
+    else await page.keyboard.press('Escape');
     // 하위 경로에서 퍼즐 단독 페이지를 직접 열고 새로고침·뒤로 가기를 확인한다.
     await page.goto(new URL('puzzles.html?puzzle=sudoku', url).href);
     await page.locator('dialog[open]').waitFor();
     await page.reload(); await page.locator('dialog[open]').waitFor();
+    if (patched) result.corner = await checks.corner(page);
     await page.goBack();
     if (cel) {
       // 뒤로 가면 새 캠페인이므로 오프닝 첫 시청 규칙을 다시 따른다.
+      if (patched) await checks.startGame(page, {audition:false, blockOnce:false});
       const start = page.locator('[data-film-play]');
       await page.locator('#opening[open][data-film="V00"]').waitFor();
       await page.waitForFunction(() => !document.querySelector('[data-film-play]').hidden ||
@@ -220,12 +238,18 @@ try {
       await shot(mobile, name + '-landscape');
       await mobile.context().close();
     }
+    if (patched) {
+      const fallback = await opening({width:1280,height:800}, false, true);
+      await fallback.context().close();
+      result.blockedPlayRecovery = true;
+    }
     assert([...requests].some(x => /\/audio\/(ogg|mp3)\//.test(x)));
   }
   assert.deepEqual(result.errors, []); assert.deepEqual(result.badResponses, []); assert.deepEqual(result.external, []);
   result.passed = true;
 } catch (error) {
-  result.failure = cel ? String(error.stack).split('\n').filter(line => line.includes('playtest.mjs:')).slice(0, 2).map(line => line.match(/playtest\.mjs:\d+:\d+/)?.[0]) : error.message;
+  result.failureType = error.name;
+  result.failure = cel ? String(error.stack).split('\n').filter(line => /playtest(?:-v031)?\.mjs:\d+/.test(line)).slice(0, 2).map(line => line.match(/playtest(?:-v031)?\.mjs:\d+:\d+/)?.[0]) : error.message;
   process.exitCode = 1;
   if (!cel && page && !page.isClosed()) {
     result.state = await page.evaluate(() => { const w = window.xetopiaInspect?.().world;

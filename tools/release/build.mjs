@@ -11,6 +11,7 @@ const original = join(root, 'release/v0.1.0');
 const releases = {
   'v0.1.0': ['cp21-r3', '96d262cb9715b9d7dfd1be406080bd97b2a4296c4ee8cc9df357ca6041713f64'],
   'v0.2.0': ['cp22-r2', '5b8f7ccd8f75d6fe776dfcec6ae5d0cfdf9a1862dd31976046d2b47ff1e418b7'],
+  'v0.3.1': ['cp24-r3', '181f8ec2ec0be0a57d094e6e3519b2eee4da082b8ac14153b00815fe4b138284'],
   'v0.3.0': ['cp24-r1', '49d1aaa4af21c4c89f2e8bd38a69e68705284d2e9031859068b5fe9eed34446c'],
 };
 const [command, first, second, third, ...extra] = process.argv.slice(2);
@@ -22,9 +23,11 @@ assert(Object.hasOwn(releases, tag) && !extra.length, '지원하는 버전과 �
 const [checkpointId, digest] = releases[tag];
 assert(first && !legacyRebuild ? second === checkpointId : !second && !third, '체크포인트가 배포 버전과 다릅니다.');
 assert(rebuild === undefined || /^rebuild-[a-z0-9-]+$/.test(rebuild), '재생성 이름을 확인해 주세요.');
-const current = tag === 'v0.3.0';
+const patched = tag === 'v0.3.1';
+const filmPaths = patched || tag === 'v0.3.0';
+const previous = join(root, 'release/v0.3.0');
 const verifyOnly = command === 'verify-rebuild';
-const proof = join(root, 'docs/evidence', current || verifyOnly ? 'I-06' : 'I-04');
+const proof = join(root, 'docs/evidence', patched || verifyOnly ? 'I-09' : filmPaths ? 'I-06' : 'I-04');
 const rebuildRoot = rebuild?.startsWith('rebuild-i06-')
   ? 'C:/Users/q_ice/AppData/Local/XetopiaTools/i06-work' : proof;
 const version = rebuild ? join(rebuildRoot, rebuild, tag) : join(root, 'release', tag);
@@ -82,9 +85,9 @@ function buildWeb() {
       write(dest, replace(html, '</head>', '<script>addEventListener("pageshow", e => { if (e.persisted) location.reload(); });</script></head>'));
     } else if (name.startsWith('assets/guide-feedback-') && name.endsWith('.js')) {
       write(dest, replace(read(src), '/audio/runtime.mjs', '../audio/runtime.mjs'));
-    } else if (current && /^assets\/V\d\d-.*\.mp4$/.test(name)) {
+    } else if (filmPaths && /^assets\/V\d\d-.*\.mp4$/.test(name)) {
       copy(src, join(web, 'media/film/s1', name.slice(7, 10) + '.mp4'));
-    } else if (current && /^assets\/game-.*\.js$/.test(name)) {
+    } else if (filmPaths && /^assets\/game-.*\.js$/.test(name)) {
       let code = read(src);
       for (const {path} of manifest.files.filter(f => /^assets\/V\d\d-.*\.mp4$/.test(f.path))) {
         code = replace(code, '`' + path.slice(7) + '`', '`../media/film/s1/' + path.slice(7, 10) + '.mp4`');
@@ -93,10 +96,12 @@ function buildWeb() {
     } else copy(src, dest);
   }
   for (const name of ['events.mjs', 'runtime.mjs']) {
-    const source = !current && name === 'runtime.mjs' ? join(original, 'web/audio', name) : join(audio, name);
-    if (name === 'runtime.mjs') assert.equal(hash('sha256', readFileSync(source)), current
-      ? 'a84ae64ec2fecebb38f2397269d7aa82b9f70f9eb2e8ff659393117769805939'
-      : 'd3e4bb9986258f49db89f5a36d8c718bba6edc352888036b3569cb287b4a69c4');
+    const source = join(patched ? audio : join(filmPaths ? previous : original, 'web/audio'), name);
+    const runtimeHash = patched ? '67d1d904fba99f5b674c9646760f7800468713919bb19c26b7543b84862db243'
+      : filmPaths ? 'a84ae64ec2fecebb38f2397269d7aa82b9f70f9eb2e8ff659393117769805939'
+      : 'd3e4bb9986258f49db89f5a36d8c718bba6edc352888036b3569cb287b4a69c4';
+    assert.equal(hash('sha256', readFileSync(source)), name === 'runtime.mjs' ? runtimeHash
+      : 'bf6e0afdf2c8b9ebf36f98486e213b4c9495e393853969f3dfc7202e9f7569dd');
     copy(source, join(web, 'audio', name));
   }
   const media = new Set(Object.values(EVENTS).flatMap(event => Object.values(event.files)));
@@ -106,7 +111,7 @@ function buildWeb() {
     assert.equal(hash('sha256', readFileSync(join(audio, name))), expected.get(name));
     copy(join(audio, name), join(web, 'audio', name));
   }
-  copy(join(root, 'game/world/node_modules/phaser/LICENSE.md'), join(web, 'credits/Phaser.txt'));
+  copy(join(original, 'web/credits/Phaser.txt'), join(web, 'credits/Phaser.txt'));
   copy(join(root, 'game/vfx/pixelfx/LICENSE'), join(web, 'credits/PixelFX.txt'));
   const selections = JSON.parse(read(join(root, 'docs/handoff/audio-20261112/XETOPIA_AUDIO_SELECTIONS.json')));
   const selected = new Set(Object.values(EVENTS).map(event => event.soundId));
@@ -126,7 +131,11 @@ function build() {
   buildWeb();
   if (tag !== 'v0.1.0') write(join(version, '.gitignore'), '/windows/\n/XETOPIA-' + tag + '-Windows.zip\n');
   for (const name of ['시작하기.txt', ...files(join(original, 'guide')).map(f => 'guide/' + f)]) {
-    if (tag !== 'v0.1.0' && name === 'guide/opening.png') {
+    if (patched && name === '시작하기.txt') {
+      write(join(version, name), replace(read(join(previous, name)),
+        '열리면 오프닝을 보세요.', '열리면 소리 크기를 맞추고 ‘시작하기’를 누르세요.'));
+    } else if (patched) copy(join(previous, name), join(version, name));
+    else if (tag !== 'v0.1.0' && name === 'guide/opening.png') {
       const movie = files(checkpoint).find(n => /^assets\/V00-.*\.mp4$/.test(n));
       // 새 오프닝 본편에서 안내용 그림 한 장만 뽑는다.
       const frame = execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-ss', '3', '-i', join(checkpoint, movie),
@@ -148,7 +157,7 @@ function build() {
     ].join(notes.includes('\r\n') ? '\r\n' : '\n');
     notes = replace(notes, '## 무엇을 할 수 있나요?', changes + '## 무엇을 할 수 있나요?');
   }
-  if (current) {
+  if (tag === 'v0.3.0') {
     const previous = read(join(root, 'release/v0.2.0/RELEASE_NOTES_KO.md'));
     const newline = previous.includes('\r\n') ? '\r\n' : '\n';
     const changes = [
@@ -164,6 +173,21 @@ function build() {
       .replace('셀 그림 오프닝', '종이를 겹친 듯한 오프닝')
       .replace(/## 이번 판에서 달라진 점[\s\S]+?(?=## 무엇을 할 수 있나요\?)/, changes);
   }
+  if (patched) {
+    notes = read(join(previous, 'RELEASE_NOTES_KO.md'));
+    const introduction = [
+      'v0.3.1은 v0.3.0을 고친 임시 최종판입니다.', '', '## v0.3.1에서 달라진 점', '',
+      '- 게임을 열면 소리 크기를 맞추는 화면이 먼저 나와요. 게임 소리를 들어 보고 크기를 맞춘 뒤 **시작하기**를 누르면 오프닝이 시작돼요.',
+      '- 퀴즈를 맞히고 영상이 나올 때 상자와 보상 소리가 뚝 끊기던 문제를 고쳤어요. 이제 영상이 끝나고 맵으로 돌아오면 들려요.',
+      '- 스도쿠 안내에서 “클릭해 보세요” 말풍선이 모서리 칸을 가리던 문제를 고쳤어요.',
+    ].join(notes.includes('\r\n') ? '\r\n' : '\n');
+    notes = notes.replaceAll('v0.3.0', tag);
+    notes = replace(notes, tag + '은 축제용 임시 최종판입니다.', introduction);
+    notes = replace(notes, '이번 판에서 달라진 점', 'v0.3.0에서 달라진 점');
+    notes = replace(notes, '열리면 오프닝을 보세요', '열리면 소리 크기를 맞추고 시작하기를 누르세요');
+    notes = replace(notes, '아래는 새 오프닝의 한 장면이에요. 화면에 ‘▶ 오프닝 보기’가 나타나면 눌러 주세요.',
+      '게임 소리를 들어 보고 크기를 맞춘 뒤 **시작하기**를 누르세요. 아래는 그다음에 나오는 오프닝의 한 장면이에요.');
+  }
   write(join(version, 'RELEASE_NOTES_KO.md'), notes);
   if (verifyOnly) return;
   mkdirSync(windows);
@@ -178,7 +202,7 @@ function build() {
 }
 
 function verifyRebuild() {
-  assert(!current && !rebuild);
+  assert(!patched && !rebuild);
   build();
   const expected = [...files(web).map(name => 'web/' + name),
     ...files(join(version, 'guide')).map(name => 'guide/' + name), '시작하기.txt', 'RELEASE_NOTES_KO.md'];
@@ -186,12 +210,13 @@ function verifyRebuild() {
   assert.deepEqual([...regenerated.keys()].map(p => relative(version, p).replaceAll('\\', '/')).sort(), expected.sort());
   for (const name of expected) assert(regenerated.get(join(version, name)).equals(readFileSync(join(version, name))), name);
   // 세 판의 SEA 진입 코드와 Node 버전은 같다. 이번 빌드에서 생성한 EXE를 쓴다.
-  const windowsFiles = new Map([['XETOPIA 시작.exe', readFileSync(join(root, 'release/v0.3.0/windows/XETOPIA 시작.exe'))]]);
+  const windowsFiles = new Map([['XETOPIA 시작.exe', readFileSync(join(root, 'release/v0.3.1/windows/XETOPIA 시작.exe'))]]);
   for (const name of expected.filter(n => n.startsWith('web/') || n === '시작하기.txt'))
     windowsFiles.set('자료/' + name, regenerated.get(join(version, name)));
   const zip = zipBytes([...windowsFiles.keys()].sort(), name => windowsFiles.get(name));
-  const historic = tag === 'v0.1.0' ? 'R-01' : 'I-04';
+  const historic = tag === 'v0.1.0' ? 'R-01' : tag === 'v0.2.0' ? 'I-04' : 'I-06';
   const expectedZip = JSON.parse(read(join(root, 'docs/evidence', historic, 'windows-zip.json'))).zipSha256;
+  if (tag === 'v0.3.0') assert.equal(expectedZip, '1c7d807a0d0af48f0acd89b8443d2a6bbe38b1de0c123c7fa613f40d095d5873');
   const zipSha256 = hash('sha256', zip);
   assert.equal(zipSha256, expectedZip);
   const report = { tag, checkpointId, digest, publicFilesCompared: expected.length, windowsFiles: windowsFiles.size,

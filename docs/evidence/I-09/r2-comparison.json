@@ -1,0 +1,26 @@
+{
+  "webFiles": 135,
+  "webManifestFormat": "SHA-256 of UTF-8 compact JSON sorted [relative POSIX path, file SHA-256] pairs",
+  "webSha256Before": "e3d1722d635db077ea5bfedad00bb7e123d16575acc58d9152d3dc25859ae94c",
+  "webSha256After": "e3d1722d635db077ea5bfedad00bb7e123d16575acc58d9152d3dc25859ae94c",
+  "webFileDifferences": 0,
+  "windowsFiles": 137,
+  "windowsBytes": 211887846,
+  "windowsChangedPaths": [
+    "자료/시작하기.txt"
+  ],
+  "zipBytes": 142420085,
+  "zipSha256": "8add5c8a3eee148b4e50614e8dbc6cd1f7fb41f92ae455ecd9ee371f6739b1fd",
+  "startGuide": {
+    "sha256": "e722cc5a2124a816785f4ea3c73978105ac1f2312f1106c63ff645147c708757",
+    "bytes": 604,
+    "encoding": "UTF-8",
+    "bom": false,
+    "lf": 5,
+    "lines": 5,
+    "onlySpecifiedPhraseChanged": true,
+    "releaseWindowsZipIdentical": true
+  },
+  "r1ReportBytes": 10946,
+  "r1ReportSha256": "92a18352227cfa9a2cc41278ae990e0cd4cc6eb2ce0d9b50bf87a5176c48c1dd"
+}
