@@ -1,6 +1,7 @@
 # XETOPIA
 
 **AI가 평생의 문제를 몇 시간 만에 풀어 버린 날, 수학자 X는 무엇을 해야 할까?**
+
 꿈속 다섯 맵을 지나며 퍼즐을 풀고 그 답을 찾아가는, 고등학교 축제 부스용 수학 퍼즐 게임입니다.
 
 **[▶ 웹에서 바로 하기](https://q-icecake.github.io/xetopia/)** · **[Windows용 ZIP 받기 · 최신 배포판](https://github.com/Q-icecake/xetopia/releases/latest)** · [모든 배포판](https://github.com/Q-icecake/xetopia/releases)
