@@ -5,6 +5,27 @@ import { normalize } from './io.mjs';
 export const ID = /^[GVAIED]-\d{2}[a-z]?$/;
 const STATES = new Set(['draft', 'ready', 'awaiting_approval', 'approved', 'running', 'reviewed', 'accepted', 'done', 'rework', 'blocked', 'cancelled', 'unknown']);
 const REQUIRED = ['schema', 'id', 'title', 'area', 'owner', 'state', 'approval', 'acceptance', 'next', 'rev', 'updated', 'log'];
+export const hasSupersession = task => Object.hasOwn(task, 'supersededBy');
+const nonblank = value => typeof value === 'string' && value.trim() !== '';
+
+function invalidSupersession(task, byId) {
+  const value = task.supersededBy;
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return true;
+  const { id, at, by, note, quote } = value;
+  if (![at, by, note].every(nonblank) || (quote !== undefined && typeof quote !== 'string')) return true;
+  if (id === 'user-decision') return !nonblank(quote);
+  if (typeof id !== 'string' || !ID.test(id) || !byId.has(id)) return true;
+
+  const seen = new Set();
+  let target = id;
+  while (byId.has(target) && !seen.has(target)) {
+    if (target === task.id) return true;
+    seen.add(target);
+    target = byId.get(target).supersededBy?.id;
+  }
+  return false;
+}
+
 export function registry(root, rd) {
   const dir = path.join(root, 'docs/control/tasks'), tasks = [], issues = [];
   const add = (ids, reason, file) => issues.push({ ids, reason, file });
@@ -33,6 +54,9 @@ export function registry(root, rd) {
   for (const t of tasks) { const k = normalize(t.id); groups.set(k, [...(groups.get(k) ?? []), t]); }
   for (const list of groups.values()) if (list.length > 1) add(list.flatMap(t => [t.id, t._stem]), 'duplicate-id', list.map(t => t._file).join(', '));
   const byId = new Map(tasks.filter(t => typeof t.id === 'string').map(t => [t.id, t]));
+  for (const t of tasks) {
+    if (hasSupersession(t) && invalidSupersession(t, byId)) add([t.id], 'invalid-supersededBy', t._file);
+  }
   for (const t of tasks) for (const dep of Array.isArray(t.after) ? t.after : []) if (!byId.has(dep)) add([t.id], `missing-after:${dep}`, t._file);
   // A node is cyclic exactly when it can reach itself (also catches self edges).
   for (const t of tasks) {

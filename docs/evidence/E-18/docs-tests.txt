@@ -1,0 +1,15 @@
+✔ docs passes D01–D07, emits summaries, and writes only its report (183.5391ms)
+✔ D01 counts bytes and rejects partial or missing limit lines (223.4082ms)
+✔ D02 and D04 report file/line and distinguish group severity (193.9638ms)
+✔ D03 cross-checks current pointers against each source (143.9614ms)
+✔ D05 warns on stale/missing STATUS without regenerating it, and D06 flags new entries (299.7331ms)
+✔ D07 checks shape, targets, quotes and cycles and shares warnings with STATUS (142.9716ms)
+✔ STATUS shows reviewed tasks awaiting confirmation and compresses superseded rows (132.6697ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1466.3735

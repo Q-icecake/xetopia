@@ -5,7 +5,7 @@
 - 구분: **확정** = 사용자가 직접 말했거나 결정으로 기록된 것(근거에 원문 또는 결정 기록). **추론** = Claude가 사용자 말에서 정리·해석한 것. **미결** = 제안만 있고 사용자 결정이 없는 것. 추론·미결은 사용자가 확인하면 확정으로 바꾼다.
 - **수정·추가는 Master가 조정한다**(`docs/control/README.md` §8). 분야 세션은 새 선호를 Master에 요청한다. 고치거나 지우는 일은 사용자 확인 뒤에만.
 - **참조 규칙:** 분야별 Claude가 디자인 명세를 쓸 때 관련 선호 ID(예: `M2`, `V3`)를 명세 본문과 작업 파일 `design.prefs`에 적는다. 바꾸면 안 되는 기존 장점은 명세의 “유지할 장점” 절과 `design.keep`에 적는다(LESSONS L12). 추론·미결 항목을 근거로 삼을 때는 그 사실을 명세에 밝힌다.
-- **사용자 취향의 유일한 원본이다(2026-12-08부터).** Claude auto memory에는 이 문서의 ID를 가리키는 짧은 줄만 둔다. 사용자 결정 원문은 `00_START_HERE.md` §2, 사용자가 고른 참고 이미지는 스킬 `xetopia-film-style`의 `references/approvals.md`에 있다.
+- **사용자 취향의 유일한 원본이다(2026-12-08부터).** Claude auto memory에는 이 문서의 ID를 가리키는 짧은 줄만 둔다. 사용자 결정 원문은 `00_START_HERE.md` §2, 사용자가 고른 참고 이미지는 `.agents/skills/xetopia-film-style/references/approvals.md`에 있다.
 
 ## 1. 일하는 방식
 
@@ -23,7 +23,7 @@
 
 ## 2. 영상 (컷신)
 
-원본: `docs/design/07_STYLE_LOCK.md`(느슨한 방향 문서), 결정은 `00_START_HERE.md` §2, M3 화풍 정의는 스킬 `xetopia-film-style`의 `references/direction-m3.md`.
+원본: `docs/design/07_STYLE_LOCK.md`(느슨한 방향 문서), 결정은 `00_START_HERE.md` §2, M3 화풍 정의는 `.agents/skills/xetopia-film-style/references/direction-m3.md`.
 
 | # | 선호 | 구분 | 근거 |
 |---|---|---|---|

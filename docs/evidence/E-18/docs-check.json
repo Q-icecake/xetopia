@@ -1,0 +1,81 @@
+{
+  "tool": "xetopia-control-plane",
+  "version": "1.1.0",
+  "generatedAt": "2026-12-07T16:53:26.545Z",
+  "root": "<저장소 루트 — 공개 전 Master가 가림>",
+  "verdict": "FAIL",
+  "checks": [
+    {
+      "code": "D01",
+      "verdict": "PASS",
+      "items": []
+    },
+    {
+      "code": "D02",
+      "verdict": "FAIL",
+      "items": [
+        {
+          "severity": "FAIL",
+          "file": "README.md",
+          "reason": "path-missing",
+          "line": 29,
+          "target": "/dev/"
+        },
+        {
+          "severity": "WARN",
+          "file": "docs/design/00_START_HERE.md",
+          "reason": "path-missing",
+          "line": 66,
+          "target": "Q-icecake/xetopia"
+        },
+        {
+          "severity": "WARN",
+          "file": "docs/design/PREFERENCES.md",
+          "reason": "path-missing",
+          "line": 8,
+          "target": "references/approvals.md"
+        },
+        {
+          "severity": "WARN",
+          "file": "docs/design/PREFERENCES.md",
+          "reason": "path-missing",
+          "line": 26,
+          "target": "references/direction-m3.md"
+        }
+      ]
+    },
+    {
+      "code": "D03",
+      "verdict": "PASS",
+      "items": []
+    },
+    {
+      "code": "D04",
+      "verdict": "PASS",
+      "items": []
+    },
+    {
+      "code": "D05",
+      "verdict": "WARN",
+      "items": [
+        {
+          "severity": "WARN",
+          "file": "docs/control/out/STATUS.md",
+          "reason": "status-digest-mismatch",
+          "expected": "66647a39fb720950107017852ff3b990a59f273cb1767fab90bea7b5c0d3b2fb",
+          "actual": "84840e39c1ec6788248ea2a08b827caa63837a6808c472c82c6dabc2d45461c4"
+        }
+      ]
+    },
+    {
+      "code": "D06",
+      "verdict": "PASS",
+      "items": []
+    },
+    {
+      "code": "D07",
+      "verdict": "PASS",
+      "items": []
+    }
+  ]
+}

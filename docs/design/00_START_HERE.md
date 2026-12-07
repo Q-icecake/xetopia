@@ -63,4 +63,4 @@ XETOPIA는 고등학교 축제 부스용 수학 퍼즐 게임이다. 갸루 → 
 
 전체 규칙은 `AGENTS.md`. 그 밖에:
 - `video/src`를 Claude가 직접 고치기(Codex 담당 파일).
-- 공개 저장소 `Q-icecake/xetopia`에 TTS 시험 기록(A-14~A-16, 원격 접속 정보), 참고 영상 기록(E-14~E-17), `ref-vs-ours.jpg`, 브라우저 프로필, `.env`를 올리기.
+- 공개 저장소(https://github.com/Q-icecake/xetopia)에 TTS 시험 기록(A-14~A-16, 원격 접속 정보), 참고 영상 기록(E-14~E-17), `ref-vs-ours.jpg`, 브라우저 프로필, `.env`를 올리기.

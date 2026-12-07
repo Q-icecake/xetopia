@@ -4,10 +4,12 @@ import { realProviders, observe, sanitizer, ascii } from './lib/providers.mjs';
 import { registry, ID } from './lib/registry.mjs';
 import { collectRuns } from './lib/runs.mjs';
 import { checkTask } from './lib/checks.mjs';
-import { statusText } from './lib/status.mjs';
+import { sourceDigest, statusText } from './lib/status.mjs';
+import { checkDocs } from './lib/docs.mjs';
 
 export const HELP = `Usage: node tools/control/cp.mjs status [--root <dir>]
        node tools/control/cp.mjs check <TASK_ID> [--root <dir>]
+       node tools/control/cp.mjs docs [--root <dir>]
        node tools/control/cp.mjs --help
 Read-only inspection. Writes only docs/control/out/.
 check is an inspection tool, not access control. It does not block or approve execution; it only reports results.
@@ -21,11 +23,11 @@ export async function runControl(argv, options = {}) {
     const args = [...argv]; let root = path.resolve(import.meta.dirname, '../..');
     const rootIndex = args.indexOf('--root');
     if (rootIndex >= 0) {
-      if (!args[rootIndex + 1]) throw new Error('usage');
+      if (!args[rootIndex + 1] || args[rootIndex + 1].startsWith('--') || args.lastIndexOf('--root') !== rootIndex) throw new Error('usage');
       root = path.resolve(args[rootIndex + 1]); args.splice(rootIndex, 2);
     }
     if (args.length === 1 && ['--help', '-h'].includes(args[0])) { log(HELP); return { exitCode: 0 }; }
-    if (!(args[0] === 'status' && args.length === 1) && !(args[0] === 'check' && args.length === 2 && ID.test(args[1]))) throw new Error('usage');
+    if (!(['status', 'docs'].includes(args[0]) && args.length === 1) && !(args[0] === 'check' && args.length === 2 && ID.test(args[1]))) throw new Error('usage');
     const providers = { ...realProviders(), ...options.providers };
     const envObs = await observe(typeof providers.env === 'function' ? providers.env : () => providers.env);
     const timeObs = await observe(providers.now);
@@ -56,6 +58,15 @@ export async function runControl(argv, options = {}) {
       result = clean(result);
       name = `check-${args[1]}.json`; content = JSON.stringify(result, null, 2) + '\n';
       for (const c of result.checks) log(`${c.code} ${c.verdict} items=${c.items.length}`);
+    } else if (args[0] === 'docs') {
+      const expectedStatusDigest = sourceDigest([...rd.sources.values()]);
+      const findings = checkDocs(ctx, expectedStatusDigest);
+      result = clean({ tool: TOOL, version: VERSION, generatedAt: ctx.generatedAt, root, ...findings });
+      name = 'docs-check.json'; content = JSON.stringify(result, null, 2) + '\n';
+      for (const c of result.checks) {
+        log(`${c.code} ${c.verdict} items=${c.items.length}`);
+        for (const item of c.items) log(`  ${JSON.stringify(item)}`);
+      }
     } else {
       const sources = [...rd.sources.values()];
       result = { verdict: ctx.runs.blocking.length ? 'FAIL' : ctx.reg.issues.length || ctx.runs.issues.length ? 'WARN' : 'PASS' };

@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "id": "E-18",
+  "title": "문서 최신성·단일 원본 자동 검사 (cp.mjs docs)",
+  "area": "control",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "done",
+  "repo": "main",
+  "after": [],
+  "rev": 4,
+  "baseline": {
+    "commit": "aa2d7419d7d19afdce4cf3f6454b3a7a8cc26224",
+    "checkpoint": null
+  },
+  "output": {
+    "command": "node tools/control/cp.mjs docs"
+  },
+  "spec": "docs/specs/E-18_DOCS_CHECK.md",
+  "sources": [
+    "docs/INDEX.md",
+    "docs/control/README.md",
+    "tools/control/cp.mjs",
+    "tools/control/lib/status.mjs",
+    "tools/control/lib/registry.mjs"
+  ],
+  "paths": {
+    "write": [
+      "tools/control/cp.mjs",
+      "tools/control/lib/**",
+      "tools/control/cp.test.mjs",
+      "tools/control/docs.test.mjs",
+      "docs/control/out/**",
+      "docs/evidence/E-18/**",
+      "docs/specs/E-18_DOCS_CHECK.report.md"
+    ],
+    "read": [],
+    "protect": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "README.md",
+      "docs/INDEX.md",
+      "docs/design/**",
+      "docs/control/README.md",
+      "docs/control/config.json",
+      "docs/control/tasks/**",
+      "game/**",
+      "release/**",
+      "video/**",
+      "story_handoff_cp15/**",
+      "docs/planning/**",
+      "game/minigames/data/**",
+      "tools/tts-autodl/**"
+    ],
+    "protectExceptions": []
+  },
+  "exec": {
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "blockers": [],
+  "dispatch": {
+    "name": "E-18-r1",
+    "text": "작업 ID E-18 (r1), 문서 최신성·단일 원본 자동 검사 `node tools/control/cp.mjs docs`를 만든다. docs/specs/E-18_DOCS_CHECK.md를 읽고(배경: docs/INDEX.md 0절·4절, docs/control/README.md, tools/control/ 기존 코드와 테스트) 그 내용을 모두 수행하고, 명세 4절의 검사를 실행한 뒤 보고하라. 기준 확인은 명세 첫머리의 Master 확인을 따르고, Codex는 HEAD ref가 aa2d741인지만 다시 본다. Git CLI를 못 쓰는 것은 중단 사유가 아니다. 실제 저장소 문서에서 나온 발견은 고치지 말고 보고만 한다(문서는 Master 담당). 기존 테스트의 assertion을 약하게 하거나 빼지 않는다. 퍼즐 답·배치는 출력하지 않고 game/minigames/data와 .env는 읽거나 출력하지 않는다. 네트워크·설치·package/lock 수정 금지.\ngit add·commit·push는 하지 않는다(Master가 한다, AGENTS.md 우선). 쓰기는 명세 6절의 허용 경로 안에서만 한다. 보고는 docs/specs/E-18_DOCS_CHECK.report.md.\n"
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-08",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "tooling"
+    ],
+    "status": "verified",
+    "quote": "전부 진행",
+    "at": "2026-12-07T16:47:15.653Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "E-18",
+      "repo": "main",
+      "baseline": {
+        "commit": "aa2d7419d7d19afdce4cf3f6454b3a7a8cc26224",
+        "checkpoint": null
+      },
+      "specPath": "docs/specs/E-18_DOCS_CHECK.md",
+      "specSha256": "93f36b0c333ef0c67bd0a28a633e30c0146092a13603741620b60c2869b9b9fc",
+      "dispatchText": "작업 ID E-18 (r1), 문서 최신성·단일 원본 자동 검사 `node tools/control/cp.mjs docs`를 만든다. docs/specs/E-18_DOCS_CHECK.md를 읽고(배경: docs/INDEX.md 0절·4절, docs/control/README.md, tools/control/ 기존 코드와 테스트) 그 내용을 모두 수행하고, 명세 4절의 검사를 실행한 뒤 보고하라. 기준 확인은 명세 첫머리의 Master 확인을 따르고, Codex는 HEAD ref가 aa2d741인지만 다시 본다. Git CLI를 못 쓰는 것은 중단 사유가 아니다. 실제 저장소 문서에서 나온 발견은 고치지 말고 보고만 한다(문서는 Master 담당). 기존 테스트의 assertion을 약하게 하거나 빼지 않는다. 퍼즐 답·배치는 출력하지 않고 game/minigames/data와 .env는 읽거나 출력하지 않는다. 네트워크·설치·package/lock 수정 금지.\ngit add·commit·push는 하지 않는다(Master가 한다, AGENTS.md 우선). 쓰기는 명세 6절의 허용 경로 안에서만 한다. 보고는 docs/specs/E-18_DOCS_CHECK.report.md.\n",
+      "dispatchTextSha256": "9dcf843ace82cb4d3d7dda41a5eafadc5710a4239802141b24ef367c657d0872",
+      "write": [
+        "tools/control/cp.mjs",
+        "tools/control/lib/**",
+        "tools/control/cp.test.mjs",
+        "tools/control/docs.test.mjs",
+        "docs/control/out/**",
+        "docs/evidence/E-18/**",
+        "docs/specs/E-18_DOCS_CHECK.report.md"
+      ],
+      "protect": [
+        "AGENTS.md",
+        "CLAUDE.md",
+        "README.md",
+        "docs/INDEX.md",
+        "docs/design/**",
+        "docs/control/README.md",
+        "docs/control/config.json",
+        "docs/control/tasks/**",
+        "game/**",
+        "release/**",
+        "video/**",
+        "story_handoff_cp15/**",
+        "docs/planning/**",
+        "game/minigames/data/**",
+        "tools/tts-autodl/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "25b613d6035a119e15416a9820d1a95ddbbd36f4224f61046d6ae4dd892f2b47",
+    "legacy": null,
+    "note": "Master가 제시한 문서 개선안 3단계(자동 검사)에 대한 사용자 답. 1·2단계는 D-08"
+  },
+  "log": [
+    {
+      "at": "2026-12-08",
+      "to": "approved",
+      "by": "Master",
+      "quote": "전부 진행",
+      "note": "명세 작성·기준 확인(HEAD aa2d741, tools/control·INDEX·AGENTS·README·CLAUDE 변경 0)"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "running",
+      "by": "Master",
+      "note": "E-18-r1 전달(DispatchDock 관리)"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "E-18-r1 검수: 코드 diff(읽기 전용, out/docs-check.json만 씀) 확인, 문서 발견 4건 Master 수정, docs·status 재실행"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "done",
+      "by": "Master",
+      "note": "테스트 52/52 Master 재실행, 실제 저장소 docs PASS. 사용자 승인 기록 아님(acceptance 불필요 작업)"
+    }
+  ],
+  "next": "없음. Master는 커밋 전에 cp.mjs docs·status 실행(INDEX 4절)",
+  "runs": [
+    {
+      "name": "E-18-r1",
+      "at": "2026-12-07T16:47:35.280Z",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "sandbox": "workspace-write",
+      "hosted": "DispatchDock"
+    }
+  ],
+  "review": {
+    "verdict": "pass-notes",
+    "at": "2026-12-08",
+    "by": "Master",
+    "run": "E-18-r1",
+    "artifact": "tools/control/lib/docs.mjs",
+    "evidence": "docs/evidence/E-18/",
+    "notes": "새 테스트 7·기존 45 통과(Master 재실행으로 확인). 실제 저장소 D02 발견 4건은 경로가 아닌 표기(/dev/, 저장소 이름, 스킬 짧은 경로) → Master가 문서를 전체 경로·주소로 고침. D05는 STATUS 재생성으로 해소."
+  }
+}

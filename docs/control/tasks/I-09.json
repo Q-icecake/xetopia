@@ -12,7 +12,7 @@
   "state": "reviewed",
   "repo": "main",
   "after": [],
-  "rev": 5,
+  "rev": 6,
   "baseline": {
     "commit": "e740d85700670bb6e9e1bc9bc4ce167e338cb9ec",
     "checkpoint": "cp24-r3"
@@ -84,7 +84,7 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "approval": {
     "required": true,
     "kinds": [
@@ -179,9 +179,15 @@
       "to": "reviewed",
       "by": "Master",
       "note": "I-09-r2 검수: 시작하기.txt 4번 줄·ZIP 해시 직접 확인, 도구 diff(v0.3.1 분기만 추가) 검토, 옛 배포판 무변경. 남은 일: 커밋·push·Release·Pages 확인"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "커밋 f0db20a·push·Release v0.3.1(Latest)·Pages 확인은 2026-12-07에 끝남. 다음 칸 갱신"
     }
   ],
-  "next": "커밋·push·Release v0.3.1·Pages 확인. 사용자 화면·부스 청음 확인은 따로",
+  "next": "사용자 확인: v0.3.1 플레이·부스 스피커 청음·다른 PC·Safari/휴대폰",
   "runs": [
     {
       "name": "I-09-r1",

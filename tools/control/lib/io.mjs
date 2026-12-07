@@ -119,7 +119,7 @@ function existingTime(file) {
 export async function atomicWrite(root, name, content, started, ops = {}) {
   const out = path.resolve(root, 'docs/control/out');
   const file = path.resolve(out, name);
-  if (path.dirname(file) !== out || !/^(STATUS\.md|check-[GVAIED]-\d{2}[a-z]?\.json)$/.test(name)) throw new Error('invalid-output');
+  if (path.dirname(file) !== out || !/^(STATUS\.md|docs-check\.json|check-[GVAIED]-\d{2}[a-z]?\.json)$/.test(name)) throw new Error('invalid-output');
   // Refuse output redirection through an existing junction or symlink.
   const parent = path.dirname(out);
   if (normalize(fs.realpathSync(parent)) !== normalize(parent)) throw new Error('unsafe-output');

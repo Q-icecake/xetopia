@@ -9,7 +9,7 @@
     "machine": "executor",
     "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
   },
-  "state": "reviewed",
+  "state": "done",
   "approval": {
     "required": true,
     "kinds": [
@@ -66,15 +66,21 @@
     "evidence": null,
     "notes": "자체 점검: INDEX 4.7KB·AGENTS 7.7KB·START_HERE 6.8KB, INDEX 경로 전부 존재. 자동 검사는 E-18에서"
   },
-  "next": "E-18 문서 검사 통과 확인 → done",
+  "next": "없음. 현재 값이 바뀌면 INDEX 0절을 같은 커밋에서 고치고 cp.mjs docs로 확인",
   "log": [
     {
       "at": "2026-12-08",
       "to": "reviewed",
       "by": "Master",
       "note": "사용자 “전부 진행”. 현재 기준 표(INDEX 0절), AGENTS 두 줄, 공개 README, START_HERE 결정만 남김(원문 보관 docs/archive/START_HERE_LOG_2026-12.md), 소리 문서 진행 기록 정리, PREFERENCES 유일 원본화와 메모리 포인터화, 검수됨 49개 supersededBy 표시(남은 사용자 확인: I-09·E-11·E-12·G-03)"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "done",
+      "by": "Master",
+      "note": "E-18 cp.mjs docs 실제 저장소 D01~D07 PASS(문서 표기 4건 수정 뒤)"
     }
   ],
-  "rev": 1,
+  "rev": 2,
   "updated": "2026-12-08"
 }
