@@ -1,0 +1,1387 @@
+{
+  "task": "I-05-r1",
+  "ffmpeg": "ffmpeg version 2025-05-21-git-4099d53759-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+  "acceptedManifest": "docs/evidence/A-18/user-accepted-2026-12-07.sha256",
+  "manifestSHA256": "09e84731d10bba95194f8933ad1c38fe0ff7053d28080f488f7b52d8c6abcfa3",
+  "format": "960x600 30fps H.264 High yuv420p, AAC-LC stereo 48kHz 224k, faststart",
+  "ssimReference": "scale=960:600:flags=lanczos",
+  "audioComparison": "Minimum full-length stereo Pearson and three alignment windows per channel at 48 kHz",
+  "totalBytes": 56404617,
+  "films": [
+    {
+      "id": "V00",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V00/V00_s1_game.mp4",
+          "sha256": "f65924f89b46c6f52d430894f79562600d822b545a5f27c98740ae62b0ddd02b"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/a/V00_game.wav",
+          "sha256": "4cff3c9f7c8850a0f9c4bccd0b83bc44005b0bfe720680dd73e65244c20cb01c"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/a/V00_game.wav",
+      "wavComparison": {
+        "correlation": 0.99993151,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 3648000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V00/V00_s1_game.mp4 -i video/public/audio/film-s1-20261206/a/V00_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V00.mp4",
+      "path": "game/media/film/s1/V00.mp4",
+      "sha256": "ad70643b44349790a07ec5b3e2f0f59ca1ab5cd85750344ccab9887ab84c598c",
+      "bytes": 10833220,
+      "frames": 2280,
+      "seconds": 76.0,
+      "sourceFrames": 2280,
+      "ssim": 0.975729,
+      "faststart": true,
+      "audioBitrate": 206629,
+      "audio": {
+        "correlation": 0.9996176,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 3648000
+      },
+      "sourceLUFS": -20.61,
+      "outputLUFS": -20.62,
+      "loudnessDeltaLU": -0.01,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V01",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V01/V01_s1_game.mp4",
+          "sha256": "885c6f00ff380314f87b87e180b3a636d3b2c039633894278c0fd38992ed53d9"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/b/V01_game.wav",
+          "sha256": "92ed3bc1596634615ff98c4323b98e772c4d0a4283c245fda34f75dcd223d2d9"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/b/V01_game.wav",
+      "wavComparison": {
+        "correlation": 0.99997376,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 230400
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V01/V01_s1_game.mp4 -i video/public/audio/film-s1-20261206/b/V01_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos:out_range=tv -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -color_range tv -movflags +faststart docs/evidence/cp24-r1/V01-limited.mp4",
+      "path": "game/media/film/s1/V01.mp4",
+      "sha256": "166400e2d60842b220f56819c65d3c58b5c1762fd6716ccaaae3cbaf8dd666fd",
+      "bytes": 419664,
+      "frames": 144,
+      "seconds": 4.8,
+      "sourceFrames": 144,
+      "ssim": 0.993091,
+      "faststart": true,
+      "audioBitrate": 212747,
+      "audio": {
+        "correlation": 0.99982946,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 230400
+      },
+      "sourceLUFS": -25.95,
+      "outputLUFS": -25.95,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V02",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V02/V02_s1_game.mp4",
+          "sha256": "468fa707079b0751c4d3553b37b786659cef7f9832ef14a64867295f6612ca00"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/b/V02_game.wav",
+          "sha256": "73ddb9dbbe7207223d1cd4e1cc4f98c1ac050dbaffd652f95081f53bb2dfecf8"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/b/V02_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999145,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 528000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V02/V02_s1_game.mp4 -i video/public/audio/film-s1-20261206/b/V02_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos:out_range=tv -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -color_range tv -movflags +faststart docs/evidence/cp24-r1/V02-limited.mp4",
+      "path": "game/media/film/s1/V02.mp4",
+      "sha256": "4ad415e02e451e0c609470cf5bdfec61216eec66288af51ff29344d177579729",
+      "bytes": 907944,
+      "frames": 330,
+      "seconds": 11.0,
+      "sourceFrames": 330,
+      "ssim": 0.993817,
+      "faststart": true,
+      "audioBitrate": 211194,
+      "audio": {
+        "correlation": 0.99998644,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 528000
+      },
+      "sourceLUFS": -20.79,
+      "outputLUFS": -20.79,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V03",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V03/V03_s1_game.mp4",
+          "sha256": "bfea1d27a9c8ffeae0452e62fc8f7de976678f667600b79401e712e295856458"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/b/V03_game.wav",
+          "sha256": "d1119ff51965f7daa7a6af63cfa1afbb0698022e977e8c76dba43d1cda097122"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/b/V03_game.wav",
+      "wavComparison": {
+        "correlation": 0.99986323,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 230400
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V03/V03_s1_game.mp4 -i video/public/audio/film-s1-20261206/b/V03_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos:out_range=tv -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -color_range tv -movflags +faststart docs/evidence/cp24-r1/V03-limited.mp4",
+      "path": "game/media/film/s1/V03.mp4",
+      "sha256": "f86c75907f113d26b79e3c737c596d8bd236b0a41d8004dd8fe59a553c8555e6",
+      "bytes": 438238,
+      "frames": 144,
+      "seconds": 4.8,
+      "sourceFrames": 144,
+      "ssim": 0.992551,
+      "faststart": true,
+      "audioBitrate": 224434,
+      "audio": {
+        "correlation": 0.99888145,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 230400
+      },
+      "sourceLUFS": -21.19,
+      "outputLUFS": -21.21,
+      "loudnessDeltaLU": -0.02,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V04",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V04/V04_s1_game.mp4",
+          "sha256": "e169bac8a6a7a2336954677f8758ff80db7dc46543bff4408110e03af694f6e9"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/b/V04_game.wav",
+          "sha256": "11268f63a613b7785c17709f74887a367a74bf393dbc32e51be9be153a15281a"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/b/V04_game.wav",
+      "wavComparison": {
+        "correlation": 0.99998313,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 696000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V04/V04_s1_game.mp4 -i video/public/audio/film-s1-20261206/b/V04_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos:out_range=tv -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -color_range tv -movflags +faststart docs/evidence/cp24-r1/V04-limited.mp4",
+      "path": "game/media/film/s1/V04.mp4",
+      "sha256": "b29d831237a2b89a37e67024f99f091a89791916a535da53298166b28004468c",
+      "bytes": 1309654,
+      "frames": 435,
+      "seconds": 14.5,
+      "sourceFrames": 435,
+      "ssim": 0.993203,
+      "faststart": true,
+      "audioBitrate": 215907,
+      "audio": {
+        "correlation": 0.99998025,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 696000
+      },
+      "sourceLUFS": -20.35,
+      "outputLUFS": -20.35,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V05",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V05/V05_s1_game.mp4",
+          "sha256": "51295d06e8cac8d6164d67b72030ce588681b0b779b40d55fb0731c76f0c9304"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/b/V05_game.wav",
+          "sha256": "d2a02bf05aebfb420e0ad992ad0663abb77d547cc0cf4a5e4299701c30269af2"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/b/V05_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999523,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1076800
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V05/V05_s1_game.mp4 -i video/public/audio/film-s1-20261206/b/V05_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos:out_range=tv -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -color_range tv -movflags +faststart docs/evidence/cp24-r1/V05-limited.mp4",
+      "path": "game/media/film/s1/V05.mp4",
+      "sha256": "10db9d24953867c9319e584703351a424109210a9ed04c851cadbe81155af165",
+      "bytes": 2031171,
+      "frames": 673,
+      "seconds": 22.433333,
+      "sourceFrames": 673,
+      "ssim": 0.991862,
+      "faststart": true,
+      "audioBitrate": 218116,
+      "audio": {
+        "correlation": 0.99998413,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1076800
+      },
+      "sourceLUFS": -20.78,
+      "outputLUFS": -20.78,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V06",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V06/V06_s1_game.mp4",
+          "sha256": "bba51602ad2b88cc67ac3821880c49ee774e48443522406d14935efcfa1f074f"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/c/V06_game.wav",
+          "sha256": "ea3d8bad3932c1dd35bc1225363f1f9606cbbd96110990217ddacf469f15b56f"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/c/V06_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999641,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 211200
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V06/V06_s1_game.mp4 -i video/public/audio/film-s1-20261206/c/V06_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V06.mp4",
+      "path": "game/media/film/s1/V06.mp4",
+      "sha256": "1db9f75f24a13f04d62cad3fcbd07963e70d1c241a46a3b46accd294a51f30d1",
+      "bytes": 646668,
+      "frames": 132,
+      "seconds": 4.4,
+      "sourceFrames": 132,
+      "ssim": 0.988686,
+      "faststart": true,
+      "audioBitrate": 227867,
+      "audio": {
+        "correlation": 0.99998284,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 211200
+      },
+      "sourceLUFS": -20.63,
+      "outputLUFS": -20.64,
+      "loudnessDeltaLU": -0.01,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V07",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V07/V07_s1_game.mp4",
+          "sha256": "2a342b8132d40ccee90ca468055b8275fbf26421dd4b88ae86ed020cb2e81946"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/c/V07_game.wav",
+          "sha256": "d31be637ed474dd8e835c62417f0ea941c5fe60e7e96bc7d9832d6f97830df77"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/c/V07_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1200000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V07/V07_s1_game.mp4 -i video/public/audio/film-s1-20261206/c/V07_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V07.mp4",
+      "path": "game/media/film/s1/V07.mp4",
+      "sha256": "b3ffd3eeda0c6850958e77d50c59e6613a198388d72fd5e61e69a2011f7c0551",
+      "bytes": 3843589,
+      "frames": 750,
+      "seconds": 25.0,
+      "sourceFrames": 750,
+      "ssim": 0.978457,
+      "faststart": true,
+      "audioBitrate": 224736,
+      "audio": {
+        "correlation": 0.99978794,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1200000
+      },
+      "sourceLUFS": -20.82,
+      "outputLUFS": -20.83,
+      "loudnessDeltaLU": -0.01,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V08",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V08/V08_s1_game.mp4",
+          "sha256": "ced798e308d8f87b6814fbfc4ec98599021a220644610fbe20cfcb045a395078"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/c/V08_game.wav",
+          "sha256": "c1b67b694be395ae56325d8ca2537fb3d1383a16be6891956a372bf0d4766cbe"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/c/V08_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999327,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 201600
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V08/V08_s1_game.mp4 -i video/public/audio/film-s1-20261206/c/V08_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V08.mp4",
+      "path": "game/media/film/s1/V08.mp4",
+      "sha256": "5db9fa7bd819b0c28cfe9761936c6ad4ae0ed9b8c0c5334647669cc79e12798d",
+      "bytes": 621903,
+      "frames": 126,
+      "seconds": 4.2,
+      "sourceFrames": 126,
+      "ssim": 0.985557,
+      "faststart": true,
+      "audioBitrate": 225686,
+      "audio": {
+        "correlation": 0.999788,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 201600
+      },
+      "sourceLUFS": -20.5,
+      "outputLUFS": -20.5,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V09",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V09/V09_s1_game.mp4",
+          "sha256": "c368a46fbd58eed6a1e2db837f94ffd27f4edb860bcb5c893b54e7d4289783fa"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/c/V09_game.wav",
+          "sha256": "451ded2ece0bb52ffcfd45f6b9f249377410d8bcd46c884ba423382bca4c6973"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/c/V09_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999646,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1608000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V09/V09_s1_game.mp4 -i video/public/audio/film-s1-20261206/c/V09_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V09.mp4",
+      "path": "game/media/film/s1/V09.mp4",
+      "sha256": "ab26cb636c03792494e4a29c7e8635b7e5f41e92a1848a7525e9d341770174ce",
+      "bytes": 5015553,
+      "frames": 1005,
+      "seconds": 33.5,
+      "sourceFrames": 1005,
+      "ssim": 0.984684,
+      "faststart": true,
+      "audioBitrate": 224126,
+      "audio": {
+        "correlation": 0.99998286,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1608000
+      },
+      "sourceLUFS": -20.09,
+      "outputLUFS": -20.09,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V10",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V10/V10_s1_game.mp4",
+          "sha256": "9f796cee17031c72a04b3bdb09e995d5e63119039281e8b9b243858aec02dee3"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/c/V10_game.wav",
+          "sha256": "c4728174711d84c04ab138be30ab8329fbe501eccac4bf4ad10546f507d9bf75"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/c/V10_game.wav",
+      "wavComparison": {
+        "correlation": 0.9999762,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1536000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V10/V10_s1_game.mp4 -i video/public/audio/film-s1-20261206/c/V10_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V10.mp4",
+      "path": "game/media/film/s1/V10.mp4",
+      "sha256": "243d1c6bf47ebc940f26dc3e5096ff97b9a3bef18c79c36c594051ad04cf17b3",
+      "bytes": 4825498,
+      "frames": 960,
+      "seconds": 32.0,
+      "sourceFrames": 960,
+      "ssim": 0.985861,
+      "faststart": true,
+      "audioBitrate": 224607,
+      "audio": {
+        "correlation": 0.99981047,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1536000
+      },
+      "sourceLUFS": -20.79,
+      "outputLUFS": -20.8,
+      "loudnessDeltaLU": -0.01,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V11",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V11/V11_s1_game.mp4",
+          "sha256": "3a692063b6204b8ca1c1ad8b3844a4b5cc6240530d55cb09e1d127dbbcf37122"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/d/V11_game.wav",
+          "sha256": "c94a88d77b14790c94ca79232f5555c207517b593937990b0b98f750cbf2cf25"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/d/V11_game.wav",
+      "wavComparison": {
+        "correlation": 0.99943979,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 211200
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V11/V11_s1_game.mp4 -i video/public/audio/film-s1-20261206/d/V11_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V11.mp4",
+      "path": "game/media/film/s1/V11.mp4",
+      "sha256": "0bfadc2f6d871e787777577d2ff5a48cae42051a1c0f45d673de5c734adf6193",
+      "bytes": 659188,
+      "frames": 132,
+      "seconds": 4.4,
+      "sourceFrames": 132,
+      "ssim": 0.984693,
+      "faststart": true,
+      "audioBitrate": 227652,
+      "audio": {
+        "correlation": 0.99702908,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 211200
+      },
+      "sourceLUFS": -21.4,
+      "outputLUFS": -21.44,
+      "loudnessDeltaLU": -0.04,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V12",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V12/V12_s1_game.mp4",
+          "sha256": "69c9b847eaf6315541022697e64fafb3e6e3961aa83147d52a496721343d2065"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/d/V12_game.wav",
+          "sha256": "2b09cad6811d83b1077ffae98a5682e54f55b575e58445128d0404e930f16394"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/d/V12_game.wav",
+      "wavComparison": {
+        "correlation": 0.99976819,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1032000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V12/V12_s1_game.mp4 -i video/public/audio/film-s1-20261206/d/V12_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V12.mp4",
+      "path": "game/media/film/s1/V12.mp4",
+      "sha256": "ec1bc3aaaf85dda4dc2a34924367d7cd31b0e6ba5b1fc9b3012a685fa9e01fea",
+      "bytes": 3232783,
+      "frames": 645,
+      "seconds": 21.5,
+      "sourceFrames": 645,
+      "ssim": 0.986501,
+      "faststart": true,
+      "audioBitrate": 224008,
+      "audio": {
+        "correlation": 0.99924355,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1032000
+      },
+      "sourceLUFS": -20.89,
+      "outputLUFS": -20.92,
+      "loudnessDeltaLU": -0.03,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V13",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V13/V13_s1_game.mp4",
+          "sha256": "2acd1cff09f6709993bb65b77421418a32139175148449f5229f220e721871b2"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/d/V13_game.wav",
+          "sha256": "68e75f5ffaf5967340998746a829029c6818d0e5d50d3b10c08e99114e6d2968"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/d/V13_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999465,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 230400
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V13/V13_s1_game.mp4 -i video/public/audio/film-s1-20261206/d/V13_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V13.mp4",
+      "path": "game/media/film/s1/V13.mp4",
+      "sha256": "5257c4f0547b9a1ed449bc035cf692256a40290e9d04cf46ef08513e54d7ab8c",
+      "bytes": 617937,
+      "frames": 144,
+      "seconds": 4.8,
+      "sourceFrames": 144,
+      "ssim": 0.987181,
+      "faststart": true,
+      "audioBitrate": 220402,
+      "audio": {
+        "correlation": 0.99976073,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 230400
+      },
+      "sourceLUFS": -22.41,
+      "outputLUFS": -22.42,
+      "loudnessDeltaLU": -0.01,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V14",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V14/V14_s1_game.mp4",
+          "sha256": "5742e374f053ffde9c95b7e666bb229df57307b6eeae339a2a435b9fb92d8cca"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/d/V14_game.wav",
+          "sha256": "548e8fcd37f2352a19b64e5b9aa8901a9071079213b0f676644caf89ba378b2b"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/d/V14_game.wav",
+      "wavComparison": {
+        "correlation": 0.99991143,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1128000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V14/V14_s1_game.mp4 -i video/public/audio/film-s1-20261206/d/V14_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V14.mp4",
+      "path": "game/media/film/s1/V14.mp4",
+      "sha256": "84d7e2404abb4d14515ec226564fa06813abca760a8537553fc9062ac5de7c04",
+      "bytes": 3481407,
+      "frames": 705,
+      "seconds": 23.5,
+      "sourceFrames": 705,
+      "ssim": 0.986108,
+      "faststart": true,
+      "audioBitrate": 223560,
+      "audio": {
+        "correlation": 0.99942422,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1128000
+      },
+      "sourceLUFS": -19.82,
+      "outputLUFS": -19.84,
+      "loudnessDeltaLU": -0.02,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V15",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V15/V15_s1_game.mp4",
+          "sha256": "3266247079a480cebe84b7d158f040896c7c5ed739e53aecf76d238753ca331e"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/d/V15_game.wav",
+          "sha256": "9250e178afbcb570054d1da4bc3ad583c896ffb3d67d0bf0eda0160bd69ecc78"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/d/V15_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999329,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 720000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V15/V15_s1_game.mp4 -i video/public/audio/film-s1-20261206/d/V15_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V15.mp4",
+      "path": "game/media/film/s1/V15.mp4",
+      "sha256": "4dd72bd9454ec8510c2e8c63137b4d1447b7555848b974a96fc4fab9a3228e5d",
+      "bytes": 2133537,
+      "frames": 450,
+      "seconds": 15.0,
+      "sourceFrames": 450,
+      "ssim": 0.98285,
+      "faststart": true,
+      "audioBitrate": 186537,
+      "audio": {
+        "correlation": 0.99993274,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 720000
+      },
+      "sourceLUFS": -20.75,
+      "outputLUFS": -20.75,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V16",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V16/V16_s1_game.mp4",
+          "sha256": "dfd8089da2416229befa77385595b23d6ed65b2102f532ce434398d9d5757f10"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/e/V16_game.wav",
+          "sha256": "26bc4af485ea1eeb02e4bbab75f19dff9921741eaa144dbab0a6a1a906357c5b"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/e/V16_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999305,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 243200
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V16/V16_s1_game.mp4 -i video/public/audio/film-s1-20261206/e/V16_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V16.mp4",
+      "path": "game/media/film/s1/V16.mp4",
+      "sha256": "e7c2cc964eb63425bd7c6003ab6ca867ae6cb4ccff246d783eab310848c85315",
+      "bytes": 628542,
+      "frames": 152,
+      "seconds": 5.066667,
+      "sourceFrames": 152,
+      "ssim": 0.988048,
+      "faststart": true,
+      "audioBitrate": 203320,
+      "audio": {
+        "correlation": 0.99999129,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 243200
+      },
+      "sourceLUFS": -20.47,
+      "outputLUFS": -20.47,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V17",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V17/V17_s1_game.mp4",
+          "sha256": "fbc96a0d33e612aa9e3c7528abc5807ec8d9a667a0f85169cb70b8dcd9116d17"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/e/V17_game.wav",
+          "sha256": "4006ea1a8094e6eb98ff539229398ec6318bedab46b79ce72cfcabc52b63c079"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/e/V17_game.wav",
+      "wavComparison": {
+        "correlation": 0.99998596,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 792000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V17/V17_s1_game.mp4 -i video/public/audio/film-s1-20261206/e/V17_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V17.mp4",
+      "path": "game/media/film/s1/V17.mp4",
+      "sha256": "db9f0a8c89adc782d0af51fd1fc4ac6af3eb36182d28bdce3668a840d4d48012",
+      "bytes": 1826034,
+      "frames": 495,
+      "seconds": 16.5,
+      "sourceFrames": 495,
+      "ssim": 0.990778,
+      "faststart": true,
+      "audioBitrate": 153091,
+      "audio": {
+        "correlation": 0.99998841,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 792000
+      },
+      "sourceLUFS": -20.54,
+      "outputLUFS": -20.54,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V18",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V18/V18_s1_game.mp4",
+          "sha256": "51a5d9230975e580d57b4085425fe69386acb69a2d99fbb97b2fc410f21b803d"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/e/V18_game.wav",
+          "sha256": "708bc87440e600c4d7fe2088fe1eed42aae37add3624e2ad2400b27f5310f832"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/e/V18_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999694,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 240000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V18/V18_s1_game.mp4 -i video/public/audio/film-s1-20261206/e/V18_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V18.mp4",
+      "path": "game/media/film/s1/V18.mp4",
+      "sha256": "d75370e2c484ea3f99fabf4f5bda931a10d39b263fbdf293d2f4f66c749b1078",
+      "bytes": 623001,
+      "frames": 150,
+      "seconds": 5.0,
+      "sourceFrames": 150,
+      "ssim": 0.988675,
+      "faststart": true,
+      "audioBitrate": 196779,
+      "audio": {
+        "correlation": 0.99999935,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 240000
+      },
+      "sourceLUFS": -20.63,
+      "outputLUFS": -20.63,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V19",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V19/V19_s1_game.mp4",
+          "sha256": "b1a4849676a6647991bbddfdd9a80b33e4c836558afe083200484e75b22dc058"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/e/V19_game.wav",
+          "sha256": "85101574c0c6b4b3725092a55e27bc9264b86d29dee43bdf80b9cab4ba13ca08"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/e/V19_game.wav",
+      "wavComparison": {
+        "correlation": 0.99984558,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1100800
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V19/V19_s1_game.mp4 -i video/public/audio/film-s1-20261206/e/V19_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V19.mp4",
+      "path": "game/media/film/s1/V19.mp4",
+      "sha256": "05315700aec38811f4995d6d2b0eeb6eeabd9f3fddff902db6435948a0084371",
+      "bytes": 2798999,
+      "frames": 688,
+      "seconds": 22.933333,
+      "sourceFrames": 688,
+      "ssim": 0.990626,
+      "faststart": true,
+      "audioBitrate": 196527,
+      "audio": {
+        "correlation": 0.99893589,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1100800
+      },
+      "sourceLUFS": -20.72,
+      "outputLUFS": -20.76,
+      "loudnessDeltaLU": -0.04,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V20",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V20/V20_s1_game.mp4",
+          "sha256": "8655e4f5a99629c5a0cd82734244d30ed092a2226206469efb3673788b8c09a9"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/e/V20_game.wav",
+          "sha256": "961becc3b22530621dc8e1cf1de236b712758e0cba0a299483e7288348d40fd1"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/e/V20_game.wav",
+      "wavComparison": {
+        "correlation": 0.99996689,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 2088000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V20/V20_s1_game.mp4 -i video/public/audio/film-s1-20261206/e/V20_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V20.mp4",
+      "path": "game/media/film/s1/V20.mp4",
+      "sha256": "bc3d450f5d4ea194b44e90813f1d4226cb5e26f1e5d5439487e337c8dfa82c95",
+      "bytes": 4912253,
+      "frames": 1305,
+      "seconds": 43.5,
+      "sourceFrames": 1305,
+      "ssim": 0.990064,
+      "faststart": true,
+      "audioBitrate": 188924,
+      "audio": {
+        "correlation": 0.99973463,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 2088000
+      },
+      "sourceLUFS": -20.02,
+      "outputLUFS": -20.03,
+      "loudnessDeltaLU": -0.01,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V21",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V21/V21_s1_game.mp4",
+          "sha256": "c893b5fd982f35367fec147c2c97236c20a5ae748b2bd52b48ea61c1d104f45b"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/f/V21_game.wav",
+          "sha256": "c6f5d0e6f03827988edc4ab2dcf051c0c162aaf2a74c50b74e0e78a695ae277a"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/f/V21_game.wav",
+      "wavComparison": {
+        "correlation": 0.99996094,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1488000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V21/V21_s1_game.mp4 -i video/public/audio/film-s1-20261206/f/V21_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V21.mp4",
+      "path": "game/media/film/s1/V21.mp4",
+      "sha256": "4c8b6b3d1af596fc90657f836d982fae701cda0c782d307a3fb855625ab0cc74",
+      "bytes": 2908951,
+      "frames": 930,
+      "seconds": 31.0,
+      "sourceFrames": 930,
+      "ssim": 0.991576,
+      "faststart": true,
+      "audioBitrate": 220561,
+      "audio": {
+        "correlation": 0.99972952,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 1488000
+      },
+      "sourceLUFS": -20.26,
+      "outputLUFS": -20.28,
+      "loudnessDeltaLU": -0.02,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V22",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V22/V22_s1_game.mp4",
+          "sha256": "03b9c7c605da680e6375a832cae011e325ee9a658135a968e5c33bd0e0f89545"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/b/V22_game.wav",
+          "sha256": "c257f4fea872d063305196fae16fa4eb8267812d5f712a741cb1ab4d464656c3"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/b/V22_game.wav",
+      "wavComparison": {
+        "correlation": 0.99997002,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 177600
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V22/V22_s1_game.mp4 -i video/public/audio/film-s1-20261206/b/V22_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos:out_range=tv -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -color_range tv -movflags +faststart docs/evidence/cp24-r1/V22-limited.mp4",
+      "path": "game/media/film/s1/V22.mp4",
+      "sha256": "4765badb01cdd357672fa58604c5a277699cfd63f675cd80948ede7211713373",
+      "bytes": 391323,
+      "frames": 111,
+      "seconds": 3.7,
+      "sourceFrames": 111,
+      "ssim": 0.992383,
+      "faststart": true,
+      "audioBitrate": 215701,
+      "audio": {
+        "correlation": 0.9998873,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 177600
+      },
+      "sourceLUFS": -20.48,
+      "outputLUFS": -20.49,
+      "loudnessDeltaLU": -0.01,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V23",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V23/V23_s1_game.mp4",
+          "sha256": "e68c37e61a29256c1620697cc9a10a79364fcaca9bd79d396c11a3cdd511f2c4"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/c/V23_game.wav",
+          "sha256": "a05adb1734668a572fc45a8376f829568c46d7aea662affc593a251902998029"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/c/V23_game.wav",
+      "wavComparison": {
+        "correlation": 0.99999137,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 264000
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V23/V23_s1_game.mp4 -i video/public/audio/film-s1-20261206/c/V23_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V23.mp4",
+      "path": "game/media/film/s1/V23.mp4",
+      "sha256": "605690bfa093bfb1b585c6aa3e0a029f321ae3fd0d2d0fd87c722fd7a2061f3b",
+      "bytes": 750430,
+      "frames": 165,
+      "seconds": 5.5,
+      "sourceFrames": 165,
+      "ssim": 0.976721,
+      "faststart": true,
+      "audioBitrate": 224458,
+      "audio": {
+        "correlation": 0.99998595,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 264000
+      },
+      "sourceLUFS": -21.97,
+      "outputLUFS": -21.97,
+      "loudnessDeltaLU": 0.0,
+      "formatOK": true,
+      "passed": true
+    },
+    {
+      "id": "V24",
+      "sources": [
+        {
+          "path": "video/out/film-v5/m3/V24/V24_s1_game.mp4",
+          "sha256": "103e184d27ce2ca8719d3923ebb0709e15dfb4777aaaae12f3c0dc49de7a3038"
+        },
+        {
+          "path": "video/public/audio/film-s1-20261206/d/V24_game.wav",
+          "sha256": "2ea957b3d675d6e7a1150a5a5f2b54439c9e1cc7fc8886d3b203dfa1a8386248"
+        }
+      ],
+      "audioFrom": "video/public/audio/film-s1-20261206/d/V24_game.wav",
+      "wavComparison": {
+        "correlation": 0.9997593,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 172800
+      },
+      "command": "\"D:\\Program Files\\ffmpeg\\bin\\ffmpeg.exe\" -nostdin -hide_banner -loglevel error -n -i video/out/film-v5/m3/V24/V24_s1_game.mp4 -i video/public/audio/film-s1-20261206/d/V24_game.wav -map 0:v:0 -map 1:a:0 -vf scale=960:600:flags=lanczos -c:v libx264 -preset slow -threads 6 -crf 18 -maxrate 1020k -bufsize 1020k -profile:v high -pix_fmt yuv420p -c:a aac -profile:a aac_low -ar 48000 -ac 2 -b:a 224k -movflags +faststart game/media/film/s1/V24.mp4",
+      "path": "game/media/film/s1/V24.mp4",
+      "sha256": "c8d9ab78cd298524d80d31f9af37c2c8a86c66e0d6a5d4db22c8455dd890db74",
+      "bytes": 547130,
+      "frames": 108,
+      "seconds": 3.6,
+      "sourceFrames": 108,
+      "ssim": 0.984533,
+      "faststart": true,
+      "audioBitrate": 222311,
+      "audio": {
+        "correlation": 0.9983108,
+        "lagSamples": 0,
+        "channelWindowLags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparedStereoSamples": 172800
+      },
+      "sourceLUFS": -21.63,
+      "outputLUFS": -21.64,
+      "loudnessDeltaLU": -0.01,
+      "formatOK": true,
+      "passed": true
+    }
+  ]
+}

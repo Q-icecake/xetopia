@@ -1,0 +1,12 @@
+{
+  "suite": "policy",
+  "command": [
+    "node",
+    "game/browser-tests/film-sound-policy.mjs"
+  ],
+  "exit": 0,
+  "diagnostics": [],
+  "filmChecks": [
+    "policy passed"
+  ]
+}

@@ -1,0 +1,190 @@
+[
+  {
+    "id": "V00",
+    "source": "local browser Phaser canvas, HTML video, Web Audio master and media element",
+    "path": "listen/V00.mp4",
+    "sha256": "c7e545528f0a8a847d6edc76db246ca708540b41b120f4586b60b37199817e21",
+    "bytes": 17693698,
+    "frames": 2460,
+    "seconds": 82.0,
+    "recorded": {
+      "beforeLUFS": null,
+      "filmLUFS": -28.62,
+      "afterLUFS": -23.25,
+      "wholeLUFS": -27.99
+    },
+    "acceptedHandles": {
+      "beforeLUFS": null,
+      "filmLUFS": -16.0,
+      "afterLUFS": -15.6,
+      "wholeLUFS": -16.0
+    },
+    "overallDeltaLU": -11.99,
+    "referenceCenterFrame": 1710,
+    "gameCenterFrame": 1711,
+    "centerOffsetFrames": 1,
+    "recordedFilmMinusMusicLU": 5.17,
+    "recordedBalanceDeltaLU": -0.02,
+    "fittedFilmGain": 0.38151,
+    "fittedNativeMusicGain": 0.99954,
+    "matchedMusicWindows": 114,
+    "medianMusicCorrelation": 0.9988,
+    "checkedPictureCorrelation": [
+      0.9982,
+      0.9981,
+      0.9944
+    ],
+    "checkedPictureOffsetsFrames": [
+      0,
+      1,
+      0
+    ],
+    "anchorCorrelationRange": [
+      0.957,
+      1.0
+    ],
+    "audioStartCorrectionMs": 25.33,
+    "handleSource": "video/out/film-v5/m3/V00/V00_s1_handles.mp4"
+  },
+  {
+    "id": "V01",
+    "source": "local browser Phaser canvas, HTML video, Web Audio master and media element",
+    "path": "listen/V01.mp4",
+    "sha256": "f35f7a03e1a43c52be6d4d1f0454582612b1edcde81e951b6ea67702656cc627",
+    "bytes": 1391695,
+    "frames": 324,
+    "seconds": 10.8,
+    "recorded": {
+      "beforeLUFS": -20.69,
+      "filmLUFS": -32.71,
+      "afterLUFS": -23.7,
+      "wholeLUFS": -23.04
+    },
+    "acceptedHandles": {
+      "beforeLUFS": -13.06,
+      "filmLUFS": -20.57,
+      "afterLUFS": -14.97,
+      "wholeLUFS": -16.0
+    },
+    "overallDeltaLU": -7.04,
+    "referenceCenterFrame": 75,
+    "gameCenterFrame": 76,
+    "centerOffsetFrames": 1,
+    "recordedFilmMinusMusicLU": 3.69,
+    "recordedBalanceDeltaLU": -0.07,
+    "fittedFilmGain": 0.2719,
+    "fittedNativeMusicGain": 0.99843,
+    "matchedMusicWindows": 18,
+    "medianMusicCorrelation": 0.9972,
+    "checkedPictureCorrelation": [
+      0.9946,
+      0.9947,
+      0.9947
+    ],
+    "checkedPictureOffsetsFrames": [
+      0,
+      0,
+      0
+    ],
+    "anchorCorrelationRange": [
+      0.61,
+      0.888
+    ],
+    "audioStartCorrectionMs": 26.17,
+    "handleSource": "video/out/film-v5/m3/V01/V01_s1_handles.mp4"
+  },
+  {
+    "id": "V05",
+    "source": "local browser Phaser canvas, HTML video, Web Audio master and media element",
+    "path": "listen/V05.mp4",
+    "sha256": "c9f12ddfa4734572cea31b75e8099fbfdb812244f293872adebf27576fc09498",
+    "bytes": 3246646,
+    "frames": 852,
+    "seconds": 28.4,
+    "recorded": {
+      "beforeLUFS": -26.72,
+      "filmLUFS": -31.36,
+      "afterLUFS": -23.79,
+      "wholeLUFS": -28.09
+    },
+    "acceptedHandles": {
+      "beforeLUFS": -11.96,
+      "filmLUFS": -20.14,
+      "afterLUFS": -12.32,
+      "wholeLUFS": -16.0
+    },
+    "overallDeltaLU": -12.09,
+    "referenceCenterFrame": 409,
+    "gameCenterFrame": 410,
+    "centerOffsetFrames": 1,
+    "recordedFilmMinusMusicLU": 8.06,
+    "recordedBalanceDeltaLU": -0.01,
+    "fittedFilmGain": 0.36654,
+    "fittedNativeMusicGain": 0.99586,
+    "matchedMusicWindows": 78,
+    "medianMusicCorrelation": 0.9968,
+    "checkedPictureCorrelation": [
+      0.9943,
+      0.9953,
+      0.9924
+    ],
+    "checkedPictureOffsetsFrames": [
+      0,
+      0,
+      0
+    ],
+    "anchorCorrelationRange": [
+      0.919,
+      0.992
+    ],
+    "audioStartCorrectionMs": -6.33,
+    "handleSource": "video/out/film-v5/m3/V05/V05_s1_handles.mp4"
+  },
+  {
+    "id": "V15",
+    "source": "local browser Phaser canvas, HTML video, Web Audio master and media element",
+    "path": "listen/V15.mp4",
+    "sha256": "f36dc06c2797aef466e686b41d14c18b8b95386fc7b395c3466323fe33a8f8a1",
+    "bytes": 3717320,
+    "frames": 630,
+    "seconds": 21.0,
+    "recorded": {
+      "beforeLUFS": -18.96,
+      "filmLUFS": -28.75,
+      "afterLUFS": -24.09,
+      "wholeLUFS": -24.42
+    },
+    "acceptedHandles": {
+      "beforeLUFS": -12.37,
+      "filmLUFS": -19.8,
+      "afterLUFS": -13.82,
+      "wholeLUFS": -16.29
+    },
+    "overallDeltaLU": -8.13,
+    "referenceCenterFrame": 33,
+    "gameCenterFrame": 34,
+    "centerOffsetFrames": 1,
+    "recordedFilmMinusMusicLU": 8.55,
+    "recordedBalanceDeltaLU": 0.06,
+    "fittedFilmGain": 0.47058,
+    "fittedNativeMusicGain": 0.99257,
+    "matchedMusicWindows": 66,
+    "medianMusicCorrelation": 0.9883,
+    "checkedPictureCorrelation": [
+      0.9968,
+      0.9963,
+      0.9972
+    ],
+    "checkedPictureOffsetsFrames": [
+      0,
+      0,
+      0
+    ],
+    "anchorCorrelationRange": [
+      0.984,
+      0.998
+    ],
+    "audioStartCorrectionMs": 34.79,
+    "handleSource": "video/out/film-v5/m3/V15/V15_s1_handles.mp4"
+  }
+]

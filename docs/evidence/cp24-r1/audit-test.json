@@ -1,0 +1,19 @@
+{
+  "suite": "audit",
+  "command": [
+    "node",
+    "game/browser-tests/film-sound-campaign.mjs"
+  ],
+  "exit": 0,
+  "diagnostics": [],
+  "filmChecks": [
+    "V14 passed",
+    "V15 passed",
+    "V16 passed",
+    "V17 passed",
+    "V18 passed",
+    "V19 passed",
+    "V20 passed",
+    "V21 passed"
+  ]
+}

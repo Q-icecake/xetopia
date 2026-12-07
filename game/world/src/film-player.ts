@@ -1,5 +1,6 @@
-import {filmFile, nextFilm} from './film-catalog.ts';
+import {filmFile, filmMusic, nextFilm} from './film-catalog.ts';
 import type {FilmView} from './film-director.ts';
+import * as audio from '../../audio/link.mjs';
 
 // The outgoing frame can fade above a newly opened native puzzle dialog while input
 // and the game clock are already back. The frame exists only in display memory.
@@ -44,6 +45,27 @@ export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned:
   let startupSince: number | undefined;
   let timer = 0;
   let attempt = 0;
+  let frameHandle = 0;
+  let gestureCheck = 0;
+  let blurred = false;
+  let reportedFrame = -1;
+  const inactive = () => document.hidden || blurred;
+  const filmLevel = audio.beginFilm(filmMusic[opening.id]);
+  video.muted = audio.filmMuted();
+  video.volume = Math.min(1,10 ** (filmLevel / 20));
+
+  function mediaTime() {
+    const frame = Math.round(video.currentTime * 30);
+    if (frame === reportedFrame || inactive()) return;
+    reportedFrame = frame;
+    audio.filmFrame(video.currentTime);
+  }
+  function sampleFrame() {
+    frameHandle = 0;
+    if (!opening.active || inactive() || video.paused) return;
+    mediaTime();
+    frameHandle = window.requestAnimationFrame?.(sampleFrame) ?? 0;
+  }
 
   function align() {
     const box = canvas.getBoundingClientRect();
@@ -60,10 +82,13 @@ export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned:
   }
   function close(reveal: boolean) {
     ++attempt;
+    window.cancelAnimationFrame?.(frameHandle);
+    window.clearTimeout(gestureCheck);
     stopWatch();
     events.abort();
     size.disconnect();
     video.pause();
+    audio.endFilm();
     if (reveal && opening.inspect().state !== 'failed') dissolve(video, canvas);
     layer.close();
     layer.hidden = true;
@@ -82,7 +107,7 @@ export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned:
   }
   function watch() {
     stopWatch();
-    if (document.hidden || (pendingGesture && firstFrame)) return;
+    if (inactive() || (pendingGesture && firstFrame)) return;
     if (!firstFrame) {
       timer = window.setTimeout(() => finish('failed', 'first-frame-timeout'), 8000);
     } else if (advanced) {
@@ -90,13 +115,14 @@ export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned:
     } else {
       startupSince = window.performance.now();
       timer = window.setTimeout(() => {
-        if (document.hidden) return;
+        if (inactive()) return;
         if (video.currentTime > lastTime) progress();
         else offerPlay();
       }, startupRemaining);
     }
   }
   function progress() {
+    mediaTime();
     if (!firstFrame || video.currentTime === lastTime) return;
     if (video.currentTime > lastTime) advanced = true;
     lastTime = video.currentTime;
@@ -112,7 +138,7 @@ export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned:
     watch();
   }
   async function startPlayback() {
-    if (document.hidden || !opening.active) return;
+    if (inactive() || !opening.active) return;
     const current = ++attempt;
     try {
       await video.play();
@@ -123,7 +149,7 @@ export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned:
     }
   }
   function visibility() {
-    if (document.hidden) {
+    if (inactive()) {
       ++attempt;
       video.pause();
       opening.waiting();
@@ -140,12 +166,23 @@ export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned:
     watch();
   }, options);
   video.addEventListener('timeupdate', progress, options);
-  video.addEventListener('playing', () => { if (!document.hidden && !pendingGesture) opening.playing(); }, options);
+  video.addEventListener('seeked', mediaTime, options);
+  video.addEventListener('playing', () => {
+    if (inactive() || pendingGesture) return;
+    opening.playing();
+    audio.activate();
+    if (!frameHandle) sampleFrame();
+    window.clearTimeout(gestureCheck);
+    gestureCheck = window.setTimeout(() => {
+      if (opening.active && !inactive() && audio.needsFilmGesture()) offerPlay();
+    }, 250);
+  }, options);
   video.addEventListener('ended', () => finish('ended', 'ended'), options);
   video.addEventListener('error', () => finish('failed', 'media-error'), options);
   skip.addEventListener('click', () => finish('skipped', 'button'), options);
   layer.addEventListener('cancel', e => { e.preventDefault(); finish('skipped','escape'); }, options);
   play.addEventListener('click', () => {
+    audio.activate();
     pendingGesture = false;
     advanced = false;
     lastTime = video.currentTime;
@@ -168,6 +205,11 @@ export function showFilm(opening: FilmView, canvas: HTMLCanvasElement, returned:
     }
   }, {...options, capture: true});
   document.addEventListener('visibilitychange', visibility, options);
+  window.addEventListener('blur', () => {
+    if (document.activeElement?.tagName === 'IFRAME' && document.hasFocus()) return;
+    blurred = true; visibility();
+  }, options);
+  window.addEventListener('focus', () => { if (blurred) { blurred = false; visibility(); } }, options);
   window.addEventListener('pagehide', () => close(false), options);
   size.observe(canvas);
   size.observe(viewport);

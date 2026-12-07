@@ -1,0 +1,36 @@
+{
+  "browser": "158.0.4370.45",
+  "externalRequests": 0,
+  "consoleErrors": 0,
+  "pageErrors": 0,
+  "manualPlayback": true,
+  "focus": {
+    "heldSeconds": 0,
+    "heldFrames": 0,
+    "resumeFrameError": 0,
+    "context": "running"
+  },
+  "mute": {
+    "element": true,
+    "master": true,
+    "keyIgnored": true
+  },
+  "terminals": {
+    "skipped": {
+      "unchanged": true,
+      "releaseSeconds": 0.5,
+      "sampleClockRampSeconds": 0.5,
+      "observedAudioSeconds": 0.5093333333333333,
+      "context": "running",
+      "restoredGain": 1
+    },
+    "failed": {
+      "unchanged": true,
+      "releaseSeconds": 0.5,
+      "sampleClockRampSeconds": 0.4999999999999999,
+      "observedAudioSeconds": 0.4986666666666667,
+      "context": "running",
+      "restoredGain": 1
+    }
+  }
+}

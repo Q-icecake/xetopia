@@ -3,6 +3,35 @@ import {EVENTS, GAME_EVENTS, SUCCESS_IDS} from './events.mjs';
 export const BUS_PARENTS = Object.freeze({master: null, bgm: 'master', amb: 'master', sfx: 'master', ui: 'sfx'});
 const dbGain = db => 10 ** (db / 20);
 const systemClock = {now: () => performance.now(), setTimeout: (fn, ms) => setTimeout(fn, ms), clearTimeout: id => clearTimeout(id)};
+const clamp = x => Math.min(1, Math.max(0, x));
+
+export function filmMixAt(cue, frame) {
+  if (cue.entry) {
+    const [start, end] = cue.entry;
+    const gain = dbGain(-10) * clamp((frame - start) / (end - start));
+    return {gain, phase:1, start, db:gain > 0 ? 20 * Math.log10(gain) : null};
+  }
+  const points = cue.duck;
+  const i = points.findIndex(([f]) => f > frame);
+  const [left, a] = points[i < 0 ? points.length-1 : Math.max(0, i-1)];
+  const [right, b] = i < 0 ? [left,a] : points[i];
+  const db = right === left ? a : a + (b-a)*clamp((frame-left)/(right-left));
+  if (cue.before === cue.after) return {gain:dbGain(db), phase:1, start:0, db};
+  const start = cue.start ?? cue.center - cue.frames/2;
+  const end = cue.end ?? cue.center + cue.frames/2;
+  const phase = frame <= cue.center ? .5*clamp((frame-start)/(cue.center-start))
+    : .5 + .5*clamp((frame-cue.center)/(end-cue.center));
+  return {gain:dbGain(db), phase, start, db};
+}
+
+export function filmVideoLevel(cue, seconds) {
+  const levels = cue.gainByHalfSecond;
+  if (!levels?.length) return cue.videoGainDb ?? 0;
+  const t = (Math.max(0,seconds) % cue.periodSeconds)*2, i = Math.min(levels.length-1,Math.floor(t));
+  const next = i+1 < levels.length ? i+1 : 0;
+  const width = next ? 1 : cue.periodSeconds*2-i;
+  return levels[i]+(levels[next]-levels[i])*clamp((t-i)/width);
+}
 
 /** No game state, answers, validators, storage, packages or eager asset requests. */
 export function createAudioRuntime({
@@ -29,7 +58,8 @@ export function createAudioRuntime({
     if (recording.length >= 24000) recording.splice(0, 4000);
     recording.push({kind, at:clock.now(), ...detail});
   }
-  let musicDuck;
+  let musicDuck, film, filmGeneration = 0;
+  const filmGates = new Map();
   const rewards = new Set(), warmScenes = new Map();
   let contextSync = Promise.resolve();
   const report = (code, detail = '') => {
@@ -50,7 +80,14 @@ export function createAudioRuntime({
         bus.node.gain.value = bus.muted ? 0 : dbGain(bus.db);
         if (id === 'bgm') {
           musicDuck = context.createGain();
-          bus.node.connect(musicDuck); musicDuck.connect(buses.get(parent).node);
+          bus.node.connect(musicDuck);
+        }
+        if (['bgm','amb','sfx'].includes(id)) {
+          const gate = context.createGain();
+          if (film && !film.releasing && id !== 'bgm') gate.gain.value = 0;
+          filmGates.set(id, gate);
+          (id === 'bgm' ? musicDuck : bus.node).connect(gate);
+          gate.connect(buses.get(parent).node);
         } else bus.node.connect(parent ? buses.get(parent).node : context.destination);
       }
       return context;
@@ -104,12 +141,18 @@ export function createAudioRuntime({
     if (wasPaused && !paused() && !disposed) {
       for (const timer of timers) if (timer.id === null) arm(timer);
       if (unlocked) await flushBackgrounds();
+      updateFilm();
     }
     return !paused();
   }
   async function unlock() {
     if (disposed) return false;
-    if (unlocking) return unlocking;
+    if (unlocking) {
+      if (context?.state === 'suspended' && globalThis.navigator?.userActivation?.isActive) {
+        void context.resume().catch(error => report('unlock-failed',error.message));
+      }
+      return unlocking;
+    }
     if (unlocked) { await syncContext(); if (!paused()) await flushBackgrounds(); return true; }
     const ctx = ensureContext(); if (!ctx) return false;
     // Invoke resume immediately inside the input handler, before any await.
@@ -123,6 +166,7 @@ export function createAudioRuntime({
         if (unlocked && !paused()) {
           for (const [scene, ids] of warmScenes) void preload(ids, scene);
           await flushBackgrounds();
+          updateFilm();
         }
         return unlocked;
       } catch (error) { report('unlock-failed', error.message); return false; }
@@ -175,7 +219,7 @@ export function createAudioRuntime({
   }
   function releaseReward(voice) {
     cancelTimer(voice.duckTimer);
-    if (!rewards.delete(voice) || rewards.size || disposed) return;
+    if (!rewards.delete(voice) || rewards.size || disposed || (film && !film.releasing)) return;
     const t = context.currentTime, gain = musicDuck.gain;
     gain.cancelScheduledValues(t); gain.setValueAtTime(dbGain(-6), t);
     gain.linearRampToValueAtTime(1, t + 0.4);
@@ -206,7 +250,7 @@ export function createAudioRuntime({
     voice.envelope = {from, to: target, start: now, duration: Math.max(seconds, 0.0001)};
   }
   const interval = def => def.intervalMs[0] + Math.max(0, Math.min(1, random())) * (def.intervalMs[1] - def.intervalMs[0]);
-  function playCycle(voice, when = 0) {
+  function playCycle(voice, when = 0, offset = 0) {
     if (voice.stopped || disposed) return;
     try {
       const source = context.createBufferSource(); voice.source = source;
@@ -219,24 +263,26 @@ export function createAudioRuntime({
       };
       const nativeAt = recording ? clock.now() : 0;
       const audioNow = context.currentTime;
-      source.start(when);
+      source.start(when, offset);
       voice.startedAt = Math.max(audioNow, when);
+      voice.offset = offset;
       if (recording) record('start', {eventId:voice.def.id, soundId:voice.def.soundId, scene:voice.scene, nativeAt,
         audioTime:voice.startedAt, voice:voice.id, loop:source.loop,
         simultaneous:[...voices].filter(v => v.source && v.def.soundId === voice.def.soundId).length});
       duckFor(voice);
     } catch (error) { report('play-failed', error.message); stopVoice(voice); }
   }
-  function makeVoice(def, scene, buffer, fadeIn, when = 0) {
+  function makeVoice(def, scene, buffer, fadeIn, when = 0, offset = 0) {
     const voice = {id: ++serial, def, scene, buffer, gain: context.createGain(), source: null, stopped: false, retiring: false};
     voice.gain.gain.value = fadeIn ? 0 : 1; voice.gain.connect(buses.get(def.bus).node); voices.add(voice);
     if (fadeIn) fade(voice, 1, crossfadeSeconds);
     if (def.mode === 'interval') voice.timer = schedule(interval(def), () => playCycle(voice));
-    else playCycle(voice, when);
+    else playCycle(voice, when, offset);
     return voice;
   }
   async function startBackground(request) {
     const {def, scene, epoch} = request;
+    if (film && (def.bus === 'bgm' || !film.releasing && def.bus === 'amb')) return true;
     if (!unlocked || paused() || disposed || desired.get(def.bus) !== request) return false;
     const current = backgrounds.get(def.bus);
     if (current && !current.stopped && current.def.soundId === def.soundId) {
@@ -248,6 +294,7 @@ export function createAudioRuntime({
       const retiring = [...voices].find(v => v.retiring && !v.stopped && v.def.soundId === def.soundId && v.def.bus === def.bus);
       const buffer = retiring?.buffer ?? await load(def);
       if (!buffer || disposed || paused() || generation(scene) !== epoch || desired.get(def.bus) !== request) return false;
+      if (film && (def.bus === 'bgm' || !film.releasing && def.bus === 'amb')) return true;
       const old = backgrounds.get(def.bus);
       let voice;
       if (retiring && !retiring.stopped) {
@@ -267,6 +314,166 @@ export function createAudioRuntime({
     finally { request.loading = null; }
   }
   async function flushBackgrounds() { await Promise.all([...desired.values()].map(startBackground)); }
+
+  function gate(bus, value, seconds = 0) {
+    const param = filmGates.get(bus)?.gain;
+    if (!param) return;
+    const t = context.currentTime;
+    const previous = param.value;
+    param.cancelScheduledValues(t);
+    if (seconds) {
+      param.setValueAtTime(previous, t);
+      param.linearRampToValueAtTime(value, t + seconds);
+    } else param.setValueAtTime(value, t);
+  }
+  function musicDef(sound, cue) {
+    if (sound === 'B02' && cue.id === 'V21') return events.M07;
+    return Object.values(events).find(def => def.bus === 'bgm' && def.soundId === sound);
+  }
+  function filmVoice(state, key, sound, offset) {
+    if (!sound || state[key] || !unlocked || paused()) return;
+    const def = musicDef(sound, state.cue);
+    if (!def) return;
+    const buffer = cache.get(sound);
+    if (!buffer) {
+      if (!state.loading.has(sound)) {
+        state.loading.add(sound);
+        void load(def).then(buffer => { if (buffer && film === state) updateFilm(); });
+      }
+      return;
+    }
+    const voice = makeVoice(def, 'film:'+state.cue.id, buffer, false, 0,
+      buffer.duration > 0 ? Math.max(0, offset) % buffer.duration : 0);
+    state[key] = voice;
+    if (voice.source) voice.source.loop = true;
+  }
+  function setFilmVoice(voice, gain) {
+    if (!voice || voice.stopped) return;
+    const p = voice.gain.gain, t = context.currentTime;
+    p.cancelScheduledValues(t); p.setValueAtTime(gain, t);
+    voice.envelope = null;
+  }
+  function releaseVoice(voice, phase, incoming, seconds) {
+    if (!voice) return;
+    const param = voice.gain.gain, t = context.currentTime;
+    const value = p => incoming ? Math.sin(p*Math.PI/2) : Math.cos(p*Math.PI/2);
+    setFilmVoice(voice, value(phase));
+    for (let i=1; i<=15; i++) {
+      param.linearRampToValueAtTime(value(phase+(1-phase)*i/15), t+seconds*i/15);
+    }
+  }
+  function updateFilm() {
+    const s = film;
+    if (!s || disposed || paused() || !context) return;
+    const {cue, frame, releasing} = s;
+    const mix = filmMixAt(cue, frame);
+    const same = cue.before === cue.after;
+    if (!releasing) {
+      gate('bgm', mix.gain);
+      if (!same && mix.phase < 1) filmVoice(s, 'outgoing', cue.before, frame/30);
+    }
+    if (releasing || same || frame >= mix.start) {
+      filmVoice(s, 'incoming', cue.after, same ? frame/30 : Math.max(0,(frame-mix.start)/30));
+    }
+    if (releasing) {
+      if (s.incoming && s.ramped !== s.incoming) {
+        const remaining = Math.max(0,s.releaseAt+s.seconds-context.currentTime);
+        const phase = s.releasePhase+(1-s.releasePhase)*clamp(1-remaining/s.seconds);
+        releaseVoice(s.incoming,phase,true,remaining);
+        s.ramped = s.incoming;
+      }
+      return;
+    }
+    setFilmVoice(s.outgoing, Math.cos(mix.phase*Math.PI/2));
+    setFilmVoice(s.incoming, Math.sin(mix.phase*Math.PI/2));
+    if (recording && s.logged !== frame) {
+      record('film-frame',{id:cue.id,frame,db:mix.db,phase:mix.phase,
+        beforeGain:s.outgoing?.gain.gain.value,afterGain:s.incoming?.gain.gain.value,
+        musicGain:filmGates.get('bgm')?.gain.value,audioTime:context.currentTime});
+      s.logged = frame;
+    }
+  }
+  function beginFilm(cue) {
+    if (disposed) return;
+    filmGeneration++;
+    if (film) { cancelTimer(film.timer); cancelTimer(film.quietTimer); }
+    const music = [...voices].filter(v => v.def.bus === 'bgm' && !v.stopped);
+    const previous = music.find(v => v.def.soundId === cue.before);
+    const priorPosition = previous?.source ? (previous.offset??0)+Math.max(0,context.currentTime-previous.startedAt) : 0;
+    const videoDb = filmVideoLevel(cue,priorPosition);
+    const state = {cue, frame:0, releasing:false, loading:new Set()};
+    film = state;
+    record('film-begin',{id:cue.id, before:previous?.def.soundId ?? null,
+      observed:music.map(v=>v.def.soundId), requested:desired.get('bgm')?.def.soundId ?? null, priorPosition,videoDb});
+    backgrounds.delete('bgm');
+    for (const v of music) {
+      if (v !== previous) { stopVoice(v); continue; }
+      cancelTimer(v.fadeTimer); cancelTimer(v.timer);
+      v.retiring = false; v.scene = 'film:'+cue.id;
+      if (!v.source && unlocked) playCycle(v);
+      if (v.source) v.source.loop = true;
+      state[cue.before === cue.after ? 'incoming' : 'outgoing'] = v;
+    }
+    const tails = [...voices].filter(v=>v.def.bus !== 'bgm');
+    reservations.clear();
+    gate('amb',0,.2); gate('sfx',0,.2);
+    if (musicDuck) {
+      musicDuck.gain.cancelScheduledValues(context.currentTime);
+      musicDuck.gain.setValueAtTime(1,context.currentTime);
+    }
+    state.tails = tails;
+    state.quietTimer = schedule(200,()=>{
+      gate('amb',0); gate('sfx',0); tails.forEach(stopVoice);
+    });
+    if (unlocked) {
+      const next = musicDef(cue.after,cue);
+      if (next) void load(next);
+    }
+    updateFilm();
+    return videoDb;
+  }
+  function filmFrame(seconds) {
+    if (!film || film.releasing || !Number.isFinite(seconds) || paused()) return;
+    film.frame = Math.max(0,Math.min(film.cue.length, Math.round(seconds*30)));
+    updateFilm();
+  }
+  function endFilm() {
+    const s = film;
+    if (!s || s.releasing) return;
+    const {cue} = s;
+    s.releasing = true;
+    s.seconds = cue.releaseFrames/30;
+    s.releaseAt = context?.currentTime ?? 0;
+    s.releasePhase = filmMixAt(cue,s.frame).phase;
+    if (cue.entry && !s.incoming) s.releasePhase = 0;
+    cancelTimer(s.quietTimer); s.tails.forEach(stopVoice);
+    gate('amb',1,.2); gate('sfx',1); gate('bgm',1,s.seconds);
+    releaseVoice(s.outgoing,s.releasePhase,false,s.seconds);
+    const def = musicDef(cue.after,cue);
+    if (def && desired.get('bgm')?.def.soundId !== cue.after) {
+      const scene = 'film:'+cue.id;
+      desired.set('bgm',{def,scene,epoch:generation(scene)});
+    }
+    updateFilm();
+    const ambient = desired.get('amb');
+    if (ambient) void startBackground(ambient);
+    record('film-release',{id:cue.id,frame:s.frame,seconds:s.seconds,voice:s.incoming?.id,
+      atAudio:s.releaseAt,rampEndAudio:s.releaseAt+s.seconds});
+    s.timer = schedule(s.seconds*1000,()=>{
+      if (film !== s) return;
+      gate('bgm',1); gate('amb',1);
+      if (s.outgoing) stopVoice(s.outgoing);
+      if (s.incoming && !s.incoming.stopped) {
+        const owner = desired.get('bgm');
+        if (owner?.def.soundId === cue.after) { s.incoming.scene = owner.scene; s.incoming.def = owner.def; }
+        if (s.incoming.source) s.incoming.source.loop = s.incoming.def.mode === 'loop';
+        setFilmVoice(s.incoming,1); backgrounds.set('bgm',s.incoming);
+      }
+      film = null;
+      record('film-restored',{id:cue.id,voice:s.incoming?.id,atAudio:context?.currentTime});
+      void flushBackgrounds();
+    });
+  }
   function play(eventId, scene = 'global') {
     if (arguments.length > 2) return Promise.resolve(false);
     return playAt(eventId, scene);
@@ -285,7 +492,7 @@ export function createAudioRuntime({
         if (!unlocked || paused()) return true;
         return await startBackground(request);
       }
-      if (!unlocked || paused()) return false;
+      if (!unlocked || paused() || (film && !film.releasing)) return false;
       const now = clock.now();
       if (now - (lastPlay.get(def.soundId) ?? -Infinity) < def.cooldownMs) return false;
       const count = [...voices, ...reservations].filter(v => !v.stopped && v.def.soundId === def.soundId).length;
@@ -310,7 +517,9 @@ export function createAudioRuntime({
   }
   function after(scene, ms, id) {
     const epoch = generation(scene);
-    schedule(ms, () => { if (generation(scene) === epoch) void play(id, scene); });
+    const atRequest = filmGeneration;
+    if (film && !film.releasing) return;
+    schedule(ms, () => { if (generation(scene) === epoch && filmGeneration === atRequest) void play(id, scene); });
   }
   function heartFeedback(name, scene, variant, anchorScene) {
     const lost = name === 'heart:lost';
@@ -344,7 +553,16 @@ export function createAudioRuntime({
     warmScenes.delete(scene);
     for (const voice of [...voices]) if (voice.scene === scene) {
       const seconds = fadeMusic && voice.def.bus === 'bgm' ? crossfadeSeconds : fadeSeconds;
-      if (!seconds) { stopVoice(voice); continue; }
+      if (!seconds) {
+        // A validated puzzle/boss close can request its film later in this same callback.
+        // Let that film claim the live playhead before disposing the previous music owner.
+        if (voice.def.bus === 'bgm' && voice.source) {
+          if (backgrounds.get('bgm') === voice) backgrounds.delete('bgm');
+          queueMicrotask(()=>{ if (voice.scene === scene) stopVoice(voice); });
+        }
+        else stopVoice(voice);
+        continue;
+      }
       if (!voice.retiring) {
         voice.retiring = true; cancelTimer(voice.timer);
         if (backgrounds.get(voice.def.bus) === voice) backgrounds.delete(voice.def.bus);
@@ -400,18 +618,23 @@ export function createAudioRuntime({
     for (const timer of [...timers]) cancelTimer(timer);
     listeners.splice(0).forEach(remove => remove()); cache.clear();
     safeDisconnect(musicDuck);
+    for (const node of filmGates.values()) safeDisconnect(node);
     for (const bus of buses.values()) safeDisconnect(bus.node);
     try { await context?.close(); } catch (error) { report('close-failed', error.message); }
   }
   const inspect = () => ({unlocked, disposed, contextState: context?.state ?? 'uncreated', pauseReasons: [...reasons],
     buses: Object.fromEntries([...buses].map(([id, b]) => [id, {db: b.db, muted: b.muted, parent: BUS_PARENTS[id]}])),
-    voices: [...voices].map(v => ({eventId: v.def.id, soundId: v.def.soundId, scene: v.scene, mode: v.def.mode, retiring: v.retiring, playing: !!v.source})),
+    voices: [...voices].map(v => ({eventId: v.def.id, soundId: v.def.soundId, scene: v.scene, mode: v.def.mode, retiring: v.retiring, playing: !!v.source,
+      voice:v.id, position:v.source ? (v.offset ?? 0)+Math.max(0,context.currentTime-v.startedAt) : null})),
+    film:film ? {id:film.cue.id, frame:film.frame, releasing:film.releasing, ...filmMixAt(film.cue,film.frame)} : null,
+    filmGains:Object.fromEntries(['bgm','amb','sfx'].map(id=>[id,filmGates.get(id)?.gain.value ?? 1])),
     duckGain:musicDuck?.gain.value ?? 1,
     effectiveGains:Object.fromEntries([...buses].map(([id,b]) => [id,
       b.muted || buses.get('master').muted || (id === 'ui' && buses.get('sfx').muted) ? 0 : dbGain(b.db)])),
     pendingBackgrounds: [...desired.values()].map(r => r.def.id), pendingEffects: reservations.size,
     cachedSounds: [...cache.keys()], timers: timers.size, diagnostics: diagnostics.map(d => ({...d}))});
   return Object.freeze({unlock, play, scene, preload, prepare, after, heartFeedback, pause, resume, stopScene, setVolume, mute, inspect, dispose,
+    beginFilm, filmFrame, endFilm,
     signal(name, scene, variant, delay = 0) {
       const mapping = GAME_EVENTS[name];
       const id = typeof mapping === 'object' && mapping ? mapping[variant] : mapping;

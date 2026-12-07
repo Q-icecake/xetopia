@@ -113,7 +113,7 @@ test('media time at the deadline proves startup even before a timeupdate is deli
   m.tick(1); assert.equal(m.film.inspect().reason, 'stalled');
 });
 
-test('only hidden tabs suspend startup and preserve the unused visible time', t => {
+test('hidden tabs and focus loss independently hold startup and preserve its remaining allowance', t => {
   const m = mounted(t, true);
   assert.equal(m.attempts(), 0);
   m.media.dispatchEvent(new Event('loadeddata'));
@@ -123,7 +123,10 @@ test('only hidden tabs suspend startup and preserve the unused visible time', t 
   m.tick(900); m.win.dispatchEvent(new Event('blur'));
   m.tick(300); m.visibility(true); m.tick(12000);
   assert.equal(m.play.hidden, true);
-  m.visibility(false); m.tick(799); assert.equal(m.play.hidden, true);
+  m.visibility(false); m.tick(12000); assert.equal(m.play.hidden, true);
+  assert.equal(m.attempts(),1);
+  m.win.dispatchEvent(new Event('focus'));
+  m.tick(1099); assert.equal(m.play.hidden, true);
   m.tick(1); assert.equal(m.play.hidden, false);
   assert.equal(m.attempts(), 2);
 });

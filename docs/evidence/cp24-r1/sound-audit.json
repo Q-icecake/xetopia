@@ -1,0 +1,1257 @@
+{
+  "rows": [
+    {
+      "id": "V00",
+      "earlyAudioRequest": null,
+      "priorMusic": null,
+      "priorVoices": [],
+      "expectedBefore": null,
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": null,
+      "duckAtStart": 0,
+      "onsetReadFrame": 0,
+      "priorPosition": 0,
+      "videoGainDb": -8.36,
+      "ambientDuring": 0,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 1710,
+      "actualCrossFrame": 1711,
+      "crossing": {
+        "videoFrame": 1710,
+        "appliedFrame": 1710
+      },
+      "afterGain": 1,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A04"
+      ],
+      "ambientOwners": [
+        "A04"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.4999999999999998,
+      "ownershipUpdateSeconds": 0.4986666666666666,
+      "continued": true,
+      "playhead": 5.539999999999999,
+      "unchanged": true,
+      "bounds": {
+        "end": 1.8979000000357629
+      },
+      "passed": true
+    },
+    {
+      "id": "V01",
+      "earlyAudioRequest": "B09",
+      "priorMusic": "B09",
+      "priorVoices": [
+        "B09"
+      ],
+      "expectedBefore": "B09",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 16.601333333333333,
+      "videoGainDb": -10.660085333333331,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 75,
+      "actualCrossFrame": 76,
+      "crossing": {
+        "videoFrame": 75,
+        "appliedFrame": 75
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A04"
+      ],
+      "ambientOwners": [
+        "A04"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5013333333333332,
+      "continued": true,
+      "playhead": 1.8966666666666665,
+      "unchanged": true,
+      "bounds": {
+        "end": 15.0765
+      },
+      "passed": true
+    },
+    {
+      "id": "V02",
+      "earlyAudioRequest": "B09",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 3.5553333333333335,
+      "videoGainDb": -10.600557333333334,
+      "ambientDuring": 0,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 150,
+      "actualCrossFrame": 151,
+      "crossing": {
+        "videoFrame": 150,
+        "appliedFrame": 150
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A04"
+      ],
+      "ambientOwners": [
+        "A04"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5013333333333314,
+      "continued": true,
+      "playhead": 2.0019999999999984,
+      "unchanged": true,
+      "bounds": {
+        "end": 18.927400000035764
+      },
+      "passed": true
+    },
+    {
+      "id": "V03",
+      "earlyAudioRequest": "B09",
+      "priorMusic": "B09",
+      "priorVoices": [
+        "B09"
+      ],
+      "expectedBefore": "B09",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 20.86333333333333,
+      "videoGainDb": -9.696886666666662,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 49,
+      "actualCrossFrame": 50,
+      "crossing": {
+        "videoFrame": 49,
+        "appliedFrame": 49
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A04"
+      ],
+      "ambientOwners": [
+        "A04"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.49866666666666504,
+      "continued": true,
+      "playhead": 1.9433333333333385,
+      "unchanged": true,
+      "bounds": {
+        "end": 39.94730000001192
+      },
+      "passed": true
+    },
+    {
+      "id": "V22",
+      "earlyAudioRequest": "B08",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 36.352,
+      "videoGainDb": -12.443368000000001,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": null,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A04"
+      ],
+      "ambientOwners": [
+        "A04"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5120000000000005,
+      "continued": true,
+      "playhead": 37.78133333333333,
+      "unchanged": true,
+      "bounds": {
+        "end": 78.19730000001192
+      },
+      "passed": true
+    },
+    {
+      "id": "V04",
+      "earlyAudioRequest": "B09",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 39.21066666666666,
+      "videoGainDb": -10.311229333333332,
+      "ambientDuring": 0,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 111,
+      "actualCrossFrame": 112,
+      "crossing": {
+        "videoFrame": 111,
+        "appliedFrame": 111
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A04"
+      ],
+      "ambientOwners": [
+        "A04"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.49866666666666504,
+      "continued": true,
+      "playhead": 1.9646666666666694,
+      "unchanged": true,
+      "bounds": {
+        "end": 81.78730000001192
+      },
+      "passed": true
+    },
+    {
+      "id": "V05",
+      "earlyAudioRequest": "B06",
+      "priorMusic": "B09",
+      "priorVoices": [
+        "B09"
+      ],
+      "expectedBefore": "B09",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 2.7353333333333256,
+      "videoGainDb": -9.009506666666672,
+      "ambientDuring": 1,
+      "effectsDuring": 1,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 409,
+      "actualCrossFrame": 410,
+      "crossing": {
+        "videoFrame": 409,
+        "appliedFrame": 409
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A01"
+      ],
+      "ambientOwners": [
+        "A01"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.49866666666666504,
+      "continued": true,
+      "playhead": 1.7993333333333226,
+      "unchanged": true,
+      "bounds": {
+        "end": 84.9575
+      },
+      "passed": true
+    },
+    {
+      "id": "V06",
+      "earlyAudioRequest": "B06",
+      "priorMusic": "B06",
+      "priorVoices": [
+        "B06"
+      ],
+      "expectedBefore": "B06",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 18.689999999999998,
+      "videoGainDb": -11.090039999999995,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 36,
+      "actualCrossFrame": 37,
+      "crossing": {
+        "videoFrame": 36,
+        "appliedFrame": 36
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A01"
+      ],
+      "ambientOwners": [
+        "A01"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.501333333333335,
+      "continued": true,
+      "playhead": 1.9033333333333464,
+      "unchanged": true,
+      "bounds": {
+        "end": 103.96740000003577
+      },
+      "passed": true
+    },
+    {
+      "id": "V07",
+      "earlyAudioRequest": "B06",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 2.9220000000000073,
+      "videoGainDb": -8.259468,
+      "ambientDuring": 0,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 120,
+      "actualCrossFrame": 121,
+      "crossing": {
+        "videoFrame": 120,
+        "appliedFrame": 120
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A01"
+      ],
+      "ambientOwners": [
+        "A01"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.501333333333335,
+      "continued": true,
+      "playhead": 2.012666666666657,
+      "unchanged": true,
+      "bounds": {
+        "end": 107.2075
+      },
+      "passed": true
+    },
+    {
+      "id": "V08",
+      "earlyAudioRequest": "B06",
+      "priorMusic": "B06",
+      "priorVoices": [
+        "B06"
+      ],
+      "expectedBefore": "B06",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 6.652666666666658,
+      "videoGainDb": -13.734030666666666,
+      "ambientDuring": 0,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 74,
+      "actualCrossFrame": 75,
+      "crossing": {
+        "videoFrame": 74,
+        "appliedFrame": 74
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A01"
+      ],
+      "ambientOwners": [
+        "A01"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.49866666666666504,
+      "continued": true,
+      "playhead": 1.9139999999999977,
+      "unchanged": true,
+      "bounds": {
+        "end": 113.99760000002384
+      },
+      "passed": true
+    },
+    {
+      "id": "V23",
+      "earlyAudioRequest": "B08",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 1.2000000000000028,
+      "videoGainDb": -12.588,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0.36010417342185974,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": null,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A01"
+      ],
+      "ambientOwners": [
+        "A01"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.49866666666666504,
+      "continued": true,
+      "playhead": 2.650666666666666,
+      "unchanged": true,
+      "bounds": {
+        "end": 116.94669999998808
+      },
+      "passed": true
+    },
+    {
+      "id": "V09",
+      "earlyAudioRequest": "B06",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 3.6906666666666723,
+      "videoGainDb": -9.821805333333334,
+      "ambientDuring": 0,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 41,
+      "actualCrossFrame": 42,
+      "crossing": {
+        "videoFrame": 41,
+        "appliedFrame": 41
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A01"
+      ],
+      "ambientOwners": [
+        "A01"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.501333333333335,
+      "continued": true,
+      "playhead": 1.9833333333333447,
+      "unchanged": true,
+      "bounds": {
+        "end": 120.17760000002384
+      },
+      "passed": true
+    },
+    {
+      "id": "V10",
+      "earlyAudioRequest": "B02",
+      "priorMusic": "B06",
+      "priorVoices": [
+        "B06"
+      ],
+      "expectedBefore": "B06",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 5.244666666666671,
+      "videoGainDb": -8.362933333333334,
+      "ambientDuring": 1,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 285,
+      "actualCrossFrame": 286,
+      "crossing": {
+        "videoFrame": 285,
+        "appliedFrame": 285
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A02"
+      ],
+      "ambientOwners": [
+        "A02"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.49866666666666504,
+      "continued": true,
+      "playhead": 1.8139999999999947,
+      "unchanged": true,
+      "bounds": {
+        "end": 125.59710000002384
+      },
+      "passed": true
+    },
+    {
+      "id": "V11",
+      "earlyAudioRequest": "B02",
+      "priorMusic": "B02",
+      "priorVoices": [
+        "B02"
+      ],
+      "expectedBefore": "B02",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 12.152666666666663,
+      "videoGainDb": -10.211810666666668,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 72,
+      "actualCrossFrame": 73,
+      "crossing": {
+        "videoFrame": 72,
+        "appliedFrame": 72
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A02"
+      ],
+      "ambientOwners": [
+        "A02"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5013333333333492,
+      "continued": true,
+      "playhead": 1.9353333333333145,
+      "unchanged": true,
+      "bounds": {
+        "end": 138.04710000002385
+      },
+      "passed": true
+    },
+    {
+      "id": "V12",
+      "earlyAudioRequest": "B02",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 2.943333333333324,
+      "videoGainDb": -11.13704,
+      "ambientDuring": 0,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 120,
+      "actualCrossFrame": 121,
+      "crossing": {
+        "videoFrame": 120,
+        "appliedFrame": 120
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A02"
+      ],
+      "ambientOwners": [
+        "A02"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5013333333333208,
+      "continued": true,
+      "playhead": 1.972666666666665,
+      "unchanged": true,
+      "bounds": {
+        "end": 141.21810000002384
+      },
+      "passed": true
+    },
+    {
+      "id": "V13",
+      "earlyAudioRequest": "B02",
+      "priorMusic": "B02",
+      "priorVoices": [
+        "B02"
+      ],
+      "expectedBefore": "B02",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 6.623333333333331,
+      "videoGainDb": -12.00754,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 84,
+      "actualCrossFrame": 85,
+      "crossing": {
+        "videoFrame": 84,
+        "appliedFrame": 84
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A02"
+      ],
+      "ambientOwners": [
+        "A02"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5013333333333208,
+      "continued": true,
+      "playhead": 1.9273333333333331,
+      "unchanged": true,
+      "bounds": {
+        "end": 148.00690000003576
+      },
+      "passed": true
+    },
+    {
+      "id": "V24",
+      "earlyAudioRequest": "B08",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 2.711999999999989,
+      "videoGainDb": -14.173335999999995,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0.4267708361148834,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": null,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A02"
+      ],
+      "ambientOwners": [
+        "A02"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.4986666666666508,
+      "continued": true,
+      "playhead": 4.1413333333333355,
+      "unchanged": true,
+      "bounds": {
+        "end": 152.47860000002385
+      },
+      "passed": true
+    },
+    {
+      "id": "V14",
+      "earlyAudioRequest": "B02",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 5.610666666666674,
+      "videoGainDb": -11.950328,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 120,
+      "actualCrossFrame": 121,
+      "crossing": {
+        "videoFrame": 120,
+        "appliedFrame": 120
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A02"
+      ],
+      "ambientOwners": [
+        "A02"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5013333333333208,
+      "continued": true,
+      "playhead": 1.9833333333333447,
+      "unchanged": true,
+      "bounds": {
+        "end": 156.12719999998808
+      },
+      "passed": true
+    },
+    {
+      "id": "V15",
+      "earlyAudioRequest": "B04",
+      "priorMusic": "B02",
+      "priorVoices": [
+        "B02"
+      ],
+      "expectedBefore": "B02",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -12,
+      "duckAtStart": 0.25118863582611084,
+      "onsetReadFrame": 1,
+      "priorPosition": 5.671333333333333,
+      "videoGainDb": -6.4398040000000005,
+      "ambientDuring": 1,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 33,
+      "actualCrossFrame": 34,
+      "crossing": {
+        "videoFrame": 33,
+        "appliedFrame": 33
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A03"
+      ],
+      "ambientOwners": [
+        "A03"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5013333333333208,
+      "continued": true,
+      "playhead": 1.9433333333333527,
+      "unchanged": true,
+      "bounds": {
+        "end": 161.96710000002383
+      },
+      "passed": true
+    },
+    {
+      "id": "V16",
+      "earlyAudioRequest": "B04",
+      "priorMusic": "B04",
+      "priorVoices": [
+        "B04"
+      ],
+      "expectedBefore": "B04",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 13.852666666666689,
+      "videoGainDb": -9.207268000000017,
+      "ambientDuring": 0,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 75,
+      "actualCrossFrame": 76,
+      "crossing": {
+        "videoFrame": 75,
+        "appliedFrame": 75
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A03"
+      ],
+      "ambientOwners": [
+        "A03"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.4986666666666508,
+      "continued": true,
+      "playhead": 1.9219999999999933,
+      "unchanged": true,
+      "bounds": {
+        "end": 175.98740000003576
+      },
+      "passed": true
+    },
+    {
+      "id": "V17",
+      "earlyAudioRequest": "B04",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 2.951333333333334,
+      "videoGainDb": -8.675097333333333,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 22,
+      "actualCrossFrame": 23,
+      "crossing": {
+        "videoFrame": 22,
+        "appliedFrame": 22
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A03"
+      ],
+      "ambientOwners": [
+        "A03"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5013333333333208,
+      "continued": true,
+      "playhead": 1.8906666666666467,
+      "unchanged": true,
+      "bounds": {
+        "end": 178.89760000002383
+      },
+      "passed": true
+    },
+    {
+      "id": "V18",
+      "earlyAudioRequest": "B04",
+      "priorMusic": "B04",
+      "priorVoices": [
+        "B04"
+      ],
+      "expectedBefore": "B04",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 23.072000000000003,
+      "videoGainDb": -11.547311999999996,
+      "ambientDuring": 0.0001042100484482944,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 55,
+      "actualCrossFrame": 56,
+      "crossing": {
+        "videoFrame": 55,
+        "appliedFrame": 55
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A03"
+      ],
+      "ambientOwners": [
+        "A03"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5013333333333492,
+      "continued": true,
+      "playhead": 1.7646666666666666,
+      "unchanged": true,
+      "bounds": {
+        "start": 0.007,
+        "end": 1.3946000000238419
+      },
+      "passed": true
+    },
+    {
+      "id": "V19",
+      "earlyAudioRequest": "B04",
+      "priorMusic": "B08",
+      "priorVoices": [
+        "B08"
+      ],
+      "expectedBefore": "B08",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 2.4633333333333343,
+      "videoGainDb": -9.159753333333331,
+      "ambientDuring": 0,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 65,
+      "actualCrossFrame": 66,
+      "crossing": {
+        "videoFrame": 65,
+        "appliedFrame": 65
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [
+        "A03"
+      ],
+      "ambientOwners": [
+        "A03"
+      ],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5013333333333492,
+      "continued": true,
+      "playhead": 1.7753333333333463,
+      "unchanged": true,
+      "bounds": {
+        "start": 2.6542000000476835,
+        "end": 3.994200000047684
+      },
+      "passed": true
+    },
+    {
+      "id": "V20",
+      "earlyAudioRequest": "B04",
+      "priorMusic": "B04",
+      "priorVoices": [
+        "B04"
+      ],
+      "expectedBefore": "B04",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -10,
+      "duckAtStart": 0.3162277638912201,
+      "onsetReadFrame": 1,
+      "priorPosition": 7.273999999999997,
+      "videoGainDb": -7.908276000000001,
+      "ambientDuring": 0,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 1299,
+      "actualCrossFrame": 1300,
+      "crossing": {
+        "videoFrame": 1299,
+        "appliedFrame": 1299
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 0,
+      "ambientRequested": [],
+      "ambientOwners": [],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.5120000000000005,
+      "continued": true,
+      "playhead": 2.0719999999999743,
+      "unchanged": true,
+      "bounds": {
+        "start": 10.089,
+        "end": 53.58130000001192
+      },
+      "passed": true
+    },
+    {
+      "id": "V21",
+      "earlyAudioRequest": "B02",
+      "priorMusic": "B15",
+      "priorVoices": [
+        "B15"
+      ],
+      "expectedBefore": "B15",
+      "muted": false,
+      "noFilmPause": true,
+      "frozen": true,
+      "startDb": -21,
+      "duckAtStart": 0.08912509679794312,
+      "onsetReadFrame": 1,
+      "priorPosition": 24.381333333333316,
+      "videoGainDb": -9.217053333333336,
+      "ambientDuring": 1,
+      "effectsDuring": 0,
+      "ambientVoices": 0,
+      "effectsVoices": 0,
+      "pictureDecoded": true,
+      "audioDecoded": true,
+      "aligned": true,
+      "crossAt": 255,
+      "actualCrossFrame": 256,
+      "crossing": {
+        "videoFrame": 255,
+        "appliedFrame": 255
+      },
+      "beforeGain": 0.7071067690849304,
+      "afterGain": 0.7071067690849304,
+      "releaseSeconds": 0.5,
+      "restoredGain": 1,
+      "ambientGainAfter": 1,
+      "ambientRequested": [],
+      "ambientOwners": [],
+      "ambientRestored": true,
+      "rampEndSeconds": 0.5,
+      "ownershipUpdateSeconds": 0.49866666666667925,
+      "continued": true,
+      "playhead": 23.816666666666677,
+      "unchanged": true,
+      "bounds": {
+        "start": 142.02390000003575,
+        "end": 173.03960000002385
+      },
+      "passed": true
+    }
+  ],
+  "incidents": {
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "externalRequests": 0
+  },
+  "recordingFile": "C:\\Users\\q_ice\\OneDrive\\Main\\Codex\\수과탐게임\\docs\\evidence\\cp24-r1\\browser-scratch\\game-1796604437266.webm"
+}

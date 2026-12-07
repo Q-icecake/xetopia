@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "checkpoint": true,
+  "browser": "158.0.4370.45",
+  "films": [
+    {
+      "id": "V00",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V01",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V02",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V03",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V22",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V04",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V05",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V06",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V07",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V08",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V23",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V09",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V10",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V11",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V12",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V13",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V24",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V14",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V15",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V16",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V17",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V18",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V19",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V20",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    },
+    {
+      "id": "V21",
+      "outcome": "ended",
+      "worldFrozen": true,
+      "resultsUnchanged": true
+    }
+  ],
+  "negatives": [
+    "sudoku reopen",
+    "sudoku hint",
+    "sudoku wrong",
+    "grid reopen",
+    "grid hint",
+    "grid wrong",
+    "akari reopen",
+    "akari hint",
+    "akari wrong",
+    "boss defeat and retry"
+  ],
+  "newGameRequired": true,
+  "pageErrors": 0
+}

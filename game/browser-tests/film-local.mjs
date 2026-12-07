@@ -6,7 +6,7 @@ import {resolve,basename} from 'node:path';
 import {chromium} from 'playwright';
 
 export const checkpointId = process.env.XETOPIA_FILM_CHECKPOINT ?? 'cp22-r1';
-assert(['cp22-r1', 'cp22-r2'].includes(checkpointId));
+assert(['cp22-r1', 'cp22-r2','cp24-r1'].includes(checkpointId));
 export const evidence=resolve('docs/evidence', checkpointId);
 export async function localBrowser(options={}) {
   const scratch=resolve(evidence,'browser-scratch');
@@ -31,7 +31,8 @@ export async function localBrowser(options={}) {
       assert(/^(index\.html|assets\/[\w.-]+)$/.test(path));
       if(path.endsWith('.mp4')){
         const id=basename(path).match(/^(V\d\d)-/)[1];
-        await route.continue({url:origin+'/media/film/v5cel/'+id+'.mp4'});
+        const edition=checkpointId==='cp24-r1'?'s1':'v5cel';
+        await route.continue({url:origin+'/media/film/'+edition+'/'+id+'.mp4'});
       }else await route.fulfill({path:resolve(evidence,'build',path)});
     });
     return p;

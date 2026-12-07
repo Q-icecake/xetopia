@@ -1,0 +1,19 @@
+{
+  "suite": "guide-clock",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "game/verification/guide-clock-hold.test.mjs"
+  ],
+  "exit": 0,
+  "counts": {
+    "tests": 4,
+    "pass": 4,
+    "fail": 0,
+    "skipped": 0
+  },
+  "failedAt": [],
+  "diagnostics": [],
+  "filmChecks": []
+}

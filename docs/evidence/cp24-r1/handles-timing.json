@@ -1,0 +1,65 @@
+[
+  {
+    "id": "V00",
+    "source": "A-18 V00 accepted-handle PCM reference comparison",
+    "startFrame": 1575,
+    "centerFrame": 1710,
+    "bodyCorrelation": 0.9998256,
+    "postCorrelation": 0.9996899
+  },
+  {
+    "id": "V01",
+    "source": "decoded s1_handles, approved dry film and shipped OGG waveform fit",
+    "cueCenterFrame": 75,
+    "centerFrame": 75,
+    "fitPowerFraction": 0.94798,
+    "referenceAnchors": [
+      0.937,
+      0.9926
+    ]
+  },
+  {
+    "id": "V05",
+    "source": "decoded s1_handles, approved dry film and shipped OGG waveform fit",
+    "cueCenterFrame": 409,
+    "centerFrame": 409,
+    "fitPowerFraction": 0.9616,
+    "referenceAnchors": [
+      0.9884,
+      0.9913
+    ]
+  },
+  {
+    "id": "V15",
+    "source": "decoded s1_handles, approved dry film and shipped OGG waveform fit",
+    "cueCenterFrame": 33,
+    "centerFrame": 33,
+    "fitPowerFraction": 0.9787,
+    "referenceAnchors": [
+      0.9953,
+      0.9993
+    ]
+  },
+  {
+    "id": "V20",
+    "source": "decoded s1_handles, approved dry film and shipped OGG waveform fit",
+    "cueCenterFrame": 1299,
+    "centerFrame": 1299,
+    "fitPowerFraction": 0.99917,
+    "referenceAnchors": [
+      0.9938,
+      0.9991
+    ]
+  },
+  {
+    "id": "V21",
+    "source": "decoded s1_handles, approved dry film and shipped OGG waveform fit",
+    "cueCenterFrame": 255,
+    "centerFrame": 255,
+    "fitPowerFraction": 0.99513,
+    "referenceAnchors": [
+      0.9994,
+      0.9966
+    ]
+  }
+]

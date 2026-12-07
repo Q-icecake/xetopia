@@ -1,3 +1,5 @@
+import filmMusic from '../../media/film/s1/music.json' with {type:'json'};
+export {filmMusic};
 // Approved G1 order. The next entry is also the single idle preload candidate.
 const sequence = [
   'V00','V01','V02','V03','V22','V04','V05','V06','V07','V08','V23','V09','V10',
@@ -9,7 +11,8 @@ const required = new Set<FilmId>(['V00','V05','V10','V15','V20','V21']);
 // To restore the previous opening, set V00 to new URL('../../media/film/V00.mp4', import.meta.url).href.
 const fileOverrides: Partial<Record<FilmId,string>> = {};
 export function filmFile(id: FilmId) {
-  return fileOverrides[id] ?? new URL(`../../media/film/v5cel/${id}.mp4`, import.meta.url).href;
+  // To restore all previous film files, change s1 to v5cel on the next line.
+  return fileOverrides[id] ?? new URL(`../../media/film/s1/${id}.mp4`, import.meta.url).href;
 }
 export const firstViewRequired = (id: FilmId) => required.has(id);
 export const nextFilm = (id: FilmId): FilmId | undefined => sequence[sequence.indexOf(id)+1];

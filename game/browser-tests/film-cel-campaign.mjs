@@ -8,10 +8,13 @@ import {checkpointId,evidence,localBrowser} from './film-local.mjs';
 import {solveGuide,guideFrame} from './guide-driver.mjs';
 import {bossInput} from './g02d-bot.mjs';
 
-const output=join(evidence,'campaign');
+const output=join(evidence,process.env.XETOPIA_FILM_AUDIT==='1'?'audio-audit':'campaign');
 await mkdir(output,{recursive:true});
-const run=await localBrowser();
+const soundEdition=checkpointId==='cp24-r1';
+const run=await localBrowser(soundEdition?{args:['--autoplay-policy=no-user-gesture-required']}:undefined);
 const page=await run.page();
+if(soundEdition)page.setDefaultTimeout(120000);
+const soundSession=soundEdition?await (await import('./film-sound-session.mjs')).installSoundSession(page,evidence,run.origin):null;
 const comparisons=new Set(['V00','V04','V05','V09','V10','V14','V15','V20','V21']);
 const required=new Set(['V00','V05','V10','V15','V20','V21']);
 const expected=['V00','V01','V02','V03','V22','V04','V05','V06','V07','V08','V23','V09','V10',
@@ -25,6 +28,11 @@ const safeError=e=>String(e?.message??e).match(/^I03 [a-z0-9 -]+$/i)?.[0]??
   (String(e).includes('Timeout')?'timeout':'driver assertion');
 
 async function verifyFilm(id){
+  if(soundSession){
+    const row=await soundSession.inspect(id,newGame);
+    if(row)films.push(row);
+    return;
+  }
   const modal=page.locator('#opening[open]');
   const video=modal.locator('video');
   const initial=await page.evaluate(()=>{
@@ -237,8 +245,17 @@ async function route(){
           check(await count()===before,'reopen silent');negatives.push(kind+' reopen');
         },checkLocked:async()=>{check(!await page.locator('#opening[open]').count(),'no cue on hint or wrong');}
       };
-      try{await solveGuide(quiet,kind,options);}
-      catch(error){if(error!==restart)throw error;await solveGuide(quiet,kind,options);}
+      const guidePage=soundEdition?(await import('./film-sound-session.mjs')).currentGuidePage(quiet,kind):quiet;
+      try{
+        try{await solveGuide(guidePage,kind,options);}
+        catch(error){if(error!==restart)throw error;await solveGuide(guidePage,kind,options);}
+      }catch(error){
+        if(soundEdition){
+          const locations=[...String(error.stack).matchAll(/(?:guide-driver|film-cel-campaign)\.mjs:(\d+):/g)].map(m=>m[1]);
+          await writeFile(join(output,'guide-diagnostic.json'),JSON.stringify({kind,locations,error:error.name},null,2));
+        }
+        throw error;
+      }
       phase='world';
     },
   });
@@ -284,6 +301,10 @@ async function battle(){
 }
 try{
   await route();await settled();await battle();
+  if(soundSession){
+    check(soundSession.rows.length===25&&soundSession.rows.every(r=>r.passed),'film sound measurements');
+    check(Object.values(soundSession.incidents).every(n=>n===0),'film sound browser incidents');
+  }
   check(films.map(f=>f.id).join()===expected.join(),'25 triggers in order');
   newGame=true;phase='new game';await page.locator('#explore').click();
   await page.waitForFunction(()=>!!document.querySelector('#opening[open]'));await settled();
@@ -293,6 +314,10 @@ try{
     browser:run.browser.version(),films,negatives,newGameRequired:true,pageErrors:errors.length},null,2)+'\n');
   console.log('PASS 25 triggers');
 }catch(error){
+  if(soundSession){
+    const code=safeError(filmError??error);
+    await writeFile(join(output,'route-failure.json'),JSON.stringify({phase,routeLine,lastFilm:films.at(-1)?.id,code},null,2));
+  }
   console.error('FAILED',phase,'route line',routeLine,'last film',films.at(-1)?.id??'none',safeError(filmError??error));
   process.exitCode=1;
 }finally{await run.close();}

@@ -1,0 +1,1169 @@
+{
+  "browser": "158.0.4370.45",
+  "fixture": "in-memory replay request, real game models and player, DOM terminal matrix and six decoded replays",
+  "cases": [
+    {
+      "id": "V00",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": false,
+      "sound": {
+        "id": "V00",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V00",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V00",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V00",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V00",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V01",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V01",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V01",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V01",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V01",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V01",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V02",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V02",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V02",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V02",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V02",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V02",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V03",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V03",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V03",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V03",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V03",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V03",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V22",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V22",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V22",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V22",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V22",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V22",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V04",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V04",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V04",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V04",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V04",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V04",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V05",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": false,
+      "sound": {
+        "id": "V05",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V05",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V05",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V05",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V05",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V06",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V06",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V06",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V06",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V06",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V06",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V07",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V07",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V07",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V07",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V07",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V07",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V08",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V08",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V08",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V08",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V08",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V08",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V23",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V23",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V23",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V23",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V23",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V23",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V09",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V09",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V09",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V09",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V09",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V09",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V10",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": false,
+      "sound": {
+        "id": "V10",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V10",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V10",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V10",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V10",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V11",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V11",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V11",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V11",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V11",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V11",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V12",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V12",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V12",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V12",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V12",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V12",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V13",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V13",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V13",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V13",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V13",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V13",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V24",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V24",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V24",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V24",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V24",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V24",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V14",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V14",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V14",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V14",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V14",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V14",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V15",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": false,
+      "sound": {
+        "id": "V15",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V15",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V15",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V15",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V15",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V16",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V16",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V16",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V16",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V16",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V16",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V17",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V17",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V17",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V17",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V17",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V17",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V18",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V18",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V18",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V18",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V18",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V18",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V19",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V19",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V19",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V19",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V19",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V19",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V20",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": false,
+      "sound": {
+        "id": "V20",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V20",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V20",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V20",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V20",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V21",
+      "outcome": "ended",
+      "unchanged": true,
+      "skipAllowed": false,
+      "sound": {
+        "id": "V21",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V21",
+      "outcome": "skipped",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V21",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    },
+    {
+      "id": "V21",
+      "outcome": "failed",
+      "unchanged": true,
+      "skipAllowed": true,
+      "sound": {
+        "id": "V21",
+        "active": true,
+        "withoutFilmPause": true,
+        "followsMute": true,
+        "released": true,
+        "aligned": true,
+        "skipPolicy": true
+      }
+    }
+  ],
+  "requiredReplays": [
+    {
+      "id": "V00",
+      "firstEscapeBlocked": true,
+      "actualEnded": true,
+      "replayControl": "Escape"
+    },
+    {
+      "id": "V05",
+      "firstEscapeBlocked": true,
+      "actualEnded": true,
+      "replayControl": "button"
+    },
+    {
+      "id": "V10",
+      "firstEscapeBlocked": true,
+      "actualEnded": true,
+      "replayControl": "Escape"
+    },
+    {
+      "id": "V15",
+      "firstEscapeBlocked": true,
+      "actualEnded": true,
+      "replayControl": "button"
+    },
+    {
+      "id": "V20",
+      "firstEscapeBlocked": true,
+      "actualEnded": true,
+      "replayControl": "Escape"
+    },
+    {
+      "id": "V21",
+      "firstEscapeBlocked": true,
+      "actualEnded": true,
+      "replayControl": "button"
+    }
+  ]
+}

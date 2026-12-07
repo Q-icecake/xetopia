@@ -79,8 +79,8 @@ function present(id:FilmId, resumeView:()=>void, once=true) {
   if(disposed||films.active)return;
   const view=segmentReview ? null : films.request(id,once);
   if(!view){resumeView();return;}
-  clear();audio.holdFilm(true);
-  showFilm(view,game.canvas,()=>{audio.holdFilm(false);if(!disposed)resumeView();});
+  clear();
+  showFilm(view,game.canvas,()=>{if(!disposed)resumeView();});
 }
 // The bridge invokes this callback only after its validator and the world have handled the result.
 function afterDevice(device:Device, bridge:SudokuBridge, awarded:boolean) {
@@ -331,7 +331,7 @@ document.body.classList.add('story');$('h1').textContent='갸루 · 빛을 잃�
 game=new Phaser.Game({type:Phaser.CANVAS,width:1920,height:1200,parent:'canvas-host',backgroundColor:'#30233e',banner:false,audio:{noAudio:true},
   scale:{mode:Phaser.Scale.FIT,autoCenter:Phaser.Scale.CENTER_BOTH},scene:[world instanceof IslandModel?new IslandScene(world,tick):world instanceof IceModel?new IceScene(world,tick):world instanceof HorrorModel?new HorrorScene(world,tick):new GyaruScene(campaign.gyaru,tick)],
   callbacks:{postBoot(g){g.canvas.tabIndex=0;g.canvas.setAttribute('aria-label','갸루 맵. A D 이동, Space 점프, W S 사다리, F 스윙, E 상자 열기.');
-    if(opening){audio.holdFilm(true);showFilm(opening,g.canvas,()=>{audio.holdFilm(false);audio.enterMap(world.stageId);returned();});}
+    if(opening){showFilm(opening,g.canvas,()=>{audio.enterMap(world.stageId);returned();});}
     else {audio.enterMap(world.stageId);g.canvas.focus();
       if(firstActionPreview){
         // Start the opt-in inspection at the keyed chest. The normal game owns the whole attempt.

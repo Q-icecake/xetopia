@@ -1,0 +1,45 @@
+{
+  "baseline": "0ad133c90cab60ef487e17abb6e1a77f0054ca5b",
+  "gameTree": "8ef43d0b6d60cf75033bd49532931cb9d1e99c79",
+  "tracked": 1797,
+  "trackedUnchanged": 1785,
+  "changed": [
+    "game/audio/link.mjs",
+    "game/audio/runtime.mjs",
+    "game/browser-tests/film-cel-campaign.mjs",
+    "game/browser-tests/film-local.mjs",
+    "game/browser-tests/film-result-fixture.mjs",
+    "game/checkpoints/index.json",
+    "game/server.mjs",
+    "game/verification/film-results.test.mjs",
+    "game/world/src/film-catalog.ts",
+    "game/world/src/film-player.ts",
+    "game/world/src/story-main.ts",
+    "game/world/tests/film-player.test.mjs"
+  ],
+  "allowedNew": 80,
+  "protectedCounts": {
+    "otherAudio": 84,
+    "boss": 6,
+    "packages": 5,
+    "priorCheckpointFiles": 1342,
+    "priorFilms": 28,
+    "minigames": 58
+  },
+  "storyReversePatch": true,
+  "indexAppendOnly": true,
+  "buildMatchesCheckpoint": 48,
+  "acceptedFilmPayloads": 25,
+  "payloadBytes": 79160666,
+  "acceptedInputs": {
+    "sha256": "09e84731d10bba95194f8933ad1c38fe0ff7053d28080f488f7b52d8c6abcfa3",
+    "files": 254,
+    "types": {
+      ".mp4": 100,
+      ".json": 102,
+      ".wav": 52
+    }
+  },
+  "exceptionSha256": "399656365c637917aace11417fe0991314bcff84002cdb39a22e8be7d26c0c20",
+  "sharedRuntimeSha256": "a84ae64ec2fecebb38f2397269d7aa82b9f70f9eb2e8ff659393117769805939"
+}

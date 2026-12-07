@@ -41,7 +41,10 @@ export async function installReplayDriver(page){
         return Object.values(widget.privateContent)[0]?.phase;
       };
     };
-    window.i03ResultCase = (id, terminal) => new Promise(resolve => {
+    window.i03ResultCase = async (id, terminal) => {
+      const audioUrl='/audio/runtime.mjs';
+      const runtime=(await import(/* @vite-ignore */ audioUrl)).getAudioRuntime();
+      return new Promise(resolve => {
       const proof = () => {
         const s=window.xetopiaInspect();
         // Equality is evaluated in-page; no model values leave this function.
@@ -52,17 +55,24 @@ export async function installReplayDriver(page){
       const view=films.request(id,false);
       if(!view){resolve({ready:false});return;}
       const before=proof(), skipAllowed=view.inspect().skipAllowed;
-      audio.holdFilm(true);
       showFilm(view,game.canvas,()=>{
         const same=proof()===before;
-        audio.holdFilm(false);returned();
+        window.i05ResultSound.released=runtime.inspect().film?.releasing===true;
+        returned();
         resolve({ready:true,same,state:view.inspect().state,skipAllowed});
       });
       const modal=document.querySelector('#opening'), video=modal.querySelector('video');
+      const sound=runtime.inspect();
+      const bounds=modal.getBoundingClientRect(), gameBounds=game.canvas.getBoundingClientRect();
+      window.i05ResultSound={id,active:sound.film?.id===id,withoutFilmPause:!sound.pauseReasons.includes('film'),
+        followsMute:video.muted===sound.buses.master.muted,released:false,
+        aligned:['left','top','width','height'].every(k=>Math.abs(bounds[k]-gameBounds[k])<1),
+        skipPolicy:modal.querySelector('[data-film-skip]').hidden===!skipAllowed};
       if(terminal==='skipped')modal.querySelector('[data-film-skip]').click();
       if(terminal==='failed')video.dispatchEvent(new Event('error'));
       if(terminal==='ended')video.dispatchEvent(new Event('ended'));
-    });
+      });
+    };
   `;
   const bundle=await build({root:resolve('game/world'),configLoader:'runner',envDir:false,logLevel:'silent',
     build:{write:false},plugins:[{name:'i03-browser-replay-test',enforce:'pre',

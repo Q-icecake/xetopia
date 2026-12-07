@@ -100,9 +100,18 @@ export function pauseGame() { play('W13'); use(r => { void r.pause('game'); }); 
 export function resumeGame() { use(r => { void r.resume('game').then(active => { if (active) void r.play('W13',worldScene()); }); }); }
 export function frameBlur() { use(r => { void r.pause('blur'); }); }
 export function frameFocus() { use(r => { void r.resume('blur'); }); }
-export function holdFilm(hold) {
-  filmPaused = hold;
-  use(r => { void (hold ? r.pause('film') : r.resume('film')); });
+export const filmMuted = () => muted;
+export function beginFilm(cue) {
+  filmPaused = true;
+  let db = cue.videoGainDb;
+  use(r => { db = r.beginFilm(cue); });
+  return db;
+}
+export function filmFrame(seconds) { use(r => r.filmFrame(seconds)); }
+export function endFilm() { filmPaused = false; use(r => r.endFilm()); }
+export function needsFilmGesture() {
+  const state = device?.inspect();
+  return !muted && state?.contextState === 'suspended' && !state.unlocked && !state.pauseReasons.length;
 }
 export function activate() { use(r => { void r.unlock(); }); }
 export function disposeAudio() {

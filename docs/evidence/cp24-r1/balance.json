@@ -1,0 +1,205 @@
+{
+  "method": "BS.1770 gated stereo, decoded approved AAC effects fitted to viewing mix; native OGG before at 3s, after at cue entry, per-frame power crossfade and film element gain",
+  "films": [
+    {
+      "id": "V00",
+      "acceptedFilmMinusMusicLU": 5.195,
+      "gameFilmMinusMusicLU": 5.181,
+      "differenceLU": -0.014,
+      "fittedEffectsGain": 1.62169,
+      "videoGainDb": -8.36
+    },
+    {
+      "id": "V01",
+      "acceptedFilmMinusMusicLU": 3.757,
+      "gameFilmMinusMusicLU": 3.762,
+      "differenceLU": 0.005,
+      "fittedEffectsGain": 1.89263,
+      "videoGainDb": -11.022
+    },
+    {
+      "id": "V02",
+      "acceptedFilmMinusMusicLU": 5.334,
+      "gameFilmMinusMusicLU": 5.331,
+      "differenceLU": -0.003,
+      "fittedEffectsGain": 1.90172,
+      "videoGainDb": -10.564
+    },
+    {
+      "id": "V03",
+      "acceptedFilmMinusMusicLU": 8.029,
+      "gameFilmMinusMusicLU": 8.037,
+      "differenceLU": 0.009,
+      "fittedEffectsGain": 1.8005,
+      "videoGainDb": -10.456
+    },
+    {
+      "id": "V04",
+      "acceptedFilmMinusMusicLU": 6.579,
+      "gameFilmMinusMusicLU": 6.589,
+      "differenceLU": 0.01,
+      "fittedEffectsGain": 1.97242,
+      "videoGainDb": -10.165
+    },
+    {
+      "id": "V05",
+      "acceptedFilmMinusMusicLU": 8.073,
+      "gameFilmMinusMusicLU": 8.077,
+      "differenceLU": 0.004,
+      "fittedEffectsGain": 2.07699,
+      "videoGainDb": -8.856
+    },
+    {
+      "id": "V06",
+      "acceptedFilmMinusMusicLU": 5.325,
+      "gameFilmMinusMusicLU": 5.311,
+      "differenceLU": -0.014,
+      "fittedEffectsGain": 1.65939,
+      "videoGainDb": -10.434
+    },
+    {
+      "id": "V07",
+      "acceptedFilmMinusMusicLU": 7.344,
+      "gameFilmMinusMusicLU": 7.308,
+      "differenceLU": -0.036,
+      "fittedEffectsGain": 2.08702,
+      "videoGainDb": -8.259
+    },
+    {
+      "id": "V08",
+      "acceptedFilmMinusMusicLU": 6.033,
+      "gameFilmMinusMusicLU": 6.045,
+      "differenceLU": 0.012,
+      "fittedEffectsGain": 1.75122,
+      "videoGainDb": -8.9
+    },
+    {
+      "id": "V09",
+      "acceptedFilmMinusMusicLU": 7.321,
+      "gameFilmMinusMusicLU": 7.31,
+      "differenceLU": -0.012,
+      "fittedEffectsGain": 2.26475,
+      "videoGainDb": -9.809
+    },
+    {
+      "id": "V10",
+      "acceptedFilmMinusMusicLU": 7.414,
+      "gameFilmMinusMusicLU": 7.423,
+      "differenceLU": 0.01,
+      "fittedEffectsGain": 2.54064,
+      "videoGainDb": -7.987
+    },
+    {
+      "id": "V11",
+      "acceptedFilmMinusMusicLU": 4.254,
+      "gameFilmMinusMusicLU": 4.232,
+      "differenceLU": -0.022,
+      "fittedEffectsGain": 1.37308,
+      "videoGainDb": -10.939
+    },
+    {
+      "id": "V12",
+      "acceptedFilmMinusMusicLU": 4.491,
+      "gameFilmMinusMusicLU": 4.437,
+      "differenceLU": -0.054,
+      "fittedEffectsGain": 1.93519,
+      "videoGainDb": -11.135
+    },
+    {
+      "id": "V13",
+      "acceptedFilmMinusMusicLU": 0.67,
+      "gameFilmMinusMusicLU": 0.656,
+      "differenceLU": -0.013,
+      "fittedEffectsGain": 1.15973,
+      "videoGainDb": -14.267
+    },
+    {
+      "id": "V14",
+      "acceptedFilmMinusMusicLU": 6.684,
+      "gameFilmMinusMusicLU": 6.677,
+      "differenceLU": -0.007,
+      "fittedEffectsGain": 2.24449,
+      "videoGainDb": -11.9
+    },
+    {
+      "id": "V15",
+      "acceptedFilmMinusMusicLU": 8.494,
+      "gameFilmMinusMusicLU": 8.489,
+      "differenceLU": -0.004,
+      "fittedEffectsGain": 2.01705,
+      "videoGainDb": -6.846
+    },
+    {
+      "id": "V16",
+      "acceptedFilmMinusMusicLU": 5.957,
+      "gameFilmMinusMusicLU": 5.956,
+      "differenceLU": -0.0,
+      "fittedEffectsGain": 1.86823,
+      "videoGainDb": -8.223
+    },
+    {
+      "id": "V17",
+      "acceptedFilmMinusMusicLU": 6.084,
+      "gameFilmMinusMusicLU": 6.086,
+      "differenceLU": 0.002,
+      "fittedEffectsGain": 2.0374,
+      "videoGainDb": -8.675
+    },
+    {
+      "id": "V18",
+      "acceptedFilmMinusMusicLU": 6.159,
+      "gameFilmMinusMusicLU": 6.184,
+      "differenceLU": 0.025,
+      "fittedEffectsGain": 1.84348,
+      "videoGainDb": -9.971
+    },
+    {
+      "id": "V19",
+      "acceptedFilmMinusMusicLU": 9.359,
+      "gameFilmMinusMusicLU": 9.327,
+      "differenceLU": -0.032,
+      "fittedEffectsGain": 2.23647,
+      "videoGainDb": -9.167
+    },
+    {
+      "id": "V20",
+      "acceptedFilmMinusMusicLU": 7.155,
+      "gameFilmMinusMusicLU": 7.142,
+      "differenceLU": -0.013,
+      "fittedEffectsGain": 2.23362,
+      "videoGainDb": -7.978
+    },
+    {
+      "id": "V21",
+      "acceptedFilmMinusMusicLU": 5.726,
+      "gameFilmMinusMusicLU": 5.721,
+      "differenceLU": -0.005,
+      "fittedEffectsGain": 1.77853,
+      "videoGainDb": -9.408
+    },
+    {
+      "id": "V22",
+      "acceptedFilmMinusMusicLU": 3.787,
+      "gameFilmMinusMusicLU": 3.78,
+      "differenceLU": -0.007,
+      "fittedEffectsGain": 1.86021,
+      "videoGainDb": -12.757
+    },
+    {
+      "id": "V23",
+      "acceptedFilmMinusMusicLU": 3.964,
+      "gameFilmMinusMusicLU": 3.962,
+      "differenceLU": -0.001,
+      "fittedEffectsGain": 1.39978,
+      "videoGainDb": -12.563
+    },
+    {
+      "id": "V24",
+      "acceptedFilmMinusMusicLU": 2.234,
+      "gameFilmMinusMusicLU": 2.225,
+      "differenceLU": -0.009,
+      "fittedEffectsGain": 1.24818,
+      "videoGainDb": -14.239
+    }
+  ]
+}

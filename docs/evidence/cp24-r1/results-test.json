@@ -1,0 +1,19 @@
+{
+  "suite": "results",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "game/verification/film-results.test.mjs"
+  ],
+  "exit": 0,
+  "counts": {
+    "tests": 88,
+    "pass": 88,
+    "fail": 0,
+    "skipped": 0
+  },
+  "failedAt": [],
+  "diagnostics": [],
+  "filmChecks": []
+}

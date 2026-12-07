@@ -5,7 +5,8 @@ import {once} from 'node:events';
 import {createRequire} from 'node:module';
 import {mkdir,writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
-import {localBrowser,evidence} from '../browser-tests/film-local.mjs';
+process.env.XETOPIA_FILM_CHECKPOINT ??= 'cp24-r1';
+const {localBrowser,evidence}=await import('../browser-tests/film-local.mjs');
 import {installReplayDriver} from '../browser-tests/film-result-fixture.mjs';
 import {filmIds,firstViewRequired} from '../world/src/film-catalog.ts';
 
@@ -83,7 +84,9 @@ test('CP22 all 25 films preserve the campaign, world, boss and bridge results fo
       const result=await page.evaluate(([id,outcome])=>window.i03ResultCase(id,outcome),[id,outcome]);
       assert.ok(result.ready&&result.same);assert.equal(result.state,outcome);
       assert.equal(result.skipAllowed,outcome!=='ended'||!firstViewRequired(id));
-      cases.push({id,outcome,unchanged:result.same,skipAllowed:result.skipAllowed});
+      const sound=await page.evaluate(()=>window.i05ResultSound);
+      assert.deepEqual(sound,{id,active:true,withoutFilmPause:true,followsMute:true,released:true,aligned:true,skipPolicy:true});
+      cases.push({id,outcome,unchanged:result.same,skipAllowed:result.skipAllowed,sound});
     });
   }
   assert.equal(cases.length,75);
