@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "id": "V-09a",
+  "title": "M3 스타일 프레임 a · V00 (16컷, 장소 단위) (여섯 동시 실행)",
+  "area": "video",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "rev": 1,
+  "baseline": {
+    "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
+    "checkpoint": "cp22-r2"
+  },
+  "spec": "docs/specs/V-09_M3_STYLE_FRAMES.md",
+  "sources": [
+    "사용자 2026-12-06 M3 적용 범위 “25편 전부”·“제한 없음”·“V00부터 M3로”",
+    "사용자 2026-12-06 “병렬로 빨리 진행했으면 좋겠어”"
+  ],
+  "paths": {
+    "write": [
+      "video/public/art/film-v5/V09a/**",
+      "docs/evidence/V-09/a/**",
+      "docs/specs/V-09_a.report.md"
+    ],
+    "read": [
+      "AGENTS.md",
+      "docs/specs/V-09_M3_STYLE_FRAMES.md",
+      ".agents/skills/xetopia-film-style/**",
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "docs/design/**",
+      "game/art/**",
+      "game/boss/**",
+      "game/world/src/**",
+      "game/checkpoints/cp22-r2/assets/**",
+      "video/out/film-v5/V00/DC/r3/**",
+      "video/out/film-v5/candidates/V-08/**",
+      "video/public/art/film-v5/**",
+      "docs/evidence/V-08/**",
+      "docs/specs/V-08*.md"
+    ],
+    "protect": [
+      "game/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "story_handoff_cp15/**",
+      ".agents/**",
+      ".claude/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "video/package.json",
+      "video/package-lock.json",
+      "video/src/film/v5/candidates/V07C/**",
+      "video/public/art/film-v5/V07D/**",
+      "video/out/film-v5/candidates/V-07/**",
+      "docs/evidence/V-07/**",
+      "video/out/film-v5/candidates/V-06/**",
+      "docs/evidence/V-06/**",
+      "video/src/Root.tsx",
+      "video/src/index.ts",
+      "video/src/**",
+      "video/out/**",
+      "video/public/art/film-v5/V08D/**",
+      "docs/evidence/V-08/**",
+      "video/public/art/film-v5/V09b/**",
+      "docs/evidence/V-09/b/**",
+      "video/public/art/film-v5/V09c/**",
+      "docs/evidence/V-09/c/**",
+      "video/public/art/film-v5/V09d/**",
+      "docs/evidence/V-09/d/**",
+      "video/public/art/film-v5/V09e/**",
+      "docs/evidence/V-09/e/**",
+      "video/public/art/film-v5/V09f/**",
+      "docs/evidence/V-09/f/**"
+    ]
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "V-09a-r1",
+    "text": "작업 ID V-09a, 25편 M3 스타일 프레임 묶음 a: V00 (16컷, 장소 단위). docs/specs/V-09_M3_STYLE_FRAMES.md를 읽고 묶음 a만 만든다(정지 원화만, 영상 렌더 없음). 세계 두 안(A 게임 쪽·B 과감한 쪽)과 영상(장소)마다 기준 원화 한 장, 개념 장면 후보, 지금 게임 셀 영상과의 비교 시트를 만든다. 다른 Codex 실행 다섯이 같은 저장소에서 동시에 돌고 있다 — 다른 묶음 파일을 만들거나 고치거나 지우지 않는다. 먼저 .agents/skills/xetopia-film-style/SKILL.md, references/direction-m3.md·polish.md·image-gen.md를 읽고, 명세 0절의 기준판 원화·영상 프레임과 게임 맵 그림을 view_image 도구로 실제로 연다. 원화는 내장 image_gen. X는 V-08 기준판 X 모델 그대로(강체만, 다르면 기준판 원화를 붙여 쓴다). 게임 파일·V5 JSON을 고치지 않는다. 퍼즐 값을 출력·기록하지 않는다. 사람 모습·영어 금지. 목소리·TTS 금지. 네트워크·설치 금지. .env를 읽지 않는다.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 4절의 자기 묶음 경로 안에서만 한다. package.json·lock은 고치지 않는다. 보고는 docs/specs/V-09_a.report.md."
+  },
+  "acceptance": {
+    "required": false,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-06",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "render",
+      "image-gen"
+    ],
+    "status": "verified",
+    "quote": "25편 전부 · 제한 없음 · V00부터 M3로 · 병렬로 빨리 진행했으면 좋겠어",
+    "at": "2026-12-06T10:01:10.895Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "V-09a",
+      "repo": "main",
+      "baseline": {
+        "commit": "b981a29a9ad2d4974721dca90d78cd745683ee29",
+        "checkpoint": "cp22-r2"
+      },
+      "specPath": "docs/specs/V-09_M3_STYLE_FRAMES.md",
+      "specSha256": "0ccb412f1af80bbf471f14d0977409d91b0437042f497910a9f4bdfc5393ec73",
+      "dispatchText": "작업 ID V-09a, 25편 M3 스타일 프레임 묶음 a: V00 (16컷, 장소 단위). docs/specs/V-09_M3_STYLE_FRAMES.md를 읽고 묶음 a만 만든다(정지 원화만, 영상 렌더 없음). 세계 두 안(A 게임 쪽·B 과감한 쪽)과 영상(장소)마다 기준 원화 한 장, 개념 장면 후보, 지금 게임 셀 영상과의 비교 시트를 만든다. 다른 Codex 실행 다섯이 같은 저장소에서 동시에 돌고 있다 — 다른 묶음 파일을 만들거나 고치거나 지우지 않는다. 먼저 .agents/skills/xetopia-film-style/SKILL.md, references/direction-m3.md·polish.md·image-gen.md를 읽고, 명세 0절의 기준판 원화·영상 프레임과 게임 맵 그림을 view_image 도구로 실제로 연다. 원화는 내장 image_gen. X는 V-08 기준판 X 모델 그대로(강체만, 다르면 기준판 원화를 붙여 쓴다). 게임 파일·V5 JSON을 고치지 않는다. 퍼즐 값을 출력·기록하지 않는다. 사람 모습·영어 금지. 목소리·TTS 금지. 네트워크·설치 금지. .env를 읽지 않는다.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 4절의 자기 묶음 경로 안에서만 한다. package.json·lock은 고치지 않는다. 보고는 docs/specs/V-09_a.report.md.",
+      "dispatchTextSha256": "97822e6861ffb183f8da6f89a535235f59c3ea4fcfe94dd65c29ccb02862ec39",
+      "write": [
+        "video/public/art/film-v5/V09a/**",
+        "docs/evidence/V-09/a/**",
+        "docs/specs/V-09_a.report.md"
+      ],
+      "protect": [
+        "game/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "story_handoff_cp15/**",
+        ".agents/**",
+        ".claude/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "video/package.json",
+        "video/package-lock.json",
+        "video/src/film/v5/candidates/V07C/**",
+        "video/public/art/film-v5/V07D/**",
+        "video/out/film-v5/candidates/V-07/**",
+        "docs/evidence/V-07/**",
+        "video/out/film-v5/candidates/V-06/**",
+        "docs/evidence/V-06/**",
+        "video/src/Root.tsx",
+        "video/src/index.ts",
+        "video/src/**",
+        "video/out/**",
+        "video/public/art/film-v5/V08D/**",
+        "docs/evidence/V-08/**",
+        "video/public/art/film-v5/V09b/**",
+        "docs/evidence/V-09/b/**",
+        "video/public/art/film-v5/V09c/**",
+        "docs/evidence/V-09/c/**",
+        "video/public/art/film-v5/V09d/**",
+        "docs/evidence/V-09/d/**",
+        "video/public/art/film-v5/V09e/**",
+        "docs/evidence/V-09/e/**",
+        "video/public/art/film-v5/V09f/**",
+        "docs/evidence/V-09/f/**"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "7a8327063e405217515fe8b38fbb932b6f3a223d251f891579da48067643ee60",
+    "legacy": null,
+    "note": "V-09 스타일 프레임 여섯 동시 실행"
+  },
+  "log": [
+    {
+      "at": "2026-12-06",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자 “25편 전부”·“V00부터 M3로”·“병렬로 빨리” → 스타일 프레임 여섯 동시 실행"
+    },
+    {
+      "at": "2026-12-06",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r1 검수, 사용자 선택 대기"
+    }
+  ],
+  "next": "사용자 세계 선택",
+  "runs": [
+    {
+      "name": "V-09a-r1",
+      "ended": "2026-12-06",
+      "result": "V00 장소 5곳 기준 원화 + C14 세계 A/B. Master: X 모델 일관, 종이 겹 구름(C13)·노트 탑(C05) 좋음 / 문제: C11 질문 글자가 V5 원문 앞부분(“AI가 증명까지 해내는 시대,”)이 빠짐 → 글자는 영상 단계에서 코드로 원문 합성, 방 전체가 자두·자홍 한 색이라 C01–C06 따뜻한 방 → C07–C10 파랑 침범의 색 변화가 약함"
+    }
+  ]
+}

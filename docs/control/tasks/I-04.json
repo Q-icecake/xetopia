@@ -9,10 +9,10 @@
     "machine": "executor",
     "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
   },
-  "state": "approved",
+  "state": "done",
   "repo": "main",
   "after": [],
-  "rev": 1,
+  "rev": 2,
   "baseline": {
     "commit": "64e5c7741819e9d9ec4b34833e4a00aab20849ed",
     "checkpoint": "cp22-r2"
@@ -71,16 +71,22 @@
     "run": null,
     "artifact": null
   },
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "log": [
     {
       "at": "2026-12-05",
       "to": "approved",
       "by": "Master",
       "note": "사용자 요청: GitHub 올리기와 release 갱신. Codex는 꾸러미만, 커밋·push·Release는 Master"
+    },
+    {
+      "at": "2026-12-07",
+      "to": "done",
+      "by": "Master",
+      "note": "기록 정리: v0.2.0 배포는 2026-12-05에 끝남(커밋 759b1fc, GitHub Release v0.2.0 Latest, Pages). 상태 갱신이 빠져 I-06 점검(C06 쓰기 겹침)에서 드러남"
     }
   ],
-  "next": "I-04-r1 → Master 점검 → 커밋·push·GitHub Release",
+  "next": "없음(완료). 다음 배포는 I-06 v0.3.0",
   "approval": {
     "required": true,
     "kinds": [

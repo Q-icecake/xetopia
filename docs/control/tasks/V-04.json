@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "id": "V-04",
+  "title": "V20 의미 전달 시범 · 두 번째(마지막) 집중 수정 (r3)",
+  "area": "video",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "rev": 3,
+  "baseline": {
+    "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
+    "checkpoint": "cp22-r2"
+  },
+  "spec": "docs/specs/V-04c_V20_FIX2.md",
+  "sources": [
+    "사용자 개선 묶음 XETOPIA_Improvement_Package_20261205 (ChatGPT 조사)",
+    "V-02 c9·a6 V20"
+  ],
+  "paths": {
+    "write": [
+      "video/src/film/v5/candidates/V04C/**",
+      "video/src/Root.tsx",
+      "video/public/art/film-v5/V04D/**",
+      "video/public/audio/film-sfx-20261204/**",
+      "video/out/film-v5/candidates/V-04/r3/**",
+      "docs/evidence/V-04/r3/**",
+      "docs/specs/V-04c_V20_FIX2.report.md"
+    ],
+    "read": [
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "docs/design/**",
+      "docs/specs/**",
+      "docs/evidence/V-02/**",
+      "video/src/**",
+      "video/public/art/film-v5/**",
+      "video/public/audio/**",
+      "video/out/film-v5/candidates/V-02/**",
+      "XETOPIA_Art_Handoff/**",
+      ".agents/skills/**",
+      "game/media/film/v5cel/V20.mp4",
+      "game/boss/renderer.mjs",
+      "video/out/film-v5/candidates/V-04/r1/**",
+      "docs/evidence/V-04/**",
+      "video/out/film-v5/candidates/V-04/r2/**",
+      "docs/evidence/V-04/r2/**"
+    ],
+    "protect": [
+      "game/**",
+      "video/package.json",
+      "video/package-lock.json",
+      "video/src/film/v5/candidates/V02C/**",
+      "video/src/film/v5/candidates/V02A/**",
+      "video/src/film/v5/candidates/V03C/**",
+      "video/src/film/v5/candidates/V03A/**",
+      "video/public/art/film-v5/V02D/**",
+      "video/public/art/film-v5/V03D/**",
+      "video/out/film-v5/candidates/V-02/**",
+      "video/out/film-v5/candidates/V-03/**",
+      "docs/evidence/V-02/**",
+      "docs/evidence/V-03/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "story_handoff_cp15/**",
+      "XETOPIA_Art_Handoff/**",
+      "release/**",
+      ".github/**",
+      "tools/**",
+      ".agents/**",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "video/out/film-v5/candidates/V-04/r1/**",
+      "video/out/film-v5/candidates/V-04/r2/*.mp4"
+    ],
+    "protectExceptions": []
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "ultra",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": [
+      "ultra-effort"
+    ]
+  },
+  "dispatch": {
+    "name": "V-04-r3",
+    "text": "작업 ID V-04 (두 번째·마지막 집중 수정). docs/specs/V-04c_V20_FIX2.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. V-04·V-04b 명세와 V-04b 보고서를 함께 읽는다. r1·r2 영상은 덮어쓰지 않고 r3에 새로 만든다. r2에서 지킬 것은 바꾸지 않고 1절 세 묶음만 고친다. 렌더는 Remotion renderMedia로 한다. V5 대사·컷·길이를 바꾸지 않는다. 목소리·TTS를 쓰지 않는다. .env를 읽지 않는다.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 3절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다."
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-05",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "video",
+      "new-art"
+    ],
+    "status": "verified",
+    "quote": "V20·갸루 첫 퀴즈·아카리 안내의 시범 구현과 검수를 기존 DispatchDock/Codex 흐름으로 진행해 줘. 컷별 지시를 나에게 다시 요구하지 말고, 전체 시안과 전후 비교로 가져와 줘.",
+    "at": "2026-12-05T06:09:31.579Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "V-04",
+      "repo": "main",
+      "baseline": {
+        "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
+        "checkpoint": "cp22-r2"
+      },
+      "specPath": "docs/specs/V-04c_V20_FIX2.md",
+      "specSha256": "d28fa58dc551aa6006713a4906bb6d9db6667fa7718bd65fa3200585180f4770",
+      "dispatchText": "작업 ID V-04 (두 번째·마지막 집중 수정). docs/specs/V-04c_V20_FIX2.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. V-04·V-04b 명세와 V-04b 보고서를 함께 읽는다. r1·r2 영상은 덮어쓰지 않고 r3에 새로 만든다. r2에서 지킬 것은 바꾸지 않고 1절 세 묶음만 고친다. 렌더는 Remotion renderMedia로 한다. V5 대사·컷·길이를 바꾸지 않는다. 목소리·TTS를 쓰지 않는다. .env를 읽지 않는다.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 3절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다.",
+      "dispatchTextSha256": "7cdbab9db8854f25d76602a8ec10320745fd664c042d9b510472a620875fe63d",
+      "write": [
+        "video/src/film/v5/candidates/V04C/**",
+        "video/src/Root.tsx",
+        "video/public/art/film-v5/V04D/**",
+        "video/public/audio/film-sfx-20261204/**",
+        "video/out/film-v5/candidates/V-04/r3/**",
+        "docs/evidence/V-04/r3/**",
+        "docs/specs/V-04c_V20_FIX2.report.md"
+      ],
+      "protect": [
+        "game/**",
+        "video/package.json",
+        "video/package-lock.json",
+        "video/src/film/v5/candidates/V02C/**",
+        "video/src/film/v5/candidates/V02A/**",
+        "video/src/film/v5/candidates/V03C/**",
+        "video/src/film/v5/candidates/V03A/**",
+        "video/public/art/film-v5/V02D/**",
+        "video/public/art/film-v5/V03D/**",
+        "video/out/film-v5/candidates/V-02/**",
+        "video/out/film-v5/candidates/V-03/**",
+        "docs/evidence/V-02/**",
+        "docs/evidence/V-03/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "story_handoff_cp15/**",
+        "XETOPIA_Art_Handoff/**",
+        "release/**",
+        ".github/**",
+        "tools/**",
+        ".agents/**",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "video/out/film-v5/candidates/V-04/r1/**",
+        "video/out/film-v5/candidates/V-04/r2/*.mp4"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "ultra",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": [
+        "ultra-effort"
+      ]
+    },
+    "scopeSha256": "20d86ede9a96a64b03f5d7af5ca9d6d27a96d92695d33031a166ee1e5a6b9a46",
+    "legacy": null,
+    "note": "V-04 승인 아래 최대 2회 집중 수정 중 두 번째(마지막)"
+  },
+  "log": [
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "개선 묶음 시범(영상 쪽). G-04 뒤 순차"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "G-04-r1 실행 종료(12:16) 확인 → 순차 조건 충족, after 비움"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "V-04-r1 검수 불합격(사용자 미전달) → V-04b. G-04-r2 끝난 뒤 실행"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "V-04-r2 검수 → 마지막 수정 V-04c. G-04-r3 끝난 뒤 실행"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "r3 통과. 수정 한도 사용 완료. deliverables/pilot-20261205/ 로 사용자 전달. 게임 반영·커밋은 별도 승인"
+    }
+  ],
+  "next": "사용자 확인 → V20 새 시안 게임 반영 여부, 그림체 변형 방향 결정",
+  "runs": [
+    {
+      "name": "V-04-r1",
+      "ended": "2026-12-05T12:49+08:00",
+      "result": "34.5초 시안. 힘의 축 OK, 그림 c9보다 퇴보(고정 넓은 화면·평면 도형·미끄러짐), Remotion 미사용 → V-04b"
+    },
+    {
+      "name": "V-04-r2",
+      "ended": "2026-12-05T13:41+08:00",
+      "result": "Master 검수 통과 수준(카메라·그림·동작 회복). 새 검수자: 무자막으로 우위 이동 읽힘. 남은 3묶음 → V-04c"
+    },
+    {
+      "name": "V-04-r3",
+      "ended": "2026-12-05T15:0x+08:00",
+      "result": "r3 Master 검수 통과(3묶음). 시범 종료"
+    }
+  ]
+}

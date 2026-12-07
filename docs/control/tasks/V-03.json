@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "V-03",
-  "title": "나머지 22편 D 그림체 (단계 b: 48컷 움직임·22편 완주본)",
+  "title": "V-03 보조 스크립트 키 검사 오탐(C11) 정리",
   "area": "video",
   "owner": {
     "role": "design",
@@ -9,14 +9,14 @@
     "machine": "executor",
     "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
   },
-  "state": "blocked",
+  "state": "approved",
   "repo": "main",
   "after": [],
   "baseline": {
-    "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
-    "checkpoint": "cp20-r2"
+    "commit": "64e5c7741819e9d9ec4b34833e4a00aab20849ed",
+    "checkpoint": "cp21-r3"
   },
-  "spec": "docs/specs/V-03b_D_MOTION_22.md",
+  "spec": "docs/specs/V-03j_KEYSCAN_CLEANUP.md",
   "sources": [
     "D-07 사용자 결정",
     "V-02 최종 30컷",
@@ -24,14 +24,9 @@
   ],
   "paths": {
     "write": [
-      "video/src/film/v5/candidates/V03/**",
-      "video/src/Root.tsx",
-      "video/public/art/film-v5/V03D/motion/**",
-      "video/out/film-v5/candidates/V-03/m1/**",
-      "video/out/film-v5/candidates/V-03/m2/**",
-      "video/out/film-v5/candidates/V-03/m3/**",
-      "docs/evidence/V-03/m/**",
-      "docs/specs/V-03b_D_MOTION_22.report.md"
+      "video/src/film/v5/candidates/V03C/**/*.py",
+      "video/src/film/v5/candidates/V03A/**/*.py",
+      "docs/specs/V-03j_KEYSCAN_CLEANUP.report.md"
     ],
     "read": [
       "docs/planning/XETOPIA_STORY_V5.json",
@@ -50,7 +45,13 @@
       "docs/evidence/V-01/**",
       "docs/evidence/V-03/**",
       ".agents/skills/**",
-      "docs/setup/SKILL_REGISTRY.md"
+      "docs/setup/SKILL_REGISTRY.md",
+      ".env",
+      "game/**",
+      "docs/evidence/A-12/**",
+      "docs/evidence/cp20-r1/**",
+      "docs/specs/**",
+      "video/**"
     ],
     "protect": [
       "game/**",
@@ -73,21 +74,56 @@
       "video/public/art/film-v5/V03D/rejects/**",
       "video/public/art/film-v5/V03D/layers/**",
       "video/out/film-v5/candidates/V-03/a/**",
-      "docs/evidence/V-03/a/**"
+      "docs/evidence/V-03/a/**",
+      "video/src/film/v5/candidates/V02C/**",
+      "video/src/film/v5/candidates/V02A/**",
+      "video/out/tts-test/**",
+      "release/**",
+      "docs/control/**",
+      "video/public/audio/game-20261112/**",
+      "video/out/film-v5/candidates/V-03/c1/**",
+      "video/out/film-v5/candidates/V-03/a1/**",
+      "docs/evidence/V-03/c1/**",
+      "docs/evidence/V-03/a1/**",
+      "video/out/film-v5/candidates/V-03/c2/**",
+      "video/out/film-v5/candidates/V-03/a2/**",
+      "docs/evidence/V-03/c2/**",
+      "docs/evidence/V-03/a2/**",
+      "video/out/film-v5/candidates/V-03/c3/**",
+      "video/out/film-v5/candidates/V-03/a3/**",
+      "docs/evidence/V-03/c3/**",
+      "docs/evidence/V-03/a3/**",
+      "video/out/film-v5/candidates/V-03/c4/**",
+      "video/out/film-v5/candidates/V-03/a4/**",
+      "docs/evidence/V-03/c4/**",
+      "docs/evidence/V-03/a4/**",
+      "video/out/film-v5/candidates/V-03/c4b/**",
+      "video/out/film-v5/candidates/V-03/a4b/**",
+      "docs/evidence/V-03/c4b/**",
+      "docs/evidence/V-03/a4b/**",
+      "video/out/film-v5/candidates/V-03/c5/**",
+      "video/out/film-v5/candidates/V-03/a5/**",
+      "docs/evidence/V-03/c5/**",
+      "docs/evidence/V-03/a5/**",
+      "video/out/film-v5/candidates/V-03/c5b/**",
+      "video/out/film-v5/candidates/V-03/a5b/**",
+      "docs/evidence/V-03/c5b/**",
+      "docs/evidence/V-03/a5b/**",
+      "video/out/film-v5/candidates/V-03/**",
+      "docs/evidence/V-03/**",
+      "tools/control/**"
     ]
   },
   "exec": {
-    "model": "gpt-6.2-astra",
-    "effort": "ultra",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
     "tier": null,
     "sandbox": "workspace-write",
-    "costFlags": [
-      "ultra"
-    ]
+    "costFlags": []
   },
   "dispatch": {
-    "name": "V-03-r2",
-    "text": "작업 ID V-03 (단계 b, 22편 움직임). docs/specs/V-03b_D_MOTION_22.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 0절의 Remotion 스킬을 가장 먼저 읽는다.\n같은 시간에 게임 작업 G-02e가 game/ 아래에서 돌고 있으니 game/는 건드리지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다. video/src/Root.tsx는 새 등록만 덧붙인다."
+    "name": "V-03-j",
+    "text": "작업 ID V-03 (키 검사 오탐 정리). docs/specs/V-03j_KEYSCAN_CLEANUP.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 렌더하지 않는다. .env의 키 값은 어디에도 출력하지 않는다. tools/control의 검사 규칙은 고치지 않는다.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 4절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다."
   },
   "design": {
     "keep": [
@@ -105,7 +141,7 @@
     "artifact": null
   },
   "unverified": [],
-  "next": "V-02c 시제품 → 사용자 방향 선택 → V-03b 명세 개정 후 재실행",
+  "next": "사용자 22편 합본(a5c) 검수 대기 · 게임 연결은 I-03",
   "log": [
     {
       "at": "2026-12-03",
@@ -154,41 +190,94 @@
       "to": "blocked",
       "by": "Master",
       "note": "V-03-r2 중단(DispatchDock --stop). 사용자 b6 “동적인 요소가 너무 적어” → “멈추고 시제품”. 남은 것: V03D/motion 40항목(V01–V05 층), candidates/V03 코드 일부(Root 미등록). 다음 실행에서 검토 후 재사용"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "V-02 셀 확정(“좋아, 다음 단계”) 후 V-03b(D) 대신 셀 방식 V-03c. 명세 재검토 후 사용자 “시범 5편으로 시작하자”"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "Master c1 점검: Pillow 합성·행동 부족·내용 부족 → 같은 시범 범위 재작업(V-03d)"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "Master c2 점검: Remotion·행동량 통과, V17_C03 넷째 칸 없음 등 8컷 미흡 → 같은 시범 범위 재작업(V-03e)"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자: 시범 c3 확인 후 “17편 명세 써 줘” → V-03f 작성 → “두 묶음 다 진행”. 묶음 1(c4) 실행, 묶음 2(c5)는 Master 점검 통과 뒤 같은 승인으로"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "Master 묶음 1(c4) 점검: V01 물음표·V04 시상대와 분필 선·V07 석비 가림·V09 빛줄기와 파란 빛 미흡 → 묶음 안 고치기(V-03g), 승인 “두 묶음 다 진행” 범위"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "Master 묶음 1 고치기(c4b) 점검 통과 → 묶음 2(c5) 실행, 승인 “두 묶음 다 진행” 범위"
+    },
+    {
+      "at": "2026-12-04",
+      "to": "approved",
+      "by": "Master",
+      "note": "Master 묶음 2(c5) 점검: V14 세 컷(분필 빛·조명·이중 노출·서랍 글씨 가림), V18 구슬 안 보임·X 가림, 시계 빈 원판, V15 시상대 탁자, V10 조명 모델 → 묶음 안 고치기(V-03h), 승인 “두 묶음 다 진행” 범위"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "Master c5b 점검: 시계·서랍·조명·V10 통과. V14_C02 교과서 모델 바뀜·글자 부서짐, V18 X 공중·관 모양 받침, 회색 돌 단 → 두 번째 고치기(V-03i), 승인 “두 묶음 다 진행” 범위"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "Master c5c 점검 통과 → 22편 합본(a5c) 사용자 전달. 사용자 “8와 10을 지금하고” → 키 검사 오탐 정리(V-03j)"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "V-03-j 점검: C11 PASS(V03C·V03A 탐지 4→0), 키 대조 블록 제거 확인. 22편 최종 판본: 묶음1 a4b, V03·V05·V12 a3, V10·V16 a5b, V11·V13·V17·V19·V24 a5, V14·V15·V18 a5c"
     }
   ],
   "rev": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "approval": {
     "required": true,
     "kinds": [
-      "video-candidate",
-      "image-gen",
-      "cost-ultra"
+      "code-cleanup"
     ],
     "status": "verified",
-    "quote": "모든 만들어 해야 하는 영상을 다 하자.",
-    "at": "2026-12-03T18:51:49.026Z",
+    "quote": "8와 10을 지금하고",
+    "at": "2026-12-04T17:01:36.989Z",
     "session": "게임 개발 환경 종합 진단",
     "scope": {
       "taskId": "V-03",
       "repo": "main",
       "baseline": {
-        "commit": "3ef5c4669710192219985e29feb143a9fc98ffba",
-        "checkpoint": "cp20-r2"
+        "commit": "64e5c7741819e9d9ec4b34833e4a00aab20849ed",
+        "checkpoint": "cp21-r3"
       },
-      "specPath": "docs/specs/V-03b_D_MOTION_22.md",
-      "specSha256": "fb3eb4e0f9f7f6f273629f86e4195c1911f117e6b2a48cd3b76a566906d51b8e",
-      "dispatchText": "작업 ID V-03 (단계 b, 22편 움직임). docs/specs/V-03b_D_MOTION_22.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 0절의 Remotion 스킬을 가장 먼저 읽는다.\n같은 시간에 게임 작업 G-02e가 game/ 아래에서 돌고 있으니 game/는 건드리지 않는다. git add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세의 허용 경로 안에서만 한다. video/src/Root.tsx는 새 등록만 덧붙인다.",
-      "dispatchTextSha256": "f080c9139614e912bfa619de30147b3fe7bd12f92c7bd8352cf89b926de1ff31",
+      "specPath": "docs/specs/V-03j_KEYSCAN_CLEANUP.md",
+      "specSha256": "250639f74f61fc27f1ef99e1d500a3a9d3be61ffa29e3db77cbac09a060aadde",
+      "dispatchText": "작업 ID V-03 (키 검사 오탐 정리). docs/specs/V-03j_KEYSCAN_CLEANUP.md를 읽고 그 내용을 모두 수행하고, 명세의 검사를 실행한 뒤 보고하라. 렌더하지 않는다. .env의 키 값은 어디에도 출력하지 않는다. tools/control의 검사 규칙은 고치지 않는다.\ngit add·commit·push는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 4절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다.",
+      "dispatchTextSha256": "8d8bf6946b181f0b2134e726d45f2d5f26364865a9623733cc23632ae47ab949",
       "write": [
-        "video/src/film/v5/candidates/V03/**",
-        "video/src/Root.tsx",
-        "video/public/art/film-v5/V03D/motion/**",
-        "video/out/film-v5/candidates/V-03/m1/**",
-        "video/out/film-v5/candidates/V-03/m2/**",
-        "video/out/film-v5/candidates/V-03/m3/**",
-        "docs/evidence/V-03/m/**",
-        "docs/specs/V-03b_D_MOTION_22.report.md"
+        "video/src/film/v5/candidates/V03C/**/*.py",
+        "video/src/film/v5/candidates/V03A/**/*.py",
+        "docs/specs/V-03j_KEYSCAN_CLEANUP.report.md"
       ],
       "protect": [
         "game/**",
@@ -211,21 +300,54 @@
         "video/public/art/film-v5/V03D/rejects/**",
         "video/public/art/film-v5/V03D/layers/**",
         "video/out/film-v5/candidates/V-03/a/**",
-        "docs/evidence/V-03/a/**"
+        "docs/evidence/V-03/a/**",
+        "video/src/film/v5/candidates/V02C/**",
+        "video/src/film/v5/candidates/V02A/**",
+        "video/out/tts-test/**",
+        "release/**",
+        "docs/control/**",
+        "video/public/audio/game-20261112/**",
+        "video/out/film-v5/candidates/V-03/c1/**",
+        "video/out/film-v5/candidates/V-03/a1/**",
+        "docs/evidence/V-03/c1/**",
+        "docs/evidence/V-03/a1/**",
+        "video/out/film-v5/candidates/V-03/c2/**",
+        "video/out/film-v5/candidates/V-03/a2/**",
+        "docs/evidence/V-03/c2/**",
+        "docs/evidence/V-03/a2/**",
+        "video/out/film-v5/candidates/V-03/c3/**",
+        "video/out/film-v5/candidates/V-03/a3/**",
+        "docs/evidence/V-03/c3/**",
+        "docs/evidence/V-03/a3/**",
+        "video/out/film-v5/candidates/V-03/c4/**",
+        "video/out/film-v5/candidates/V-03/a4/**",
+        "docs/evidence/V-03/c4/**",
+        "docs/evidence/V-03/a4/**",
+        "video/out/film-v5/candidates/V-03/c4b/**",
+        "video/out/film-v5/candidates/V-03/a4b/**",
+        "docs/evidence/V-03/c4b/**",
+        "docs/evidence/V-03/a4b/**",
+        "video/out/film-v5/candidates/V-03/c5/**",
+        "video/out/film-v5/candidates/V-03/a5/**",
+        "docs/evidence/V-03/c5/**",
+        "docs/evidence/V-03/a5/**",
+        "video/out/film-v5/candidates/V-03/c5b/**",
+        "video/out/film-v5/candidates/V-03/a5b/**",
+        "docs/evidence/V-03/c5b/**",
+        "docs/evidence/V-03/a5b/**",
+        "video/out/film-v5/candidates/V-03/**",
+        "docs/evidence/V-03/**",
+        "tools/control/**"
       ],
       "protectExceptions": [],
-      "model": "gpt-6.2-astra",
-      "effort": "ultra",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
       "tier": null,
       "sandbox": "workspace-write",
-      "costFlags": [
-        "ultra"
-      ]
+      "costFlags": []
     },
-    "scopeSha256": "82cc3578091a4c91d9535543b8b96506b690c7ab44f724977b73d867adf5854e",
-    "legacy": null,
-    "ultraBasis": "D-06",
-    "choices": "에메랄드 조각, 흰빛 얼음 A, V-02 b6 움직임 방식"
+    "scopeSha256": "92e17ba8c91fe1d55c6eacd107aceb8fdff46ddaaa3b708317acc55eca2b72a0",
+    "legacy": null
   },
   "runs": [
     {

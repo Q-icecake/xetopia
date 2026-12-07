@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "V-05",
+  "title": "그림체 방향 탐색 · 5방향 × 5장면 정지 원화",
+  "area": "video",
+  "owner": {
+    "role": "design",
+    "session": "게임 개발 환경 종합 진단",
+    "machine": "executor",
+    "sessionId": "local_b7155708-47a5-4cc1-909c-be17c406da15"
+  },
+  "state": "reviewed",
+  "repo": "main",
+  "after": [],
+  "rev": 1,
+  "baseline": {
+    "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
+    "checkpoint": "cp22-r2"
+  },
+  "spec": "docs/specs/V-05_ART_DIRECTIONS.md",
+  "sources": [
+    "V-04 시범 결과 페이지의 迷因水母 방향 변형(C01·C08)",
+    "XETOPIA_Art_Handoff 迷因水母 공개 원화 2장"
+  ],
+  "paths": {
+    "write": [
+      "video/public/art/film-v5/V05S/**",
+      "docs/evidence/V-05/**",
+      "docs/specs/V-05_ART_DIRECTIONS.report.md"
+    ],
+    "read": [
+      "video/public/art/film-v5/**",
+      "video/out/film-v5/candidates/V-04/r3/**",
+      "docs/evidence/V-04/**",
+      "docs/specs/**",
+      "XETOPIA_Art_Handoff/**",
+      "docs/design/07_STYLE_LOCK.md",
+      "docs/planning/XETOPIA_STORY_V5.json",
+      "game/art/**"
+    ],
+    "protect": [
+      "game/**",
+      "video/src/**",
+      "video/package.json",
+      "video/package-lock.json",
+      "video/public/art/film-v5/V02D/**",
+      "video/public/art/film-v5/V03D/**",
+      "video/public/art/film-v5/V04D/**",
+      "video/out/**",
+      "docs/evidence/V-04/**",
+      "docs/planning/**",
+      "docs/control/**",
+      "docs/design/**",
+      "story_handoff_cp15/**",
+      "XETOPIA_Art_Handoff/**",
+      "release/**",
+      ".github/**",
+      "tools/**",
+      ".agents/**",
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "protectExceptions": []
+  },
+  "exec": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "tier": null,
+    "sandbox": "workspace-write",
+    "costFlags": []
+  },
+  "dispatch": {
+    "name": "V-05-r1",
+    "text": "작업 ID V-05 (그림체 방향 탐색, 정지 원화). docs/specs/V-05_ART_DIRECTIONS.md를 읽고 그 내용을 모두 수행하고, 명세의 비교 산출물을 만든 뒤 보고하라. 원화는 내장 image_gen으로 만든다. 다섯 방향을 서로 섞지 않는다. 영상 렌더·video/src 변경·게임 변경을 하지 않는다. 퍼즐 데이터와 .env를 읽지 않는다.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 7절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다."
+  },
+  "acceptance": {
+    "required": true,
+    "quote": null,
+    "at": null,
+    "session": null,
+    "run": null,
+    "artifact": null
+  },
+  "updated": "2026-12-05",
+  "approval": {
+    "required": true,
+    "kinds": [
+      "new-art"
+    ],
+    "status": "verified",
+    "quote": "그림체 변형 더 보기",
+    "at": "2026-12-05T08:32:07.681Z",
+    "session": "게임 개발 환경 종합 진단",
+    "scope": {
+      "taskId": "V-05",
+      "repo": "main",
+      "baseline": {
+        "commit": "deed7fe0d78f8a689159e8da4a6774cc8f7a99c5",
+        "checkpoint": "cp22-r2"
+      },
+      "specPath": "docs/specs/V-05_ART_DIRECTIONS.md",
+      "specSha256": "bc5efb2b2dd08c5d2737efa4621b0e2762f6f1591dc247108350debd47960278",
+      "dispatchText": "작업 ID V-05 (그림체 방향 탐색, 정지 원화). docs/specs/V-05_ART_DIRECTIONS.md를 읽고 그 내용을 모두 수행하고, 명세의 비교 산출물을 만든 뒤 보고하라. 원화는 내장 image_gen으로 만든다. 다섯 방향을 서로 섞지 않는다. 영상 렌더·video/src 변경·게임 변경을 하지 않는다. 퍼즐 데이터와 .env를 읽지 않는다.\ngit add·commit·push·배포는 하지 않는다(AGENTS.md 우선). 쓰기는 명세 7절의 허용 경로 안에서만 한다. package.json·lock은 고치지 않고 새로 설치하지 않는다.",
+      "dispatchTextSha256": "1555d79f334804a57a4254d955bede6fb7bd3856fb91a9559fa1d9f5ffb999a2",
+      "write": [
+        "video/public/art/film-v5/V05S/**",
+        "docs/evidence/V-05/**",
+        "docs/specs/V-05_ART_DIRECTIONS.report.md"
+      ],
+      "protect": [
+        "game/**",
+        "video/src/**",
+        "video/package.json",
+        "video/package-lock.json",
+        "video/public/art/film-v5/V02D/**",
+        "video/public/art/film-v5/V03D/**",
+        "video/public/art/film-v5/V04D/**",
+        "video/out/**",
+        "docs/evidence/V-04/**",
+        "docs/planning/**",
+        "docs/control/**",
+        "docs/design/**",
+        "story_handoff_cp15/**",
+        "XETOPIA_Art_Handoff/**",
+        "release/**",
+        ".github/**",
+        "tools/**",
+        ".agents/**",
+        "AGENTS.md",
+        "CLAUDE.md"
+      ],
+      "protectExceptions": [],
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "tier": null,
+      "sandbox": "workspace-write",
+      "costFlags": []
+    },
+    "scopeSha256": "14bca67de1622ee8a218b02a15fcacf10f88f9ccc62be7e23adae188fddfa618",
+    "legacy": null,
+    "note": "사용자 선택 버튼 “그림체 변형 더 보기”"
+  },
+  "log": [
+    {
+      "at": "2026-12-05",
+      "to": "approved",
+      "by": "Master",
+      "note": "사용자가 V-04 시범 결과 뒤 “그림체 변형 더 보기” 선택 → 정지 원화 5방향 탐색"
+    },
+    {
+      "at": "2026-12-05",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "검수 완료, deliverables/art-directions-20261205 로 사용자 전달"
+    }
+  ],
+  "next": "사용자가 방향 선택 → 선택 방향으로 V20 움직임 시험 명세",
+  "runs": [
+    {
+      "name": "V-05-r1",
+      "ended": "2026-12-05T17:01+08:00",
+      "result": "25장+비교 시트. 새 검수자 순위 D3>D0>D4>D2>D1, 제안 D3+D4. D3 두건 모양 불일치, 공통 S2 빛점·S4 분필 뜸"
+    }
+  ]
+}
