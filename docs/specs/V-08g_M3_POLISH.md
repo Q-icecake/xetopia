@@ -8,7 +8,7 @@
   - 새 방향이나 새 숏을 만들지 않는다.
 - 입력:
   - M3 r1: `video/out/film-v5/candidates/V-08/m3/`, 코드 `video/src/film/v5/candidates/V08C/m3/`, 원화 `video/public/art/film-v5/V08D/m3/`, 보고 `docs/specs/V-08_m3.report.md`.
-  - 명세: `docs/specs/V-08_MIXES.md` §1·§2(M3), `docs/specs/V-08_BOLD_MEIYIN_VARIANTS.md` §1·§2.
+  - 명세: `docs/specs/V-08_MIXES.md` §1·§2(M3), `docs/specs/V-08_BOLD_REFERENCE_VARIANTS.md` §1·§2.
   - 블라인드 검수: `docs/evidence/V-08-blind/review.md`(M3는 C04 S, C08 S).
 - 출력: `video/out/film-v5/candidates/V-08/m3-r2/`(r1은 덮어쓰지 않는다).
 
@@ -66,7 +66,7 @@ r1 960판 5fps 시트와 10fps 연속 프레임, 블라인드 프레임 `docs/ev
 - `endframe-vs-boss.jpg`, `sizes.jpg`, `verification.json`.
 
 검사:
-- 본 명세(`V-08_BOLD_MEIYIN_VARIANTS.md`) §6 전부.
+- 본 명세(`V-08_BOLD_REFERENCE_VARIANTS.md`) §6 전부.
 - 풍선 겹침 프레임 0.
 - 파수꾼 몸 평균색 측정값.
 - X 몸 색 측정값.

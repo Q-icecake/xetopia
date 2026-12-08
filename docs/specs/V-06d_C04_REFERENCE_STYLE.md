@@ -3,7 +3,7 @@
 - 역할: Codex engineering. 검수 Claude design(Master). 작성 2026-12-05. 근거: 사용자 “화풍 스타일을 좀더 아까 분석한 영상 느낌으로 하고싶어.” “그리고 표현 방식도”(2026-12-05, r3 진행 중). 두 번의 집중 수정과 별개인 **사용자 지시 수정**이다. 모델 `gpt-6.2-astra`, 강도 `xhigh`.
 - 이어받을 것(r3): 문구 세 개와 뜻, 빈 네모 + 분필 “?” 세 개가 쌓이는 장치, 한 방향 빛, X 모델(둥근 네 팔·세로 눈 둘·깔끔한 분필), 종이가 X를 뚫지 않음, 첫 풍선 읽기 시간 기준, 8.4초 전체 길이.
 - 출력: `video/out/film-v5/candidates/V-06/r4/`, `docs/evidence/V-06/r4/`. r1–r3는 덮어쓰지 않는다.
-- 먼저 볼 참고 원본(그림 문법만 참고, 인물·구도 베끼기 금지): `video/out/reference/meiyin-prep/pulls/v02/frame-176000/frame.png`(손글씨 편지 근접), `v10/frame-24000`(연필이 글자에 줄 긋기), `v03/frame-98000`(물결선 편지), `v07/frame-650000`(말풍선 두 개), `v08/frame-271600`(지배색 하나의 배경), `v05/frame-115000`(물건 클로즈업), `v02/crop-149500/crop.png`(그림자 면). 그리고 `docs/design/11_MEIYIN_REFERENCE_SYNTHESIS.md` 1·2절.
+- 먼저 볼 참고 원본(그림 문법만 참고, 인물·구도 베끼기 금지): `<참고 전처리 폴더>/pulls/v02/frame-176000/frame.png`(손글씨 편지 근접), `v10/frame-24000`(연필이 글자에 줄 긋기), `v03/frame-98000`(물결선 편지), `v07/frame-650000`(말풍선 두 개), `v08/frame-271600`(지배색 하나의 배경), `v05/frame-115000`(물건 클로즈업), `v02/crop-149500/crop.png`(그림자 면). 그리고 `docs/design/11_REFERENCE_SYNTHESIS.md` 1·2절.
 
 ## 1. 화풍 — 참고 영상처럼
 

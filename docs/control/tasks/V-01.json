@@ -144,7 +144,7 @@
     "artifact": null
   },
   "unverified": [
-    "참고 작품(迷因水母 뉴턴 편)의 실제 화면은 Claude·Codex 모두 보지 못함",
+    "참고 작품(뉴턴 편)의 실제 화면은 Claude·Codex 모두 보지 못함",
     "키트 production-assets 세 장의 생성 도구·권리(외부 GPT-6 키트)"
   ],
   "next": "D-07(그림체 D 채택)로 대체. V-01 r3는 연출·타이밍 기준으로 V-02에서 재사용",
@@ -196,6 +196,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "2026-12-08 사용자 결정(“지금 파일에서 지우기”)으로 공개 파일에서 참고 작가 이름·영상 주소·로컬 폴더 이름을 가림(로컬 메모 .agents/skills/xetopia-film-style/references/frames/SOURCE_LOCAL.md, git 제외). V-08 명세는 docs/specs/V-08_BOLD_REFERENCE_VARIANTS.md로, 11번 문서는 docs/design/11_REFERENCE_SYNTHESIS.md로 이름을 바꿈. approval의 specSha256·scopeSha256은 승인 당시 원문으로 계산한 값을 그대로 둠"
     }
   ],
   "rev": 8,

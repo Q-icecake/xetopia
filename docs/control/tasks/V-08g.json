@@ -25,7 +25,7 @@
     "사용자 2026-12-06 “세 곳 더 다듬기”",
     "사용자 2026-12-06 “M3가 좋아 … 덜 다듬은 느낌 … 자연스럽지 않은 곳 … 이상한 곳 … 느낌은 M3가 좋아”",
     "사용자 지시 2026-12-06 “동시에 해도 되는 것들은 해”",
-    "사용자 지시 2026-12-06 (기준판 r7·r3 지정, 迷因水母 쪽 과감한 시험 4 + 섞은 판 3, 길이 늘림 허용)"
+    "사용자 지시 2026-12-06 (기준판 r7·r3 지정, 참고 영상 쪽 과감한 시험 4 + 섞은 판 3, 길이 늘림 허용)"
   ],
   "paths": {
     "write": [
@@ -38,7 +38,7 @@
     ],
     "read": [
       "AGENTS.md",
-      "docs/specs/V-08_BOLD_MEIYIN_VARIANTS.md",
+      "docs/specs/V-08_BOLD_REFERENCE_VARIANTS.md",
       ".agents/skills/xetopia-film-style/**",
       "docs/specs/V-07*.md",
       "docs/evidence/V-07/**",
@@ -330,6 +330,12 @@
       "to": "reviewed",
       "by": "Master",
       "note": "대체 표시: V-11a (D-08 문서 정리, 상태 이름은 그대로)"
+    },
+    {
+      "at": "2026-12-08",
+      "to": "reviewed",
+      "by": "Master",
+      "note": "2026-12-08 사용자 결정(“지금 파일에서 지우기”)으로 공개 파일에서 참고 작가 이름·영상 주소·로컬 폴더 이름을 가림(로컬 메모 .agents/skills/xetopia-film-style/references/frames/SOURCE_LOCAL.md, git 제외). V-08 명세는 docs/specs/V-08_BOLD_REFERENCE_VARIANTS.md로, 11번 문서는 docs/design/11_REFERENCE_SYNTHESIS.md로 이름을 바꿈. approval의 specSha256·scopeSha256은 승인 당시 원문으로 계산한 값을 그대로 둠"
     }
   ],
   "next": "사용자 시청",

@@ -11,7 +11,7 @@
 | 3차(E-17) | v17 손오공 형상, v18 당밀 재난, v19 지도·병력, v20 화학 개념, v21 동굴→RPG | 2차 후보(한 편 근거) 확인 | D7·D10·D15 공통 확정, D12·D13·D14 두 편 이상, D11 한 편(작품 변형), 새 후보 D16(이어진 지도) 하나 |
 
 - 상한 20편에 도달해 수집을 멈췄다. 3차에서 새 원리는 하나(D16)뿐이었고 나머지는 확인·반례였다.
-- 원본은 저장소 밖 `%LOCALAPPDATA%/XetopiaTools/reference-video/meiyin/`(INDEX.md에 BV·선정 이유·UID 확인). 광고·협찬 구간은 `video/out/reference/meiyin-prep/exclusions.json`.
+- 원본은 저장소 밖 `<참고 원본 폴더>/`(INDEX.md에 BV·선정 이유·UID 확인). 광고·협찬 구간은 `<참고 전처리 폴더>/exclusions.json`.
 - 분석 방식: 영상마다 Claude 분석 에이전트가 목차 → 원본 크기 프레임·crop·연속 프레임을 직접 열어 `analysis/vNN.md`에 기록. Master가 규칙 근거가 되는 연속 프레임을 다시 직접 열어 확인(새 원리·광고 경계마다). 정지 프레임 기반이며 소리와 함께 재생한 검수는 아니다.
 
 ## 2. 스킬 구조

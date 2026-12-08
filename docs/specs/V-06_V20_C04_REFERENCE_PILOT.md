@@ -1,8 +1,8 @@
 # V-06 · 참고 10편 기반 V20 대표 컷(C04) 시범 — 원화·자막·움직임·게임 연결
 
 - 역할: Codex engineering(원화 생성·자산·Remotion 합성·렌더·게임 캡처). 연출·검수 Claude design(Master).
-- 작성: 2026-12-05. 근거: 사용자 통합 지시(2026-12-05 “迷因水母 참고 영상 10편을 바탕으로 … 화풍과 그림의 완성도를 개선 … 자막의 문구, 길이, 나누는 방식, 위치와 타이밍 … 수정해도 좋아 … 대표 장면에서 먼저 시험”). 모델 `gpt-6.2-astra`, 강도 `xhigh`.
-- 기준 문서: `docs/design/11_MEIYIN_REFERENCE_SYNTHESIS.md`(먼저 읽는다, 특히 1·3절). V5(`docs/planning/XETOPIA_STORY_V5.json` V20)는 **뜻의 기준으로 보존**하고 고치지 않는다. 바뀐 문구·길이는 이 명세와 산출물의 변경 기록에만 둔다.
+- 작성: 2026-12-05. 근거: 사용자 통합 지시(2026-12-05 “[참고 작가] 참고 영상 10편을 바탕으로 … 화풍과 그림의 완성도를 개선 … 자막의 문구, 길이, 나누는 방식, 위치와 타이밍 … 수정해도 좋아 … 대표 장면에서 먼저 시험”). 모델 `gpt-6.2-astra`, 강도 `xhigh`.
+- 기준 문서: `docs/design/11_REFERENCE_SYNTHESIS.md`(먼저 읽는다, 특히 1·3절). V5(`docs/planning/XETOPIA_STORY_V5.json` V20)는 **뜻의 기준으로 보존**하고 고치지 않는다. 바뀐 문구·길이는 이 명세와 산출물의 변경 기록에만 둔다.
 - 이번 범위는 **C04 한 컷**(+ V20 전체의 게임 연결 자료)이다. V20 전체 재제작·게임 반영·커밋은 하지 않는다.
 
 ## 0. 왜 C04인가
@@ -26,7 +26,7 @@ C04는 V20에서 가장 긴 대사(51자)와 가장 추상적인 뜻(“사람 �
 
 ## 2. 그림 (참고 10편의 공통 문법 적용)
 
-1. **기준 원화(key art)** 한 장: 위 4.6–5.4초 순간(구멍 너머로 보는 X)을 그린 완성 일러스트 1920×1200(16:10). `image_gen`, 참조 = X·파수꾼 모델 시트(`video/public/art/film-v5/V02D/**`), r3 C04 프레임, 迷因水母 원본 crop 몇 장(`video/out/reference/meiyin-prep/pulls/v02/crop-149500/crop.png` 등 — **형태 문법 참고용, 인물·그림 베끼기 금지**).
+1. **기준 원화(key art)** 한 장: 위 4.6–5.4초 순간(구멍 너머로 보는 X)을 그린 완성 일러스트 1920×1200(16:10). `image_gen`, 참조 = X·파수꾼 모델 시트(`video/public/art/film-v5/V02D/**`), r3 C04 프레임, 참고 영상 원본 crop 몇 장(`<참고 전처리 폴더>/pulls/v02/crop-149500/crop.png` 등 — **형태 문법 참고용, 인물·그림 베끼기 금지**).
    - 배경·두루마리: **검은 외곽선 없음.** 색면 경계로 형태, **딱 떨어지는 그림자 면 2–3단**, 그라데이션 최소. 배경은 큰 면 몇 개(창·기둥 실루엣 정도), 지배색 짙은 자두색. 질감은 두루마리 종이 결과 구멍 가장자리에만.
    - X: 모양(둥근 노란 X, 세로 눈 둘, 분필) 유지. 몸 명암은 딱 떨어지는 그림자 면 2단. 윤곽은 **두 판**을 만든다 — **A** 지금처럼 짙은 외곽선 / **B** 검정 대신 짙은 호박색 가는 테. 기준 원화는 B, A는 같은 그림에서 X만 바꾼 비교판.
    - 빛: X의 분필 빛이 화면에서 가장 밝은 따뜻한 색. 파랑은 쓰지 않는다(AI 결과물 전용).
@@ -62,7 +62,7 @@ Master가 코드를 확인한 사실(검증 대상): V20은 공포 맵 꼭대기
 
 ## 7. 허용 경로
 쓰기: `video/src/film/v5/candidates/V06C/**`, `video/src/Root.tsx`(덧붙이기만), `video/public/art/film-v5/V06D/**`, `video/public/audio/film-sfx-20261204/**`(새 파일만, 기존 라이브러리에서 고르기 우선), `video/out/film-v5/candidates/V-06/**`, `docs/evidence/V-06/**`, `docs/specs/V-06_V20_C04_REFERENCE_PILOT.report.md`, 게임 캡처용 임시 `video/out/film-v5/candidates/V-06/_work/**`.
-읽기: `docs/design/11_MEIYIN_REFERENCE_SYNTHESIS.md`, `docs/planning/XETOPIA_STORY_V5.json`, `docs/specs/V-04*`, `video/src/**`, `video/public/**`, `video/out/film-v5/candidates/V-04/r3/**`, `video/out/reference/meiyin-prep/**`(analysis·pulls·frames), `game/world/src/**`, `game/boss/**`, `game/media/film/v5cel/**`, `game/checkpoints/cp22-r2/**`, `game/browser-tests/**`, `game/server.mjs`.
+읽기: `docs/design/11_REFERENCE_SYNTHESIS.md`, `docs/planning/XETOPIA_STORY_V5.json`, `docs/specs/V-04*`, `video/src/**`, `video/public/**`, `video/out/film-v5/candidates/V-04/r3/**`, `<참고 전처리 폴더>/**`(analysis·pulls·frames), `game/world/src/**`, `game/boss/**`, `game/media/film/v5cel/**`, `game/checkpoints/cp22-r2/**`, `game/browser-tests/**`, `game/server.mjs`.
 금지: 게임 파일 변경(캡처는 읽기 전용 실행), V5·기존 원화(V02D·V03D·V04D·V05S) 변경, package·lock 변경·설치, 퍼즐 데이터 열람·출력, `.env` 읽기, 목소리·TTS, git add·commit·push. 캡처 중 게임 서버는 기존 서버를 끄지 않고 다른 `PORT`로.
 
 <!-- cp:approval-end -->

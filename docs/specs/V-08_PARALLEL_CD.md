@@ -1,7 +1,7 @@
 # V-08 부록 · 방향 C·D 동시 실행 규칙
 
 - 근거: 사용자 지시(2026-12-06) “동시에 해도 되는 것들은 해”. 방향 B(`V-08-b`)가 실행 중일 때 C·D를 함께 돌린다. AGENTS.md §3.4(작업은 순차, 겹치는 파일 금지)는 사용자 직접 지시가 우선하지만, **쓰는 파일은 절대 겹치지 않게** 아래로 나눈다.
-- 내용·숏 카드·검사·산출물·금지는 `docs/specs/V-08_BOLD_MEIYIN_VARIANTS.md`를 그대로 따른다. 이 부록은 **쓰기 경로와 렌더 방법만** 바꾼다.
+- 내용·숏 카드·검사·산출물·금지는 `docs/specs/V-08_BOLD_REFERENCE_VARIANTS.md`를 그대로 따른다. 이 부록은 **쓰기 경로와 렌더 방법만** 바꾼다.
 
 ## 방향 `<v>`(c 또는 d)만 쓰는 경로
 - 코드: `video/src/film/v5/candidates/V08C/<v>/**`만. **`video/src/Root.tsx`를 고치지 않는다.** 대신 이 폴더에 자체 진입 파일 `entry.ts`(`registerRoot`)와 자체 루트 컴포넌트를 만들고, 렌더는 `bundle({entryPoint: <이 entry.ts>})`로 한다. 컴포지션 ID는 `V08-<v>-C04`·`V08-<v>-C08`.

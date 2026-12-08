@@ -1,6 +1,6 @@
 # 12 · V20 전체 수정 방향 (참고 10편 + C04 시범 결과) — 2026-12-05
 
-근거: `11_MEIYIN_REFERENCE_SYNTHESIS.md`, C04 시범 V-06 r1–r3(`docs/evidence/V-06/**`), 게임 연결 확인(`docs/evidence/V-06/game-link.jpg`, `length-change.md`). V5는 뜻의 기준으로 보존하고, 아래 변경은 새 시안에만 기록한다. **이 문서는 방향안이며 아직 V20 전체를 만들지 않았다.**
+근거: `11_REFERENCE_SYNTHESIS.md`, C04 시범 V-06 r1–r3(`docs/evidence/V-06/**`), 게임 연결 확인(`docs/evidence/V-06/game-link.jpg`, `length-change.md`). V5는 뜻의 기준으로 보존하고, 아래 변경은 새 시안에만 기록한다. **이 문서는 방향안이며 아직 V20 전체를 만들지 않았다.**
 
 ## 1. 게임 앞뒤에서 V20이 맡는 일
 

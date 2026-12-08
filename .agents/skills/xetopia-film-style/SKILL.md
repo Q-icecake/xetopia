@@ -1,11 +1,13 @@
 ---
 name: xetopia-film-style
-description: XETOPIA cutscene film style learned from the 迷因水母 reference videos — flat outline-free planes, one dominant hue per place, speech bubbles beside the speaker, one change per shot, silent beats, and how each film hands off to the game. Use this whenever you design, specify, generate key art for, build, or review any XETOPIA film cut (V00–V24) or a short test clip, write a film spec for Codex, or analyse a new reference video for this project — even if the request only says "make the scene look like the reference", "fix the subtitles", "redo this cut" or "make it more professional". Works together with xetopia-drama, xetopia-cinematic-director and xetopia-visual; it does not replace them.
+description: XETOPIA cutscene film style learned from the reference videos — flat outline-free planes, one dominant hue per place, speech bubbles beside the speaker, one change per shot, silent beats, and how each film hands off to the game. Use this whenever you design, specify, generate key art for, build, or review any XETOPIA film cut (V00–V24) or a short test clip, write a film spec for Codex, or analyse a new reference video for this project — even if the request only says "make the scene look like the reference", "fix the subtitles", "redo this cut" or "make it more professional". Works together with xetopia-drama, xetopia-cinematic-director and xetopia-visual; it does not replace them.
 ---
 
 # XETOPIA 영상 스타일 (xetopia-film-style)
 
-참고 영상 迷因水母에서 **실제 이미지로 확인한** 그림·전달 문법을 XETOPIA 컷신에 옮기는 제작 순서다. 기준은 관찰 근거(영상·시각·이미지)와 우리 시범 결과로만 만든다. 평균을 낸 “대충 그런 느낌”은 쓰지 않는다.
+참고 영상에서 **실제 이미지로 확인한** 그림·전달 문법을 XETOPIA 컷신에 옮기는 제작 순서다. 기준은 관찰 근거(영상·시각·이미지)와 우리 시범 결과로만 만든다. 평균을 낸 “대충 그런 느낌”은 쓰지 않는다.
+
+저장소는 공개다. 명세·보고서·커밋 제목에 참고 작가 이름, UID, 영상 주소, 그 이름이 든 로컬 폴더 경로를 쓰지 않고 ‘참고 영상’, `<참고 원본 폴더>`, `<참고 전처리 폴더>`로 쓴다. 실제 출처와 폴더 대응은 git에서 빠지는 `references/frames/SOURCE_LOCAL.md`에만 있다(사용자 결정 2026-12-08).
 
 ## 먼저 정할 것 (규칙 우선순위)
 
@@ -43,7 +45,7 @@ description: XETOPIA cutscene film style learned from the 迷因水母 reference
 
 ## 새 참고 영상을 분석할 때만
 
-`references/observation-axes.md`를 읽는다. 평소 제작 때는 읽지 않아도 된다. 원본 영상은 저장소 밖(`%LOCALAPPDATA%/XetopiaTools/reference-video/meiyin/`)에 있고 전처리 자료는 `video/out/reference/meiyin-prep/`(목차·원본 크기 프레임·`tools/pull.mjs`)에 있다.
+`references/observation-axes.md`를 읽는다. 평소 제작 때는 읽지 않아도 된다. 원본 영상은 저장소 밖(`<참고 원본 폴더>/`)에 있고 전처리 자료는 `<참고 전처리 폴더>/`(목차·원본 크기 프레임·`tools/pull.mjs`)에 있다.
 
 ## 하지 않는 것
 
