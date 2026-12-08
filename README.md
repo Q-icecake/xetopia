@@ -169,22 +169,22 @@ macOS·Linux 셸이라면 `PORT=5180 node game/server.mjs`처럼 씁니다.
 
 ```mermaid
 flowchart TD
-    U["제작자<br/>방향 · 결정"]
-    M["Master Claude · design<br/>기획 · 명세 작성"]
-    T["작업 파일<br/>승인 원문 · 허용 파일 · 범위 해시"]
-    K{"cp.mjs check<br/>실행 전 13가지 검사"}
-    X["Codex · engineering<br/>구현 · 렌더 · 측정 · 테스트<br/>DispatchDock으로 한 번에 하나"]
-    R["보고서 · 증거<br/>테스트 결과 · 화면 · 측정값"]
-    V["Master Claude 검수<br/>원래 · 이전 · 이번 비교"]
-    P["제작자 확인<br/>직접 플레이 · 청음"]
-    G["커밋 · push<br/>Release · Pages"]
-    S["연출 스킬 5개 · 서브 에이전트<br/>장면 · 연기 · 그림 · 소리 검토"]
-    U -->|"음성으로 긴 방향"| M --> T --> K
-    K -->|"통과"| X --> R --> V --> P
-    P -->|"승인"| G
-    S -.-> M
-    S -.-> V
+    subgraph A["1 계획과 승인"]
+        direction LR
+        U["제작자<br/>방향 · 결정"] -->|"음성으로 긴 방향"| M["Master Claude<br/>기획 · 명세"] --> T["작업 파일<br/>승인 원문 · 범위 해시"]
+    end
+    subgraph B["2 실행 · Codex는 한 번에 하나"]
+        direction LR
+        K["cp.mjs check<br/>실행 전 13가지 검사"] -->|"통과"| X["Codex<br/>구현 · 렌더 · 테스트"] --> R["보고서 · 증거<br/>테스트 · 화면 · 측정값"]
+    end
+    subgraph C["3 검수와 배포"]
+        direction LR
+        V["Master Claude 검수<br/>원래 · 이전 · 이번 비교"] --> P["제작자 확인<br/>직접 플레이 · 청음"] -->|"승인"| G["커밋 · push<br/>Release · Pages"]
+    end
+    A --> B --> C
 ```
+
+연출 스킬과 서브 에이전트는 Master Claude 곁에서 명세와 검수를 돕습니다. Codex 실행은 DispatchDock으로 보냅니다.
 
 | 역할 | 누가 | 맡는 일 | 하지 않는 일 |
 |---|---|---|---|
